@@ -9,7 +9,7 @@
   <link rel="icon" type="image/jpeg" href="../img/logo_norteialab.jpg" />
   <link rel="apple-touch-icon" href="../img/logo_norteialab.jpg" />
   <link rel="preload" as="image" href="../img/hero_militar_tatico.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="./portal.css?v=20261221f" />
+  <link rel="stylesheet" href="./portal.css?v=20261221g" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
   <script src="./simulado.js" defer></script>
@@ -152,42 +152,82 @@
       <div id="editalLista"></div>
     </section>
 
-    <!-- 3. CRONOGRAMA DE ESTUDO -->
+    <!-- 3. CRONOGRAMA CIENTÍFICO DE ESTUDO (PADRÃO CBM-PE + EXPORTAR/COMPARTILHAR) -->
     <section class="view" id="view-cronograma">
       <div class="page-head">
         <div>
-          <h1>Cronograma Semanal Adaptativo</h1>
-          <p>Gerado automaticamente com as matérias reais do cargo escolhido (<strong id="cronCargoLbl">Praça</strong>) + blocos de TAF e Revisão.</p>
-        </div>
-        <div>
-          <label style="font-size:0.82rem;color:var(--muted);margin-right:6px;">Horas/dia:</label>
-          <select id="cronHoras">
-            <option value="2">2h / dia (Quem trabalha)</option>
-            <option value="4" selected>4h / dia (Padrão competitivo)</option>
-            <option value="6">6h / dia (Reta Final intensiva)</option>
-          </select>
+          <h1>📅 Cronograma Científico Personalizado</h1>
+          <p><strong>Pareto 80/20 + Interleaving + Revisão Espaçada (24h/7d) + TAF + Redação semanal.</strong> Adaptado ao cargo <strong id="cronCargoLbl">Praça</strong> e montado na hora conforme sua rotina!</p>
         </div>
       </div>
-      <div class="grid-2" id="cronogramaGrid"></div>
+      <div class="card no-print">
+        <div class="grid-2" style="gap:12px;">
+          <div>
+            <label style="font-size:0.8rem;color:var(--muted);display:block;margin-bottom:4px;">Data de início:</label>
+            <input type="date" id="cronInicio" style="width:100%;" />
+          </div>
+          <div>
+            <label style="font-size:0.8rem;color:var(--muted);display:block;margin-bottom:4px;">Horas de estudo por dia:</label>
+            <select id="cronHoras" style="width:100%;">
+              <option value="1">1 hora / dia</option>
+              <option value="2">2 horas / dia</option>
+              <option value="3">3 horas / dia</option>
+              <option value="4" selected>4 horas / dia (Competitivo)</option>
+              <option value="5">5 horas / dia</option>
+              <option value="6">6 horas / dia (Intensivo)</option>
+              <option value="8">8 horas / dia (Imersão)</option>
+            </select>
+          </div>
+          <div>
+            <label style="font-size:0.8rem;color:var(--muted);display:block;margin-bottom:4px;">Dias de estudo na semana:</label>
+            <select id="cronDiasSem" style="width:100%;">
+              <option value="3">3 dias / semana</option>
+              <option value="4">4 dias / semana</option>
+              <option value="5">5 dias / semana (Seg–Sex)</option>
+              <option value="6" selected>6 dias / semana (Seg–Sáb)</option>
+              <option value="7">7 dias / semana (Todos os dias)</option>
+            </select>
+          </div>
+          <div>
+            <label style="font-size:0.8rem;color:var(--muted);display:block;margin-bottom:4px;">Nível de experiência:</label>
+            <select id="cronNivel" style="width:100%;">
+              <option value="iniciante">🟢 Iniciante (60% Teoria • 25% Questões • 15% Revisão)</option>
+              <option value="intermediario" selected>🟡 Intermediário (35% Teoria • 50% Questões • 15% Revisão)</option>
+              <option value="avancado">🔴 Avançado (15% Lei/Rev. • 70% Questões • 15% Redação)</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button class="btn btn-primary btn-sm" id="btnGerarCron" type="button">⚡ Gerar Cronograma Agora</button>
+          <button class="btn btn-gold btn-sm" id="btnExportCronTxt" type="button">📥 Baixar Cronograma (.txt)</button>
+          <button class="btn btn-outline btn-sm" id="btnPrintCron" type="button">🖨️ Imprimir / Salvar PDF</button>
+          <button class="btn btn-green btn-sm" id="btnShareCronWa" type="button">📤 Compartilhar no WhatsApp</button>
+        </div>
+        <p id="cronResumoTxt" style="font-size:0.81rem;color:#fcd34d;margin-top:10px;font-weight:700;"></p>
+      </div>
+      <div id="cronogramaGrid" style="display:grid;gap:10px;"></div>
     </section>
 
-    <!-- 4. MAPAS MENTAIS -->
+    <!-- 4. MAPAS MENTAIS COLORIDOS & DIVERTIDOS (5 POR DISCIPLINA = 50 MAPAS) -->
     <section class="view" id="view-mapas">
       <div class="page-head">
         <div>
-          <h1>Mapas Mentais &amp; Bizus da Banca</h1>
-          <p>Síntese visual direta ao ponto do que mais cai neste concurso.</p>
+          <h1>🧠 Mapas Mentais Visuais &amp; Mnemônicos</h1>
+          <p><strong>5 mapas coloridos por disciplina (50 mapas no total!)</strong> — com ilustrações, ramos estruturados, mnemônicos divertidos e alertas de pegadinha da banca.</p>
         </div>
+        <select id="filtroMapaDisc" style="min-width:220px;">
+          <option value="">Todas as Disciplinas (50 mapas)</option>
+        </select>
       </div>
       <div class="grid-2" id="mapasGrid"></div>
     </section>
 
-    <!-- 5. SIMULADO & QUESTÕES -->
+    <!-- 5. SIMULADO COMPLETO (NÚMERO REAL DE QUESTÕES DA PROVA) -->
     <section class="view" id="view-simulado">
       <div class="page-head">
         <div>
-          <h1 id="simTitulo">Simulado Comentado</h1>
-          <p id="simSub">Treine com correção imediata e comentário fundamentado. Cada acerto soma +15 pts no Ranking!</p>
+          <h1 id="simTitulo">Simulado Completo</h1>
+          <p id="simSub">Treine no número real de questões da prova com cronômetro e comentário completo das certas e erradas (+15 pts por acerto).</p>
         </div>
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
           <span class="pill pill-gold" id="simTimer">⏱️ 00:00</span>
@@ -196,18 +236,57 @@
         </div>
       </div>
       <div id="simAviso" class="card" style="border-left:4px solid var(--red);display:none;"></div>
+      <div class="card" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:12px 14px;">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <select id="filtroSimDisc" style="min-width:190px;"><option value="">Todas as Matérias (Prova Completa)</option></select>
+          <span id="simPageInfo" class="pill pill-blue">Página 1</span>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button class="btn btn-outline btn-sm" type="button" id="btnSimPrev">← 10 anteriores</button>
+          <button class="btn btn-outline btn-sm" type="button" id="btnSimNext">Próximas 10 →</button>
+          <button class="btn btn-gold btn-sm" type="button" id="btnSimAll">Ver Todas</button>
+        </div>
+      </div>
       <div id="simLista"></div>
     </section>
 
-    <!-- 6. EDITAIS & PROVAS ANTERIORES -->
+    <!-- 6. EDITAIS & PROVAS ANTERIORES INTERATIVAS -->
     <section class="view" id="view-provas">
       <div class="page-head">
         <div>
-          <h1>Editais Oficiais &amp; Provas de Referência</h1>
-          <p>Links oficiais das bancas e corporações para conferência de datas, anexos e provas passadas.</p>
+          <h1>📄 Editais &amp; Provas Anteriores Interativas</h1>
+          <p>Clique em qualquer prova abaixo para <strong>resolver questões no padrão daquela prova aqui mesmo no site</strong> — com explicação completa de por que a certa está certa e por que as erradas estão erradas!</p>
         </div>
       </div>
-      <div class="grid-2" id="provasGrid"></div>
+      <div class="grid-2" id="provasGrid" style="margin-bottom:18px;"></div>
+
+      <div id="provaInterativaBox" class="card" style="display:none;border-color:rgba(245,158,11,0.6);">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+          <div>
+            <span class="pill pill-gold">MODO PROVA INTERATIVA NO SITE</span>
+            <h3 id="provaAtivaTitulo" style="margin-top:6px;">Prova selecionada</h3>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <span class="pill pill-green" id="provaAtivaPlacar">Acertos: 0 / 0</span>
+            <button class="btn btn-outline btn-sm" type="button" id="btnFecharProva">✕ Fechar Prova</button>
+          </div>
+        </div>
+        <div id="provaAtivaLista"></div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
+          <div>
+            <h3>Cartão-Resposta Interativo (para usar com o PDF oficial)</h3>
+            <p style="color:var(--muted);font-size:0.84rem;">Baixou o caderno oficial da banca? Marque suas respostas aqui sem gastar papel.</p>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <span id="contCartao" class="pill pill-gold">Marcadas: 0</span>
+            <button class="btn btn-outline btn-sm" type="button" id="btnLimparCartao">Limpar Cartão</button>
+          </div>
+        </div>
+        <div class="gabarito-grid" id="cartaoResposta"></div>
+      </div>
     </section>
 
     <!-- 7. REDAÇÃO / DISCURSIVA -->
@@ -279,23 +358,44 @@
       <div class="enx-list" id="enxGrid"></div>
     </section>
 
-    <!-- 10. FLASHCARDS -->
+    <!-- 10. FLASHCARDS (50 POR DISCIPLINA = 500 CARDS) -->
     <section class="view" id="view-flashcards">
       <div class="page-head">
         <div>
-          <h1>Flashcards de Memorização Ativa</h1>
-          <p>Clique no cartão para revelar a resposta e a dica de memória (+5 pts no Ranking por revisão).</p>
+          <h1>⚡ Flashcards de Memorização Ativa (500 Cartões)</h1>
+          <p><strong>50 flashcards por disciplina!</strong> Filtre pela matéria desejada, clique no cartão para virar e ganhe +5 pts no Ranking a cada cartão dominado.</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <select id="filtroFcDisc" style="min-width:210px;">
+            <option value="">Todas as Disciplinas (500)</option>
+          </select>
+          <span id="fcCount" class="pill pill-gold">1 / 500</span>
+          <button class="btn btn-outline btn-sm" type="button" id="btnFcShuffle">🔀 Embaralhar</button>
         </div>
       </div>
-      <div class="grid-2" id="flashGrid"></div>
+      <div class="card">
+        <div class="fc-stage" id="fcStage">
+          <span id="fcTag" class="pill pill-red" style="margin-bottom:14px;">Disciplina</span>
+          <div id="fcContent" style="font-size:1.12rem;font-weight:800;max-width:740px;color:#fff;">Carregando flashcards...</div>
+          <div id="fcHint" style="margin-top:16px;font-size:0.83rem;color:var(--muted);">👆 Clique no cartão para revelar a resposta e a dica de memória</div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:16px;">
+          <button class="btn btn-outline" type="button" id="fcPrev">← Anterior</button>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-outline btn-sm" type="button" id="fcAgain">🔁 Revisar depois</button>
+            <button class="btn btn-green btn-sm" type="button" id="fcMastered">✅ Dominei (+5 pts)</button>
+          </div>
+          <button class="btn btn-primary" type="button" id="fcNext">Próximo →</button>
+        </div>
+      </div>
     </section>
 
-    <!-- 11. CHARLIE MIKE -->
+    <!-- 11. CHARLIE MIKE (20 VÍDEOS YOUTUBE LAZY-LOAD) -->
     <section class="view" id="view-charliemike">
       <div class="page-head">
         <div>
-          <h1>🔥 Charlie Mike — Continue na Missão</h1>
-          <p>Princípios práticos de disciplina para quem estuda e treina para o TAF todos os dias.</p>
+          <h1>🔥 Charlie Mike — 20 Vídeos de Motivação &amp; Canções de TFM</h1>
+          <p><strong>Continue a Missão!</strong> Vídeos reais do YouTube de canções de corrida, vibração de pelotão e espírito de corpo. <em>Carregamento leve: o player só abre quando você clica!</em></p>
         </div>
       </div>
       <div class="grid-2" id="cmGrid"></div>
@@ -381,6 +481,18 @@
     let kiwifyData = null;
     let catalogData = null;
     let stateQuestions = [];
+    let mapasBanco = {};
+    let flashcardsBanco = {};
+    let bancoNacional = { cebraspe_120: [], multipla_escolha: [] };
+    let charlieMikeVideos = [];
+    let currentCronText = '';
+    let simFullList = [];
+    let simPage = 0;
+    let simShowAll = false;
+    let simAnswers = {};
+    let fcList = [];
+    let fcIndex = 0;
+    let fcFlipped = false;
     let currentCargo = localStorage.getItem(`norteia_cargo_${requestedUf}`) || 'praca';
     let currentEnxCat = 'todas';
     let simTimerInterval = null;
@@ -615,86 +727,262 @@
     }
 
     function renderCronograma(disciplinas) {
+      const inicioInput = document.getElementById('cronInicio');
+      if (!inicioInput.value) {
+        inicioInput.value = new Date().toISOString().slice(0, 10);
+      }
+      const startDate = new Date(inicioInput.value + 'T12:00:00');
       const horas = Number(document.getElementById('cronHoras').value || 4);
+      const diasSem = Number(document.getElementById('cronDiasSem').value || 6);
+      const nivel = document.getElementById('cronNivel').value || 'intermediario';
+
+      const split = nivel === 'iniciante'
+        ? { t: '60% Teoria', q: '25% Questões', r: '15% Revisão' }
+        : nivel === 'avancado'
+          ? { t: '15% Lei Seca/Mapas', q: '70% Questões da Banca', r: '15% Redação/Erros' }
+          : { t: '35% Teoria', q: '50% Questões', r: '15% Revisão 24h/7d' };
+
       const mats = Object.keys(disciplinas);
-      const dias = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo'];
+      const allTopics = [];
+      Object.entries(disciplinas).forEach(([d, tops]) => {
+        Object.values(tops).forEach(t => allTopics.push({ disc: d, topico: t }));
+      });
+
+      const targetDate = currentState.data_prova ? new Date(currentState.data_prova + 'T12:00:00') : new Date(startDate.getTime() + 42 * 86400000);
+      const totalCalDays = Math.min(60, Math.max(14, Math.ceil((targetDate - startDate) / 86400000)));
+      const weekNames = ['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado'];
+      const activeDayIndexes = diasSem === 3 ? [1, 3, 5] : diasSem === 4 ? [1, 2, 4, 5] : diasSem === 5 ? [1, 2, 3, 4, 5] : diasSem === 6 ? [1, 2, 3, 4, 5, 6] : [0, 1, 2, 3, 4, 5, 6];
+
       const grid = document.getElementById('cronogramaGrid');
       grid.replaceChildren();
-      dias.forEach((dia, i) => {
-        const card = el('div', 'card');
-        card.style.marginBottom = '0';
-        const m1 = mats[i % mats.length] || 'Português';
-        const m2 = mats[(i + 2) % mats.length] || 'Matemática / RLM';
-        const extra = dia === 'Domingo'
-          ? 'Simulado cronometrado + Redação + Revisão de Erros'
-          : (i % 2 === 0 ? 'Treino TAF (Corrida + Barra/Flexão)' : 'Treino TAF (Natação + Abdominal) + Revisão 24h/7d');
-        card.append(
-          el('span', 'pill pill-gold', `${dia} · ${horas}h`),
-          el('h3', '', dia === 'Domingo' ? 'Dia de Simulado & Revisão' : `${m1}`),
-          el('p', '', `Bloco 1 (${Math.ceil(horas * 0.45)}h): Teoria + Questões de ${m1}.`),
-          el('p', '', `Bloco 2 (${Math.floor(horas * 0.35)}h): Prática focada em ${m2}.`),
-          el('p', '', `Bloco 3: ${extra}.`)
-        );
-        card.querySelector('h3').style.margin = '8px 0 6px';
-        card.querySelectorAll('p').forEach(p => { p.style.cssText = 'font-size:0.84rem;color:#d1d5db;margin-bottom:4px;'; });
-        grid.append(card);
-      });
-    }
-
-    function renderMapas() {
-      const mapas = portalData?.mapas_mentais || [
-        { disciplina: 'Português (Base Nacional)', icone: '📚', cor: '#dc2626', centro: 'Interpretação + Sintaxe', o_que_mais_cai: 'Crase, pontuação, concordância, regência e conectivos.', ramos: ['Nunca há crase antes de verbo ou masculino', 'Concessão: embora, ainda que, conquanto', 'Haver (existir) = impessoal no singular'] },
-        { disciplina: 'Constitucional (Art. 144)', icone: '⚖️', cor: '#f59e0b', centro: 'Segurança Pública', o_que_mais_cai: 'Atribuições dos CBMs, Defesa Civil e hierarquia/disciplina.', ramos: ['Art. 144 §5º: execução de atividades de defesa civil', 'Forças auxiliares e reserva do Exército', 'Lei Orgânica Nacional: Lei nº 14.751/2023'] }
+      const exportLines = [
+        `CRONOGRAMA CIENTIFICO NORTEIALAB — ${currentState.sigla} (${getCargoConfig().nome})`,
+        `Inicio: ${inicioInput.value.split('-').reverse().join('/')} | Ritmo: ${horas}h/dia · ${diasSem} dias/sem | Nivel: ${nivel.toUpperCase()} (${split.t} / ${split.q} / ${split.r})`,
+        '=================================================================='
       ];
-      document.getElementById('badgeMapas').textContent = mapas.length;
-      const grid = document.getElementById('mapasGrid');
-      grid.replaceChildren();
-      for (const m of mapas) {
-        const card = el('div', 'mapa-card');
-        card.style.borderTopColor = m.cor || '#dc2626';
-        card.append(
-          el('span', 'pill pill-gold', `${m.icone || '🧠'} ${m.disciplina}`),
-          el('h3', '', m.centro),
-          el('p', '', m.o_que_mais_cai)
+
+      let studyDayCount = 0;
+      let topicCursor = 0;
+      for (let d = 0; d < totalCalDays; d++) {
+        const dt = new Date(startDate.getTime() + d * 86400000);
+        const dow = dt.getDay();
+        if (!activeDayIndexes.includes(dow)) continue;
+        studyDayCount++;
+        const dtStr = dt.toLocaleDateString('pt-BR');
+        const semNum = Math.ceil(studyDayCount / diasSem);
+        const isSimDay = (studyDayCount % diasSem === 0);
+
+        const card = el('div', 'cron-day');
+        const head = el('div', 'cron-day-head');
+        head.append(
+          el('strong', '', `Dia ${studyDayCount} · ${weekNames[dow]} (${dtStr})`),
+          el('span', 'pill pill-gold', `Semana ${semNum} · ${horas}h`)
         );
-        card.querySelector('h3').style.margin = '8px 0 6px';
-        card.querySelector('p').style.cssText = 'font-size:0.85rem;color:var(--muted);margin-bottom:8px;';
-        for (const r of m.ramos) card.append(el('div', 'mapa-ramo', r));
+        card.append(head);
+
+        const blocks = [];
+        if (isSimDay) {
+          blocks.push(`🎯 Simulado Cronometrado (${Math.max(1, Math.round(horas * 0.5))}h) + Caderno de Erros`);
+          blocks.push(`✍️ Oficina de Redação (1 texto no padrão da banca) + Revisão Espaçada 7d`);
+          blocks.push(`🏃 Simulado TAF (corrida + barra/flexão + natação)`);
+        } else {
+          const t1 = allTopics[topicCursor % allTopics.length] || { disc: mats[0] || 'Português', topico: 'Revisão geral' };
+          const t2 = allTopics[(topicCursor + 3) % allTopics.length] || { disc: mats[1] || 'RLM', topico: 'Questões' };
+          topicCursor++;
+          const h1 = (horas * 0.45).toFixed(1).replace('.0', '');
+          const h2 = (horas * 0.35).toFixed(1).replace('.0', '');
+          blocks.push(`🔥 Bloco 1 (${h1}h — Pareto): ${t1.disc} → ${t1.topico} [${split.t} + ${split.q}]`);
+          blocks.push(`⚡ Bloco 2 (${h2}h — Interleaving): ${t2.disc} → ${t2.topico} [Questões comentadas]`);
+          blocks.push(`🔁 Revisão 24h (${Math.max(20, Math.round(horas * 10))} min — Flashcards/Mapas) + ${studyDayCount % 2 === 0 ? 'Treino TAF (Natação / Abdominal)' : 'Treino TAF (Corrida / Barra)'}`);
+        }
+
+        exportLines.push(`\nDia ${studyDayCount} - ${weekNames[dow]} (${dtStr}) [Semana ${semNum} - ${horas}h]`);
+        blocks.forEach(b => {
+          card.append(el('div', 'cron-block', b));
+          exportLines.push(`  - ${b}`);
+        });
         grid.append(card);
       }
+
+      currentCronText = exportLines.join('\n');
+      document.getElementById('cronResumoTxt').textContent = `✅ ${studyDayCount} dias de estudo gerados (${studyDayCount * horas}h totais) · ${split.t} • ${split.q} • ${split.r}`;
+
+      document.getElementById('btnGerarCron').onclick = () => renderCronograma(disciplinas);
+      document.getElementById('btnPrintCron').onclick = () => window.print();
+      document.getElementById('btnExportCronTxt').onclick = () => {
+        const blob = new Blob([currentCronText], { type: 'text/plain;charset=utf-8' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `Cronograma_${currentState.sigla}_${currentCargo}.txt`;
+        a.click();
+      };
+      document.getElementById('btnShareCronWa').onclick = () => {
+        const preview = currentCronText.split('\n').slice(0, 18).join('\n') + `\n\nMonte o seu grátis em: https://norteialab.github.io/cbm/?uf=${currentState.uf}`;
+        window.open('https://wa.me/?text=' + encodeURIComponent(preview), '_blank', 'noopener');
+      };
+    }
+
+    const MAPA_SVGS = {
+      target: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="#fff"/></svg>',
+      compass: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><polygon points="16 8 14 14 8 16 10 10 16 8" fill="#fff"/></svg>',
+      flame: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2c2.5 3.5 6 6.2 6 11a6 6 0 1 1-12 0c0-2.5 1.3-4.7 3-6.4 0 2 1.2 3 2.5 3C11.5 7 12 4.5 12 2z"/></svg>',
+      shield: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.4 9.3-8 10-4.6-.7-8-5-8-10V6l8-4z"/></svg>',
+      brain: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="9" cy="9" r="3"/><circle cx="15" cy="9" r="3"/><circle cx="9" cy="15" r="3"/><circle cx="15" cy="15" r="3"/></svg>',
+      zap: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
+      heart: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>',
+      scale: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 3v18M4 7h16M6 7l-3 7h6l-3-7zm12 0l-3 7h6l-3-7z"/></svg>'
+    };
+
+    function renderMapas() {
+      const select = document.getElementById('filtroMapaDisc');
+      const entries = Object.entries(mapasBanco || {});
+      const total = entries.reduce((s, [, arr]) => s + arr.length, 0);
+      document.getElementById('badgeMapas').textContent = total;
+
+      if (select.options.length <= 1) {
+        select.options[0].textContent = `Todas as Disciplinas (${total} mapas)`;
+        entries.forEach(([disc, arr]) => {
+          const opt = document.createElement('option');
+          opt.value = disc; opt.textContent = `${disc} (${arr.length} mapas)`;
+          select.append(opt);
+        });
+      }
+
+      const draw = () => {
+        const chosen = select.value;
+        const grid = document.getElementById('mapasGrid');
+        grid.replaceChildren();
+        const list = chosen ? [[chosen, mapasBanco[chosen] || []]] : entries;
+        for (const [disc, arr] of list) {
+          for (const m of arr) {
+            const card = el('article', 'mapa-card');
+            const head = el('div', 'mapa-head');
+            head.style.background = m.grad || m.cor || 'linear-gradient(135deg,#dc2626,#991b1b)';
+            const iconBox = el('div', 'mapa-svg-box');
+            iconBox.innerHTML = MAPA_SVGS[m.icone] || MAPA_SVGS.flame;
+            const titles = el('div');
+            titles.append(
+              el('div', '', disc.toUpperCase()),
+              el('h3', '', m.titulo)
+            );
+            titles.firstChild.style.cssText = 'font-size:0.68rem;font-weight:800;letter-spacing:0.06em;opacity:0.88;';
+            titles.lastChild.style.cssText = 'font-size:1rem;font-weight:900;line-height:1.2;margin-top:2px;';
+            head.append(iconBox, titles);
+
+            const body = el('div', 'mapa-body');
+            const centro = el('div', 'mapa-centro', m.centro);
+            centro.style.borderColor = m.cor || '#f59e0b';
+            body.append(centro);
+
+            const rGrid = el('div', 'mapa-ramos-grid');
+            (m.ramos || []).forEach(r => {
+              const box = el('div', 'mapa-ramo');
+              box.style.borderLeftColor = m.cor || '#f59e0b';
+              box.append(el('strong', '', r.t));
+              const ul = el('ul');
+              (r.itens || []).forEach(it => ul.append(el('li', '', it)));
+              box.append(ul);
+              rGrid.append(box);
+            });
+            body.append(rGrid);
+            if (m.mnemonico) body.append(el('div', 'mapa-bizu', `🤡 Mnemônico / Bizu: ${m.mnemonico}`));
+            if (m.pegadinha) body.append(el('div', 'mapa-trap', `⚠️ Pegadinha da Banca: ${m.pegadinha}`));
+            card.append(head, body);
+            grid.append(card);
+          }
+        }
+      };
+
+      select.onchange = draw;
+      draw();
+    }
+
+    function getTargetExamSize() {
+      if (currentState.uf === 'AL') return 120;
+      if (currentState.uf === 'ES' || (currentState.uf === 'SP' && currentCargo === 'oficial')) return 80;
+      return 60;
+    }
+
+    function buildQuestionCard(q, num, onAnswer) {
+      const card = el('div', 'q-card');
+      card.append(el('span', 'pill pill-blue', `${q.disciplina}${q.bloco ? ' · ' + q.bloco : ''}`));
+      const h = el('h3', '', `${num}. ${q.enunciado}`);
+      h.style.cssText = 'font-size:0.95rem;margin:8px 0 6px;color:#fff;line-height:1.45;';
+      card.append(h);
+
+      const fb = el('div', 'q-feedback');
+      fb.style.display = 'none';
+      const btns = [];
+
+      q.alternativas.forEach((alt, optIdx) => {
+        const prefix = q.cebraspe ? '' : `${String.fromCharCode(65 + optIdx)}) `;
+        const b = el('button', 'q-opt', `${prefix}${alt}`);
+        b.type = 'button';
+        b.addEventListener('click', () => {
+          btns.forEach(x => x.disabled = true);
+          let status = 'wrong';
+          if (q.cebraspe && optIdx === 2) {
+            status = 'blank';
+            fb.textContent = `⚪ Em branco (0 pts). Gabarito: ${q.alternativas[q.correta]}. ${q.comentario}`;
+            btns[q.correta].classList.add('correct');
+          } else if (optIdx === q.correta) {
+            status = 'right';
+            b.classList.add('correct');
+            fb.textContent = `✅ Correto! ${q.comentario}`;
+            addPoints(15);
+          } else {
+            b.classList.add('wrong');
+            btns[q.correta].classList.add('correct');
+            fb.textContent = `❌ Incorreto. Gabarito: ${q.cebraspe ? q.alternativas[q.correta] : String.fromCharCode(65 + q.correta)}. ${q.comentario}`;
+          }
+          fb.style.display = 'block';
+          if (onAnswer) onAnswer(status);
+        });
+        btns.push(b);
+        card.append(b);
+      });
+      card.append(fb);
+      return card;
     }
 
     function renderSimulado() {
-      const isCebraspe = currentState.uf === 'AL' && typeof cebraspeQuestions !== 'undefined';
-      const box = document.getElementById('simLista');
+      const isCebraspe = currentState.uf === 'AL';
+      const targetSize = getTargetExamSize();
       const aviso = document.getElementById('simAviso');
-      box.replaceChildren();
 
-      let list = [];
       if (isCebraspe) {
-        document.getElementById('simTitulo').textContent = 'Simulado Cebraspe — Certo ou Errado (CBM-AL)';
-        document.getElementById('simSub').textContent = '15 itens no padrão Cebraspe: 1 item errado anula 1 certo. Treine o controle emocional para deixar em branco quando não souber!';
-        aviso.style.display = 'block';
-        aviso.innerHTML = '<strong>Regra Cebraspe ativa:</strong> Cada acerto vale <strong>+1 ponto</strong>, cada erro desconta <strong>-1 ponto</strong> e deixar em branco vale <strong>0</strong>.';
-        list = cebraspeQuestions.map((q, i) => ({
-          id: `ceb_${i}`, disciplina: q.subject, enunciado: q.prompt,
-          alternativas: ['Certo', 'Errado', 'Deixar em branco (0 pts)'], correta: q.correct, comentario: q.reason, cebraspe: true
+        const raw = bancoNacional.cebraspe_120 || [];
+        simFullList = raw.map((q, i) => ({
+          id: q.id || `ceb_${i}`, bloco: q.bloco, disciplina: q.disciplina, enunciado: q.enunciado,
+          alternativas: ['Certo', 'Errado', 'Deixar em branco (0 pts)'], correta: q.correta, comentario: q.comentario, cebraspe: true
         }));
+        document.getElementById('simTitulo').textContent = `Simulado Oficial Completo Cebraspe — ${simFullList.length} Itens (CBM-AL)`;
+        document.getElementById('simSub').textContent = `Prova completa no tamanho oficial (50 Básicos + 70 Específicos) com penalidade Cebraspe (1 Errado anula 1 Certo) e comentário item a item.`;
+        aviso.style.display = 'block';
+        aviso.innerHTML = '<strong>Regra Cebraspe ativa (120 itens):</strong> Cada acerto vale <strong>+1</strong>, cada erro desconta <strong>-1</strong> e deixar em branco vale <strong>0</strong>.';
       } else {
         aviso.style.display = 'none';
         const custom = (stateQuestions || []).filter(q => q.cargo === 'ambos' || q.cargo === currentCargo);
-        const base = (typeof questions !== 'undefined' ? questions : []).map((q, i) => ({
-          id: `base_${i}`, disciplina: q.subject, enunciado: q.prompt,
-          alternativas: q.choices, correta: q.correct, comentario: q.reason, cebraspe: false
+        const national = (bancoNacional.multipla_escolha || []).filter(q => q.cargo === 'ambos' || q.cargo === currentCargo);
+        const combined = [...custom, ...national];
+        simFullList = combined.slice(0, targetSize).map((q, i) => ({
+          ...q, id: q.id || `mc_${i}`, cebraspe: false
         }));
-        list = [...custom, ...base];
-        document.getElementById('simTitulo').textContent = `Simulado ${currentState.sigla} (${getCargoConfig().nome})`;
-        document.getElementById('simSub').textContent = `${custom.length} questões exclusivas do estado + ${base.length} questões da Base Nacional, todas comentadas.`;
+        document.getElementById('simTitulo').textContent = `Simulado Completo ${currentState.sigla} — ${simFullList.length} Questões (${getCargoConfig().nome})`;
+        document.getElementById('simSub').textContent = `Tamanho oficial da prova (${simFullList.length} questões A–E) com explicação completa da alternativa correta e das incorretas.`;
       }
 
-      document.getElementById('badgeQ').textContent = list.length;
-      let acertos = 0, erros = 0, respondidas = 0;
+      document.getElementById('badgeQ').textContent = simFullList.length;
+      const selDisc = document.getElementById('filtroSimDisc');
+      selDisc.replaceChildren(el('option', '', `Todas as Matérias (${simFullList.length} questões)`));
+      selDisc.firstChild.value = '';
+      [...new Set(simFullList.map(q => q.disciplina))].forEach(d => {
+        const cnt = simFullList.filter(q => q.disciplina === d).length;
+        const o = el('option', '', `${d} (${cnt})`); o.value = d; selDisc.append(o);
+      });
 
+      let acertos = 0, erros = 0, respondidas = 0;
+      simPage = 0; simShowAll = false;
       const updatePlacar = () => {
         const liq = isCebraspe ? (acertos - erros) : acertos;
         document.getElementById('simPlacar').textContent = isCebraspe
@@ -713,58 +1001,82 @@
         document.getElementById('simTimer').textContent = `⏱️ ${m}:${s}`;
       }, 1000);
 
-      list.forEach((q, idx) => {
-        const card = el('div', 'q-card');
-        card.append(el('span', 'pill pill-blue', q.disciplina));
-        const h = el('h3', '', `${idx + 1}. ${q.enunciado}`);
-        h.style.cssText = 'font-size:0.95rem;margin:8px 0 6px;color:#fff;';
-        card.append(h);
+      const drawPage = () => {
+        const discFilter = selDisc.value;
+        const filtered = discFilter ? simFullList.filter(q => q.disciplina === discFilter) : simFullList;
+        const perPage = simShowAll ? filtered.length : 10;
+        const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+        simPage = Math.min(simPage, totalPages - 1);
+        const start = simPage * perPage;
+        const slice = filtered.slice(start, start + perPage);
 
-        const fb = el('div', 'q-feedback');
-        fb.style.display = 'none';
-        const btns = [];
+        document.getElementById('simPageInfo').textContent = simShowAll
+          ? `Exibindo todas as ${filtered.length} questões`
+          : `Questões ${start + 1}–${Math.min(filtered.length, start + perPage)} de ${filtered.length} (Pág. ${simPage + 1}/${totalPages})`;
 
-        q.alternativas.forEach((alt, optIdx) => {
-          const prefix = q.cebraspe ? '' : `${String.fromCharCode(65 + optIdx)}) `;
-          const b = el('button', 'q-opt', `${prefix}${alt}`);
-          b.type = 'button';
-          b.addEventListener('click', () => {
-            btns.forEach(x => x.disabled = true);
+        const box = document.getElementById('simLista');
+        box.replaceChildren();
+        slice.forEach((q, idx) => {
+          box.append(buildQuestionCard(q, start + idx + 1, (status) => {
             respondidas++;
-            if (q.cebraspe && optIdx === 2) {
-              fb.textContent = `Em branco (0 pts). Gabarito: ${q.alternativas[q.correta]}. ${q.comentario}`;
-              btns[q.correta].classList.add('correct');
-            } else if (optIdx === q.correta) {
-              acertos++;
-              b.classList.add('correct');
-              fb.textContent = `✅ Correto! ${q.comentario}`;
-              addPoints(15);
-            } else {
-              erros++;
-              b.classList.add('wrong');
-              btns[q.correta].classList.add('correct');
-              fb.textContent = `❌ Incorreto. Gabarito: ${q.cebraspe ? q.alternativas[q.correta] : String.fromCharCode(65 + q.correta)}. ${q.comentario}`;
-            }
-            fb.style.display = 'block';
+            if (status === 'right') acertos++;
+            else if (status === 'wrong') erros++;
             updatePlacar();
-          });
-          btns.push(b);
-          card.append(b);
+          }));
         });
-        card.append(fb);
-        box.append(card);
-      });
+      };
 
+      selDisc.onchange = () => { simPage = 0; drawPage(); };
+      document.getElementById('btnSimPrev').onclick = () => { if (simPage > 0) { simPage--; simShowAll = false; drawPage(); window.scrollTo({ top: 0, behavior: 'smooth' }); } };
+      document.getElementById('btnSimNext').onclick = () => { simPage++; simShowAll = false; drawPage(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+      document.getElementById('btnSimAll').onclick = () => { simShowAll = !simShowAll; document.getElementById('btnSimAll').textContent = simShowAll ? 'Paginar (10)' : 'Ver Todas'; drawPage(); };
       document.getElementById('btnRefazerSim').onclick = renderSimulado;
+      drawPage();
     }
 
     function renderProvas() {
       const grid = document.getElementById('provasGrid');
       grid.replaceChildren();
       const provas = portalData?.provas_anteriores || [
-        { ano: 'Referência', titulo: `Acompanhamento Oficial — ${currentState.sigla}`, banca: currentState.banca || 'A confirmar', obs: currentState.resumo || 'Consulte o portal oficial da corporação.', url: fallbackEdital?.referencia || 'https://www.google.com/search?q=concurso+' + encodeURIComponent(currentState.sigla) }
+        { ano: 'Referência', titulo: `Prova Modelo — ${currentState.sigla} (Soldado)`, banca: currentState.banca || 'Padrão Nacional', obs: currentState.resumo || 'Resolva questões no padrão desta prova diretamente no portal.', url: fallbackEdital?.referencia || 'https://www.google.com/search?q=concurso+' + encodeURIComponent(currentState.sigla) },
+        { ano: 'Referência', titulo: `Prova Modelo — ${currentState.sigla} (Oficial CFO)`, banca: currentState.banca || 'Padrão Nacional', obs: 'Caderno interativo focado em Direitos, Exatas e Português no nível de Oficial.', url: fallbackEdital?.referencia || 'https://www.google.com/search?q=concurso+cfo+' + encodeURIComponent(currentState.sigla) }
       ];
-      for (const p of provas) {
+
+      const openInteractiveExam = (p, examIdx) => {
+        const box = document.getElementById('provaInterativaBox');
+        const lista = document.getElementById('provaAtivaLista');
+        document.getElementById('provaAtivaTitulo').textContent = `${p.titulo} (${p.banca})`;
+        lista.replaceChildren();
+        let ac = 0, resp = 0;
+        const upd = () => { document.getElementById('provaAtivaPlacar').textContent = `Acertos: ${ac} / ${resp}`; };
+        upd();
+
+        const isCeb = currentState.uf === 'AL' || (p.banca || '').toLowerCase().includes('cebraspe');
+        let pool = [];
+        if (isCeb) {
+          const offset = (examIdx * 20) % Math.max(1, (bancoNacional.cebraspe_120 || []).length);
+          pool = (bancoNacional.cebraspe_120 || []).slice(offset, offset + 25).map((q, i) => ({
+            ...q, alternativas: ['Certo', 'Errado', 'Deixar em branco (0 pts)'], cebraspe: true
+          }));
+        } else {
+          const custom = stateQuestions || [];
+          const offset = (examIdx * 15) % Math.max(1, (bancoNacional.multipla_escolha || []).length);
+          const nat = (bancoNacional.multipla_escolha || []).slice(offset, offset + 20);
+          pool = [...custom, ...nat].slice(0, 25).map(q => ({ ...q, cebraspe: false }));
+        }
+
+        pool.forEach((q, i) => {
+          lista.append(buildQuestionCard(q, i + 1, (st) => {
+            resp++;
+            if (st === 'right') ac++;
+            upd();
+          }));
+        });
+        box.style.display = 'block';
+        box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+
+      provas.forEach((p, idx) => {
         const card = el('div', 'card');
         card.style.marginBottom = '0';
         card.append(
@@ -774,11 +1086,57 @@
         );
         card.querySelector('h3').style.margin = '8px 0 6px';
         card.querySelector('p').style.cssText = 'font-size:0.86rem;color:var(--muted);margin-bottom:12px;';
-        const a = el('a', 'btn btn-outline btn-sm', 'Abrir Fonte Oficial ↗');
+        const actions = el('div');
+        actions.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;';
+        const btnRun = el('button', 'btn btn-primary btn-sm', '▶️ Fazer esta prova no site');
+        btnRun.type = 'button';
+        btnRun.onclick = () => openInteractiveExam(p, idx);
+        const a = el('a', 'btn btn-outline btn-sm', 'PDF / Fonte Oficial ↗');
         a.href = p.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-        card.append(a);
+        actions.append(btnRun, a);
+        card.append(actions);
         grid.append(card);
-      }
+      });
+
+      document.getElementById('btnFecharProva').onclick = () => {
+        document.getElementById('provaInterativaBox').style.display = 'none';
+      };
+
+      // Cartão-Resposta Interativo (60 / 80 / 120 questões)
+      const totalQ = getTargetExamSize();
+      const opts = currentState.uf === 'AL' ? ['C', 'E'] : ['A', 'B', 'C', 'D', 'E'];
+      const storeKey = `norteia_cartao_${currentState.uf}`;
+      const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
+      const cGrid = document.getElementById('cartaoResposta');
+
+      const drawCartao = () => {
+        cGrid.replaceChildren();
+        const marked = Object.keys(saved).length;
+        document.getElementById('contCartao').textContent = `Marcadas: ${marked} / ${totalQ}`;
+        for (let n = 1; n <= totalQ; n++) {
+          const item = el('div', 'gab-item');
+          item.append(el('strong', '', `${String(n).padStart(2, '0')}`));
+          const row = el('div', 'gab-opts');
+          opts.forEach(lt => {
+            const b = el('button', `gab-b${saved[n] === lt ? ' sel' : ''}`, lt);
+            b.type = 'button';
+            b.onclick = () => {
+              if (saved[n] === lt) delete saved[n]; else saved[n] = lt;
+              localStorage.setItem(storeKey, JSON.stringify(saved));
+              drawCartao();
+            };
+            row.append(b);
+          });
+          item.append(row);
+          cGrid.append(item);
+        }
+      };
+      document.getElementById('btnLimparCartao').onclick = () => {
+        localStorage.removeItem(storeKey);
+        for (const k of Object.keys(saved)) delete saved[k];
+        drawCartao();
+      };
+      drawCartao();
     }
 
     function renderRedacao() {
@@ -1091,44 +1449,93 @@
     }
 
     function renderFlashcards() {
-      const list = portalData?.flashcards || [
-        { disciplina: 'Constitucional', pergunta: 'Qual artigo da CF/88 trata da Segurança Pública e dos Corpos de Bombeiros Militares?', resposta: 'Artigo 144, § 5º da Constituição Federal de 1988.', dica_memoria: '144 = Segurança Pública.' },
-        { disciplina: 'Português', pergunta: 'Quando o verbo HAVER é impessoal (fica sempre no singular)?', resposta: 'Quando significa "existir", "ocorrer" ou indica tempo decorrido.', dica_memoria: 'Troque por existir: se couber, haver fica no singular!' }
-      ];
-      const grid = document.getElementById('flashGrid');
-      grid.replaceChildren();
-      list.forEach(fc => {
-        const card = el('div', 'flash-card');
-        const ans = el('div', 'flash-ans');
-        ans.style.display = 'none';
-        ans.innerHTML = `<strong>Resposta:</strong> ${fc.resposta}<br/><span style="color:#fcd34d;font-size:0.8rem;">💡 ${fc.dica_memoria}</span>`;
-        card.append(
-          el('span', 'pill pill-gold', fc.disciplina),
-          el('h3', '', fc.pergunta),
-          el('span', '', '👆 Clique para revelar a resposta'),
-          ans
-        );
-        card.querySelector('h3').style.cssText = 'font-size:0.98rem;margin:10px 0;color:#fff;';
-        card.children[2].style.cssText = 'font-size:0.76rem;color:var(--muted);';
-        let revealed = false;
-        card.onclick = () => {
-          const show = ans.style.display === 'none';
-          ans.style.display = show ? 'block' : 'none';
-          if (show && !revealed) { revealed = true; addPoints(5); }
-        };
-        grid.append(card);
-      });
+      const sel = document.getElementById('filtroFcDisc');
+      const entries = Object.entries(flashcardsBanco || {});
+      const allCards = entries.flatMap(([, arr]) => arr);
+      if (sel.options.length <= 1) {
+        sel.options[0].textContent = `Todas as Disciplinas (${allCards.length})`;
+        entries.forEach(([disc, arr]) => {
+          const o = el('option', '', `${disc} (${arr.length})`);
+          o.value = disc; sel.append(o);
+        });
+      }
+
+      const loadList = () => {
+        const chosen = sel.value;
+        fcList = chosen ? [...(flashcardsBanco[chosen] || [])] : [...allCards];
+        fcIndex = 0; fcFlipped = false;
+        drawCard();
+      };
+
+      const drawCard = () => {
+        if (!fcList.length) return;
+        const item = fcList[fcIndex];
+        const stage = document.getElementById('fcStage');
+        stage.classList.toggle('flipped', fcFlipped);
+        document.getElementById('fcCount').textContent = `${fcIndex + 1} / ${fcList.length}`;
+        document.getElementById('fcTag').textContent = fcFlipped ? `✅ RESPOSTA · ${item.disciplina}` : `❓ PERGUNTA · ${item.disciplina}`;
+        document.getElementById('fcTag').className = `pill ${fcFlipped ? 'pill-green' : 'pill-red'}`;
+        document.getElementById('fcContent').textContent = fcFlipped ? item.resposta : item.pergunta;
+        document.getElementById('fcHint').textContent = fcFlipped
+          ? `💡 Dica de memória: ${item.dica_memoria}`
+          : '👆 Clique no cartão para revelar a resposta e a dica de memória';
+      };
+
+      document.getElementById('fcStage').onclick = () => { fcFlipped = !fcFlipped; drawCard(); };
+      document.getElementById('fcPrev').onclick = () => { fcIndex = (fcIndex - 1 + fcList.length) % fcList.length; fcFlipped = false; drawCard(); };
+      document.getElementById('fcNext').onclick = () => { fcIndex = (fcIndex + 1) % fcList.length; fcFlipped = false; drawCard(); };
+      document.getElementById('fcAgain').onclick = () => {
+        const cur = fcList.splice(fcIndex, 1)[0];
+        fcList.splice(Math.min(fcList.length, fcIndex + 4), 0, cur);
+        fcFlipped = false; drawCard();
+      };
+      document.getElementById('fcMastered').onclick = () => {
+        addPoints(5);
+        fcIndex = (fcIndex + 1) % fcList.length; fcFlipped = false; drawCard();
+      };
+      document.getElementById('btnFcShuffle').onclick = () => {
+        for (let i = fcList.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [fcList[i], fcList[j]] = [fcList[j], fcList[i]];
+        }
+        fcIndex = 0; fcFlipped = false; drawCard();
+      };
+      sel.onchange = loadList;
+      loadList();
     }
 
     function renderCharlieMike() {
       const grid = document.getElementById('cmGrid');
       grid.replaceChildren();
-      CHARLIE_MIKE.forEach((c, i) => {
-        const card = el('div', 'card');
-        card.style.marginBottom = '0';
-        card.append(el('span', 'pill pill-red', `Missão #${i + 1}`), el('h3', '', c.t), el('p', '', c.p));
-        card.querySelector('h3').style.margin = '8px 0 5px';
-        card.querySelector('p').style.cssText = 'font-size:0.86rem;color:#d1d5db;';
+      const videos = charlieMikeVideos.length ? charlieMikeVideos : [];
+      videos.forEach((v, i) => {
+        const card = el('article', 'cm-card');
+        const wrap = el('div', 'cm-thumb-wrap');
+        const img = el('img');
+        img.src = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
+        img.alt = v.titulo; img.loading = 'lazy';
+        const play = el('div', 'cm-play');
+        play.innerHTML = '<span>▶</span>';
+        wrap.append(img, play);
+        wrap.onclick = () => {
+          const ifr = document.createElement('iframe');
+          ifr.src = `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1`;
+          ifr.title = v.titulo;
+          ifr.style.cssText = 'width:100%;height:100%;border:0;';
+          ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+          ifr.allowFullscreen = true;
+          wrap.replaceChildren(ifr);
+        };
+
+        const meta = el('div', 'cm-meta');
+        const h = el('strong', '', `${String(i + 1).padStart(2, '0')}. ${v.titulo}`);
+        h.style.cssText = 'font-size:0.86rem;color:#fff;line-height:1.3;';
+        const link = el('a', '', 'Assistir no YouTube ↗');
+        link.href = `https://www.youtube.com/watch?v=${v.id}`;
+        link.target = '_blank'; link.rel = 'noopener noreferrer';
+        link.style.cssText = 'font-size:0.76rem;color:#fcd34d;font-weight:700;text-decoration:none;';
+        meta.append(h, link);
+        card.append(wrap, meta);
         grid.append(card);
       });
     }
@@ -1143,24 +1550,30 @@
         grid.innerHTML = `<div class="card"><h3>Material em preparação para ${currentState.sigla}</h3><p style="color:var(--muted);margin-top:6px;">Cadastre seu e-mail na barra lateral para ser avisado assim que o Kit PDF completo deste estado for liberado.</p></div>`;
         return;
       }
-      document.getElementById('kitTitulo').textContent = `Kit Completo & Redação — ${currentState.sigla}`;
-      navCta.textContent = `📘 Kit ${currentState.sigla} (${mat.preco_kit})`;
+      const kitSpecs = {
+        AL: '3 Simulados Completos Cebraspe (120 itens Certo/Errado cada = 360 itens inéditos comentados) + Edital Soldado/Oficial + 3 Folhas de Gabarito + TAF & Enxoval.',
+        PR: '3 Simulados Completos padrão IBFC/AOCP (60 questões cada = 180 questões inéditas comentadas — certas e erradas) + ECA/Geo-PR + ECAFI 2 dias.',
+        BA: '3 Simulados Completos padrão FCC/UNEB (60 questões cada = 180 questões inéditas comentadas — certas e erradas) + Igualdade Racial BA + TAF/THE.',
+        ES: '3 Simulados Completos padrão IDECAN (80 questões cada = 240 questões inéditas comentadas — certas e erradas) + TAF Mar 200m + Edital Soldado/Oficial.'
+      };
+      document.getElementById('kitTitulo').textContent = `Kit Completo (3 Simulados) & Redação — ${currentState.sigla}`;
+      navCta.textContent = `📘 Kit 3 Simulados (${mat.preco_kit})`;
 
       const c1 = el('div', 'card');
       c1.style.borderColor = 'rgba(245,158,11,0.6)';
       c1.innerHTML = `
-        <span class="pill pill-gold">MAIS ESCOLHIDO · ENTREGA IMEDIATA</span>
+        <span class="pill pill-gold">3 SIMULADOS COMPLETOS · PADRÃO DA BANCA</span>
         <h2 style="margin:10px 0 6px;color:#fff;">${mat.titulo_kit}</h2>
-        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">Material completo em PDF focado no concurso ${currentState.sigla}: questões comentadas no perfil da banca, resumo estratégico e plano de revisão (com opção de adicionar o Caderno de Redação no checkout).</p>
+        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">${kitSpecs[currentState.uf] || '3 Simulados completos em PDF no padrão oficial da banca com comentários detalhados de certas e erradas.'}</p>
         <div style="font-size:1.7rem;font-weight:900;color:var(--gold);margin-bottom:14px;">${mat.preco_kit}</div>
-        <a class="btn btn-gold" style="width:100%;" href="${mat.url_kit}" target="_blank" rel="noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}">Garantir Kit Completo via Kiwify ↗</a>
+        <a class="btn btn-gold" style="width:100%;" href="${mat.url_kit}" target="_blank" rel="noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}">Garantir Kit 3 Simulados via Kiwify ↗</a>
       `;
 
       const c2 = el('div', 'card');
       c2.innerHTML = `
         <span class="pill pill-blue">DISCURSIVA FOCADA NO ESTADO</span>
         <h2 style="margin:10px 0 6px;color:#fff;">${mat.titulo_redacao}</h2>
-        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">Caderno de Redação com temas exclusivos da realidade do ${currentState.estado}, estrutura nota máxima e checklist de correção.</p>
+        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">Caderno de Redação com temas exclusivos da realidade do ${currentState.estado}, estrutura nota máxima, folha pautada e checklist de correção.</p>
         <div style="font-size:1.7rem;font-weight:900;color:#fff;margin-bottom:14px;">${mat.preco_redacao}</div>
         <a class="btn btn-primary" style="width:100%;" href="${mat.url_redacao}" target="_blank" rel="noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}">Garantir Caderno de Redação ↗</a>
       `;
@@ -1191,13 +1604,17 @@
     });
 
     async function init() {
-      const [states, portais, editais, kiwify, catalog, qEstaduais] = await Promise.all([
+      const [states, portais, editais, kiwify, catalog, qEstaduais, mapasJson, fcJson, bancoJson, cmJson] = await Promise.all([
         fetch('../dados/cbms_brasil.json').then(r => r.json()),
         fetch('../dados/portais_estaduais.json').then(r => r.json()).catch(() => ({})),
         fetch('../dados/editais_prioritarios.json').then(r => r.json()).catch(() => ({})),
         fetch('../dados/kiwify_links.json').then(r => r.json()).catch(() => ({})),
         fetch('../enxoval_afiliados.json').then(r => r.json()).catch(() => null),
-        fetch('../dados/questoes_estaduais.json').then(r => r.json()).catch(() => ({}))
+        fetch('../dados/questoes_estaduais.json').then(r => r.json()).catch(() => ({})),
+        fetch('../dados/mapas_banco.json').then(r => r.json()).catch(() => ({})),
+        fetch('../dados/flashcards_banco.json').then(r => r.json()).catch(() => ({})),
+        fetch('../dados/banco_questoes_nacional.json').then(r => r.json()).catch(() => ({ cebraspe_120: [], multipla_escolha: [] })),
+        fetch('../dados/charlie_mike.json').then(r => r.json()).catch(() => ({ videos: [] }))
       ]);
 
       currentState = states.find(s => s.uf === requestedUf) || states.find(s => s.uf === 'AL');
@@ -1206,6 +1623,10 @@
       kiwifyData = kiwify;
       catalogData = catalog;
       stateQuestions = qEstaduais[currentState.uf] || [];
+      mapasBanco = mapasJson;
+      flashcardsBanco = fcJson;
+      bancoNacional = bancoJson;
+      charlieMikeVideos = cmJson?.videos || [];
 
       document.title = `${currentState.sigla} 2027 — Portal Preparatório | NorteiaLab`;
       document.getElementById('brandTitle').textContent = `${currentState.sigla} 2027`;
@@ -1246,7 +1667,10 @@
         localStorage.setItem(`norteia_cargo_${currentState.uf}`, 'oficial');
         renderCargoView();
       };
+      document.getElementById('cronInicio').onchange = () => renderCronograma(getCargoConfig().disciplinas);
       document.getElementById('cronHoras').onchange = () => renderCronograma(getCargoConfig().disciplinas);
+      document.getElementById('cronDiasSem').onchange = () => renderCronograma(getCargoConfig().disciplinas);
+      document.getElementById('cronNivel').onchange = () => renderCronograma(getCargoConfig().disciplinas);
       document.getElementById('tafSexo').onchange = renderTaf;
 
       renderCargoView();

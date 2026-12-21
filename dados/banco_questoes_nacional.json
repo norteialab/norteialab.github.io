@@ -1,0 +1,2510 @@
+{
+  "cebraspe_120": [
+    {
+      "id": "ceb_001",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "Na frase 'Ainda que o socorro demore, a equipe manterá a calma', a locução conjuntiva 'ainda que' estabelece relação de concessão.",
+      "correta": 0,
+      "comentario": "CERTO. 'Ainda que' equivale a 'embora', introduzindo oração subordinada adverbial concessiva."
+    },
+    {
+      "id": "ceb_002",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "Em 'Fazem cinco anos que o último concurso foi homologado', a flexão plural do verbo 'fazer' está gramaticalmente correta.",
+      "correta": 1,
+      "comentario": "ERRADO. O verbo 'fazer' indicando tempo decorrido é impessoal e deve permanecer na 3ª pessoa do singular ('Faz cinco anos')."
+    },
+    {
+      "id": "ceb_003",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "Na construção 'As normas a que o edital se refere foram publicadas', o emprego do acento indicativo de crase antes de 'que' é obrigatório.",
+      "correta": 1,
+      "comentario": "ERRADO. Não há artigo feminino antes do pronome relativo 'que'; o 'a' é apenas preposição exigida por 'referir-se'."
+    },
+    {
+      "id": "ceb_004",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "A substituição de 'conquanto' por 'portanto' preserva o sentido original de um período composto.",
+      "correta": 1,
+      "comentario": "ERRADO. 'Conquanto' é conjunção concessiva (= embora), enquanto 'portanto' é conclusiva (= logo)."
+    },
+    {
+      "id": "ceb_005",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "Em 'Os candidatos que se prepararam com antecedência obtiveram êxito', a próclise é obrigatória em razão do pronome relativo 'que'.",
+      "correta": 0,
+      "comentario": "CERTO. Pronomes relativos são palavras atrativas que exigem a colocação proclítica do pronome oblíquo átono."
+    },
+    {
+      "id": "ceb_006",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "Na frase 'Houveram vários aprovados na etapa física', o verbo 'haver' concorda corretamente com o termo 'vários aprovados'.",
+      "correta": 1,
+      "comentario": "ERRADO. 'Haver' no sentido de existir é impessoal e invariável: 'Houve vários aprovados'."
+    },
+    {
+      "id": "ceb_007",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "Em 'Alugam-se equipamentos de mergulho para instrução', o verbo concorda no plural porque a partícula 'se' funciona como pronome apassivador.",
+      "correta": 0,
+      "comentario": "CERTO. Com verbo transitivo direto ('alugar') + 'se', o termo 'equipamentos' é sujeito paciente, exigindo concordância no plural."
+    },
+    {
+      "id": "ceb_008",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "A retirada das vírgulas em 'Os bombeiros, que dominam a técnica, atuaram rápido' mantém inalterado o sentido original da frase.",
+      "correta": 1,
+      "comentario": "ERRADO. Com vírgulas a oração é explicativa (todos os bombeiros dominam); sem vírgulas torna-se restritiva (apenas os que dominam), alterando o sentido."
+    },
+    {
+      "id": "ceb_009",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "Em 'A guarnição deslocou-se à base operacional às 6h', ambos os empregos do sinal indicativo de crase estão corretos.",
+      "correta": 0,
+      "comentario": "CERTO. 'Deslocar-se a' + 'a base' (substantivo feminino) e 'às 6h' (indicação de hora exata) exigem crase."
+    },
+    {
+      "id": "ceb_010",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "A frase 'O novo regulamento implica em alterações na escala' atende rigorosamente à regência verbal da norma-padrão.",
+      "correta": 1,
+      "comentario": "ERRADO. No sentido de acarretar, 'implicar' é transitivo direto e dispensa a preposição 'em' ('implica alterações')."
+    },
+    {
+      "id": "ceb_011",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "O emprego do pronome 'onde' em 'A situação onde nos encontramos é delicada' está em conformidade com a norma culta.",
+      "correta": 1,
+      "comentario": "ERRADO. 'Onde' só deve retomar lugar físico; para situações abstratas usa-se 'em que' ou 'na qual'."
+    },
+    {
+      "id": "ceb_012",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "Em 'Estudou com disciplina; logrou aprovação, pois', a conjunção 'pois' tem valor conclusivo.",
+      "correta": 0,
+      "comentario": "CERTO. Posposta ao verbo e isolada por vírgula, a conjunção 'pois' equivale a 'portanto' (valor conclusivo)."
+    },
+    {
+      "id": "ceb_013",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "Pelo Acordo Ortográfico vigente, palavras paroxítonas com ditongo aberto 'ei' ou 'oi', como 'ideia' e 'heroico', não recebem mais acento agudo.",
+      "correta": 0,
+      "comentario": "CERTO. O Acordo eliminou o acento agudo nos ditongos abertos éi e ói das paroxítonas (mantendo-o nas oxítonas, como 'herói')."
+    },
+    {
+      "id": "ceb_014",
+      "bloco": "Básicos",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "enunciado": "Em 'O comandante elogiou o pelotão, cujo o empenho foi exemplar', o emprego do artigo após 'cujo' é facultativo.",
+      "correta": 1,
+      "comentario": "ERRADO. É terminantemente proibido empregar artigo definido após o pronome relativo 'cujo' ('cujo empenho')."
+    },
+    {
+      "id": "ceb_015",
+      "bloco": "Básicos",
+      "disciplina": "Língua Inglesa",
+      "cargo": "ambos",
+      "enunciado": "In English, the word 'actually' is a false cognate (falso cognato) that means 'atualmente' in Portuguese.",
+      "correta": 1,
+      "comentario": "ERRADO. 'Actually' significa 'na verdade / de fato'. 'Atualmente' traduz-se como 'currently' ou 'nowadays'."
+    },
+    {
+      "id": "ceb_016",
+      "bloco": "Básicos",
+      "disciplina": "Língua Inglesa",
+      "cargo": "ambos",
+      "enunciado": "In the sentence 'Firefighters must wear protective gear before entering smoke-filled rooms', the modal verb 'must' expresses obligation.",
+      "correta": 0,
+      "comentario": "CERTO. O verbo modal 'must' indica obrigação ou dever estrito no contexto operacional."
+    },
+    {
+      "id": "ceb_017",
+      "bloco": "Básicos",
+      "disciplina": "Língua Inglesa",
+      "cargo": "ambos",
+      "enunciado": "The English expression 'pretend' translates directly to 'pretender' (to intend) in Portuguese.",
+      "correta": 1,
+      "comentario": "ERRADO. 'Pretend' é falso cognato e significa 'fingir'; 'pretender' em inglês é 'intend'."
+    },
+    {
+      "id": "ceb_018",
+      "bloco": "Básicos",
+      "disciplina": "Língua Inglesa",
+      "cargo": "ambos",
+      "enunciado": "In 'Although the fire spread rapidly, no civilians were injured', the word 'Although' introduces a concessive idea.",
+      "correta": 0,
+      "comentario": "CERTO. 'Although' equivale a 'embora / ainda que', estabelecendo relação concessiva."
+    },
+    {
+      "id": "ceb_019",
+      "bloco": "Básicos",
+      "disciplina": "Língua Inglesa",
+      "cargo": "ambos",
+      "enunciado": "The passive voice sentence 'The rescue protocol was updated last month' indicates that the action occurred in the past.",
+      "correta": 0,
+      "comentario": "CERTO. 'Was updated' (Simple Past Passive) + 'last month' indicam ação concluída no passado."
+    },
+    {
+      "id": "ceb_020",
+      "bloco": "Básicos",
+      "disciplina": "Noções de Informática",
+      "cargo": "ambos",
+      "enunciado": "O malware do tipo Worm diferencia-se do Vírus tradicional por conseguir se propagar automaticamente pelas redes sem necessitar de um arquivo hospedeiro.",
+      "correta": 0,
+      "comentario": "CERTO. O Worm explora falhas de rede/sistema para se autorreplicar de forma autônoma, sem depender de hospedeiro."
+    },
+    {
+      "id": "ceb_021",
+      "bloco": "Básicos",
+      "disciplina": "Noções de Informática",
+      "cargo": "ambos",
+      "enunciado": "O Ransomware tem como principal característica monitorar silenciosamente as teclas digitadas pelo usuário sem bloquear o acesso aos arquivos.",
+      "correta": 1,
+      "comentario": "ERRADO. Quem captura teclas é o Keylogger (spyware). O Ransomware criptografa/bloqueia dados e exige resgate."
+    },
+    {
+      "id": "ceb_022",
+      "bloco": "Básicos",
+      "disciplina": "Noções de Informática",
+      "cargo": "ambos",
+      "enunciado": "A assinatura digital gerada com a chave privada do remetente garante autenticidade, integridade e não repúdio da mensagem.",
+      "correta": 0,
+      "comentario": "CERTO. A assinatura com chave privada prova a autoria (autenticidade/não repúdio) e detecta alterações via hash (integridade)."
+    },
+    {
+      "id": "ceb_023",
+      "bloco": "Básicos",
+      "disciplina": "Noções de Informática",
+      "cargo": "ambos",
+      "enunciado": "A navegação em modo anônimo impede que o provedor de internet e os sites acessados identifiquem o endereço IP do usuário.",
+      "correta": 1,
+      "comentario": "ERRADO. O modo anônimo apenas evita salvar histórico/cookies localmente; o IP continua visível ao provedor e aos servidores."
+    },
+    {
+      "id": "ceb_024",
+      "bloco": "Básicos",
+      "disciplina": "Noções de Informática",
+      "cargo": "ambos",
+      "enunciado": "No protocolo de correio eletrônico, o SMTP é utilizado para o envio de mensagens, enquanto IMAP e POP3 destinam-se ao recebimento.",
+      "correta": 0,
+      "comentario": "CERTO. SMTP envia; POP3 baixa (geralmente removendo do servidor) e IMAP sincroniza mantendo no servidor."
+    },
+    {
+      "id": "ceb_025",
+      "bloco": "Básicos",
+      "disciplina": "Noções de Informática",
+      "cargo": "ambos",
+      "enunciado": "No Excel, a fórmula =SOMA(A1;A4) soma todas as células do intervalo contínuo de A1 até A4.",
+      "correta": 1,
+      "comentario": "ERRADO. O ponto e vírgula (;) soma apenas A1 e A4 isoladamente. Para intervalo contínuo usa-se dois pontos (:)."
+    },
+    {
+      "id": "ceb_026",
+      "bloco": "Básicos",
+      "disciplina": "Noções de Informática",
+      "cargo": "ambos",
+      "enunciado": "O protocolo HTTPS utiliza criptografia (SSL/TLS) para proteger a comunicação entre o navegador e o servidor web, operando por padrão na porta 443.",
+      "correta": 0,
+      "comentario": "CERTO. HTTPS acrescenta camada criptográfica ao HTTP e utiliza a porta padrão 443."
+    },
+    {
+      "id": "ceb_027",
+      "bloco": "Básicos",
+      "disciplina": "Noções de Informática",
+      "cargo": "ambos",
+      "enunciado": "Um ataque distribuído de negação de serviço (DDoS) compromete prioritariamente o pilar da disponibilidade da segurança da informação.",
+      "correta": 0,
+      "comentario": "CERTO. O DDoS sobrecarrega recursos para impedir que usuários legítimos acessem o serviço (disponibilidade)."
+    },
+    {
+      "id": "ceb_028",
+      "bloco": "Básicos",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "enunciado": "Um equipamento de R$ 250 que sofre aumento de 20% e, em seguida, desconto de 20% sobre o novo preço passa a custar R$ 240.",
+      "correta": 0,
+      "comentario": "CERTO. 250 × 1,20 = 300; depois 300 × 0,80 = R$ 240 (variação líquida de -4%)."
+    },
+    {
+      "id": "ceb_029",
+      "bloco": "Básicos",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "enunciado": "A negação lógica da proposição 'Se o alarme tocar, então a guarnição sairá' é 'Se o alarme não tocar, então a guarnição não sairá'.",
+      "correta": 1,
+      "comentario": "ERRADO. Negação da condicional (MANÉ): mantém a 1ª E nega a 2ª ('O alarme toca E a guarnição não sai')."
+    },
+    {
+      "id": "ceb_030",
+      "bloco": "Básicos",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "enunciado": "A proposição 'Se o candidato treinar natação, então passará no TAF' é logicamente equivalente a 'Se o candidato não passar no TAF, então não treinou natação'.",
+      "correta": 0,
+      "comentario": "CERTO. Trata-se da equivalência contrapositiva: P → Q ≡ ~Q → ~P."
+    },
+    {
+      "id": "ceb_031",
+      "bloco": "Básicos",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "enunciado": "A negação da afirmação 'Todos os cadetes completaram a corrida' é 'Nenhum cadete completou a corrida'.",
+      "correta": 1,
+      "comentario": "ERRADO. A negação de 'Todo A é B' é 'Pelo menos um A não é B' (existe ao menos um cadete que não completou)."
+    },
+    {
+      "id": "ceb_032",
+      "bloco": "Básicos",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "enunciado": "Em uma tabela-verdade, uma proposição condicional (P → Q) só assume valor lógico falso quando P é verdadeira e Q é falsa.",
+      "correta": 0,
+      "comentario": "CERTO. Regra clássica da condicional (Vera Fischer: V → F = F)."
+    },
+    {
+      "id": "ceb_033",
+      "bloco": "Básicos",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "enunciado": "Um reservatório cúbico de 2 metros de aresta tem capacidade máxima de 8.000 litros de água.",
+      "correta": 0,
+      "comentario": "CERTO. Volume = 2³ = 8 m³. Como 1 m³ = 1.000 L, comporta 8.000 litros."
+    },
+    {
+      "id": "ceb_034",
+      "bloco": "Básicos",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "enunciado": "Se 6 bombeiros montam um acampamento em 4 horas, então 8 bombeiros com o mesmo ritmo montarão o mesmo acampamento em 3 horas.",
+      "correta": 0,
+      "comentario": "CERTO. Grandezas inversamente proporcionais: 6 × 4 = 24 horas-homem; 24 ÷ 8 = 3 horas."
+    },
+    {
+      "id": "ceb_035",
+      "bloco": "Básicos",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "enunciado": "O número de maneiras distintas de formar uma comissão de 3 socorristas a partir de um grupo de 6 bombeiros é igual a 120.",
+      "correta": 1,
+      "comentario": "ERRADO. Como a ordem na comissão não importa, usa-se Combinação: C(6,3) = (6×5×4)/6 = 20 (120 seria Arranjo)."
+    },
+    {
+      "id": "ceb_036",
+      "bloco": "Básicos",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "enunciado": "A mediana do conjunto de tempos (em minutos) {14, 10, 12, 16, 11} é igual a 12.",
+      "correta": 0,
+      "comentario": "CERTO. Ordenando os dados: {10, 11, 12, 14, 16}. O elemento central (3º) é exatamente 12."
+    },
+    {
+      "id": "ceb_037",
+      "bloco": "Básicos",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "enunciado": "Ao lançar um dado honesto de 6 faces, a probabilidade de sair um número primo é igual a 1/2.",
+      "correta": 0,
+      "comentario": "CERTO. Os números primos em {1,2,3,4,5,6} são {2, 3, 5} → 3 casos em 6 = 3/6 = 1/2."
+    },
+    {
+      "id": "ceb_038",
+      "bloco": "Básicos",
+      "disciplina": "Legislação CBM-AL",
+      "cargo": "ambos",
+      "enunciado": "O Estatuto dos Policiais e Bombeiros Militares do Estado de Alagoas é instituído pela Lei Estadual nº 5.346/1992.",
+      "correta": 0,
+      "comentario": "CERTO. A Lei Estadual nº 5.346/1992 dispõe sobre o Estatuto dos Militares de Alagoas."
+    },
+    {
+      "id": "ceb_039",
+      "bloco": "Básicos",
+      "disciplina": "Legislação CBM-AL",
+      "cargo": "ambos",
+      "enunciado": "Nos termos da Lei Federal nº 14.751/2023 (Lei Orgânica Nacional), os Corpos de Bombeiros Militares organizam-se com base na hierarquia e na disciplina.",
+      "correta": 0,
+      "comentario": "CERTO. A Lei Orgânica Nacional reafirma hierarquia e disciplina como pilares institucionais das PMs e CBMs."
+    },
+    {
+      "id": "ceb_040",
+      "bloco": "Básicos",
+      "disciplina": "Legislação CBM-AL",
+      "cargo": "ambos",
+      "enunciado": "A hierarquia militar equivale à rigorosa observância das normas, enquanto a disciplina é a ordenação da autoridade em postos e graduações.",
+      "correta": 1,
+      "comentario": "ERRADO. Os conceitos foram invertidos: hierarquia é a ordenação da autoridade em níveis; disciplina é a observância rigorosa das leis e normas."
+    },
+    {
+      "id": "ceb_041",
+      "bloco": "Básicos",
+      "disciplina": "Legislação CBM-AL",
+      "cargo": "ambos",
+      "enunciado": "Posto é o grau hierárquico conferido ao oficial, enquanto graduação é o grau hierárquico da praça.",
+      "correta": 0,
+      "comentario": "CERTO. Oficiais ocupam postos (Aspirante/Tenente a Coronel); praças ocupam graduações (Soldado a Subtenente)."
+    },
+    {
+      "id": "ceb_042",
+      "bloco": "Básicos",
+      "disciplina": "Legislação CBM-AL",
+      "cargo": "ambos",
+      "enunciado": "A Lei Estadual nº 14.751/2023 conferiu aos Corpos de Bombeiros Militares competência para exercer poder de polícia administrativa em segurança contra incêndio e pânico.",
+      "correta": 0,
+      "comentario": "CERTO. A Lei Federal nº 14.751/2023 prevê expressamente o poder de polícia administrativa dos CBMs em SCI e pânico."
+    },
+    {
+      "id": "ceb_043",
+      "bloco": "Básicos",
+      "disciplina": "Legislação CBM-AL",
+      "cargo": "ambos",
+      "enunciado": "No CBM-AL, o Regulamento Disciplinar aprovado pelo Decreto Estadual nº 37.042/1996 estabelece normas relativas às transgressões disciplinares e sanções.",
+      "correta": 0,
+      "comentario": "CERTO. O Decreto nº 37.042/1996 é referência direta do edital de Alagoas para matéria disciplinar."
+    },
+    {
+      "id": "ceb_044",
+      "bloco": "Básicos",
+      "disciplina": "Legislação CBM-AL",
+      "cargo": "ambos",
+      "enunciado": "Segundo a Constituição Federal, os Corpos de Bombeiros Militares são forças auxiliares e reserva da Marinha do Brasil.",
+      "correta": 1,
+      "comentario": "ERRADO. Pelo Art. 144, §6º da CF/88, PMs e CBMs são forças auxiliares e reserva do EXÉRCITO."
+    },
+    {
+      "id": "ceb_045",
+      "bloco": "Básicos",
+      "disciplina": "Cidadania e Direitos Humanos",
+      "cargo": "ambos",
+      "enunciado": "A Declaração Universal dos Direitos Humanos (1948) consagra a dignidade inerente a todos os membros da família humana sem distinção de qualquer espécie.",
+      "correta": 0,
+      "comentario": "CERTO. Princípio basilar do preâmbulo e dos arts. 1º e 2º da DUDH/1948."
+    },
+    {
+      "id": "ceb_046",
+      "bloco": "Básicos",
+      "disciplina": "Cidadania e Direitos Humanos",
+      "cargo": "ambos",
+      "enunciado": "Em situações excepcionais de emergência pública, a Constituição Federal admite a prática de tortura desde que autorizada por juiz.",
+      "correta": 1,
+      "comentario": "ERRADO. A proibição da tortura é absoluta (Art. 5º, III, CF/88 e tratados internacionais), não admitindo exceções."
+    },
+    {
+      "id": "ceb_047",
+      "bloco": "Básicos",
+      "disciplina": "Cidadania e Direitos Humanos",
+      "cargo": "ambos",
+      "enunciado": "Os direitos humanos possuem como características a universalidade, a indivisibilidade, a interdependência e a inalienabilidade.",
+      "correta": 0,
+      "comentario": "CERTO. Características clássicas dos direitos humanos segundo a doutrina e a Declaração de Viena (1993)."
+    },
+    {
+      "id": "ceb_048",
+      "bloco": "Básicos",
+      "disciplina": "História e Geografia AL",
+      "cargo": "ambos",
+      "enunciado": "A Serra da Barriga, localizada em União dos Palmares (AL), abrigou a sede do Quilombo dos Palmares, símbolo histórico de resistência à escravidão.",
+      "correta": 0,
+      "comentario": "CERTO. Patrimônio histórico tombado pelo IPHAN na Zona da Mata alagoana."
+    },
+    {
+      "id": "ceb_049",
+      "bloco": "Básicos",
+      "disciplina": "História e Geografia AL",
+      "cargo": "ambos",
+      "enunciado": "No seu baixo curso, o Rio São Francisco estabelece a divisa natural entre Alagoas e Pernambuco.",
+      "correta": 1,
+      "comentario": "ERRADO. O Rio São Francisco separa Alagoas de SERGIPE (ao sul). A divisa norte com Pernambuco é terrestre."
+    },
+    {
+      "id": "ceb_050",
+      "bloco": "Básicos",
+      "disciplina": "História e Geografia AL",
+      "cargo": "ambos",
+      "enunciado": "As lagoas Mundaú e Manguaba integram o complexo estuarino-lagunar da região metropolitana de Maceió.",
+      "correta": 0,
+      "comentario": "CERTO. O CELMM (Mundaú e Manguaba) é marco geográfico e ambiental fundamental de Alagoas."
+    },
+    {
+      "id": "ceb_051",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "Uma viatura que trafega a 72 km/h desloca-se a uma velocidade escalar equivalente a 20 m/s.",
+      "correta": 0,
+      "comentario": "CERTO. 72 ÷ 3,6 = 20 m/s."
+    },
+    {
+      "id": "ceb_052",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "As forças de ação e reação previstas na 3ª Lei de Newton equilibram-se mutuamente porque atuam sobre o mesmo corpo.",
+      "correta": 1,
+      "comentario": "ERRADO. Ação e reação atuam sempre em CORPOS DIFERENTES e, portanto, jamais se anulam."
+    },
+    {
+      "id": "ceb_053",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "A pressão hidrostática no fundo de um reservatório cheio de água depende da altura da coluna líquida, mas independe da área transversal da base.",
+      "correta": 0,
+      "comentario": "CERTO. Pela Lei de Stevin (P = d·g·h), a pressão depende da densidade, da gravidade e da profundidade h."
+    },
+    {
+      "id": "ceb_054",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "Um mergulhador de resgate a 20 metros de profundidade em água doce (Patm = 1 atm) fica submetido a uma pressão absoluta de aproximadamente 3 atm.",
+      "correta": 0,
+      "comentario": "CERTO. A cada 10 m de água soma-se ~1 atm: 1 atm (superfície) + 2 atm (20 m) = 3 atm absolutas."
+    },
+    {
+      "id": "ceb_055",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "O funcionamento das prensas hidráulicas e dos freios hidráulicos baseia-se no Princípio de Pascal.",
+      "correta": 0,
+      "comentario": "CERTO. O acréscimo de pressão aplicado a um líquido confinado transmite-se integralmente a todos os pontos (F1/A1 = F2/A2)."
+    },
+    {
+      "id": "ceb_056",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "Pelo Princípio de Arquimedes, o módulo da força de empuxo sobre um corpo totalmente submerso é igual ao peso do volume de fluido deslocado.",
+      "correta": 0,
+      "comentario": "CERTO. E = d_fluido · V_submerso · g."
+    },
+    {
+      "id": "ceb_057",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "Um corpo maciço cuja densidade é maior que a densidade da água flutuará na superfície quando abandonado em uma piscina.",
+      "correta": 1,
+      "comentario": "ERRADO. Se d_corpo > d_água, o peso supera o empuxo máximo e o corpo afunda."
+    },
+    {
+      "id": "ceb_058",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "A subida da fumaça e dos gases quentes em um incêndio estrutural explica-se principalmente pelo fenômeno da convecção térmica.",
+      "correta": 0,
+      "comentario": "CERTO. O ar aquecido expande-se, torna-se menos denso e sobe, gerando correntes de convecção."
+    },
+    {
+      "id": "ceb_059",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "A irradiação térmica é o único processo de propagação de calor capaz de ocorrer no vácuo.",
+      "correta": 0,
+      "comentario": "CERTO. Condução e convecção exigem meio material; irradiação ocorre por ondas eletromagnéticas."
+    },
+    {
+      "id": "ceb_060",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "Durante a mudança de estado físico de uma substância pura sob pressão constante (ex.: ebulição da água), a temperatura aumenta continuamente.",
+      "correta": 1,
+      "comentario": "ERRADO. Durante a mudança de fase de uma substância pura, a temperatura permanece CONSTANTE (calor latente)."
+    },
+    {
+      "id": "ceb_061",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "O elevado calor específico da água explica sua eficiência como agente extintor por resfriamento.",
+      "correta": 0,
+      "comentario": "CERTO. A água absorve grande quantidade de calor por grama para elevar sua temperatura e vaporizar."
+    },
+    {
+      "id": "ceb_062",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "A temperatura de 27 °C corresponde a 300 K na escala absoluta Kelvin.",
+      "correta": 0,
+      "comentario": "CERTO. K = C + 273 → 27 + 273 = 300 K."
+    },
+    {
+      "id": "ceb_063",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "As ondas sonoras são ondas eletromagnéticas transversais capazes de se propagar no vácuo.",
+      "correta": 1,
+      "comentario": "ERRADO. O som é onda MECÂNICA longitudinal e NÃO se propaga no vácuo."
+    },
+    {
+      "id": "ceb_064",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "Quando uma viatura com sirene ligada aproxima-se de um observador parado, este percebe um som mais agudo (maior frequência) devido ao Efeito Doppler.",
+      "correta": 0,
+      "comentario": "CERTO. Na aproximação há compressão aparente das frentes de onda, elevando a frequência percebida."
+    },
+    {
+      "id": "ceb_065",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "Em um resistor ôhmico de 20 Ω submetido a uma diferença de potencial de 100 V, a corrente elétrica é igual a 5 A.",
+      "correta": 0,
+      "comentario": "CERTO. Pela 1ª Lei de Ohm (U = R·i): i = 100 / 20 = 5 A."
+    },
+    {
+      "id": "ceb_066",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "Em uma associação de resistores em paralelo, a resistência equivalente é sempre maior do que a maior resistência associada.",
+      "correta": 1,
+      "comentario": "ERRADO. Em paralelo, a resistência equivalente é sempre MENOR do que o menor resistor do conjunto."
+    },
+    {
+      "id": "ceb_067",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "A potência dissipada por um chuveiro elétrico ligado a 220 V percorrido por corrente de 20 A é de 4.400 W.",
+      "correta": 0,
+      "comentario": "CERTO. P = U · i = 220 × 20 = 4.400 W (4,4 kW)."
+    },
+    {
+      "id": "ceb_068",
+      "bloco": "Específicos",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "enunciado": "O trabalho realizado por uma força perpendicular à trajetória do deslocamento de um corpo é nulo.",
+      "correta": 0,
+      "comentario": "CERTO. τ = F · d · cos(90°) = 0."
+    },
+    {
+      "id": "ceb_069",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "Átomos isótopos possuem o mesmo número atômico (prótons) e diferentes números de massa.",
+      "correta": 0,
+      "comentario": "CERTO. IsótoPos têm mesmo número de Prótons (Z) e diferem no número de nêutrons/massa."
+    },
+    {
+      "id": "ceb_070",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "Um cátion é formado quando um átomo neutro ganha elétrons em sua camada de valência.",
+      "correta": 1,
+      "comentario": "ERRADO. Ganhar elétrons forma ÂNION (negativo). Cátion (positivo) forma-se pela PERDA de elétrons."
+    },
+    {
+      "id": "ceb_071",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "Na ligação covalente ocorre compartilhamento de pares de elétrons entre átomos de ametais.",
+      "correta": 0,
+      "comentario": "CERTO. Diferente da ligação iônica (transferência), na covalente há compartilhamento."
+    },
+    {
+      "id": "ceb_072",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "A água (H₂O) possui geometria angular e caráter polar, apresentando ligações de hidrogênio entre suas moléculas.",
+      "correta": 0,
+      "comentario": "CERTO. Os pares de elétrons não ligantes no oxigênio tornam a molécula angular e fortemente polar."
+    },
+    {
+      "id": "ceb_073",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "Gasolina e óleo diesel são misturas predominantemente apolares e imiscíveis com a água.",
+      "correta": 0,
+      "comentario": "CERTO. Hidrocarbonetos são apolares e menos densos que a água, por isso flutuam sobre ela."
+    },
+    {
+      "id": "ceb_074",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "Uma solução aquosa a 25 °C que apresenta pH igual a 3 tem caráter básico (alcalino).",
+      "correta": 1,
+      "comentario": "ERRADO. pH menor que 7 indica meio ÁCIDO; meio básico tem pH > 7."
+    },
+    {
+      "id": "ceb_075",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "A reação de neutralização total entre ácido clorídrico (HCl) e hidróxido de sódio (NaOH) produz cloreto de sódio (NaCl) e água.",
+      "correta": 0,
+      "comentario": "CERTO. Ácido + Base → Sal + Água (HCl + NaOH → NaCl + H₂O)."
+    },
+    {
+      "id": "ceb_076",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "A combustão é uma reação química endotérmica caracterizada por variação de entalpia positiva (ΔH > 0).",
+      "correta": 1,
+      "comentario": "ERRADO. A combustão é EXOTÉRMICA: libera calor para o ambiente (ΔH < 0)."
+    },
+    {
+      "id": "ceb_077",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "A combustão incompleta de combustíveis orgânicos em ambientes com pouco oxigênio pode gerar monóxido de carbono (CO), gás altamente tóxico.",
+      "correta": 0,
+      "comentario": "CERTO. O CO liga-se à hemoglobina com altíssima afinidade, provocando intoxicação/asfixia química."
+    },
+    {
+      "id": "ceb_078",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "A adição de um catalisador aumenta a velocidade de uma reação química porque reduz a energia de ativação sem alterar o ΔH.",
+      "correta": 0,
+      "comentario": "CERTO. O catalisador cria caminho alternativo de menor energia de ativação sem ser consumido."
+    },
+    {
+      "id": "ceb_079",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "Nas Condições Normais de Temperatura e Pressão (CNTP), 1 mol de qualquer gás ideal ocupa aproximadamente 22,4 litros.",
+      "correta": 0,
+      "comentario": "CERTO. Volume molar padrão dos gases nas CNTP (0 °C e 1 atm) = 22,4 L/mol."
+    },
+    {
+      "id": "ceb_080",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "Ao diluir 1 litro de solução 2 mol/L adicionando água até completar 4 litros, a nova concentração molar será de 0,5 mol/L.",
+      "correta": 0,
+      "comentario": "CERTO. C1·V1 = C2·V2 → 2 × 1 = C2 × 4 → C2 = 0,5 mol/L."
+    },
+    {
+      "id": "ceb_081",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "Em uma reação de oxirredução, a espécie química que sofre redução perde elétrons e tem seu número de oxidação aumentado.",
+      "correta": 1,
+      "comentario": "ERRADO. Quem perde elétrons sofre OXIDAÇÃO. Redução significa GANHO de elétrons e diminuição do Nox."
+    },
+    {
+      "id": "ceb_082",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "O GLP (gás liquefeito de petróleo, mistura de propano e butano) é mais denso que o ar e tende a se acumular próximo ao piso em caso de vazamento.",
+      "correta": 0,
+      "comentario": "CERTO. Diferente do gás natural (metano, mais leve que o ar), o GLP concentra-se nas partes baixas."
+    },
+    {
+      "id": "ceb_083",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "A chuva ácida está diretamente associada à emissão atmosférica de óxidos de enxofre (SO₂/SO₃) e óxidos de nitrogênio (NOx).",
+      "correta": 0,
+      "comentario": "CERTO. Esses óxidos ácidos reagem com a água atmosférica formando ácido sulfúrico e ácido nítrico."
+    },
+    {
+      "id": "ceb_084",
+      "bloco": "Específicos",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "enunciado": "Em compostos orgânicos, o grupo funcional -COOH caracteriza a função química dos álcoois.",
+      "correta": 1,
+      "comentario": "ERRADO. -COOH (carboxila) caracteriza Ácidos Carboxílicos; álcoois possuem hidroxila (-OH) em carbono saturado."
+    },
+    {
+      "id": "ceb_085",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "As mitocôndrias são as organelas responsáveis pela respiração celular aeróbica e produção da maior parte do ATP celular.",
+      "correta": 0,
+      "comentario": "CERTO. São as usinas energéticas das células eucariontes."
+    },
+    {
+      "id": "ceb_086",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "Células procariontes, como as bactérias, não possuem ribossomos nem material genético.",
+      "correta": 1,
+      "comentario": "ERRADO. Bactérias não possuem carioteca nem organelas membranosas, mas POSSUEM DNA e ribossomos."
+    },
+    {
+      "id": "ceb_087",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "A osmose consiste na passagem de água por membrana semipermeável do meio menos concentrado (hipotônico) para o mais concentrado (hipertônico), sem gasto de ATP.",
+      "correta": 0,
+      "comentario": "CERTO. Trata-se de transporte passivo de solvente (água)."
+    },
+    {
+      "id": "ceb_088",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "Na divisão celular por mitose, uma célula diploide origina quatro células haploides geneticamente distintas.",
+      "correta": 1,
+      "comentario": "ERRADO. Isso descreve a MEIOSE. A mitose origina duas células diploides geneticamente idênticas."
+    },
+    {
+      "id": "ceb_089",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "A hematose — troca gasosa entre oxigênio e gás carbônico no sangue — ocorre nos alvéolos pulmonares por difusão.",
+      "correta": 0,
+      "comentario": "CERTO. Ocorre através da membrana alvéolo-capilar."
+    },
+    {
+      "id": "ceb_090",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "A artéria pulmonar transporta sangue venoso (rico em CO₂) do ventrículo direito do coração até os pulmões.",
+      "correta": 0,
+      "comentario": "CERTO. Artérias são vasos que saem do coração; a pulmonar é a grande exceção por levar sangue venoso."
+    },
+    {
+      "id": "ceb_091",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "As plaquetas (trombócitos) desempenham papel essencial na coagulação sanguínea e controle de hemorragias.",
+      "correta": 0,
+      "comentario": "CERTO. Atuam na formação do tampão plaquetário inicial."
+    },
+    {
+      "id": "ceb_092",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "Em caso de picada por serpente peçonhenta, deve-se administrar vacina antiofídica para induzir resposta imunológica imediata.",
+      "correta": 1,
+      "comentario": "ERRADO. Em urgências aplica-se SORO antiofídico (anticorpos prontos — imunização passiva), nunca vacina."
+    },
+    {
+      "id": "ceb_093",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "O uso de antibióticos é eficaz tanto contra infecções bacterianas quanto contra viroses como dengue e gripe.",
+      "correta": 1,
+      "comentario": "ERRADO. Antibióticos atuam exclusivamente contra BACTÉRIAS, sendo ineficazes contra vírus."
+    },
+    {
+      "id": "ceb_094",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "A leptospirose, doença de risco ocupacional para bombeiros em enchentes, é causada por bactéria transmitida principalmente pela urina de roedores contaminando água/lama.",
+      "correta": 0,
+      "comentario": "CERTO. Causada pela bactéria Leptospira; exige uso rigoroso de EPI em alagamentos."
+    },
+    {
+      "id": "ceb_095",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "Indivíduos do grupo sanguíneo O negativo são considerados doadores universais de hemácias por não possuírem aglutinogênios A, B nem fator Rh.",
+      "correta": 0,
+      "comentario": "CERTO. Sem antígenos de superfície A, B ou Rh, suas hemácias não sofrem aglutinação no receptor."
+    },
+    {
+      "id": "ceb_096",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "Na molécula de RNA, a base nitrogenada timina (T) é substituída pela uracila (U).",
+      "correta": 0,
+      "comentario": "CERTO. DNA: A, T, C, G | RNA: A, U, C, G."
+    },
+    {
+      "id": "ceb_097",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "Em um ecossistema, o fluxo de energia é cíclico e aumenta progressivamente dos produtores até os predadores de topo.",
+      "correta": 1,
+      "comentario": "ERRADO. O fluxo de energia é UNIDIRECIONAL e DECRESCENTE; cíclico é o fluxo de matéria."
+    },
+    {
+      "id": "ceb_098",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "A eutrofização de corpos d'água decorrente do despejo de esgoto pode causar mortandade de peixes pela redução drástica de oxigênio dissolvido.",
+      "correta": 0,
+      "comentario": "CERTO. A proliferação e decomposição aeróbica de algas consome o O₂ da água."
+    },
+    {
+      "id": "ceb_099",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "O sistema nervoso autônomo simpático é ativado em situações de emergência (luta ou fuga), aumentando a frequência cardíaca e dilatando as pupilas.",
+      "correta": 0,
+      "comentario": "CERTO. Mediado principalmente por adrenalina/noradrenalina."
+    },
+    {
+      "id": "ceb_100",
+      "bloco": "Específicos",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "enunciado": "A insulina produzida pelo pâncreas tem como função principal elevar a concentração de glicose no sangue.",
+      "correta": 1,
+      "comentario": "ERRADO. A insulina REDUZ a glicemia (promovendo entrada de glicose nas células); quem eleva é o glucagon."
+    },
+    {
+      "id": "ceb_101",
+      "bloco": "Específicos",
+      "disciplina": "Mecânica Geral (Soldado)",
+      "cargo": "praca",
+      "enunciado": "Nos motores de combustão interna de quatro tempos (ciclo Otto), os tempos ocorrem na sequência: admissão, compressão, combustão/expansão e escape.",
+      "correta": 0,
+      "comentario": "CERTO. Os 4 tempos completam-se em duas voltas do eixo virabrequim."
+    },
+    {
+      "id": "ceb_102",
+      "bloco": "Específicos",
+      "disciplina": "Mecânica Geral (Soldado)",
+      "cargo": "praca",
+      "enunciado": "Nos motores de ciclo Diesel, a ignição da mistura ar-combustível ocorre por centelha produzida por velas de ignição.",
+      "correta": 1,
+      "comentario": "ERRADO. Motores Diesel operam por AUTOIGNIÇÃO devido à alta taxa de compressão do ar (não possuem velas de ignição)."
+    },
+    {
+      "id": "ceb_103",
+      "bloco": "Específicos",
+      "disciplina": "Mecânica Geral (Soldado)",
+      "cargo": "praca",
+      "enunciado": "Nos motores de quatro tempos, apenas o tempo de combustão/expansão gera trabalho motor efetivo sobre o pistão.",
+      "correta": 0,
+      "comentario": "CERTO. Os demais tempos (admissão, compressão e escape) consomem energia do volante do motor."
+    },
+    {
+      "id": "ceb_104",
+      "bloco": "Específicos",
+      "disciplina": "Mecânica Geral (Soldado)",
+      "cargo": "praca",
+      "enunciado": "O sistema de arrefecimento líquido de uma viatura utiliza bomba d'água, radiador e válvula termostática para manter o motor na temperatura ideal de trabalho.",
+      "correta": 0,
+      "comentario": "CERTO. A válvula termostática regula a circulação do fluido para atingir e manter a faixa térmica ideal."
+    },
+    {
+      "id": "ceb_105",
+      "bloco": "Específicos",
+      "disciplina": "Mecânica Geral (Soldado)",
+      "cargo": "praca",
+      "enunciado": "A embreagem tem a função de acoplar e desacoplar progressivamente o motor da caixa de câmbio, permitindo trocas suaves de marcha.",
+      "correta": 0,
+      "comentario": "CERTO. É o elo mecânico entre o volante do motor e a transmissão."
+    },
+    {
+      "id": "ceb_106",
+      "bloco": "Específicos",
+      "disciplina": "Mecânica Geral (Soldado)",
+      "cargo": "praca",
+      "enunciado": "O sistema de freios ABS impede o travamento das rodas em frenagens bruscas, permitindo ao condutor manter o controle direcional da viatura.",
+      "correta": 0,
+      "comentario": "CERTO. Anti-lock Braking System modula a pressão hidráulica evitando perda de aderência direcional."
+    },
+    {
+      "id": "ceb_107",
+      "bloco": "Específicos",
+      "disciplina": "Mecânica Geral (Soldado)",
+      "cargo": "praca",
+      "enunciado": "A função exclusiva do óleo lubrificante no motor é reduzir o atrito, não exercendo nenhum papel auxiliar no resfriamento ou limpeza interna.",
+      "correta": 1,
+      "comentario": "ERRADO. Além de lubrificar, o óleo auxilia na limpeza (detergência), vedação dos anéis e dissipação térmica."
+    },
+    {
+      "id": "ceb_108",
+      "bloco": "Específicos",
+      "disciplina": "Mecânica Geral (Soldado)",
+      "cargo": "praca",
+      "enunciado": "O alternador tem como função gerar energia elétrica enquanto o motor está em funcionamento para recarregar a bateria e alimentar o sistema elétrico.",
+      "correta": 0,
+      "comentario": "CERTO. Converte energia mecânica do motor em energia elétrica (corrente alternada retificada para contínua)."
+    },
+    {
+      "id": "ceb_109",
+      "bloco": "Específicos",
+      "disciplina": "Mecânica Geral (Soldado)",
+      "cargo": "praca",
+      "enunciado": "Em sistemas de freios hidráulicos, a presença de bolhas de ar na tubulação aumenta a eficiência da frenagem.",
+      "correta": 1,
+      "comentario": "ERRADO. Gases são compressíveis; bolhas de ar deixam o pedal 'esponjoso' e reduzem gravemente a eficiência da frenagem."
+    },
+    {
+      "id": "ceb_110",
+      "bloco": "Específicos",
+      "disciplina": "Mecânica Geral (Soldado)",
+      "cargo": "praca",
+      "enunciado": "O diferencial permite que as rodas motrizes girem em velocidades diferentes ao realizar uma curva, evitando arrastamento de pneus.",
+      "correta": 0,
+      "comentario": "CERTO. A roda externa percorre distância maior que a interna em curvas."
+    },
+    {
+      "id": "ceb_111",
+      "bloco": "Específicos",
+      "disciplina": "Direito Constitucional e Adm (Oficial)",
+      "cargo": "oficial",
+      "enunciado": "Segundo o Art. 5º, XI da CF/88, é permitido ingressar na casa de alguém à noite, sem consentimento do morador, em caso de desastre ou para prestar socorro.",
+      "correta": 0,
+      "comentario": "CERTO. Flagrante, desastre e prestação de socorro autorizam ingresso a qualquer hora; ordem judicial, só durante o dia."
+    },
+    {
+      "id": "ceb_112",
+      "bloco": "Específicos",
+      "disciplina": "Direito Constitucional e Adm (Oficial)",
+      "cargo": "oficial",
+      "enunciado": "A Constituição Federal veda expressamente ao militar em serviço ativo a sindicalização, a greve e a filiação a partidos políticos.",
+      "correta": 0,
+      "comentario": "CERTO. Art. 142, §3º, IV e V, aplicados aos militares estaduais pelo Art. 42, §1º."
+    },
+    {
+      "id": "ceb_113",
+      "bloco": "Específicos",
+      "disciplina": "Direito Constitucional e Adm (Oficial)",
+      "cargo": "oficial",
+      "enunciado": "A revogação de um ato administrativo válido por razões de conveniência e oportunidade produz efeitos retroativos (ex tunc) e pode ser realizada pelo Poder Judiciário.",
+      "correta": 1,
+      "comentario": "ERRADO. Revogação produz efeitos EX NUNC (não retroage) e compete EXCLUSIVAMENTE à própria Administração."
+    },
+    {
+      "id": "ceb_114",
+      "bloco": "Específicos",
+      "disciplina": "Direito Constitucional e Adm (Oficial)",
+      "cargo": "oficial",
+      "enunciado": "A anulação de um ato administrativo eivado de vício de ilegalidade produz, em regra, efeitos ex tunc (retroativos) e pode ser feita pela Administração ou pelo Judiciário.",
+      "correta": 0,
+      "comentario": "CERTO. Súmula 473 do STF (princípio da autotutela) + controle judicial de legalidade."
+    },
+    {
+      "id": "ceb_115",
+      "bloco": "Específicos",
+      "disciplina": "Direito Constitucional e Adm (Oficial)",
+      "cargo": "oficial",
+      "enunciado": "A interdição de um estabelecimento sem sistema preventivo contra incêndio pelo Corpo de Bombeiros decorre do exercício do Poder de Polícia Administrativa.",
+      "correta": 0,
+      "comentario": "CERTO. Restrição de interesses privados em prol da segurança coletiva (com autoexecutoriedade em urgência)."
+    },
+    {
+      "id": "ceb_116",
+      "bloco": "Específicos",
+      "disciplina": "Direito Constitucional e Adm (Oficial)",
+      "cargo": "oficial",
+      "enunciado": "Pela Teoria dos Motivos Determinantes, se a Administração declarar motivo falso para a prática de um ato discricionário, o ato será nulo.",
+      "correta": 0,
+      "comentario": "CERTO. A Administração fica vinculada aos motivos que declarou como fundamento do ato."
+    },
+    {
+      "id": "ceb_117",
+      "bloco": "Específicos",
+      "disciplina": "Direito Constitucional e Adm (Oficial)",
+      "cargo": "oficial",
+      "enunciado": "Na responsabilidade civil objetiva do Estado (Art. 37, §6º CF), a culpa exclusiva da vítima é causa excludente do dever de indenizar.",
+      "correta": 0,
+      "comentario": "CERTO. O Brasil adota a Teoria do Risco Administrativo, que admite excludentes do nexo causal."
+    },
+    {
+      "id": "ceb_118",
+      "bloco": "Específicos",
+      "disciplina": "Direito Constitucional e Adm (Oficial)",
+      "cargo": "oficial",
+      "enunciado": "Na Nova Lei de Licitações (Lei nº 14.133/2021), a Tomada de Preços e o Convite foram mantidos como modalidades principais.",
+      "correta": 1,
+      "comentario": "ERRADO. Foram extintas! As 5 modalidades atuais são: Pregão, Concorrência, Concurso, Leilão e Diálogo Competitivo."
+    },
+    {
+      "id": "ceb_119",
+      "bloco": "Específicos",
+      "disciplina": "Direito Constitucional e Adm (Oficial)",
+      "cargo": "oficial",
+      "enunciado": "Na administração pública, a desconcentração consiste na distribuição interna de competências entre órgãos de uma mesma pessoa jurídica, mantendo-se a hierarquia.",
+      "correta": 0,
+      "comentario": "CERTO. Desconcentração cria órgãos (com hierarquia); descentralização cria/transfere a outra pessoa jurídica (sem hierarquia)."
+    },
+    {
+      "id": "ceb_120",
+      "bloco": "Específicos",
+      "disciplina": "Direito Constitucional e Adm (Oficial)",
+      "cargo": "oficial",
+      "enunciado": "O prazo de validade do concurso público é de até dois anos, prorrogável uma única vez, por igual período.",
+      "correta": 0,
+      "comentario": "CERTO. Art. 37, III, CF/88."
+    }
+  ],
+  "multipla_escolha": [
+    {
+      "id": "mc_001",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Assinale a alternativa em que a crase foi empregada de forma INTEIRAMENTE CORRETA:",
+      "alternativas": [
+        "A guarnição seguiu à pé até o foco do incêndio.",
+        "O edital refere-se às normas de apresentação no curso de formação.",
+        "O candidato começou à nadar todos os dias às 6h.",
+        "Entregaram a lista de enxoval à todos os aprovados.",
+        "O simulado estará disponível à partir de amanhã."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: 'referir-se' exige preposição 'a' + artigo feminino plural 'as' antes de 'normas'. Erradas: A ('pé' é masculino); C ('nadar' é verbo); D ('todos' é pronome indefinido masculino); E ('partir' é verbo)."
+    },
+    {
+      "id": "mc_002",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Assinale a alternativa em que a concordância verbal está em TOTAL conformidade com a norma-padrão:",
+      "alternativas": [
+        "Houveram mais de mil inscritos no último concurso.",
+        "Fazem três meses que o treino de barra começou.",
+        "Existe diversas vagas previstas para oficiais e praças.",
+        "Deve haver mudanças no cronograma do TAF.",
+        "Precisam-se de voluntários para a defesa civil."
+      ],
+      "correta": 3,
+      "comentario": "Correta D: na locução 'deve haver' (sentido de existir), o auxiliar 'dever' herda a impessoalidade e fica no singular. Erradas: A ('Houve'); B ('Faz'); C ('Existem'); E ('Precisa-se', pois VTI + 'se' é singular)."
+    },
+    {
+      "id": "mc_003",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Em 'Conquanto a prova fosse extensa, o candidato manteve o ritmo até o final', a conjunção destacada expressa:",
+      "alternativas": [
+        "Conclusão.",
+        "Explicação.",
+        "Concessão.",
+        "Condição.",
+        "Finalidade."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: 'conquanto' é conjunção subordinativa concessiva (= embora/ainda que). Erradas: A (seria portanto/logo); B (seria porque/porquanto); D (seria se/caso); E (seria para que/a fim de que)."
+    },
+    {
+      "id": "mc_004",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Assinale a opção em que a colocação pronominal obedece rigorosamente à gramática normativa:",
+      "alternativas": [
+        "Me enviaram o gabarito preliminar agora há pouco.",
+        "Nunca ausentou-se das instruções de salvamento.",
+        "Os alunos que se dedicaram ao TAF lograram aprovação.",
+        "Tinha preparado-se durante meses para a natação.",
+        "Fará-se o exame médico na próxima segunda-feira."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: o pronome relativo 'que' atrai o pronome 'se' (próclise). Erradas: A (não se inicia frase com pronome átono); B ('nunca' exige próclise: 'Nunca se ausentou'); D (não há ênclise após particípio); E (futuro sem atrativo exige mesóclise: 'Far-se-á')."
+    },
+    {
+      "id": "mc_005",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Assinale a frase com pontuação INTEIRAMENTE CORRETA:",
+      "alternativas": [
+        "Todos os candidatos aprovados na objetiva, farão o TAF em janeiro.",
+        "O instrutor explicou, as regras da barra fixa aos alunos.",
+        "Cadete, mantenha a postura e confira o equipamento.",
+        "Os alunos, que não trouxeram atestado médico foram eliminados.",
+        "A equipe chegou cedo; porém, o portão, ainda estava fechado."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: o vocativo 'Cadete' é obrigatoriamente isolado por vírgula. Erradas: A (separa sujeito do verbo); B (separa verbo do objeto direto); D (faltou fechar a vírgula ou retirar ambas); E (vírgula indevida entre sujeito 'o portão' e verbo 'estava')."
+    },
+    {
+      "id": "mc_006",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Qual alternativa apresenta uso CORRETO de 'por que / porque / por quê / porquê'?",
+      "alternativas": [
+        "Não sabemos o porque do adiamento da vistoria.",
+        "Ele foi eliminado por que não atingiu o índice da barra.",
+        "Você faltou ao simulado ontem por quê?",
+        "Porque razão o extintor de água não serve para Classe C?",
+        "Quero entender porquê o CO₂ apaga fogo elétrico."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: em final de frase interrogativa usa-se 'por quê' (separado com acento). Erradas: A ('o porquê' com acento); B ('porque' junto — causa); D ('Por que' separado); E ('por que' separado — pelo qual/qual razão)."
+    },
+    {
+      "id": "mc_007",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Em 'O relatório a que o oficial aludiu foi arquivado', a substituição de 'aludiu' mantendo a correção da regência ('a que') só NÃO é possível por:",
+      "alternativas": [
+        "referiu-se.",
+        "obedeceu.",
+        "visou (no sentido de objetivar).",
+        "elaborou.",
+        "assistiu (no sentido de presenciar)."
+      ],
+      "correta": 3,
+      "comentario": "Correta D: 'elaborar' é verbo transitivo direto (não pede preposição 'a'; seria 'que o oficial elaborou'). As demais (A, B, C, E) exigem preposição 'a', mantendo 'a que' correto."
+    },
+    {
+      "id": "mc_008",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Assinale a alternativa em que todas as palavras seguem corretamente o Novo Acordo Ortográfico:",
+      "alternativas": [
+        "Ideia, heroico, assembleia e jibóia.",
+        "Ideia, heroico, assembleia e jiboia.",
+        "Idéia, heróico, assembléia e jiboia.",
+        "Pôde (passado), pára (verbo) e vôo.",
+        "Microondas, anti-inflamatório e auto-escola."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: paroxítonas com ditongo aberto 'ei/oi' perderam o acento (ideia, heroico, assembleia, jiboia). Erradas: A ('jibóia'); C (acentos antigos); D ('para' e 'voo' perderam acento); E ('micro-ondas' leva hífen e 'autoescola' não)."
+    },
+    {
+      "id": "mc_009",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Qual é a negação lógica da proposição: 'Se o candidato treina corrida e natação, então passa no TAF'?",
+      "alternativas": [
+        "Se o candidato não treina corrida nem natação, então não passa no TAF.",
+        "O candidato treina corrida e natação, e não passa no TAF.",
+        "O candidato não treina corrida ou não treina natação, ou passa no TAF.",
+        "O candidato treina corrida ou natação, e não passa no TAF.",
+        "Se o candidato não passa no TAF, então não treinou corrida nem natação."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: negação da condicional (P → Q) aplica a regra MANÉ (P ∧ ~Q): mantém integralmente o antecedente ('treina corrida e natação') E nega o consequente ('não passa no TAF'). Erradas: A (inversa, não nega); C (equivalência disjuntiva); D (trocou 'e' por 'ou' no antecedente); E (contrapositiva, que é equivalente, não negação)."
+    },
+    {
+      "id": "mc_010",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Uma loja aumentou o preço de um coturno em 25% e, na semana seguinte, concedeu desconto de 20% sobre o novo valor. Em relação ao preço original, o valor final:",
+      "alternativas": [
+        "Ficou 5% mais caro.",
+        "Ficou 5% mais barato.",
+        "Ficou exatamente igual ao preço original.",
+        "Ficou 4% mais barato.",
+        "Ficou 10% mais caro."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: fator multiplicador = 1,25 × 0,80 = 1,00 (0% de variação — volta exatamente ao preço original!). Erradas: A e B (erro comum de somar/subtrair percentuais diretamente); D (seria +20% e -20%); E (cálculo incorreto)."
+    },
+    {
+      "id": "mc_011",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "De quantas maneiras diferentes pode-se escolher uma equipe de 3 bombeiros para uma vistoria dentre 7 militares disponíveis?",
+      "alternativas": [
+        "21",
+        "35",
+        "42",
+        "210",
+        "343"
+      ],
+      "correta": 1,
+      "comentario": "Correta B: como a ordem na equipe não importa, usa-se Combinação C(7,3) = (7×6×5)/(3×2×1) = 35. Erradas: A (7×3); C (7×6); D (Arranjo A(7,3), onde a ordem importaria); E (7³)."
+    },
+    {
+      "id": "mc_012",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Um tanque cilíndrico de combate a incêndio tem área da base de 2,5 m² e altura de 2 metros. Sua capacidade total em litros é:",
+      "alternativas": [
+        "500 litros.",
+        "2.500 litros.",
+        "5.000 litros.",
+        "10.000 litros.",
+        "50.000 litros."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: Volume = Área da base × altura = 2,5 × 2 = 5 m³. Como 1 m³ = 1.000 L, temos 5.000 litros. Erradas: A, B, D e E erram na conversão de m³ para litros."
+    },
+    {
+      "id": "mc_013",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Em um pelotão de 40 alunos, 25 treinam natação, 20 treinam barra fixa e 10 treinam ambos. Quantos alunos NÃO treinam nenhuma das duas modalidades?",
+      "alternativas": [
+        "0",
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "correta": 1,
+      "comentario": "Correta B: n(N ∪ B) = 25 + 20 - 10 = 35 alunos treinam pelo menos uma modalidade. Logo, 40 - 35 = 5 não treinam nenhuma. Erradas: A (esqueceu de subtrair a interseção); C/D/E (subtrações incorretas)."
+    },
+    {
+      "id": "mc_014",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Um capital de R$ 2.000,00 aplicado a juros simples de 3% ao mês durante 5 meses renderá um montante final de:",
+      "alternativas": [
+        "R$ 2.150,00",
+        "R$ 2.300,00",
+        "R$ 2.318,55",
+        "R$ 2.600,00",
+        "R$ 3.000,00"
+      ],
+      "correta": 1,
+      "comentario": "Correta B: J = C·i·t = 2000 × 0,03 × 5 = R$ 300,00. Montante = 2000 + 300 = R$ 2.300,00. Erradas: C (seria aproximação de juros compostos); A, D e E (erros de cálculo)."
+    },
+    {
+      "id": "mc_015",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Qual proposição é logicamente EQUIVALENTE a 'Se chover na serra, então o CBM será acionado'?",
+      "alternativas": [
+        "Se não chover na serra, então o CBM não será acionado.",
+        "Chove na serra e o CBM não é acionado.",
+        "Se o CBM não for acionado, então não choveu na serra.",
+        "Se o CBM for acionado, então choveu na serra.",
+        "Chove na serra ou o CBM é acionado."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: contrapositiva (~Q → ~P) é sempre equivalente à condicional (P → Q). Erradas: A (inversa — não equivale); B (negação!); D (recíproca — não equivale); E (faltou negar P: seria '~P ∨ Q')."
+    },
+    {
+      "id": "mc_016",
+      "disciplina": "Matemática e RLM",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Duas viaturas fazem rondas preventivas: a Viatura A passa pelo posto a cada 12 minutos e a Viatura B a cada 18 minutos. Se passaram juntas às 8h00, voltarão a passar juntas às:",
+      "alternativas": [
+        "8h24",
+        "8h30",
+        "8h36",
+        "8h48",
+        "9h00"
+      ],
+      "correta": 2,
+      "comentario": "Correta C: problema de coincidência periódica resolve-se por MMC(12, 18) = 36 minutos → 8h00 + 36 min = 8h36. Erradas: A, B, D e E não são o menor múltiplo comum de 12 e 18."
+    },
+    {
+      "id": "mc_017",
+      "disciplina": "Informática",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Um servidor de quartel teve todos os arquivos criptografados e exibiu uma mensagem exigindo pagamento em criptomoeda para devolução da chave. Esse ataque caracteriza um:",
+      "alternativas": [
+        "Adware.",
+        "Keylogger.",
+        "Ransomware.",
+        "Cookie.",
+        "Firewall."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: Ransomware sequestra/criptografa dados e exige resgate. Erradas: A (exibe anúncios); B (captura teclas); D (arquivo legítimo de preferências do navegador); E (ferramenta de defesa)."
+    },
+    {
+      "id": "mc_018",
+      "disciplina": "Informática",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Qual protocolo de rede é responsável por traduzir nomes de domínios legíveis (como bombeiros.gov.br) em endereços IP numéricos?",
+      "alternativas": [
+        "SMTP.",
+        "DNS.",
+        "FTP.",
+        "POP3.",
+        "SNMP."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: DNS (Domain Name System) faz a resolução de nomes para IP. Erradas: A (envio de e-mail); C (transferência de arquivos); D (recebimento de e-mail); E (gerenciamento de rede)."
+    },
+    {
+      "id": "mc_019",
+      "disciplina": "Informática",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "No Microsoft Excel (PT-BR), se A1=10, A2=20, A3=30 e A4=40, qual será o resultado da fórmula =SOMA(A1;A4)?",
+      "alternativas": [
+        "100",
+        "50",
+        "60",
+        "70",
+        "#ERRO!"
+      ],
+      "correta": 1,
+      "comentario": "Correta B: o ponto e vírgula (;) seleciona apenas as células isoladas A1 (10) e A4 (40), somando 50. Erradas: A (seria =SOMA(A1:A4) com dois pontos); C, D e E (cálculos incorretos)."
+    },
+    {
+      "id": "mc_020",
+      "disciplina": "Informática",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Qual tipo de backup copia apenas os arquivos alterados desde o último backup (completo ou incremental) e MARCA/limpa o atributo de arquivamento?",
+      "alternativas": [
+        "Backup Completo.",
+        "Backup Diferencial.",
+        "Backup Incremental.",
+        "Backup de Cópia.",
+        "Espelhamento RAID 0."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: o Backup Incremental copia só o novo desde o último backup e marca/limpa o bit. Erradas: A (copia tudo); B (copia desde o último completo e NÃO limpa o bit); D (não altera bit); E (RAID 0 não é backup nem tem redundância!)."
+    },
+    {
+      "id": "mc_021",
+      "disciplina": "Informática",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Sobre a Assinatura Digital com criptografia assimétrica, assinale a alternativa CORRETA:",
+      "alternativas": [
+        "É gerada com a chave pública do remetente e garante sigilo absoluto.",
+        "É gerada com a chave privada do remetente e garante autenticidade, integridade e não repúdio.",
+        "Dispensa o uso de função hash.",
+        "Substitui a necessidade de antivírus no computador.",
+        "Utiliza uma única chave simétrica compartilhada."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: assina-se com a chave privada do remetente (validada com sua chave pública), assegurando autoria, integridade e irretratabilidade. Erradas: A (chave privada, não pública, e não garante sigilo sozinha); C (usa hash); D (não tem relação com antivírus); E (criptografia assimétrica usa par de chaves)."
+    },
+    {
+      "id": "mc_022",
+      "disciplina": "Informática",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "No sistema operacional Windows, o atalho de teclado que exclui permanentemente um arquivo selecionado sem enviá-lo para a Lixeira é:",
+      "alternativas": [
+        "Ctrl + Del.",
+        "Alt + Del.",
+        "Shift + Del.",
+        "Win + Del.",
+        "Ctrl + Z."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: Shift + Delete apaga definitivamente pulando a Lixeira. Erradas: A, B e D não executam essa função; E (Ctrl+Z desfaz a última ação)."
+    },
+    {
+      "id": "mc_023",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Um caminhão de bombeiros parte do repouso com aceleração constante de 2 m/s². Após 10 segundos, sua velocidade e distância percorrida serão, respectivamente:",
+      "alternativas": [
+        "10 m/s e 50 m.",
+        "20 m/s e 100 m.",
+        "20 m/s e 200 m.",
+        "40 m/s e 100 m.",
+        "10 m/s e 200 m."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: v = v₀ + a·t = 0 + 2×10 = 20 m/s; S = (a·t²)/2 = (2×100)/2 = 100 m. Erradas: A, C, D e E erram na aplicação das equações do MRUV."
+    },
+    {
+      "id": "mc_024",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Durante o combate a incêndio em um galpão, a fumaça e os gases superaquecidos acumulam-se inicialmente junto ao teto. Esse fenômeno é explicado predominantemente por:",
+      "alternativas": [
+        "Condução térmica.",
+        "Convecção térmica.",
+        "Sublimação.",
+        "Refração luminosa.",
+        "Efeito fotoelétrico."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: na convecção térmica, fluidos aquecidos ficam menos densos e sobem, formando a camada quente no teto. Erradas: A (predomina em sólidos por contato); C (mudança sólido→gás); D e E (óptica/quântica)."
+    },
+    {
+      "id": "mc_025",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Dois resistores de 6 Ω e 3 Ω são ligados em PARALELO a uma fonte de 12 V. A resistência equivalente e a corrente total do circuito são:",
+      "alternativas": [
+        "9 Ω e 1,33 A.",
+        "2 Ω e 6 A.",
+        "3 Ω e 4 A.",
+        "2 Ω e 24 A.",
+        "18 Ω e 0,66 A."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: Req = (6×3)/(6+3) = 18/9 = 2 Ω. Pela 1ª Lei de Ohm: i = U/Req = 12/2 = 6 A. Erradas: A (seria associação em série: 6+3=9 Ω); C, D e E (erros de fórmula)."
+    },
+    {
+      "id": "mc_026",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Qual a quantidade de calor necessária para aquecer 500 g de água (c = 1 cal/g°C) de 20 °C até 80 °C sem mudança de estado físico?",
+      "alternativas": [
+        "10.000 cal.",
+        "20.000 cal.",
+        "30.000 cal.",
+        "40.000 cal.",
+        "50.000 cal."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: Q = m·c·ΔT = 500 × 1 × (80 - 20) = 500 × 60 = 30.000 cal (30 kcal). Erradas: A, B, D e E não aplicam corretamente ΔT = 60 °C."
+    },
+    {
+      "id": "mc_027",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Um objeto de massa 4 kg é erguido verticalmente a uma altura de 5 metros (g = 10 m/s²). A energia potencial gravitacional adquirida é:",
+      "alternativas": [
+        "20 J.",
+        "40 J.",
+        "100 J.",
+        "200 J.",
+        "400 J."
+      ],
+      "correta": 3,
+      "comentario": "Correta D: Ep = m·g·h = 4 × 10 × 5 = 200 J. Erradas: A (esqueceu g=10); B, C e E (multiplicações incorretas)."
+    },
+    {
+      "id": "mc_028",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Em uma prensa hidráulica, aplica-se força de 50 N em um êmbolo de área 2 cm². Qual força será obtida no êmbolo maior de área 40 cm²?",
+      "alternativas": [
+        "100 N.",
+        "500 N.",
+        "1.000 N.",
+        "2.000 N.",
+        "4.000 N."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: pelo Princípio de Pascal, F₁/A₁ = F₂/A₂ → 50/2 = F₂/40 → 25 = F₂/40 → F₂ = 1.000 N. Erradas: A, B, D e E não mantêm a proporção direta entre força e área."
+    },
+    {
+      "id": "mc_029",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Por que o jato pleno de água NÃO deve ser usado como agente extintor em incêndios envolvendo gasolina ou óleo (Classe B)?",
+      "alternativas": [
+        "Porque a gasolina reage formando gás oxigênio puro.",
+        "Porque a gasolina é apolar e menos densa que a água, flutuando e espalhando as chamas.",
+        "Porque a água congela instantaneamente em contato com hidrocarbonetos.",
+        "Porque a gasolina é mais densa que a água e solidifica.",
+        "Porque a água tem calor específico nulo."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: hidrocarbonetos são apolares (não se misturam com a água polar) e menos densos, boiam e espalham o fogo com o jato de água. Erradas: A, C, D e E contêm afirmações fisicamente falsas."
+    },
+    {
+      "id": "mc_030",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Em um incêndio em ambiente fechado com ventilação deficiente, a combustão incompleta libera um gás incolor, inodoro e letal que bloqueia o transporte de oxigênio pela hemoglobina. Trata-se do:",
+      "alternativas": [
+        "Gás Nitrogênio (N₂).",
+        "Gás Hélio (He).",
+        "Monóxido de Carbono (CO).",
+        "Vapor d'água (H₂O).",
+        "Gás Argônio (Ar)."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: o CO forma carboxiemoglobina com afinidade ~200× superior ao O₂. Erradas: A, B, D e E não possuem essa toxicidade química sobre a hemoglobina."
+    },
+    {
+      "id": "mc_031",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Qual a concentração molar (mol/L) de uma solução preparada dissolvendo 2 mols de NaCl em água suficiente para completar 500 mL de solução?",
+      "alternativas": [
+        "0,5 mol/L.",
+        "1,0 mol/L.",
+        "2,0 mol/L.",
+        "4,0 mol/L.",
+        "10,0 mol/L."
+      ],
+      "correta": 3,
+      "comentario": "Correta D: M = n / V(L) = 2 / 0,5 = 4,0 mol/L. Erradas: A, B, C e E falham ao converter 500 mL para 0,5 L."
+    },
+    {
+      "id": "mc_032",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Átomos que apresentam o mesmo número de prótons (Z), mas diferem no número de nêutrons e de massa (A), são denominados:",
+      "alternativas": [
+        "Isóbaros.",
+        "Isótonos.",
+        "Isótopos.",
+        "Alótropos.",
+        "Isoeletrônicos."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: IsótoPos têm mesmo número de Prótons (Z). Erradas: A (mesma massa A); B (mesmos nêutrons N); D (substâncias simples diferentes do mesmo elemento); E (mesmo nº de elétrons)."
+    },
+    {
+      "id": "mc_033",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Em caso de vazamento residencial de GLP (botijão de gás de cozinha), qual comportamento físico do gás deve orientar a ventilação do ambiente?",
+      "alternativas": [
+        "Por ser mais leve que o ar, acumula-se exclusivamente no teto.",
+        "Por ser mais denso que o ar, tende a se acumular próximo ao piso e ralos.",
+        "Dissolve-se imediatamente em água líquida.",
+        "Não é inflamável em ambientes fechados.",
+        "Transforma-se espontaneamente em oxigênio."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: propano e butano (GLP) têm massa molar maior que o ar, acumulando-se nas partes baixas. Erradas: A (isso ocorre com o GNV/metano); C, D e E são incorretas."
+    },
+    {
+      "id": "mc_034",
+      "disciplina": "Química",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Em uma reação química, o papel de um catalisador é:",
+      "alternativas": [
+        "Aumentar a energia de ativação para frear a reação.",
+        "Alterar o valor de ΔH tornando a reação endotérmica.",
+        "Diminuir a energia de ativação, acelerando a reação sem ser consumido.",
+        "Aumentar o rendimento máximo teórico de produtos.",
+        "Eliminar a necessidade de reagentes."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: o catalisador oferece um mecanismo alternativo de menor energia de ativação. Erradas: A (ele diminui, não aumenta); B (nunca muda ΔH); D (não altera rendimento/equilíbrio); E (absurdo)."
+    },
+    {
+      "id": "mc_035",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Em um resgate em área de enchente, qual doença bacteriana oferece alto risco ocupacional aos bombeiros pelo contato da pele com água contaminada por urina de ratos?",
+      "alternativas": [
+        "Dengue.",
+        "Leptospirose.",
+        "Malária.",
+        "Sarampo.",
+        "Gripe Influenza."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: Leptospirose é causada pela bactéria Leptospira presente na urina de roedores em enchentes. Erradas: A, D e E são viroses; C é protozoose transmitida pelo mosquito Anopheles."
+    },
+    {
+      "id": "mc_036",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Sobre a diferença entre Vacina e Soro terapêutico, assinale a alternativa CORRETA:",
+      "alternativas": [
+        "A vacina fornece anticorpos prontos para emergências como picada de cobra.",
+        "O soro estimula memória imunológica permanente.",
+        "A vacina induz imunização ativa (antígenos + memória), enquanto o soro promove imunização passiva imediata (anticorpos prontos).",
+        "Ambos são compostos exclusivamente por antibióticos.",
+        "O soro é usado apenas de forma preventiva anos antes da exposição."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: vacina = ativa/preventiva/memória; soro = passiva/curativa/imediata (ex.: soro antiofídico). Erradas: A, B e E invertem os conceitos; D confunde com antibióticos."
+    },
+    {
+      "id": "mc_037",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "A troca gasosa conhecida como hematose ocorre diretamente nos:",
+      "alternativas": [
+        "Brônquios primários.",
+        "Alvéolos pulmonares.",
+        "Anéis da traqueia.",
+        "Átrios cardíacos.",
+        "Néfrons renais."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: os alvéolos pulmonares possuem parede delgada cercada por capilares, permitindo a difusão de O₂ e CO₂. Erradas: A e C (apenas condução de ar); D (bombeamento sanguíneo); E (filtração urinária)."
+    },
+    {
+      "id": "mc_038",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Qual organela celular é responsável pela respiração celular aeróbica e síntese de ATP?",
+      "alternativas": [
+        "Lisossomo.",
+        "Complexo Golgiense.",
+        "Mitocôndria.",
+        "Centríolo.",
+        "Vacúolo contrátil."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: a mitocôndria produz a maior parte do ATP via ciclo de Krebs e cadeia respiratória. Erradas: A (digestão intracelular); B (secreção); D (divisão celular); E (osmorregulação em protozoários)."
+    },
+    {
+      "id": "mc_039",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Um indivíduo com tipo sanguíneo O negativo pode doar hemácias para pessoas de quais grupos sanguíneos?",
+      "alternativas": [
+        "Apenas para outros indivíduos O negativo.",
+        "Apenas para indivíduos AB negativo.",
+        "Para qualquer grupo sanguíneo do sistema ABO e fator Rh (doador universal).",
+        "Apenas para grupos A e B positivos.",
+        "Não pode doar sangue em nenhuma hipótese."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: por não possuir antígenos A, B nem D (Rh) na superfície das hemácias, o O- é doador universal de hemácias. Erradas: A, B, D e E restringem indevidamente."
+    },
+    {
+      "id": "mc_040",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Em uma cadeia alimentar terrestre, o que ocorre com a quantidade de energia disponível ao passar dos produtores para os consumidores terciários?",
+      "alternativas": [
+        "Aumenta exponencialmente a cada nível.",
+        "Permanece rigorosamente constante.",
+        "Diminui progressivamente devido às perdas térmicas na respiração celular.",
+        "Retorna integralmente aos produtores em ciclo fechado.",
+        "Torna-se infinita nos decompositores."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: o fluxo de energia é unidirecional e decrescente (~10% passa ao nível seguinte). Erradas: A, B, D (confunde energia com matéria) e E são biologicamente falsas."
+    },
+    {
+      "id": "mc_041",
+      "disciplina": "Direito Constitucional",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "De acordo com o art. 5º, XI, da Constituição Federal, a casa é asilo inviolável do indivíduo, podendo nela ingressar sem consentimento do morador:",
+      "alternativas": [
+        "A qualquer hora, mediante determinação judicial.",
+        "Somente durante o dia, em caso de incêndio ou desastre.",
+        "A qualquer hora, em caso de flagrante delito, desastre ou para prestar socorro; ou, durante o dia, por determinação judicial.",
+        "Apenas com autorização do prefeito do município.",
+        "Em nenhuma hipótese durante o período noturno."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: texto literal do art. 5º, XI, CF/88 (fundamental na atuação do Bombeiro Militar!). Erradas: A (ordem judicial só de dia); B e E (desastre/socorro permitem ingresso 24h); D (não existe previsão)."
+    },
+    {
+      "id": "mc_042",
+      "disciplina": "Direito Constitucional",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Nos termos do art. 144, § 5º e § 6º, da Constituição Federal, os Corpos de Bombeiros Militares:",
+      "alternativas": [
+        "Exercem funções de polícia judiciária da União.",
+        "Executam atividades de defesa civil e são forças auxiliares e reserva do Exército, subordinados aos Governadores.",
+        "São subordinados diretamente aos Prefeitos Municipais.",
+        "Integram as Forças Armadas permanentes junto à Marinha.",
+        "Podem realizar greve desde que avisem com 48h de antecedência."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: definição constitucional exata do art. 144, §§5º e 6º. Erradas: A (competência da PF); C (subordinados aos Governadores); D (são forças auxiliares/reserva do Exército, não FA); E (greve militar é vedada pela CF)."
+    },
+    {
+      "id": "mc_043",
+      "disciplina": "Direito Constitucional",
+      "cargo": "oficial",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Quais crimes são classificados pela Constituição Federal (art. 5º) como inafiançáveis E imprescritíveis?",
+      "alternativas": [
+        "Tortura e tráfico ilícito de entorpecentes.",
+        "Terrorismo e crimes hediondos.",
+        "Racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático.",
+        "Homicídio culposo e furto qualificado.",
+        "Corrupção passiva e peculato."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: mnemônico RAÇÃO (Art. 5º, XLII e XLIV). Erradas: A e B (3TH são inafiançáveis e insuscetíveis de graça/anistia, mas NÃO imprescritíveis na letra da CF); D e E (prescritíveis)."
+    },
+    {
+      "id": "mc_044",
+      "disciplina": "Direito Administrativo",
+      "cargo": "oficial",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Sobre os atributos do ato administrativo e sua extinção (Súmula 473 do STF), assinale a alternativa CORRETA:",
+      "alternativas": [
+        "A Administração só pode anular atos ilegais mediante prévia autorização judicial.",
+        "A revogação retira ato válido por conveniência e oportunidade, com efeitos ex nunc (não retroativos), cabendo apenas à Administração.",
+        "O Poder Judiciário pode revogar atos discricionários válidos quando discordar do mérito.",
+        "A presunção de legitimidade dos atos administrativos é absoluta e não admite prova em contrário.",
+        "Anulação e revogação produzem exatamente os mesmos efeitos jurídicos."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: revogação = mérito + efeitos ex nunc + exclusiva da Administração. Erradas: A (autotutela dispensa ordem judicial); C (Judiciário controla apenas legalidade, não mérito); D (presunção é relativa/juris tantum); E (anulação = ex tunc; revogação = ex nunc)."
+    },
+    {
+      "id": "mc_045",
+      "disciplina": "Direito Administrativo",
+      "cargo": "oficial",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Na Nova Lei de Licitações e Contratos (Lei nº 14.133/2021), qual opção apresenta APENAS modalidades vigentes de licitação?",
+      "alternativas": [
+        "Pregão, Concorrência, Concurso, Leilão e Diálogo Competitivo.",
+        "Pregão, Tomada de Preços, Convite, Concurso e Leilão.",
+        "Concorrência, Convite, Consulta e Leilão.",
+        "Tomada de Preços, Pregão e Diálogo Competitivo.",
+        "Dispensa, Inexigibilidade, Pregão e Leilão."
+      ],
+      "correta": 0,
+      "comentario": "Correta A: art. 28 da Lei 14.133/2021 (P-C-C-L-D). Erradas: B, C e D citam modalidades extintas (Tomada de Preços e Convite); E mistura contratação direta (dispensa/inexigibilidade) com modalidades."
+    },
+    {
+      "id": "mc_046",
+      "disciplina": "Direito Administrativo",
+      "cargo": "oficial",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Em caso de iminente perigo público (como grande incêndio urbano ou enchente), o uso temporário de propriedade particular pela autoridade competente, com indenização ulterior se houver dano, denomina-se:",
+      "alternativas": [
+        "Desapropriação confiscatória.",
+        "Tombamento.",
+        "Requisição administrativa.",
+        "Servidão penal.",
+        "Usucapião pública."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: Requisição Administrativa (Art. 5º, XXV CF/88). Erradas: A (perda definitiva de propriedade); B (proteção de patrimônio histórico); D e E (não se aplicam)."
+    },
+    {
+      "id": "mc_047",
+      "disciplina": "Legislação, APH e Bombeiros",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Na 10ª edição do PHTLS (Atendimento Pré-Hospitalar ao Trauma), a avaliação primária segue o mnemônico XABCDE. A letra 'X' representa:",
+      "alternativas": [
+        "Exposição completa da vítima ao ambiente.",
+        "Controle imediato de hemorragias exsanguinantes (grandes sangramentos externos).",
+        "Exame de raios-X no local da ocorrência.",
+        "Estabilização exclusiva de fraturas fechadas de dedo.",
+        "Administração de soro oral."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: hemorragia exsanguinante mata em minutos e tem prioridade antes mesmo das vias aéreas (A). Erradas: A (é a letra E); C, D e E não integram a letra X."
+    },
+    {
+      "id": "mc_048",
+      "disciplina": "Legislação, APH e Bombeiros",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "Segundo as diretrizes atuais da AHA para RCP de alta qualidade em adultos (1 socorrista), a frequência das compressões torácicas e a profundidade recomendadas são:",
+      "alternativas": [
+        "60 a 80 compressões/min e profundidade de 2 cm.",
+        "100 a 120 compressões/min e profundidade de 5 a 6 cm.",
+        "140 a 160 compressões/min e profundidade de 10 cm.",
+        "80 a 90 compressões/min sem permitir retorno do tórax.",
+        "50 compressões/min com pausas de 30 segundos."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: 100–120/min, 5–6 cm, retorno total do tórax e interrupções mínimas (<10s). Erradas: A e D (muito lentas/rasas); C (excessiva, causa lesão e reduz enchimento cardíaco); E (pausa fatal)."
+    },
+    {
+      "id": "mc_049",
+      "disciplina": "Legislação, APH e Bombeiros",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "No sistema de triagem START para Incidentes com Múltiplas Vítimas (IMV), a cor VERMELHA identifica vítimas:",
+      "alternativas": [
+        "Que conseguem caminhar sozinhas até a área segura.",
+        "Em óbito evidente ou sem respiração mesmo após abertura de vias aéreas.",
+        "Com risco imediato de morte que exigem atendimento e transporte prioritários.",
+        "Com pequenas escoriações leves que podem aguardar horas.",
+        "Apenas os familiares não feridos."
+      ],
+      "correta": 2,
+      "comentario": "Correta C: Vermelho = prioridade imediata (risco iminente de vida, porém recuperável). Erradas: A e D (Verde); B (Preto); E (não entra na triagem clínica)."
+    },
+    {
+      "id": "mc_050",
+      "disciplina": "Legislação, APH e Bombeiros",
+      "cargo": "ambos",
+      "referencia": "NorteiaLab — Banco Nacional CBM",
+      "enunciado": "No Painel de Segurança laranja de veículos que transportam produtos perigosos, a presença da letra 'X' antes do número de risco (ex.: X423) indica que o produto:",
+      "alternativas": [
+        "Deve ser combatido obrigatoriamente com grande volume de água.",
+        "Reage perigosamente com a água (proibido usar água no combate).",
+        "É totalmente inerte e não inflamável.",
+        "É um alimento perecível refrigerado.",
+        "Pode ser manuseado sem EPI."
+      ],
+      "correta": 1,
+      "comentario": "Correta B: o prefixo 'X' no número de risco da ONU alerta que a substância reage violentamente com água! Erradas: A (causaria explosão/reação severa); C, D e E são incorretas."
+    },
+    {
+      "id": "mc_051",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Assinale a alternativa em que o emprego do acento indicativo de crase está INTEIRAMENTE de acordo com a norma-padrão da Língua Portuguesa.",
+      "alternativas": [
+        "O candidato dedicou-se à estudar diariamente para a prova objetiva.",
+        "A equipe chegou à base operacional às vinte horas em ponto.",
+        "Entregaram o relatório técnico à Vossa Senhoria antes do prazo.",
+        "A viatura deslocou-se à uma distância segura da área isolada.",
+        "O comandante referiu-se à protocolos atualizados neste ano."
+      ],
+      "correta": 1,
+      "comentario": "Gabarito B. Em 'à base' há preposição 'a' exigida por 'chegar' + artigo 'a' antes de substantivo feminino; em 'às vinte horas', ocorre crase obrigatória em locução adverbial de tempo com hora determinada. Em A não há crase antes de verbo; em C não se usa antes de pronome de tratamento; em D não há antes de artigo indefinido 'uma'; em E há 'a' singular antes de palavra no plural."
+    },
+    {
+      "id": "mc_052",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "No período 'Embora a equipe estivesse exausta, o resgate foi concluído com sucesso', a oração subordinada destacada expressa ideia de:",
+      "alternativas": [
+        "Condição.",
+        "Consequência.",
+        "Concessão.",
+        "Proporção.",
+        "Finalidade."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. A conjunção 'embora' introduz oração subordinada adverbial concessiva, indicando um fato contrário ao da oração principal, mas insuficiente para impedir sua realização — cobrança clássica do Instituto AOCP."
+    },
+    {
+      "id": "mc_053",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Assinale a alternativa em que a concordância verbal está CORRETA segundo a gramática normativa.",
+      "alternativas": [
+        "Fazem três meses que o edital foi publicado no Diário Oficial.",
+        "Houveram diversas inscrições na primeira semana do certame.",
+        "Aluga-se equipamentos de mergulho naquela região litorânea.",
+        "Precisa-se de voluntários treinados para o simulado preventivo.",
+        "Existia muitos candidatos aguardando a abertura dos portões."
+      ],
+      "correta": 3,
+      "comentario": "Gabarito D. Com verbo transitivo indireto ('precisar de') + 'se' (índice de indeterminação do sujeito), o verbo fica obrigatoriamente na 3ª pessoa do singular. Em A e B, 'fazer' (tempo decorrido) e 'haver' (existir) são impessoais (singular). Em C e E, o sujeito plural exige verbo no plural ('Alugam-se', 'Existiam')."
+    },
+    {
+      "id": "mc_054",
+      "disciplina": "Matemática",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Um reservatório de água tem capacidade para 12.000 litros. Se uma bomba injeta água à vazão constante de 250 litros por minuto, quanto tempo levará para encher exatamente 75% do reservatório, partindo dele vazio?",
+      "alternativas": [
+        "30 minutos.",
+        "36 minutos.",
+        "42 minutos.",
+        "48 minutos.",
+        "54 minutos."
+      ],
+      "correta": 1,
+      "comentario": "Gabarito B. 75% de 12.000 L = 0,75 × 12.000 = 9.000 litros. Dividindo pela vazão: 9.000 / 250 = 36 minutos."
+    },
+    {
+      "id": "mc_055",
+      "disciplina": "Matemática",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Em um concurso com 570 vagas, a razão entre o número de vagas de Soldado e o número de vagas de Oficial é de 17 para 2. Qual é a diferença entre o número de vagas de Soldado e o de Oficial?",
+      "alternativas": [
+        "420 vagas.",
+        "435 vagas.",
+        "450 vagas.",
+        "480 vagas.",
+        "510 vagas."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. Soma das partes: 17 + 2 = 19 partes. Cada parte vale 570 / 19 = 30 vagas. Soldado = 17 × 30 = 510; Oficial = 2 × 30 = 60. Diferença: 510 − 60 = 450 vagas."
+    },
+    {
+      "id": "mc_056",
+      "disciplina": "Matemática",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Um equipamento que custava R$ 800,00 sofreu um aumento de 20% e, no mês seguinte, recebeu um desconto de 20% sobre o novo valor. O preço final do equipamento passou a ser:",
+      "alternativas": [
+        "R$ 800,00.",
+        "R$ 784,00.",
+        "R$ 768,00.",
+        "R$ 760,00.",
+        "R$ 720,00."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. Aumento de 20%: 800 × 1,20 = R$ 960,00. Desconto de 20% sobre 960: 960 × 0,80 = R$ 768,00. Pegadinha clássica de porcentagens sucessivas!"
+    },
+    {
+      "id": "mc_057",
+      "disciplina": "Informática",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "No Microsoft Excel (ou LibreOffice Calc), qual fórmula retorna a média aritmética apenas das células do intervalo A1:A10 cujo valor seja maior ou igual a 7?",
+      "alternativas": [
+        "=MÉDIA(A1:A10; \">=7\")",
+        "=MÉDIASE(A1:A10; \">=7\")",
+        "=SOMASE(A1:A10; \">=7\")",
+        "=CONT.SE(A1:A10; \">=7\")",
+        "=SE(A1:A10>=7; MÉDIA(A1:A10))"
+      ],
+      "correta": 1,
+      "comentario": "Gabarito B. A função MÉDIASE(intervalo; critério) calcula a média condicional das células que atendem ao critério informado."
+    },
+    {
+      "id": "mc_058",
+      "disciplina": "Informática",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Qual ataque de segurança da informação consiste no sequestro de arquivos do computador por meio de criptografia, exigindo pagamento de resgate para liberação da chave?",
+      "alternativas": [
+        "Phishing.",
+        "Spyware.",
+        "Adware.",
+        "Ransomware.",
+        "Rootkit."
+      ],
+      "correta": 3,
+      "comentario": "Gabarito D. Ransomware ('ransom' = resgate) criptografa os dados da vítima e cobra pagamento para devolver o acesso. Phishing é engenharia social para roubo de credenciais."
+    },
+    {
+      "id": "mc_059",
+      "disciplina": "Informática",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Ao acessar um portal governamental em um navegador web moderno, o usuário verifica o emprego do protocolo HTTPS na barra de endereços. Em relação ao protocolo HTTP convencional, a principal característica proporcionada pelo HTTPS é:",
+      "alternativas": [
+        "A eliminação definitiva de qualquer tentativa de phishing ou golpe de engenharia social na página.",
+        "O aumento automático da velocidade contratada de download e upload da conexão à internet.",
+        "A remoção automática de malwares e vírus previamente armazenados no disco rígido do computador.",
+        "A dispensa do uso de senhas ou mecanismos de autenticação em áreas restritas do sistema.",
+        "A criptografia dos dados trafegados entre o navegador do usuário e o servidor web, utilizando protocolos como TLS/SSL."
+      ],
+      "correta": 4,
+      "comentario": "Gabarito E. O HTTPS (Hypertext Transfer Protocol Secure) acrescenta uma camada de segurança sobre o HTTP por meio dos protocolos TLS/SSL, garantindo criptografia (confidencialidade), integridade e autenticação do servidor na comunicação web. Contudo, ele não impede golpes de phishing nem remove malwares locais."
+    },
+    {
+      "id": "mc_060",
+      "disciplina": "Raciocínio Lógico",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "A negação lógica da proposição composta 'Se chover forte, então a pista ficará escorregadia' é corretamente expressa por:",
+      "alternativas": [
+        "Se não chover forte, então a pista não ficará escorregadia.",
+        "Não chove forte e a pista não fica escorregadia.",
+        "Chove forte e a pista não fica escorregadia.",
+        "Não chove forte ou a pista fica escorregadia.",
+        "Se a pista ficar escorregadia, então choveu forte."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. Regra do 'MANÉ' para negar condicional (P → Q): MAntém a primeira (P) E NEga a segunda (~Q): 'Chove forte E a pista NÃO fica escorregadia'."
+    },
+    {
+      "id": "mc_061",
+      "disciplina": "Raciocínio Lógico",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Considere a sequência numérica: 3, 7, 15, 31, 63, ___. Qual é o próximo termo lógico dessa sequência?",
+      "alternativas": [
+        "95.",
+        "111.",
+        "125.",
+        "127.",
+        "129."
+      ],
+      "correta": 3,
+      "comentario": "Gabarito D. Cada termo é o dobro do anterior somado a 1 (ou diferenças que dobram: +4, +8, +16, +32, +64). Logo: 63 × 2 + 1 = 127."
+    },
+    {
+      "id": "mc_062",
+      "disciplina": "Raciocínio Lógico",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Em um grupamento com 60 bombeiros militares, 38 possuem habilitação em salvamento aquático, 29 possuem habilitação em salvamento em altura e 15 possuem ambas as habilitações. Quantos militares desse grupamento NÃO possuem nenhuma dessas duas habilitações?",
+      "alternativas": [
+        "8 militares.",
+        "12 militares.",
+        "14 militares.",
+        "15 militares.",
+        "23 militares."
+      ],
+      "correta": 0,
+      "comentario": "Gabarito A. Pelo Diagrama de Venn (Princípio da Inclusão-Exclusão), o número de militares com pelo menos uma das habilitações é 38 + 29 − 15 = 52 (sendo 23 apenas aquático, 14 apenas altura e 15 ambos). Subtraindo do efetivo total: 60 − 52 = 8 militares sem nenhuma dessas duas habilitações."
+    },
+    {
+      "id": "mc_063",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Uma viatura de resgate parte do repouso e acelera uniformemente a 2 m/s² durante 10 segundos em uma via retilínea. Qual distância total ela percorre nesse intervalo?",
+      "alternativas": [
+        "20 metros.",
+        "50 metros.",
+        "100 metros.",
+        "150 metros.",
+        "200 metros."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. No MRUV partindo do repouso (v0 = 0): ΔS = (a × t²) / 2 = (2 × 10²) / 2 = 100 metros."
+    },
+    {
+      "id": "mc_064",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Sobre a pressão hidrostática em um líquido homogêneo em equilíbrio (Teorema de Stevin), considerando g = 10 m/s² e densidade da água = 1.000 kg/m³, qual é o acréscimo de pressão a 10 metros de profundidade?",
+      "alternativas": [
+        "10.000 Pa (0,1 atm).",
+        "50.000 Pa (0,5 atm).",
+        "100.000 Pa (≈ 1 atm).",
+        "200.000 Pa (≈ 2 atm).",
+        "1.000.000 Pa (≈ 10 atm)."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. ΔP = d × g × h = 1.000 × 10 × 10 = 100.000 Pa (≈ 1 atm). A cada 10 metros de coluna d'água, a pressão aumenta aproximadamente 1 atmosfera!"
+    },
+    {
+      "id": "mc_065",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Na transmissão de calor durante um incêndio em ambiente fechado, o processo que ocorre predominantemente pela movimentação de massas de ar quente (menos denso) subindo e ar frio descendo chama-se:",
+      "alternativas": [
+        "Condução térmica.",
+        "Convecção térmica.",
+        "Irradiação térmica.",
+        "Sublimação.",
+        "Condensação."
+      ],
+      "correta": 1,
+      "comentario": "Gabarito B. A convecção ocorre em fluidos (líquidos e gases) devido às diferenças de densidade provocadas pelo aquecimento. É o principal mecanismo de propagação vertical de fumaça e calor."
+    },
+    {
+      "id": "mc_066",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "No sistema circulatório humano, qual vaso sanguíneo transporta sangue RICO em oxigênio dos pulmões de volta para o átrio esquerdo do coração?",
+      "alternativas": [
+        "Artéria pulmonar.",
+        "Veia cava superior.",
+        "Veia cava inferior.",
+        "Veia pulmonar.",
+        "Artéria aorta."
+      ],
+      "correta": 3,
+      "comentario": "Gabarito D. Pegadinha clássica de Biologia! As veias pulmonares trazem sangue arterial (oxigenado) dos pulmões para o átrio esquerdo, enquanto a artéria pulmonar leva sangue venoso do ventrículo direito aos pulmões."
+    },
+    {
+      "id": "mc_067",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "A organela citoplasmática responsável pela maior parte da produção de energia (ATP) por meio da respiração celular aeróbica é:",
+      "alternativas": [
+        "Complexo de Golgi.",
+        "Lisossomo.",
+        "Mitocôndria.",
+        "Ribossomo.",
+        "Retículo endoplasmático liso."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. As mitocôndrias executam o Ciclo de Krebs e a cadeia respiratória, sintetizando a maior parcela do ATP celular."
+    },
+    {
+      "id": "mc_068",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Em relação às arboviroses de relevância sanitária no Brasil (como dengue, zika e chikungunya), assinale a afirmação CORRETA:",
+      "alternativas": [
+        "São causadas por bactérias transmitidas pela picada do mosquito Aedes aegypti.",
+        "São causadas por vírus transmitidos principalmente pela fêmea do mosquito Aedes aegypti.",
+        "São transmitidas exclusivamente por água contaminada sem participação de vetor.",
+        "O agente etiológico da dengue é um protozoário do gênero Plasmodium.",
+        "Somente os machos do Aedes aegypti realizam hematofagia."
+      ],
+      "correta": 1,
+      "comentario": "Gabarito B. Dengue, zika e chikungunya são viroses transmitidas pela fêmea do Aedes aegypti (que precisa de sangue para maturação dos ovos). Plasmodium causa malária."
+    },
+    {
+      "id": "mc_069",
+      "disciplina": "Direito Constitucional",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Conforme o art. 144 da Constituição Federal de 1988, aos Corpos de Bombeiros Militares, além das atribuições definidas em lei, incumbe expressamente a execução de atividades de:",
+      "alternativas": [
+        "Polícia judiciária da União.",
+        "Policiamento ostensivo rodoviário federal.",
+        "Defesa civil.",
+        "Guarda municipal patrimonial.",
+        "Segurança dos estabelecimentos penais federais."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. Art. 144, § 5º da CF/88: 'às polícias militares cabem a polícia ostensiva e a preservação da ordem pública; aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.' Questão obrigatória em provas de CBM!"
+    },
+    {
+      "id": "mc_070",
+      "disciplina": "Direito Constitucional",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Segundo o art. 5º, inciso XI, da Constituição Federal, a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, SALVO em caso de:",
+      "alternativas": [
+        "Determinação policial a qualquer hora do dia ou da noite.",
+        "Flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial.",
+        "Ordem judicial cumprida durante o período noturno sem autorização do morador.",
+        "Cobrança tributária urgente realizada por agente fiscal.",
+        "Suspeita anônima de infração administrativa leve."
+      ],
+      "correta": 1,
+      "comentario": "Gabarito B. Texto literal do art. 5º, XI da CF/88. Em caso de flagrante delito, desastre ou para prestar socorro, a entrada pode ocorrer a qualquer hora (dia ou noite). Por determinação judicial, APENAS durante o dia."
+    },
+    {
+      "id": "mc_071",
+      "disciplina": "Direito Constitucional",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Qual dos remédios constitucionais previstos no art. 5º da CF/88 é cabível para proteger direito líquido e certo, NÃO amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública?",
+      "alternativas": [
+        "Ação Popular.",
+        "Mandado de Injunção.",
+        "Mandado de Segurança.",
+        "Habeas Data.",
+        "Reclamação Trabalhista."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. Art. 5º, LXIX da CF/88 define exatamente o Mandado de Segurança com caráter residual (quando não couber HC nem HD)."
+    },
+    {
+      "id": "mc_072",
+      "disciplina": "Atualidades",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "No contexto das mudanças climáticas e gestão de desastres no Brasil, os eventos de chuvas extremas em áreas urbanas densamente ocupadas têm reforçado a importância integrada da Defesa Civil em qual pilar prioritário?",
+      "alternativas": [
+        "Exclusivamente na reconstrução pós-desastre sem mapeamento prévio.",
+        "Na prevenção, mapeamento de áreas de risco, sistemas de alerta precoce (como Defesa Civil Alerta) e resposta coordenada.",
+        "Na substituição dos Corpos de Bombeiros por empresas privadas de seguros.",
+        "Na suspensão permanente dos planos diretores municipais.",
+        "Apenas no atendimento de áreas rurais sem ocupação populacional."
+      ],
+      "correta": 1,
+      "comentario": "Gabarito B. A Política Nacional de Proteção e Defesa Civil prioriza a gestão integrada de riscos: prevenção, mitigação, preparação, alertas precoces (Cell Broadcast / Defesa Civil Alerta) e resposta."
+    },
+    {
+      "id": "mc_073",
+      "disciplina": "Atualidades",
+      "cargo": "ambos",
+      "referencia": "Estilo Banca Nacional",
+      "enunciado": "Diante do aumento na frequência e na severidade dos incêndios florestais no Brasil, a Lei nº 14.944/2024 instituiu a Política Nacional de Manejo Integrado do Fogo (PNMIF). Sobre os princípios e diretrizes dessa política pública, assinale a alternativa CORRETA:",
+      "alternativas": [
+        "Proíbe de maneira absoluta qualquer uso técnico do fogo, vedando inclusive queimas prescritas realizadas por órgãos ambientais e corpos de bombeiros.",
+        "Transfere integralmente o combate a incêndios em unidades de conservação e terras indígenas para seguradoras privadas.",
+        "Restringe sua aplicação exclusivamente ao bioma Amazônico, excluindo a Caatinga, o Cerrado e o Pantanal.",
+        "Articula prevenção, monitoramento, combate aos incêndios florestais e uso planejado e controlado do fogo (como queimas prescritas) para reduzir material combustível e proteger ecossistemas e comunidades.",
+        "Extingue a atuação dos Corpos de Bombeiros Militares estaduais em ocorrências de incêndio em vegetação."
+      ],
+      "correta": 3,
+      "comentario": "Gabarito D. A Política Nacional de Manejo Integrado do Fogo (Lei nº 14.944/2024) promove uma gestão abrangente do fogo em todos os biomas brasileiros, combinando prevenção, monitoramento, educação ambiental, combate a incêndios florestais e uso técnico controlado (como queimas prescritas) para diminuir o acúmulo de biomassa seca e evitar megaincêndios."
+    },
+    {
+      "id": "mc_074",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "Assinale a alternativa em que a regência verbal e o emprego do pronome relativo estão INTEIRAMENTE de acordo com a norma-padrão da Língua Portuguesa.",
+      "alternativas": [
+        "O oficial preferiu o treinamento aquático do que a corrida em pista.",
+        "O regulamento que o soldado obedeceu foi atualizado neste semestre.",
+        "A ocorrência a que a guarnição assistiu exigiu isolamento imediato da área.",
+        "O curso de salvamento cujo o edital saiu ontem terá vagas limitadas.",
+        "A nova norma implica em mudanças imediatas nas escalas de serviço."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. O verbo 'assistir', no sentido de ver/presenciar, é transitivo indireto e exige a preposição 'a', que se desloca antes do pronome relativo ('a que a guarnição assistiu'). Em A, 'preferir' rejeita 'do que' (correto: 'a'). Em B, 'obedecer' exige preposição 'a' ('a que o soldado obedeceu'). Em D, não se usa artigo após 'cujo' ('cujo edital'). Em E, 'implicar' (acarretar) é transitivo direto ('implica mudanças')."
+    },
+    {
+      "id": "mc_075",
+      "disciplina": "Língua Portuguesa",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "Quanto à colocação pronominal segundo a gramática normativa, assinale a alternativa CORRETA.",
+      "alternativas": [
+        "Nunca afastou-se do posto de observação durante o turno noturno.",
+        "Me entregaram o equipamento de proteção individual antes da instrução.",
+        "Quando acionou-se o alarme, a equipe deslocou-se em menos de um minuto.",
+        "Os candidatos que se prepararam com antecedência obtiveram melhor desempenho.",
+        "Todos elogiaram-nos pela rapidez no controle do foco de incêndio."
+      ],
+      "correta": 3,
+      "comentario": "Gabarito D. O pronome relativo 'que' é palavra atrativa e exige próclise ('que se prepararam'). Em A, o advérbio negativo 'nunca' atrai o pronome ('Nunca se afastou'). Em B, não se inicia período com pronome oblíquo átono ('Entregaram-me'). Em C, a conjunção subordinativa 'quando' exige próclise ('Quando se acionou'). Em E, o pronome indefinido 'todos' é fator de próclise ('Todos nos elogiaram')."
+    },
+    {
+      "id": "mc_076",
+      "disciplina": "Matemática",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "Um pelotão dispõe de 8 soldados igualmente habilitados para compor uma guarnição de busca e salvamento formada por 3 militares, sem distinção de funções entre eles. De quantas maneiras distintas essa guarnição pode ser formada?",
+      "alternativas": [
+        "24.",
+        "48.",
+        "56.",
+        "112.",
+        "336."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. Como não há distinção de funções, a ordem da escolha não importa: trata-se de Combinação Simples C(8,3) = 8! / (3! × 5!) = (8 × 7 × 6) / (3 × 2 × 1) = 336 / 6 = 56 maneiras. Pegadinha clássica: 336 seria o arranjo A(8,3), usado apenas se houvesse cargos distintos."
+    },
+    {
+      "id": "mc_077",
+      "disciplina": "Matemática",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "Quatro motobombas idênticas, operando simultaneamente na mesma vazão constante, esvaziam um reservatório de 24.000 litros em 6 horas. Mantidas as mesmas condições operacionais, em quantas horas seis dessas motobombas esvaziarão um reservatório de 48.000 litros?",
+      "alternativas": [
+        "4 horas.",
+        "6 horas.",
+        "8 horas.",
+        "9 horas.",
+        "12 horas."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. Em regra de três composta, o tempo é inversamente proporcional ao número de motobombas e diretamente proporcional ao volume: t / 6 = (4 / 6) × (48.000 / 24.000) = (4 / 6) × 2 = 8 / 6, logo t = 8 horas. Conferência por vazão unitária: cada bomba esvazia 24.000 / (4 × 6) = 1.000 L/h; 6 bombas esvaziam 6.000 L/h; 48.000 / 6.000 = 8 horas."
+    },
+    {
+      "id": "mc_078",
+      "disciplina": "Informática",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "No contexto de redes de computadores e correio eletrônico, qual protocolo é utilizado especificamente para o ENVIO de mensagens de e-mail entre clientes e servidores?",
+      "alternativas": [
+        "POP3.",
+        "IMAP.",
+        "SMTP.",
+        "SNMP.",
+        "DHCP."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. O SMTP (Simple Mail Transfer Protocol) é o protocolo responsável pelo envio/encaminhamento de e-mails (mnemônico clássico: 'Sua Mensagem Tá Partindo'). POP3 e IMAP são protocolos de recebimento/acesso de mensagens; SNMP gerencia dispositivos de rede; DHCP atribui endereços IP automaticamente."
+    },
+    {
+      "id": "mc_079",
+      "disciplina": "Informática",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "Em rotinas corporativas de segurança da informação e cópia de segurança (backup), o tipo de backup que copia todos os arquivos criados ou modificados desde o último backup COMPLETO (normal), SEM desmarcar o atributo (bit) de arquivamento dos arquivos, é o backup:",
+      "alternativas": [
+        "Incremental.",
+        "Diferencial.",
+        "Espelhado.",
+        "Diário.",
+        "Completo."
+      ],
+      "correta": 1,
+      "comentario": "Gabarito B. O backup diferencial copia tudo o que mudou desde o último backup completo e NÃO limpa o bit de arquivamento, facilitando a restauração (exige apenas o último completo + o último diferencial). Já o backup incremental copia apenas o que mudou desde o último backup (completo ou incremental) e LIMPA o bit de arquivamento."
+    },
+    {
+      "id": "mc_080",
+      "disciplina": "Raciocínio Lógico",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "Considere a proposição composta: 'Se o hidrante está pressurizado, então o combate às chamas é rápido'. Assinale a alternativa que apresenta uma proposição LOGICAMENTE EQUIVALENTE à frase dada.",
+      "alternativas": [
+        "Se o combate às chamas é rápido, então o hidrante está pressurizado.",
+        "Se o hidrante não está pressurizado, então o combate às chamas não é rápido.",
+        "O hidrante está pressurizado e o combate às chamas não é rápido.",
+        "O hidrante não está pressurizado ou o combate às chamas é rápido.",
+        "O hidrante não está pressurizado e o combate às chamas não é rápido."
+      ],
+      "correta": 3,
+      "comentario": "Gabarito D. A condicional (P → Q) possui duas equivalências clássicas cobradas pelo Instituto AOCP: a contrapositiva (~Q → ~P) e a disjuntiva (~P ∨ Q — 'nega a primeira OU mantém a segunda'). A alternativa D corresponde exatamente a ~P ∨ Q ('O hidrante não está pressurizado OU o combate às chamas é rápido'). A alternativa C seria a negação, não a equivalência."
+    },
+    {
+      "id": "mc_081",
+      "disciplina": "Raciocínio Lógico",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "A negação lógica da proposição categórica 'Todo bombeiro militar domina técnicas de primeiros socorros' é corretamente expressa por:",
+      "alternativas": [
+        "Nenhum bombeiro militar domina técnicas de primeiros socorros.",
+        "Todo bombeiro militar não domina técnicas de primeiros socorros.",
+        "Existe pelo menos um bombeiro militar que não domina técnicas de primeiros socorros.",
+        "Alguns bombeiros militares dominam técnicas de primeiros socorros.",
+        "Quem domina técnicas de primeiros socorros não é bombeiro militar."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. Pegadinha clássica de quantificadores! A negação de 'Todo A é B' nunca é 'Nenhum A é B', e sim 'Existe pelo menos um A que não é B' (ou 'Algum A não é B' / 'Pelo menos um A não é B'). Basta um único contraexemplo para tornar o quantificador universal falso."
+    },
+    {
+      "id": "mc_082",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "Dois resistores ôhmicos de resistências R₁ = 6 Ω e R₂ = 3 Ω são associados em paralelo e conectados aos terminais de uma fonte ideal de tensão contínua de 12 V. Qual é a intensidade da corrente elétrica total fornecida pela fonte?",
+      "alternativas": [
+        "1,33 A.",
+        "2,0 A.",
+        "4,0 A.",
+        "6,0 A.",
+        "9,0 A."
+      ],
+      "correta": 3,
+      "comentario": "Gabarito D. Na associação em paralelo de dois resistores: Req = (R₁ × R₂) / (R₁ + R₂) = (6 × 3) / (6 + 3) = 18 / 9 = 2 Ω. Pela 1ª Lei de Ohm (U = Req × i): i = 12 / 2 = 6,0 A. (Conferência pelos ramos: i₁ = 12/6 = 2 A; i₂ = 12/3 = 4 A; i_total = 2 + 4 = 6 A)."
+    },
+    {
+      "id": "mc_083",
+      "disciplina": "Física",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "Sabendo que o calor específico sensível da água líquida é c = 1 cal/(g·°C), qual a quantidade de calor necessária para aquecer 2 kg de água, inicialmente a 20 °C, até atingir 100 °C sem mudança de estado físico?",
+      "alternativas": [
+        "160 cal.",
+        "200 cal.",
+        "16 kcal.",
+        "160 kcal.",
+        "200 kcal."
+      ],
+      "correta": 3,
+      "comentario": "Gabarito D. Pegadinha clássica de conversão de unidades! Antes de aplicar Q = m · c · ΔT, converte-se a massa de 2 kg para 2.000 g. Como ΔT = 100 − 20 = 80 °C, temos: Q = 2.000 × 1 × 80 = 160.000 cal = 160 kcal. Quem esquece de converter kg para g marca erroneamente a letra A."
+    },
+    {
+      "id": "mc_084",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "Em caso de acidente ofídico provocado por picada de serpente peçonhenta, o tratamento emergencial com soro antiofídico específico corresponde a um mecanismo de:",
+      "alternativas": [
+        "Imunização ativa artificial, pois introduz antígenos atenuados para estimular a produção de células de memória.",
+        "Imunização passiva artificial, pois fornece anticorpos prontos para neutralização imediata do veneno, sem gerar memória imunológica duradoura.",
+        "Imunização ativa natural, semelhante à adquirida após infecção viral espontânea.",
+        "Imunização passiva natural, idêntica à transferência de anticorpos pelo leite materno.",
+        "Profilaxia antibiótica de amplo espectro, sem participação de imunoglobulinas."
+      ],
+      "correta": 1,
+      "comentario": "Gabarito B. Distinção clássica entre soro e vacina: o soro contém anticorpos prontos (imunização passiva artificial), tem efeito rápido/curativo e NÃO induz memória imunológica. A vacina contém antígenos (imunização ativa artificial), tem caráter preventivo e estimula o organismo a produzir seus próprios anticorpos e células de memória."
+    },
+    {
+      "id": "mc_085",
+      "disciplina": "Biologia",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "Em incêndios em ambientes confinados, a inalação de monóxido de carbono (CO) representa grave risco de asfixia química porque esse gás:",
+      "alternativas": [
+        "Destrói instantaneamente os cílios da traqueia, impedindo a passagem mecânica do ar.",
+        "Liga-se à hemoglobina das hemácias com afinidade muito superior à do oxigênio, formando carboxiemoglobina e bloqueando o transporte de O₂ aos tecidos.",
+        "Impede a produção de insulina pelo pâncreas, gerando paralisia imediata do diafragma.",
+        "Aumenta a solubilidade do oxigênio no plasma sanguíneo, provocando hiperóxia cerebral.",
+        "Substitui o nitrogênio nos alvéolos sem interagir com as proteínas sanguíneas."
+      ],
+      "correta": 1,
+      "comentario": "Gabarito B. O monóxido de carbono (CO) possui afinidade pela hemoglobina centenas de vezes maior que a do O₂, formando um composto muito estável chamado carboxiemoglobina. Isso reduz drasticamente a capacidade do sangue de transportar oxigênio às células, levando à hipóxia tecidual."
+    },
+    {
+      "id": "mc_086",
+      "disciplina": "Direito Constitucional",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "De acordo com o texto expresso do art. 5º, incisos XLII, XLIII e XLIV, da Constituição Federal de 1988, constituem crimes simultaneamente INAFIANÇÁVEIS e IMPRESCRITÍVEIS:",
+      "alternativas": [
+        "A prática do racismo e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático.",
+        "A prática da tortura, o tráfico ilícito de entorpecentes e o terrorismo.",
+        "Os crimes definidos como hediondos e o terrorismo.",
+        "A prática do racismo e o tráfico ilícito de entorpecentes.",
+        "A prática da tortura e a ação de grupos armados contra o Estado Democrático."
+      ],
+      "correta": 0,
+      "comentario": "Gabarito A. Clássica pegadinha do Instituto AOCP! No texto literal da CF/88, são inafiançáveis e IMPRESCRITÍVEIS apenas o Racismo (inc. XLII) e a Ação de grupos armados contra a ordem constitucional e o Estado Democrático (inc. XLIV) — mnemônico 'RAÇÃO'. Já Tortura, Tráfico, Terrorismo e Hediondos ('3TH', inc. XLIII) são inafiançáveis e insuscetíveis de graça ou anistia."
+    },
+    {
+      "id": "mc_087",
+      "disciplina": "Direito Constitucional",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "À luz do art. 42, § 1º, combinado com o art. 142, § 3º, da Constituição Federal de 1988, acerca do regime constitucional aplicável aos militares dos Estados (Policiais e Bombeiros Militares), assinale a alternativa CORRETA.",
+      "alternativas": [
+        "É assegurado ao militar da ativa o direito de greve, desde que mantido efetivo mínimo de 30%.",
+        "É permitida a sindicalização dos militares estaduais para negociação salarial junto ao Poder Executivo.",
+        "Ao militar são proibidas a sindicalização e a greve, e, enquanto em serviço ativo, não pode estar filiado a partidos políticos.",
+        "O militar em serviço ativo pode filiar-se livremente a partido político, sendo vedada apenas a participação em eleições.",
+        "As patentes dos oficiais dos Corpos de Bombeiros Militares são conferidas exclusivamente pelo Presidente da República."
+      ],
+      "correta": 2,
+      "comentario": "Gabarito C. Conforme o art. 142, § 3º, incisos IV e V, aplicáveis aos militares dos Estados por força do art. 42, § 1º da CF/88: 'ao militar são proibidas a sindicalização e a greve' e 'o militar, enquanto em serviço ativo, não pode estar filiado a partidos políticos'. As patentes dos oficiais estaduais são conferidas pelos respectivos Governadores (art. 42, § 1º)."
+    },
+    {
+      "id": "mc_088",
+      "disciplina": "Atualidades",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "No debate contemporâneo sobre inteligência artificial generativa e segurança da informação, o fenômeno caracterizado pela criação ou manipulação sintética de áudio, vídeo ou imagem para simular de forma hiper-realista falas ou ações de pessoas reais — frequentemente usado em golpes virtuais e desinformação — é denominado:",
+      "alternativas": [
+        "Computação quântica.",
+        "Deepfake.",
+        "Blockchain.",
+        "Internet das Coisas (IoT).",
+        "Metaverso aberto."
+      ],
+      "correta": 1,
+      "comentario": "Gabarito B. Deepfake ('deep learning' + 'fake') designa conteúdos audiovisuais sintéticos gerados por redes neurais profundas capazes de clonar rostos e vozes com alto realismo, tema recorrente em debates sobre regulação de IA, fraudes digitais e processos eleitorais."
+    },
+    {
+      "id": "mc_089",
+      "disciplina": "Atualidades",
+      "cargo": "ambos",
+      "referencia": "Padrão Prova Anterior CBM",
+      "enunciado": "O território pernambucano, especialmente em sua porção sertaneja, abriga grande extensão do único bioma EXCLUSIVAMENTE brasileiro, cuja vulnerabilidade às secas prolongadas, ao desmatamento e às queimadas tem intensificado os alertas ambientais sobre núcleos de desertificação. Trata-se do bioma:",
+      "alternativas": [
+        "Cerrado.",
+        "Pantanal.",
+        "Pampa.",
+        "Caatinga.",
+        "Mata Atlântica."
+      ],
+      "correta": 3,
+      "comentario": "Gabarito D. A Caatinga é o único bioma exclusivamente brasileiro, predominante no semiárido nordestino (incluindo o Sertão e parte do Agreste de Pernambuco). Secas extremas, manejo inadequado do solo e incêndios florestais agravam o processo de desertificação na região."
+    }
+  ]
+}

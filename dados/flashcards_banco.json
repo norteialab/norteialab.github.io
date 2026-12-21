@@ -1,0 +1,3022 @@
+{
+  "Língua Portuguesa": [
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Quando ocorre crase obrigatória antes de horas?",
+      "resposta": "Sempre antes de horas exatas determinadas (ex.: 'às 14h', 'à meia-noite').",
+      "dica_memoria": "Troque por 'ao meio-dia'."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Pode haver crase antes de verbo?",
+      "resposta": "Nunca! Verbo não admite artigo feminino ('a partir', 'a fazer', 'a nadar').",
+      "dica_memoria": "Antes de verbo, crase é erro grave."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Quais são os 3 casos clássicos de crase facultativa?",
+      "resposta": "Antes de pronome possessivo feminino singular, nome próprio feminino e depois da preposição 'até'.",
+      "dica_memoria": "Mnemônico: Até Minha Maria."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual é a regra da crase para nomes de lugares?",
+      "resposta": "Volto DA → crase HÁ ('Vou à Bahia'). Volto DE → crase pra quê ('Vou a Curitiba').",
+      "dica_memoria": "Se vier especificado ('à Curitiba dos parques'), tem crase!"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Há crase quando o 'a' está no singular antes de palavra no plural?",
+      "resposta": "Não! 'Refiro-me a pessoas' (sem crase). Com artigo plural: 'às pessoas'.",
+      "dica_memoria": "A singular + plural = crase nem a pau!"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual é o valor semântico da conjunção 'conquanto'?",
+      "resposta": "Concessiva (equivale a 'embora', 'ainda que').",
+      "dica_memoria": "Conquanto ≠ portanto!"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual é o valor semântico de 'porquanto'?",
+      "resposta": "Causal ou explicativa (equivale a 'porque', 'visto que').",
+      "dica_memoria": "Porquanto = porque."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Quando a conjunção 'pois' tem valor conclusivo?",
+      "resposta": "Quando aparece DEPOIS do verbo, entre vírgulas ('Treinou muito; passou, pois.').",
+      "dica_memoria": "Antes do verbo = explicativa; depois = conclusiva."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "O que expressa a conjunção 'malgrado'?",
+      "resposta": "Concessão (equivale a 'apesar de', 'embora').",
+      "dica_memoria": "Malgrado = apesar de."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "O verbo HAVER no sentido de 'existir' vai para o plural?",
+      "resposta": "Não! É impessoal e fica sempre na 3ª pessoa do singular ('Houve muitas vagas').",
+      "dica_memoria": "Haver = existir → sempre singular."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "O verbo EXISTIR é impessoal?",
+      "resposta": "Não! Ele tem sujeito e concorda normalmente no plural ('Existem muitas vagas').",
+      "dica_memoria": "Existir concorda; Haver fica no singular."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "O verbo FAZER indicando tempo decorrido vai para o plural?",
+      "resposta": "Não! Fica sempre no singular ('Faz dois anos que estudo').",
+      "dica_memoria": "Fazer tempo/clima = singular."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Como fica a concordância em 'Aluga-se casas' ou 'Alugam-se casas'?",
+      "resposta": "Correto: 'Alugam-se casas', pois 'alugar' é VTD e 'se' é partícula apassivadora (casas são alugadas).",
+      "dica_memoria": "VTD + SE = concorda com o sujeito!"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Como fica a concordância em 'Precisa-se de bombeiros'?",
+      "resposta": "Correto no singular! 'Precisar' é VTI e 'se' é índice de indeterminação do sujeito.",
+      "dica_memoria": "VTI + SE = sempre singular!"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Como concorda a locução verbal 'dever haver' no sentido de existir?",
+      "resposta": "O verbo auxiliar herda a impessoalidade e fica no singular ('Deve haver soluções').",
+      "dica_memoria": "Deve haver ✅ | Devem haver ❌."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Pode iniciar frase com pronome oblíquo átono ('Me diga')?",
+      "resposta": "Na norma-padrão, não! Deve-se usar ênclise ('Diga-me').",
+      "dica_memoria": "Início de frase pede ênclise."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual é a colocação pronominal correta após palavras negativas ('não', 'nunca')?",
+      "resposta": "Próclise obrigatória ('Nunca se atrasou').",
+      "dica_memoria": "Negação é ímã de próclise."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Pronome relativo ('que', 'onde', 'cujo') exige qual colocação pronominal?",
+      "resposta": "Próclise obrigatória ('O edital que se publicou').",
+      "dica_memoria": "Relativo atrai pronome."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Quando se usa mesóclise?",
+      "resposta": "Com verbo no futuro do presente ou futuro do pretérito, sem palavra atrativa antes ('Realizar-se-á').",
+      "dica_memoria": "Futuro sem ímã = pronome no meio."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Pode usar ênclise depois de verbo no particípio ('Tinha feito-se')?",
+      "resposta": "Nunca! O particípio rejeita ênclise.",
+      "dica_memoria": "Particípio não aceita pronome pendurado atrás."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a regência do verbo 'assistir' no sentido de ver/presenciar?",
+      "resposta": "Transitivo indireto, exige preposição 'a' ('Assistiu ao treinamento').",
+      "dica_memoria": "Ver = assistir A."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a regência do verbo 'assistir' no sentido de ajudar/socorrer?",
+      "resposta": "Transitivo direto ('O bombeiro assistiu a vítima').",
+      "dica_memoria": "Ajudar = sem preposição."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a regência correta do verbo 'preferir'?",
+      "resposta": "Quem prefere, prefere algo A outra coisa (nunca 'do que' nem 'mais').",
+      "dica_memoria": "Prefiro correr a desistir ✅."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a regência de 'implicar' no sentido de acarretar?",
+      "resposta": "Transitivo direto — sem preposição 'em' ('O erro implica eliminação').",
+      "dica_memoria": "Implica algo (não 'em algo')."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a regência dos verbos 'obedecer' e 'desobedecer'?",
+      "resposta": "Transitivos indiretos, exigem preposição 'a' ('Obedeceu ao regulamento').",
+      "dica_memoria": "Quem obedece, obedece A."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Pode usar artigo após o pronome relativo 'cujo' ('cujo o edital')?",
+      "resposta": "Nunca! Correto: 'cujo edital', 'cuja farda'.",
+      "dica_memoria": "Cujo o / cuja a = erro clássico!"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Quando usar 'onde' vs 'aonde'?",
+      "resposta": "'Onde' indica lugar estático (em que); 'aonde' indica movimento/destino (com verbo que pede 'a').",
+      "dica_memoria": "Quem vai, vai AONDE; quem está, está ONDE."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a diferença entre 'por que', 'porque', 'por quê' e 'porquê'?",
+      "resposta": "'Por que' = pergunta/pelo qual; 'porque' = resposta/causa; 'por quê' = fim de frase; 'porquê' = substantivo ('o porquê').",
+      "dica_memoria": "O porquê tem artigo e acento."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a diferença entre 'mal' e 'mau'?",
+      "resposta": "'Mal' opõe-se a 'bem' (advérbio/subst.); 'mau' opõe-se a 'bom' (adjetivo).",
+      "dica_memoria": "Mal ↔ Bem | Mau ↔ Bom."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a diferença entre 'há' e 'a' para tempo?",
+      "resposta": "'Há' indica tempo passado ('há 2 anos'); 'a' indica tempo futuro ou distância ('daqui a 2 meses').",
+      "dica_memoria": "Há = atrás; A = adiante."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a diferença entre 'mas' e 'mais'?",
+      "resposta": "'Mas' é conjunção adversativa (= porém); 'mais' indica intensidade/quantidade (oposto de menos).",
+      "dica_memoria": "Mas = porém | Mais ↔ menos."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a diferença entre 'a fim de' e 'afim'?",
+      "resposta": "'A fim de' (separado) = finalidade/objetivo; 'afim' (junto) = afinidade/semelhança.",
+      "dica_memoria": "Finalidade = separado ('a fim de')."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a diferença entre 'seção', 'sessão' e 'cessão'?",
+      "resposta": "Seção = setor/parte; Sessão = reunião/tempo de duração; Cessão = ato de ceder.",
+      "dica_memoria": "Cessão vem de ceder; Sessão = sentar/reunir."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Pode separar sujeito e verbo com uma única vírgula?",
+      "resposta": "Nunca! Mesmo que o sujeito seja muito extenso.",
+      "dica_memoria": "S-V-C não se separa por vírgula."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a diferença entre oração adjetiva explicativa e restritiva?",
+      "resposta": "Explicativa vem ENTRE VÍRGULAS (refere-se a todos); restritiva vem SEM VÍRGULAS (delimita um subconjunto).",
+      "dica_memoria": "Vírgula na adjetiva muda o sentido!"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "O que é um vocativo e como é pontuado?",
+      "resposta": "Termo de chamamento/interpelação; sempre isolado por vírgula ('Cadete, apresente-se!').",
+      "dica_memoria": "Chamou alguém? Vírgula obrigatória!"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "O que é um aposto explicativo?",
+      "resposta": "Termo que explica/esclarece outro substantivo, vindo entre vírgulas, travessões ou parênteses.",
+      "dica_memoria": "Ex.: 'Maceió, capital de AL, sedia o curso.'"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Quais palavras são sempre acentuadas graficamente na Língua Portuguesa?",
+      "resposta": "Todas as proparoxítonas ('lâmpada', 'tático', 'público').",
+      "dica_memoria": "Toda proparoxítona leva acento!"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Pelo Novo Acordo Ortográfico, ditongos abertos 'éi' e 'ói' em paroxítonas têm acento?",
+      "resposta": "Não! ('ideia', 'heroico', 'assembleia' perderam o acento). Mantêm-se em oxítonas ('herói', 'papéis').",
+      "dica_memoria": "Paroxítona com éi/ói = sem acento."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Por que 'pôde' (passado) mantém o acento diferencial?",
+      "resposta": "Para distinguir do presente 'pode'. Já 'pára' (verbo) e 'pélo' perderam o acento.",
+      "dica_memoria": "Pôde (passado) e pôr (verbo) mantêm acento."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a diferença entre voz ativa, passiva analítica e passiva sintética?",
+      "resposta": "Ativa: sujeito pratica; Passiva analítica: ser + particípio ('foi apagado'); Sintética: VTD + se ('apagou-se o fogo').",
+      "dica_memoria": "Analítica = verbo auxiliar + particípio."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Quando ocorre a figura de linguagem eufemismo?",
+      "resposta": "Quando suaviza uma expressão dura ou desagradável (ex.: 'partiu dessa para melhor').",
+      "dica_memoria": "Eufemismo = suavizar."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "O que é metonímia?",
+      "resposta": "Substituição de um termo por outro com relação lógica (parte pelo todo, autor pela obra: 'ler Machado de Assis').",
+      "dica_memoria": "Metonímia = contiguidade/substituição."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "O que diferencia hipérbole de ironia?",
+      "resposta": "Hipérbole é exagero intencional ('chorou rios'); ironia diz o contrário do que se pensa.",
+      "dica_memoria": "Hipérbole = hiper exagero."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "O que é coesão anafórica vs catafórica?",
+      "resposta": "Anáfora retoma algo JÁ dito; catáfora antecipa algo que AINDA será dito.",
+      "dica_memoria": "Anáfora olha pra trás; Catáfora olha pra frente."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Quando usar 'este' vs 'esse' na retomada textual?",
+      "resposta": "'Esse' retoma termo já mencionado (anáfora); 'este' anuncia o que vai ser dito (catáfora) ou retoma o mais próximo entre dois.",
+      "dica_memoria": "Este = o que vem / mais próximo."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a função sintática do 'que' em 'O plano que fiz funcionou'?",
+      "resposta": "Pronome relativo com função de objeto direto ('eu fiz o plano').",
+      "dica_memoria": "Substitua 'que' pelo antecedente para achar a função!"
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual a diferença entre adjunto adnominal e complemento nominal?",
+      "resposta": "Complemento nominal completa adjetivo, advérbio ou substantivo abstrato (com sentido PASSIVO). Adjunto liga-se a substantivo concreto ou tem sentido ATIVO/posse.",
+      "dica_memoria": "CN = alvo passivo; AA = agente/posse."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "Qual é o plural correto de 'cidadão' e 'guarda-chuva'?",
+      "resposta": "'Cidadãos' e 'guarda-chuvas' (verbo 'guardar' é invariável).",
+      "dica_memoria": "Verbo no composto nunca vai pro plural."
+    },
+    {
+      "disciplina": "Língua Portuguesa",
+      "pergunta": "O que caracteriza um texto dissertativo-argumentativo?",
+      "resposta": "Defesa de um ponto de vista (tese) sustentada por argumentos consistentes, progressão lógica e conclusão.",
+      "dica_memoria": "Tese + Argumentos + Fechamento."
+    }
+  ],
+  "Matemática e RLM": [
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Quando a conjunção 'P e Q' (P ∧ Q) é verdadeira?",
+      "resposta": "Apenas quando P e Q são ambas verdadeiras.",
+      "dica_memoria": "E é exigente: tudo tem que ser V."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Quando a disjunção inclusiva 'P ou Q' (P ∨ Q) é falsa?",
+      "resposta": "Apenas quando P e Q são ambas falsas.",
+      "dica_memoria": "OU só falha se tudo for F."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual é o único caso em que a condicional 'Se P, então Q' (P → Q) é falsa?",
+      "resposta": "Quando P é Verdadeira e Q é Falsa (V → F = F).",
+      "dica_memoria": "Vera Fischer é Falsa!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Quando a disjunção exclusiva 'Ou P, ou Q' (P ⊻ Q) é verdadeira?",
+      "resposta": "Quando P e Q têm valores lógicos DIFERENTES (V/F ou F/V).",
+      "dica_memoria": "Na exclusiva, os dois V dá F!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Quando a bicondicional 'P se e somente se Q' (P ↔ Q) é verdadeira?",
+      "resposta": "Quando P e Q têm valores lógicos IGUAIS (V↔V ou F↔F).",
+      "dica_memoria": "Bicondicional gosta de igualdade."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Como se nega 'P e Q' (1ª Lei de De Morgan)?",
+      "resposta": "Nega ambas e troca E por OU: ~(P ∧ Q) ≡ ~P ∨ ~Q.",
+      "dica_memoria": "De Morgan: nega tudo e vira o conectivo."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Como se nega 'P ou Q' (2ª Lei de De Morgan)?",
+      "resposta": "Nega ambas e troca OU por E: ~(P ∨ Q) ≡ ~P ∧ ~Q.",
+      "dica_memoria": "Troca OU por E e nega as duas."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Como se nega a condicional 'Se P, então Q'?",
+      "resposta": "Mantém a 1ª E nega a 2ª: ~(P → Q) ≡ P ∧ ~Q.",
+      "dica_memoria": "Regra do MANÉ!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Quais são as duas equivalências clássicas de 'P → Q'?",
+      "resposta": "Contrapositiva (~Q → ~P) e Disjuntiva (~P ∨ Q).",
+      "dica_memoria": "Volta Negando ou regra do NEYMAR!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual é a negação de 'Todo bombeiro é nadador'?",
+      "resposta": "'Pelo menos um bombeiro não é nadador' (ou 'Algum / Existe... não').",
+      "dica_memoria": "Nunca negue TODO com NENHUM!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual é a negação de 'Nenhum candidato desistiu'?",
+      "resposta": "'Pelo menos um candidato desistiu' (ou 'Algum candidato desistiu').",
+      "dica_memoria": "Nenhum ↔ Algum é."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "O que é uma tautologia?",
+      "resposta": "Proposição composta cuja tabela-verdade resulta SEMPRE em Verdadeiro (ex.: P ∨ ~P).",
+      "dica_memoria": "Tautologia = Tudo V."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "O que é uma contradição?",
+      "resposta": "Proposição composta cuja tabela-verdade resulta SEMPRE em Falso (ex.: P ∧ ~P).",
+      "dica_memoria": "Contradição = Tudo F."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "O que é uma contingência?",
+      "resposta": "Proposição composta que apresenta tanto valores V quanto F na tabela-verdade.",
+      "dica_memoria": "Mistura de V e F."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Quantas linhas tem uma tabela-verdade com n proposições simples?",
+      "resposta": "2^n linhas (ex.: 3 proposições → 2³ = 8 linhas).",
+      "dica_memoria": "Sempre potência de 2."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Aumentar um preço em 20% e depois descontar 20% volta ao valor original?",
+      "resposta": "Não! 1,20 × 0,80 = 0,96 → redução líquida de 4%.",
+      "dica_memoria": "Use fatores multiplicadores!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual o aumento acumulado de dois aumentos sucessivos de 10%?",
+      "resposta": "1,10 × 1,10 = 1,21 → aumento total de 21% (não 20%).",
+      "dica_memoria": "Multiplique os fatores."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual a fórmula dos Juros Simples?",
+      "resposta": "J = C · i · t (Capital × taxa × tempo na mesma unidade). Montante: M = C + J.",
+      "dica_memoria": "Juros simples = linear."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual a fórmula do Montante em Juros Compostos?",
+      "resposta": "M = C · (1 + i)^t.",
+      "dica_memoria": "Juros sobre juros = exponencial."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Na Regra de 3, o que são grandezas inversamente proporcionais?",
+      "resposta": "Quando uma aumenta, a outra diminui na mesma proporção (ex.: mais trabalhadores → menos tempo).",
+      "dica_memoria": "Inversa: inverte a fração antes de multiplicar."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual a diferença entre Arranjo e Combinação?",
+      "resposta": "No Arranjo a ORDEM importa (pódio, senha); na Combinação a ordem NÃO importa (comissão, equipe).",
+      "dica_memoria": "A = A ordem importa; C = Comissão."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual a fórmula da Combinação C(n, p)?",
+      "resposta": "C(n, p) = n! / [p! · (n - p)!].",
+      "dica_memoria": "Divide por p! para eliminar repetições de ordem."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Quantos anagramas tem a palavra 'FOGO'?",
+      "resposta": "4! / 2! = 24 / 2 = 12 anagramas (divide por 2! porque a letra 'O' repete 2 vezes).",
+      "dica_memoria": "Letra repetida divide no denominador."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual a fórmula da Probabilidade de um evento A?",
+      "resposta": "P(A) = nº de casos favoráveis / nº total de casos possíveis.",
+      "dica_memoria": "Resultado sempre entre 0 e 1 (0% a 100%)."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Como calcular P(A ou B) na união de eventos?",
+      "resposta": "P(A ∪ B) = P(A) + P(B) - P(A ∩ B).",
+      "dica_memoria": "Some os dois e desconte a interseção!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Como calcular P(A e B) para eventos independentes?",
+      "resposta": "P(A ∩ B) = P(A) × P(B).",
+      "dica_memoria": "No 'E' independente, multiplica."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "O que é Média, Mediana e Moda?",
+      "resposta": "Média = soma/n; Mediana = valor central (dados ordenados!); Moda = valor que mais se repete.",
+      "dica_memoria": "Mediana exige ordenar os dados primeiro!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Como calcular a Mediana quando há número PAR de dados?",
+      "resposta": "Faz-se a média aritmética dos dois valores centrais (após ordenar).",
+      "dica_memoria": "Ex.: [2, 4, 6, 10] → (4+6)/2 = 5."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual é a relação entre m³ e litros?",
+      "resposta": "1 m³ = 1.000 litros (e 1 dm³ = 1 litro).",
+      "dica_memoria": "Essencial para questões de caminhão-pipa!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Em uma escala de mapa 1:50.000, quanto vale 1 cm no mapa?",
+      "resposta": "50.000 cm = 500 metros = 0,5 km.",
+      "dica_memoria": "Corte 5 zeros de cm para virar km!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual a fórmula da área do triângulo e do trapézio?",
+      "resposta": "Triângulo: (b·h)/2 | Trapézio: ((B + b)·h)/2.",
+      "dica_memoria": "Trapézio = média das bases × altura."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual a fórmula da área e do comprimento do círculo?",
+      "resposta": "Área = π·r² | Comprimento (perímetro) = 2·π·r.",
+      "dica_memoria": "Área tem r²; comprimento tem 2πr."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual o Teorema de Pitágoras?",
+      "resposta": "Em triângulo retângulo: hipotenusa² = cateto₁² + cateto₂² (a² = b² + c²).",
+      "dica_memoria": "Clássicos: (3,4,5) e (5,12,13)."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual o volume de um cilindro e de um cone?",
+      "resposta": "Cilindro = π·r²·h | Cone = (π·r²·h)/3.",
+      "dica_memoria": "Bico fino (cone/pirâmide) divide por 3!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "O que é a soma dos ângulos internos de um triângulo e de um quadrilátero?",
+      "resposta": "Triângulo = 180° | Quadrilátero = 360° | Polígono de n lados: (n-2)·180°.",
+      "dica_memoria": "Cada lado extra soma +180°."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual a fórmula do termo geral de uma Progressão Aritmética (PA)?",
+      "resposta": "a_n = a_1 + (n - 1)·r.",
+      "dica_memoria": "PA soma a razão r constantemente."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual a soma dos n primeiros termos de uma PA?",
+      "resposta": "S_n = (a_1 + a_n) · n / 2.",
+      "dica_memoria": "Primeiro + último × quantidade ÷ 2."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual o termo geral de uma Progressão Geométrica (PG)?",
+      "resposta": "a_n = a_1 · q^(n - 1).",
+      "dica_memoria": "PG multiplica pela razão q."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual a fórmula de Bhaskara para ax² + bx + c = 0?",
+      "resposta": "Δ = b² - 4ac; x = (-b ± √Δ) / (2a).",
+      "dica_memoria": "Δ > 0 (2 raízes); Δ = 0 (1 raiz); Δ < 0 (nenhuma real)."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Quais são as relações de soma e produto das raízes da equação do 2º grau?",
+      "resposta": "Soma = -b/a | Produto = c/a.",
+      "dica_memoria": "Resolve rápido sem precisar de Bhaskara!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Como encontrar o vértice (máximo/mínimo) de uma função quadrática?",
+      "resposta": "x_v = -b/(2a) e y_v = -Δ/(4a).",
+      "dica_memoria": "a > 0 (mínimo); a < 0 (máximo)."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "O que é MDC e quando usar em problemas?",
+      "resposta": "Máximo Divisor Comum — usado quando queremos dividir/cortar em pedaços iguais do MAIOR tamanho possível.",
+      "dica_memoria": "Dividir no maior tamanho = MDC."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "O que é MMC e quando usar em problemas?",
+      "resposta": "Mínimo Múltiplo Comum — usado quando queremos saber quando eventos cíclicos (ex.: rondas/plantões) vão COINCIDIR novamente.",
+      "dica_memoria": "Encontro futuro / coincidência = MMC."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Quantos segundos há em 1 hora?",
+      "resposta": "3.600 segundos (60 min × 60 s).",
+      "dica_memoria": "Útil para velocidade e tempo de prova."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual a diferença entre razão e proporção?",
+      "resposta": "Razão é o quociente a/b; proporção é a igualdade entre duas razões (a/b = c/d).",
+      "dica_memoria": "Na proporção: produto dos meios = extremos."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Se A é diretamente proporcional a 2 e B a 3, e A + B = 50, quanto vale A?",
+      "resposta": "50 / (2+3) = 10 por parte → A = 2×10 = 20 e B = 3×10 = 30.",
+      "dica_memoria": "Divisão proporcional pela soma das partes."
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual o valor de log₁₀(1000)?",
+      "resposta": "3, pois 10³ = 1000.",
+      "dica_memoria": "Log é o expoente!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Qual é o valor de sen(30°), cos(60°) e tg(45°)?",
+      "resposta": "sen(30°) = 1/2 | cos(60°) = 1/2 | tg(45°) = 1.",
+      "dica_memoria": "Tabela 30-45-60 cai muito em CFO!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "Em conjuntos, como calcular n(A ∪ B)?",
+      "resposta": "n(A ∪ B) = n(A) + n(B) - n(A ∩ B).",
+      "dica_memoria": "Se somar os dois círculos, o meio conta 2 vezes!"
+    },
+    {
+      "disciplina": "Matemática e RLM",
+      "pergunta": "O que significa o Princípio da Casa dos Pombos?",
+      "resposta": "Se há mais pombos do que casas (n+1 pombos em n casas), pelo menos uma casa terá 2 ou mais pombos.",
+      "dica_memoria": "Pense sempre no 'pior caso' antes de garantir o evento!"
+    }
+  ],
+  "Informática": [
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é Ransomware?",
+      "resposta": "Malware que sequestra/criptografa os dados da vítima e exige pagamento de resgate para devolução da chave.",
+      "dica_memoria": "Ransom = resgate!"
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a principal diferença entre Vírus e Worm?",
+      "resposta": "Vírus precisa de arquivo hospedeiro e execução humana; Worm propaga-se automaticamente pela rede sem hospedeiro.",
+      "dica_memoria": "Worm = autônomo na rede."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é um Cavalo de Troia (Trojan)?",
+      "resposta": "Programa que se disfarça de útil/legítimo para enganar o usuário e executar ações maliciosas ocultas; não se autorreplica.",
+      "dica_memoria": "Presente de grego!"
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é Backdoor?",
+      "resposta": "Programa ou brecha que permite o retorno futuro de um invasor ao sistema comprometido sem passar pela autenticação.",
+      "dica_memoria": "Porta dos fundos."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é Phishing?",
+      "resposta": "Golpe de engenharia social (e-mail, SMS, site falso) para 'pescar' senhas e dados financeiros da vítima.",
+      "dica_memoria": "Phishing = pescaria de dados."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre Keylogger e Screenlogger?",
+      "resposta": "Keylogger captura teclas digitadas; Screenlogger captura imagens da tela (onde o mouse clica — teclados virtuais).",
+      "dica_memoria": "Key = tecla; Screen = tela."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é Botnet?",
+      "resposta": "Rede de computadores infectados ('zumbis') controlados remotamente por um invasor (usados em ataques DDoS).",
+      "dica_memoria": "Exército de PCs zumbis."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é ataque DDoS?",
+      "resposta": "Negação de Serviço Distribuída: sobrecarga de acessos simultâneos para tirar um servidor do ar (afeta a DISPONIBILIDADE).",
+      "dica_memoria": "DDoS derruba Disponibilidade."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Quais são os 4 pilares clássicos da Segurança da Informação?",
+      "resposta": "Confidencialidade, Integridade, Disponibilidade e Autenticidade (CIDA).",
+      "dica_memoria": "C-I-D-A."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual mecanismo garante Confidencialidade?",
+      "resposta": "Criptografia (torna o dado ilegível para não autorizados).",
+      "dica_memoria": "Sigilo = Criptografia."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual mecanismo garante Integridade de um arquivo?",
+      "resposta": "Função Hash (gera resumo único; qualquer alteração muda o hash).",
+      "dica_memoria": "Hash detecta alteração."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual chave é usada para criar uma Assinatura Digital?",
+      "resposta": "Chave PRIVADA do remetente (e qualquer pessoa valida com a chave PÚBLICA dele).",
+      "dica_memoria": "Assina com Privada; confere com Pública."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Assinatura Digital garante sigilo/confidencialidade da mensagem?",
+      "resposta": "Não! Garante Autenticidade, Integridade e Não Repúdio (irretratabilidade).",
+      "dica_memoria": "Para sigilo, criptografa com a Pública do destinatário."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre Criptografia Simétrica e Assimétrica?",
+      "resposta": "Simétrica usa 1 mesma chave para cifrar e decifrar (rápida); Assimétrica usa par de chaves (Pública e Privada).",
+      "dica_memoria": "Simétrica = 1 chave; Assimétrica = 2 chaves."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que faz um Firewall?",
+      "resposta": "Filtra o tráfego de rede (entrada e saída) com base em regras de segurança — não substitui o antivírus!",
+      "dica_memoria": "Firewall = porteiro da rede."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre HTTP (80) e HTTPS (443)?",
+      "resposta": "HTTPS usa camada SSL/TLS para criptografar a comunicação entre navegador e servidor.",
+      "dica_memoria": "S = Seguro (porta 443)."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Para que serve o protocolo SMTP?",
+      "resposta": "Envio de e-mails ('Sua Mensagem Tá Partindo').",
+      "dica_memoria": "SMTP envia."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre POP3 e IMAP no recebimento de e-mails?",
+      "resposta": "POP3 baixa e por padrão remove do servidor; IMAP sincroniza e mantém os e-mails no servidor.",
+      "dica_memoria": "IMAP = Interage/Mantém."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a função do protocolo DNS?",
+      "resposta": "Traduzir nomes de domínio (ex.: google.com) em endereços IP numéricos.",
+      "dica_memoria": "DNS = agenda telefônica da internet."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a função do protocolo DHCP?",
+      "resposta": "Atribuir endereços IP automaticamente aos dispositivos da rede.",
+      "dica_memoria": "DHCP distribui IP automático."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre Intranet e Extranet?",
+      "resposta": "Intranet é rede privada interna da organização; Extranet estende acesso controlado a parceiros/usuários externos.",
+      "dica_memoria": "Intra = dentro; Extra = parceiros fora."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é VPN (Rede Privada Virtual)?",
+      "resposta": "Cria um túnel criptografado seguro sobre uma rede pública (internet) para acesso remoto protegido.",
+      "dica_memoria": "VPN = túnel criptografado."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que a Navegação Anônima (Ctrl+Shift+N) NÃO oculta?",
+      "resposta": "Não oculta sua atividade do provedor de internet, da rede da empresa nem dos sites visitados — apenas não salva histórico/cookies locais.",
+      "dica_memoria": "Anônimo ≠ invisível na rede."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que são Cookies?",
+      "resposta": "Pequenos arquivos de texto salvos pelo site no navegador para guardar preferências, login ou carrinho.",
+      "dica_memoria": "Cookies não são vírus!"
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "No Excel/Calc, qual a diferença entre ':' e ';' nas fórmulas?",
+      "resposta": "Dois pontos (:) indica intervalo contínuo ('ATÉ'); ponto e vírgula (;) indica células isoladas ('E').",
+      "dica_memoria": "A1:A3 = A1+A2+A3 | A1;A3 = só A1 e A3."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Para que serve o cifrão ($) em uma referência do Excel ($A$1)?",
+      "resposta": "Cria referência absoluta, travando a coluna e/ou linha ao copiar/arrastar a fórmula.",
+      "dica_memoria": "$ = cadeado na célula."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre CONT.NÚM e CONT.VALORES no Excel?",
+      "resposta": "CONT.NÚM conta apenas células com números; CONT.VALORES conta todas as células não vazias (textos + números).",
+      "dica_memoria": "NÚM = só número; VALORES = tudo preenchido."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Como funciona a sintaxe da função =SE() no Excel?",
+      "resposta": "=SE(teste_lógico; valor_se_verdadeiro; valor_se_falso).",
+      "dica_memoria": "3 argumentos separados por ';'."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre PROCV e PROCH?",
+      "resposta": "PROCV busca valor na primeira coluna (vertical); PROCH busca na primeira linha (horizontal).",
+      "dica_memoria": "V = Vertical; H = Horizontal."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "No Excel, qual a diferença entre =MÉDIA(A1:A4) e =MED(A1:A4)?",
+      "resposta": "MÉDIA calcula a média aritmética; MED calcula a mediana!",
+      "dica_memoria": "Cuidado com a pegadinha MED vs MÉDIA!"
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que faz o atalho Shift + Delete no Windows?",
+      "resposta": "Exclui permanentemente o arquivo selecionado sem enviá-lo para a Lixeira.",
+      "dica_memoria": "Shift+Del pula a Lixeira."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que faz o atalho Ctrl + Shift + Esc no Windows?",
+      "resposta": "Abre diretamente o Gerenciador de Tarefas.",
+      "dica_memoria": "Atalho direto pro Task Manager."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que fazem Win + L, Win + D e Win + E no Windows?",
+      "resposta": "Win+L bloqueia a tela; Win+D mostra Área de Trabalho; Win+E abre o Explorador de Arquivos.",
+      "dica_memoria": "L=Lock, D=Desktop, E=Explorer."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "No Word, qual o atalho para Salvar, Negrito, Itálico e Sublinhado (PT-BR)?",
+      "resposta": "Ctrl+B (Salvar), Ctrl+N (Negrito), Ctrl+I (Itálico), Ctrl+S (Sublinhado).",
+      "dica_memoria": "Atenção: no Word PT-BR, Ctrl+B salva e Ctrl+S sublinha!"
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "No LibreOffice Writer, qual a extensão padrão dos arquivos?",
+      "resposta": ".odt (texto), .ods (planilha Calc), .odp (apresentação Impress).",
+      "dica_memoria": "OD = OpenDocument."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre Memória RAM e Memória ROM?",
+      "resposta": "RAM é volátil (perde dados sem energia) e de leitura/escrita; ROM é não volátil (guarda firmware/BIOS).",
+      "dica_memoria": "RAM apaga ao desligar; ROM fica."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre SSD e HD tradicional?",
+      "resposta": "SSD usa memória flash sem partes móveis (muito mais rápido e resistente a choques); HD usa discos magnéticos giratórios.",
+      "dica_memoria": "SSD = estado sólido."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é Memória Cache?",
+      "resposta": "Memória ultrarrápida (SRAM) localizada dentro ou muito próxima à CPU para acelerar acesso a dados frequentes.",
+      "dica_memoria": "Cache fica entre CPU e RAM."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "No Linux, qual é o diretório raiz e o nome do superusuário?",
+      "resposta": "Diretório raiz é '/' e o superusuário administrador é 'root'.",
+      "dica_memoria": "Raiz = / | Admin = root."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "No Linux, para que servem os comandos ls, mkdir, pwd e chmod?",
+      "resposta": "ls lista arquivos; mkdir cria pasta; pwd mostra diretório atual; chmod altera permissões.",
+      "dica_memoria": "chmod = change mode (permissões)."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre Backup Incremental e Diferencial?",
+      "resposta": "Incremental copia só o que mudou desde o último backup e MARCA/limpa o bit; Diferencial copia tudo desde o último Completo e NÃO marca o bit.",
+      "dica_memoria": "Incremental limpa bit; Diferencial não."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é Regra 3-2-1 de Backup?",
+      "resposta": "3 cópias dos dados, em 2 mídias diferentes, com 1 cópia fora do local (off-site / nuvem).",
+      "dica_memoria": "3 cópias, 2 mídias, 1 fora."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre IaaS, PaaS e SaaS em Computação em Nuvem?",
+      "resposta": "IaaS = infraestrutura (servidores/VMs); PaaS = plataforma para devs; SaaS = software pronto pro usuário final (ex.: Gmail, Google Docs).",
+      "dica_memoria": "SaaS = Software pronto."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é Autenticação em Dois Fatores (2FA)?",
+      "resposta": "Exigência de duas formas distintas de comprovação (ex.: senha que você sabe + código no celular que você tem).",
+      "dica_memoria": "Algo que sabe + algo que tem/é."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre Hub, Switch e Roteador?",
+      "resposta": "Hub envia dados para todas as portas (broadcast); Switch envia só ao destino (MAC); Roteador interliga redes distintas (IP).",
+      "dica_memoria": "Hub grita; Switch entrega certo; Roteador liga redes."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre LAN, MAN e WAN?",
+      "resposta": "LAN = rede local (quartel/escritório); MAN = metropolitana (cidade); WAN = longa distância (Internet).",
+      "dica_memoria": "Local → Metropolitana → Mundial."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre CCo (Bcc) e Cc no e-mail?",
+      "resposta": "Cc (Com Cópia) mostra todos os destinatários; CCo (Cópia Oculta) esconde os endereços dos demais destinatários.",
+      "dica_memoria": "CCo = Oculto (protege privacidade)."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é URL e quais suas partes principais?",
+      "resposta": "Endereço de um recurso web: protocolo (https://) + domínio (norteialab.github.io) + caminho (/cbm/).",
+      "dica_memoria": "URL = Uniform Resource Locator."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "Qual a diferença entre Software Livre e Software Gratuito (Freeware)?",
+      "resposta": "Software Livre dá acesso ao código-fonte e liberdades de usar/modificar/distribuir (ex.: Linux); Freeware é apenas grátis, mas código fechado.",
+      "dica_memoria": "Livre ≠ apenas gratuito."
+    },
+    {
+      "disciplina": "Informática",
+      "pergunta": "O que é Engenharia Social?",
+      "resposta": "Técnica de manipulação psicológica para convencer pessoas a revelar informações confidenciais ou clicar em golpes.",
+      "dica_memoria": "Explora o elo humano, não o código."
+    }
+  ],
+  "Física": [
+    {
+      "disciplina": "Física",
+      "pergunta": "Como converter km/h para m/s e vice-versa?",
+      "resposta": "km/h → m/s: divide por 3,6. m/s → km/h: multiplica por 3,6.",
+      "dica_memoria": "36 km/h = 10 m/s; 72 km/h = 20 m/s."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a função horária da posição no MRU?",
+      "resposta": "S = S₀ + v·t (velocidade constante, aceleração nula).",
+      "dica_memoria": "Fórmula do Sorvete."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a função da velocidade no MRUV?",
+      "resposta": "v = v₀ + a·t.",
+      "dica_memoria": "Vovô Ateu."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a função horária da posição no MRUV?",
+      "resposta": "S = S₀ + v₀·t + (a·t²)/2.",
+      "dica_memoria": "Sorvetão."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Quando usar a Equação de Torricelli (v² = v₀² + 2·a·Δs)?",
+      "resposta": "Quando o problema de MRUV NÃO informa nem pede o tempo!",
+      "dica_memoria": "Sem tempo = Torricelli."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que diz a 1ª Lei de Newton (Inércia)?",
+      "resposta": "Um corpo tende a manter seu estado de repouso ou MRU, a menos que uma força resultante não nula atue sobre ele.",
+      "dica_memoria": "Inércia = resistência à mudança."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que diz a 2ª Lei de Newton?",
+      "resposta": "A força resultante é igual ao produto da massa pela aceleração (F_R = m·a).",
+      "dica_memoria": "F = m·a (em Newtons)."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Por que as forças de Ação e Reação (3ª Lei) nunca se anulam?",
+      "resposta": "Porque atuam em CORPOS DIFERENTES, embora tenham mesmo módulo, mesma direção e sentidos opostos.",
+      "dica_memoria": "Corpos diferentes → não se cancelam."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a diferença entre Massa e Peso?",
+      "resposta": "Massa (kg) é invariável (quantidade de matéria); Peso (N) é força gravitacional (P = m·g) e varia com a gravidade.",
+      "dica_memoria": "Na Lua muda o peso, não a massa."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a fórmula da Energia Cinética?",
+      "resposta": "Ec = (m·v²)/2 (em Joules).",
+      "dica_memoria": "Depende da massa e do quadrado da velocidade."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a fórmula da Energia Potencial Gravitacional?",
+      "resposta": "Ep = m·g·h.",
+      "dica_memoria": "Depende da altura h."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a fórmula do Trabalho de uma força constante?",
+      "resposta": "τ = F · d · cos(θ) (em Joules). Se a força é perpendicular ao deslocamento (90°), trabalho é ZERO!",
+      "dica_memoria": "cos(90°) = 0 → sem trabalho."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a fórmula da Potência Mecânica?",
+      "resposta": "P = τ / Δt ou P = F · v (unidade: Watt = J/s).",
+      "dica_memoria": "1 kW = 1.000 W."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que é o Princípio da Conservação da Energia Mecânica?",
+      "resposta": "Na ausência de forças dissipativas (atrito/resistência do ar), Em = Ec + Ep permanece constante.",
+      "dica_memoria": "Energia se transforma, não some."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a fórmula de Impulso e Quantidade de Movimento?",
+      "resposta": "Q = m·v | I = F·Δt = ΔQ (Teorema do Impulso).",
+      "dica_memoria": "Airbag aumenta Δt para diminuir a força F!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a fórmula da Pressão e sua unidade no SI?",
+      "resposta": "P = F / A (unidade SI: Pascal = N/m²).",
+      "dica_memoria": "Menor área = maior pressão."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a fórmula da Pressão Hidrostática (Lei de Stevin)?",
+      "resposta": "P_abs = P_atm + d·g·h.",
+      "dica_memoria": "Só depende da profundidade h, não do formato do tanque!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Quanto aumenta a pressão a cada 10 metros de profundidade na água?",
+      "resposta": "Aproximadamente +1 atm (10⁵ Pa).",
+      "dica_memoria": "A 10m de água: P_abs = 2 atm!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que afirma o Princípio de Pascal?",
+      "resposta": "O acréscimo de pressão em um líquido confinado transmite-se integralmente a todos os pontos do fluido (F₁/A₁ = F₂/A₂).",
+      "dica_memoria": "Base de prensas, freios hidráulicos e mangueiras."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que afirma o Princípio de Arquimedes (Empuxo)?",
+      "resposta": "Todo corpo imerso em fluido sofre força vertical para cima igual ao peso do fluido deslocado: E = d_fluido · V_sub · g.",
+      "dica_memoria": "Empuxo = d·V·g."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Quando um corpo flutua ou afunda em um líquido?",
+      "resposta": "d_corpo < d_líquido: flutua; d_corpo = d_líquido: equilíbrio; d_corpo > d_líquido: afunda.",
+      "dica_memoria": "Água do mar é mais densa → flutua mais fácil!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a relação entre Celsius, Fahrenheit e Kelvin?",
+      "resposta": "C/5 = (F - 32)/9 e K = C + 273.",
+      "dica_memoria": "0°C = 273 K = 32°F | 100°C = 373 K = 212°F."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a diferença entre Calor Sensível e Calor Latente?",
+      "resposta": "Sensível muda a TEMPERATURA (Q = m·c·ΔT); Latente muda o ESTADO FÍSICO sem mudar temperatura (Q = m·L).",
+      "dica_memoria": "Que Macete vs Que Moleza!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Por que a água é tão eficiente para resfriar incêndios?",
+      "resposta": "Porque possui elevadíssimo calor específico (1 cal/g°C) e alto calor latente de vaporização (540 cal/g), absorvendo muito calor.",
+      "dica_memoria": "Água absorve muito calor antes de vaporizar."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Quais são os 3 processos de propagação de calor?",
+      "resposta": "Condução (sólidos/molécula a molécula), Convecção (fluidos por diferença de densidade) e Irradiação (ondas eletromagnéticas).",
+      "dica_memoria": "Só irradiação atravessa o vácuo!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Por que a fumaça e gases quentes acumulam-se no teto de um ambiente em chamas?",
+      "resposta": "Por CONVECÇÃO térmica: o ar quente fica menos denso e sobe, enquanto o ar frio mais denso desce.",
+      "dica_memoria": "Ar quente sobe → rasteje junto ao piso!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a equação da Dilatação Linear?",
+      "resposta": "ΔL = L₀ · α · ΔT.",
+      "dica_memoria": "Trilhos de trem têm folga por causa da dilatação."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a equação geral dos gases perfeitos?",
+      "resposta": "(P₁·V₁)/T₁ = (P₂·V₂)/T₂ (sempre com T em KELVIN!).",
+      "dica_memoria": "Nunca use °C em lei dos gases!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que diz a 1ª Lei da Termodinâmica?",
+      "resposta": "ΔU = Q - τ (conservação de energia: calor recebido vira variação de energia interna + trabalho).",
+      "dica_memoria": "ΔU depende só da temperatura."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a relação fundamental da Ondulatória?",
+      "resposta": "v = λ · f (velocidade = comprimento de onda × frequência).",
+      "dica_memoria": "'Vem Lamber Ferida'."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O som se propaga no vácuo?",
+      "resposta": "Não! O som é onda MECÂNICA (precisa de meio material). Já a luz é onda ELETROMAGNÉTICA (propaga-se no vácuo).",
+      "dica_memoria": "Som não viaja no espaço!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Em qual meio o som viaja mais rápido: ar, água ou aço?",
+      "resposta": "No AÇO (sólidos > líquidos > gases), porque as partículas estão mais próximas.",
+      "dica_memoria": "Quanto mais rígido/denso o meio, mais rápido o som."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que é o Efeito Doppler (sirene da viatura)?",
+      "resposta": "Alteração aparente da frequência percebida pelo movimento relativo: aproximando fica mais AGUDO (maior f); afastando fica mais GRAVE (menor f).",
+      "dica_memoria": "Sirene vindo = agudo; indo = grave."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que é Reflexão vs Refração da luz?",
+      "resposta": "Reflexão: luz bate e volta ao mesmo meio; Refração: luz muda de meio, mudando velocidade e direção (exceto incidência normal).",
+      "dica_memoria": "Refração = muda de meio e velocidade."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual espelho é usado em retrovisores e corredores para ampliar o campo visual?",
+      "resposta": "Espelho CONVEXO (sempre forma imagem virtual, direita e menor).",
+      "dica_memoria": "Convexo amplia campo de visão."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a diferença entre Miopia e Hipermetropia?",
+      "resposta": "Miopia = dificuldade para longe (corrige com lente DIVERGENTE); Hipermetropia = dificuldade para perto (corrige com lente CONVERGENTE).",
+      "dica_memoria": "Miopia → Divergente."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual é a 1ª Lei de Ohm?",
+      "resposta": "U = R · i (tensão = resistência × corrente).",
+      "dica_memoria": "'Você Ri'."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a fórmula da Potência Elétrica?",
+      "resposta": "P = U · i = R · i² = U² / R.",
+      "dica_memoria": "'Piu!'."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Como calcular o consumo de energia elétrica em kWh?",
+      "resposta": "E (kWh) = Potência (em kW) × tempo (em horas).",
+      "dica_memoria": "Divida Watts por 1.000 para virar kW!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Como se calcula a resistência equivalente em SÉRIE?",
+      "resposta": "Soma direta: Req = R₁ + R₂ + ... (a corrente i é igual em todos).",
+      "dica_memoria": "Em série, uma lâmpada queimada apaga todas."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Como se calcula a resistência equivalente em PARALELO (2 resistores)?",
+      "resposta": "Produto pela soma: Req = (R₁·R₂)/(R₁+R₂) (a tensão U é igual em todos).",
+      "dica_memoria": "Tomadas residenciais são ligadas em paralelo!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Por que o disjuntor é ligado em SÉRIE com o circuito?",
+      "resposta": "Para que toda a corrente passe por ele e, em caso de curto ou sobrecarga, ele interrompa o circuito inteiro.",
+      "dica_memoria": "Proteção sempre em série."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que é o Efeito Joule?",
+      "resposta": "Transformação de energia elétrica em energia térmica (calor) pela passagem de corrente em um resistor (chuveiro, ferro, curto-circuito).",
+      "dica_memoria": "Base do aquecimento em fios sobrecarregados."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a unidade de carga elétrica, corrente e tensão no SI?",
+      "resposta": "Carga = Coulomb (C); Corrente = Ampère (A); Tensão = Volt (V).",
+      "dica_memoria": "i = ΔQ / Δt."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que acontece se você quebrar um ímã ao meio?",
+      "resposta": "Formam-se dois novos ímãs completos (inseparabilidade dos polos magnéticos — sempre Norte e Sul).",
+      "dica_memoria": "Não existe monopolo magnético isolado."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "Qual a velocidade da luz no vácuo?",
+      "resposta": "c ≈ 3 × 10⁸ m/s (300.000 km/s).",
+      "dica_memoria": "Velocidade limite da natureza."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que é Vantagem Mecânica em um sistema de polias (resgate vertical)?",
+      "resposta": "Polia fixa só muda direção; cada polia móvel divide a força necessária (em polias móveis associadas: F = P / 2^n).",
+      "dica_memoria": "Polias móveis multiplicam sua força!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que é Alavanca e condição de equilíbrio de torque?",
+      "resposta": "Momento/Torque = F · d. Equilíbrio: F₁·d₁ = F₂·d₂ (quanto maior o braço da alavanca, menor a força necessária).",
+      "dica_memoria": "Pé de cabra / Halligan usa torque!"
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que é Calor Específico?",
+      "resposta": "Quantidade de calor necessária para variar em 1°C a temperatura de 1 g de uma substância.",
+      "dica_memoria": "Alto calor específico = demora pra esquentar/esfriar."
+    },
+    {
+      "disciplina": "Física",
+      "pergunta": "O que é Ponto de Fulgor vs Ponto de Combustão?",
+      "resposta": "Fulgor: emite vapores que acendem com chama e apagam ao retirá-la; Combustão: mantém a queima contínua mesmo retirando a fonte externa.",
+      "dica_memoria": "Ignição/Autoignição: queima sem fonte externa!"
+    }
+  ],
+  "Química": [
+    {
+      "disciplina": "Química",
+      "pergunta": "Quais são as 3 partículas subatômicas e suas cargas?",
+      "resposta": "Próton (+1, núcleo), Nêutron (0, núcleo) e Elétron (-1, eletrosfera).",
+      "dica_memoria": "A massa concentra-se no núcleo."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que são Número Atômico (Z) e Número de Massa (A)?",
+      "resposta": "Z = número de prótons (identifica o elemento); A = prótons + nêutrons (A = Z + N).",
+      "dica_memoria": "Z é o RG do átomo!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que são Isótopos, Isóbaros e Isótonos?",
+      "resposta": "IsótoPos = mesmo Z (prótons); IsóbAros = mesmo A (massa); IsótoNos = mesmo N (nêutrons).",
+      "dica_memoria": "Olhe a letra maiúscula: P, A, N!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que é um Cátion e o que é um Ânion?",
+      "resposta": "Cátion = íon positivo (PERDEU elétrons); Ânion = íon negativo (GANHOU elétrons).",
+      "dica_memoria": "Perder carga negativa deixa o átomo positivo!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Na Tabela Periódica, quais são as famílias 1A, 2A, 7A e 8A?",
+      "resposta": "1A Metais Alcalinos; 2A Alcalinoterrosos; 7A Halogênios; 8A Gases Nobres.",
+      "dica_memoria": "Gases nobres têm octeto completo (estáveis)."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual a ordem dos elementos mais eletronegativos?",
+      "resposta": "F > O > N > Cl > Br > I > S > C > P > H.",
+      "dica_memoria": "'Fui Ontem No Clube, Brasil Iria Só Comer Pão Hoje'."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que caracteriza uma Ligação Iônica?",
+      "resposta": "Transferência definitiva de elétrons entre Metal (doa) e Ametal (recebe); sólidos cristalinos de alto ponto de fusão.",
+      "dica_memoria": "Conduzem corrente fundidos ou em água!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que caracteriza uma Ligação Covalente?",
+      "resposta": "Compartilhamento de pares de elétrons entre ametais (ou com Hidrogênio), formando moléculas.",
+      "dica_memoria": "Ex.: H2O, CO2, O2."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que caracteriza uma Ligação Metálica?",
+      "resposta": "Átomos de metais unidos por um 'mar de elétrons livres', garantindo alta condutividade térmica e elétrica.",
+      "dica_memoria": "Por isso metais conduzem calor e eletricidade."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual é a força intermolecular mais forte entre moléculas neutras?",
+      "resposta": "Ligação de Hidrogênio (ocorre quando H está ligado diretamente a F, O ou N — ex.: H₂O).",
+      "dica_memoria": "H ligado a F-O-N!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Por que água e óleo não se misturam?",
+      "resposta": "Semelhante dissolve semelhante: a água é POLAR e o óleo/gasolina são APOLARES.",
+      "dica_memoria": "Polar dissolve polar; apolar dissolve apolar."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Como Arrhenius define Ácidos e Bases?",
+      "resposta": "Ácido libera H⁺ em meio aquoso; Base libera OH⁻ em meio aquoso.",
+      "dica_memoria": "Ácido = H⁺ | Base = OH⁻."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que indica a escala de pH (a 25°C)?",
+      "resposta": "pH < 7 = ácido; pH = 7 = neutro; pH > 7 = básico (alcalino).",
+      "dica_memoria": "Quanto menor o pH, mais ácido!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual o produto de uma reação de Neutralização (Ácido + Base)?",
+      "resposta": "Sal + Água (ex.: HCl + NaOH → NaCl + H₂O).",
+      "dica_memoria": "Ácido + Base = Sal + Água."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que são Óxidos Ácidos e como causam a Chuva Ácida?",
+      "resposta": "Óxidos de ametais (SO₂, SO₃, NO₂) que reagem com a água da chuva formando ácidos fortes (H₂SO₄, HNO₃).",
+      "dica_memoria": "SOx e NOx causam chuva ácida."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual a diferença entre Fenômeno Físico e Fenômeno Químico?",
+      "resposta": "Físico NÃO altera a composição da substância (gelo derretendo); Químico gera NOVA substância (combustão, ferrugem).",
+      "dica_memoria": "Queima = reação química!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual a diferença entre Mistura Homogênea e Heterogênea?",
+      "resposta": "Homogênea tem 1 única fase (solução — água+sal); Heterogênea tem 2 ou mais fases (água+óleo).",
+      "dica_memoria": "1 fase = homogênea."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual método separa água + areia e água + sal dissolvido?",
+      "resposta": "Água + areia = Filtração ou Decantação; Água + sal = Destilação Simples (ou evaporação).",
+      "dica_memoria": "Destilação fracionada separa petróleo!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que diz a Lei de Lavoisier (Conservação das Massas)?",
+      "resposta": "Em sistema fechado, a soma das massas dos reagentes é igual à soma das massas dos produtos ('Na natureza nada se cria...').",
+      "dica_memoria": "Massa antes = Massa depois."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que é 1 mol (Número de Avogadro)?",
+      "resposta": "É a quantidade de matéria que contém 6,02 × 10²³ entidades (átomos ou moléculas).",
+      "dica_memoria": "1 mol = 6,02 × 10²³."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual o volume molar de qualquer gás nas CNTP?",
+      "resposta": "22,4 litros por mol (a 0°C e 1 atm).",
+      "dica_memoria": "1 mol gás CNTP = 22,4 L."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual a diferença entre Combustão Completa e Incompleta?",
+      "resposta": "Completa (O₂ suficiente) gera CO₂ + H₂O; Incompleta (falta O₂) gera CO (tóxico!) ou C (fuligem) + H₂O.",
+      "dica_memoria": "Chama amarela/fuligem = combustão incompleta."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Por que o Monóxido de Carbono (CO) é letal em incêndios?",
+      "resposta": "Liga-se irreversivelmente à hemoglobina (carboxiemoglobina), impedindo o transporte de O₂ às células.",
+      "dica_memoria": "Incolor, inodoro e letal!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual a diferença entre Reação Exotérmica e Endotérmica?",
+      "resposta": "Exotérmica LIBERA calor (ΔH < 0 — combustão); Endotérmica ABSORVE calor (ΔH > 0 — fotossíntese).",
+      "dica_memoria": "Exo = sai calor (ΔH negativo)."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que faz um Catalisador em uma reação química?",
+      "resposta": "Aumenta a velocidade da reação DIMINUINDO a energia de ativação, sem ser consumido no processo.",
+      "dica_memoria": "Catalisador NÃO altera o ΔH!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Quais fatores aumentam a velocidade de uma reação?",
+      "resposta": "Maior temperatura, maior concentração, maior superfície de contato (pó queima mais rápido que tora!) e catalisador.",
+      "dica_memoria": "Poeira combustível pode explodir pela enorme superfície de contato!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual a fórmula da Concentração Comum (C) e Molaridade (M)?",
+      "resposta": "C = m₁ / V (g/L) | M = n₁ / V = m₁ / (MM · V) (mol/L).",
+      "dica_memoria": "Volume sempre em LITROS."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual a fórmula da Diluição de Soluções?",
+      "resposta": "C₁ · V₁ = C₂ · V₂ (ou M₁ · V₁ = M₂ · V₂).",
+      "dica_memoria": "Adicionar água diminui a concentração."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que ocorre em uma reação de Oxirredução (Redox)?",
+      "resposta": "Oxidação = PERDE elétrons (Nox aumenta); Redução = GANHA elétrons (Nox diminui).",
+      "dica_memoria": "Redução reduz o Nox!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Em uma Pilha (Célula Galvânica), o que ocorre no Ânodo e no Cátodo?",
+      "resposta": "Ânodo = polo negativo, ocorre OXIDAÇÃO (corrói); Cátodo = polo positivo, ocorre REDUÇÃO.",
+      "dica_memoria": "CRAO: Cátodo Reduz, Ânodo Oxida!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Quantas ligações o átomo de Carbono sempre faz?",
+      "resposta": "4 ligações covalentes (tetravalência do carbono).",
+      "dica_memoria": "Carbono = sempre 4 ligações!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual a diferença entre Alcanos, Alcenos e Alcinos?",
+      "resposta": "Alcanos = só ligações simples; Alcenos = dupla ligação; Alcinos = tripla ligação.",
+      "dica_memoria": "a-e-i → 1-2-3 ligações."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que é o Benzeno (C₆H₆)?",
+      "resposta": "Hidrocarboneto aromático de anel com 6 carbonos e ligações duplas conjugadas (ressonância).",
+      "dica_memoria": "Base dos compostos aromáticos."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Como identificar um Álcool, Aldeído, Cetona e Ácido Carboxílico?",
+      "resposta": "Álcool: -OH em C saturado; Aldeído: -CHO na ponta; Cetona: -CO- entre carbonos; Ácido: -COOH.",
+      "dica_memoria": "COOH = ácido carboxílico."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual a diferença entre Álcool e Fenol?",
+      "resposta": "No Álcool a hidroxila (-OH) liga-se a carbono saturado; no Fenol liga-se diretamente ao anel aromático.",
+      "dica_memoria": "OH no anel = Fenol."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual é a reação de Esterificação?",
+      "resposta": "Ácido Carboxílico + Álcool ⇌ Éster + Água (responsável por aromas/essências).",
+      "dica_memoria": "Éster tem cheiro de frutas."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que é Saponificação?",
+      "resposta": "Reação de um éster (gordura/óleo) com base forte (NaOH) formando SABÃO (sal orgânico) + glicerol.",
+      "dica_memoria": "Por isso extintor Classe K usa agente alcalino que saponifica o óleo!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que são Isômeros?",
+      "resposta": "Compostos com a MESMA fórmula molecular, mas estruturas diferentes e propriedades diferentes.",
+      "dica_memoria": "Mesma fórmula, desenho diferente."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que é o GLP (gás de cozinha) e o GNV?",
+      "resposta": "GLP = mistura de Propano (C₃H₈) e Butano (C₄H₁₀), mais denso que o ar (acumula no chão!); GNV = Metano (CH₄), mais leve que o ar (sobe!).",
+      "dica_memoria": "Vazou GLP? Fica rente ao piso!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Por que o gás de cozinha tem cheiro forte se propano/butano são inodoros?",
+      "resposta": "Adiciona-se mercaptana (composto de enxofre) justamente para permitir detectar vazamentos pelo olfato.",
+      "dica_memoria": "Segurança preventiva."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que é Meia-Vida (t₁/₂) na Radioatividade?",
+      "resposta": "Tempo necessário para que metade dos átomos radioativos de uma amostra se desintegre.",
+      "dica_memoria": "Após 3 meias-vidas resta (1/2)³ = 1/8."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual o poder de penetração das radiações Alfa (α), Beta (β) e Gama (γ)?",
+      "resposta": "Alfa: baixo (papel para); Beta: médio (alumínio para); Gama: altíssimo (exige chumbo/concreto espesso).",
+      "dica_memoria": "Gama = onda eletromagnética super penetrante."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual a diferença entre Fissão Nuclear e Fusão Nuclear?",
+      "resposta": "Fissão = quebra núcleo pesado (usinas/bomba atômica); Fusão = une núcleos leves (Sol/estrelas).",
+      "dica_memoria": "Fissão divide; Fusão une."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que é o Princípio de Le Chatelier (Equilíbrio Químico)?",
+      "resposta": "Quando um equilíbrio sofre perturbação (T, P ou concentração), o sistema desloca-se no sentido de minimizar essa alteração.",
+      "dica_memoria": "Sistema sempre 'reage' contra a mudança."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que é um Óxido Anfótero?",
+      "resposta": "Óxido que se comporta como ácido frente a base e como base frente a ácido (ex.: Al₂O₃, ZnO).",
+      "dica_memoria": "Alumínio e Zinco = anfóteros clássicos."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual é a geometria molecular da água (H₂O) e do CO₂?",
+      "resposta": "H₂O é ANGULAR (polar, devido aos pares livres no oxigênio); CO₂ é LINEAR (apolar).",
+      "dica_memoria": "Água angular = polar!"
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que é Efeito Estufa intensificado?",
+      "resposta": "Retenção excessiva de radiação infravermelha por gases como CO₂, CH₄ (metano) e N₂O, elevando a temperatura média global.",
+      "dica_memoria": "Natural é bom; excesso aquece demais."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "O que destrói a Camada de Ozônio (O₃)?",
+      "resposta": "Gases CFCs (clorofluorcarbonetos), que liberam radicais de cloro na estratosfera.",
+      "dica_memoria": "Camada de ozônio filtra radiação UV."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Qual o estado físico dos 3 processos: Fusão, Vaporização e Sublimação?",
+      "resposta": "Fusão: sólido→líquido; Vaporização: líquido→gás; Sublimação: sólido→gás direto (ex.: gelo seco / naftalina).",
+      "dica_memoria": "Sublimação pula o estado líquido."
+    },
+    {
+      "disciplina": "Química",
+      "pergunta": "Por que o extintor de CO₂ resfria e abafa o fogo?",
+      "resposta": "Sai em baixíssima temperatura (resfriamento parcial) e, por ser mais denso que o ar, expulsa o oxigênio ao redor da chama (abafamento).",
+      "dica_memoria": "Ideal para Classe B e C (não deixa resíduo)."
+    }
+  ],
+  "Biologia": [
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a diferença fundamental entre célula Procarionte e Eucarionte?",
+      "resposta": "Procarionte (bactérias) não possui carioteca (núcleo organizado) nem organelas membranosas; Eucarionte possui ambos.",
+      "dica_memoria": "Ambas possuem ribossomos e DNA!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a função das Mitocôndrias?",
+      "resposta": "Respiração celular aeróbica e produção de energia (ATP).",
+      "dica_memoria": "Mitocôndria = usina de ATP."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a função dos Ribossomos?",
+      "resposta": "Síntese de proteínas (presentes em procariontes e eucariontes).",
+      "dica_memoria": "Ribossomo = fábrica de proteína."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a função dos Lisossomos?",
+      "resposta": "Digestão intracelular (enzimas digestivas) e autofagia.",
+      "dica_memoria": "Lisossomo = lixeiro/estômago celular."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a função do Complexo Golgiense?",
+      "resposta": "Empacotamento, modificação e secreção de substâncias (forma o acrossomo do espermatozoide).",
+      "dica_memoria": "Golgi = Correios da célula."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a diferença entre Retículo Endoplasmático Rugoso e Liso?",
+      "resposta": "Rugoso tem ribossomos aderidos (síntese proteica); Liso produz lipídios e realiza desintoxicação (fígado).",
+      "dica_memoria": "Rugoso = proteína; Liso = lipídio/detox."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "O que é Osmose?",
+      "resposta": "Passagem de ÁGUA pela membrana semipermeável do meio menos concentrado (hipotônico) para o mais concentrado (hipertônico), sem gasto de ATP.",
+      "dica_memoria": "Água corre para onde tem mais soluto!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "O que é a Bomba de Sódio e Potássio?",
+      "resposta": "Transporte ATIVO (gasta ATP) que bombeia 3 Na⁺ para fora e 2 K⁺ para dentro contra o gradiente.",
+      "dica_memoria": "Ativo = gasta ATP."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a diferença entre Mitose e Meiose?",
+      "resposta": "Mitose gera 2 células idênticas (2n→2n, crescimento/cicatrização); Meiose gera 4 células haploides diferentes (2n→n, gametas).",
+      "dica_memoria": "Mitose mantém; Meiose reduz à metade."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "O que é a Hematose e onde ela ocorre?",
+      "resposta": "Troca gasosa (sangue libera CO₂ e absorve O₂) que ocorre nos ALVÉOLOS pulmonares por difusão.",
+      "dica_memoria": "Alvéolos = local da hematose."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a diferença funcional entre Artérias e Veias?",
+      "resposta": "Artérias SAEM do coração (parede espessa, alta pressão); Veias CHEGAM ao coração (possuem válvulas contra refluxo).",
+      "dica_memoria": "Artéria = Afasta; Veia = Volta."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual tipo de sangue passa pela Artéria Pulmonar e pelas Veias Pulmonares?",
+      "resposta": "Artéria Pulmonar leva sangue VENOSO aos pulmões; Veias Pulmonares trazem sangue ARTERIAL dos pulmões ao coração.",
+      "dica_memoria": "Exceção clássica de prova!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Quais são os 3 elementos figurados do sangue e suas funções?",
+      "resposta": "Hemácias (transporte O₂), Leucócitos (defesa imunológica) e Plaquetas (coagulação sanguínea).",
+      "dica_memoria": "Plaquetas estancam sangramentos."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "O que ocorre com o diafragma na inspiração e na expiração?",
+      "resposta": "Inspiração: diafragma CONTRAI e DESCE (aumenta volume torácico); Expiração: RELAXA e SOBE.",
+      "dica_memoria": "Inspiração é ativa; expiração normal é passiva."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a diferença entre Sistema Nervoso Simpático e Parassimpático?",
+      "resposta": "Simpático prepara para luta/fuga (acelera coração, dilata pupila — adrenalina); Parassimpático promove repouso e digestão.",
+      "dica_memoria": "Simpático = alerta/emergência!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual hormônio reduz a glicose no sangue e qual a eleva?",
+      "resposta": "Insulina REDUZ a glicemia (coloca glicose nas células); Glucagon ELEVA a glicemia (quebra glicogênio no fígado).",
+      "dica_memoria": "Ambos produzidos no pâncreas."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a função principal dos Rins (Néfrons)?",
+      "resposta": "Filtração do sangue, eliminação de excretas nitrogenadas (ureia) e regulação hídrica/pressão arterial.",
+      "dica_memoria": "Néfron = unidade funcional do rim."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a diferença entre Vacina e Soro?",
+      "resposta": "Vacina (ativa): contém antígeno, preventiva, gera memória. Soro (passiva): contém anticorpos prontos, curativo/urgência, sem memória.",
+      "dica_memoria": "Picada de cobra = SORO!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Antibióticos funcionam contra gripes, resfriados ou dengue?",
+      "resposta": "Não! Antibióticos combatem apenas BACTÉRIAS; gripe e dengue são causadas por VÍRUS.",
+      "dica_memoria": "Vírus não morre com antibiótico."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Quais doenças são transmitidas pelo mosquito Aedes aegypti?",
+      "resposta": "Dengue, Zika, Chikungunya e Febre Amarela urbana.",
+      "dica_memoria": "Vetor viral clássico no Brasil."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Como se contrai Leptospirose (risco em resgates em enchentes!)?",
+      "resposta": "Contato de pele/mucosas com água ou lama contaminada pela urina de ratos infectados (bactéria Leptospira).",
+      "dica_memoria": "Uso de EPI em alagamentos é vital!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual o agente causador e vetor da Doença de Chagas?",
+      "resposta": "Protozoário Trypanosoma cruzi, transmitido pelas fezes do inseto barbeiro (ou ingestão de açaí/caldo de cana contaminados).",
+      "dica_memoria": "Não é pela picada, é pelas fezes!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual o agente causador e vetor da Malária?",
+      "resposta": "Protozoário Plasmodium, transmitido pela picada da fêmea do mosquito Anopheles (mosquito-prego).",
+      "dica_memoria": "Febre intermitente na Amazônia."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Como ocorre a transmissão da Esquistossomose ('barriga d'água')?",
+      "resposta": "Pelo contato com água doce contendo larvas cercárias liberadas por caramujos Biomphalaria (verme Schistosoma mansoni).",
+      "dica_memoria": "Lagoas de coceira."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a diferença entre DNA e RNA?",
+      "resposta": "DNA: fita dupla, desoxirribose, bases A-T-C-G. RNA: fita simples, ribose, bases A-U-C-G (Uracila no lugar de Timina).",
+      "dica_memoria": "RNA tem Uracila (U)."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual é o Dogma Central da Biologia Molecular?",
+      "resposta": "DNA → (transcrição) → RNA → (tradução) → Proteína.",
+      "dica_memoria": "Transcrição no núcleo; Tradução nos ribossomos."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "No sistema ABO, quem é o doador universal e o receptor universal?",
+      "resposta": "Doador universal: O negativo (sem antígenos A, B, Rh). Receptor universal: AB positivo.",
+      "dica_memoria": "O- doa pra todos; AB+ recebe de todos."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "O que é Eritroblastose Fetal (Doença Hemolítica do Recém-Nascido)?",
+      "resposta": "Ocorre quando mãe Rh⁻ gera 2º filho Rh⁺ (após sensibilização), produzindo anticorpos anti-Rh que destroem hemácias do feto.",
+      "dica_memoria": "Prevenção: soro anti-Rh após o 1º parto."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "O que diferencia Genótipo de Fenótipo?",
+      "resposta": "Genótipo é a carga genética (ex.: Aa); Fenótipo são as características observáveis (Genótipo + Ambiente).",
+      "dica_memoria": "Bronzeado muda fenótipo, não genótipo."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Na 1ª Lei de Mendel, qual a proporção fenotípica do cruzamento Aa × Aa?",
+      "resposta": "3:1 (75% dominante [AA/Aa] e 25% recessivo [aa]).",
+      "dica_memoria": "Proporção genotípica: 1:2:1."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a equação resumida da Fotossíntese?",
+      "resposta": "6 CO₂ + 6 H₂O + Luz → C₆H₁₂O₆ (glicose) + 6 O₂ (ocorre nos cloroplastos).",
+      "dica_memoria": "O O₂ liberado vem da quebra da ÁGUA!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual o papel dos Decompositores nos ecossistemas?",
+      "resposta": "Bactérias e fungos reciclam a matéria orgânica morta em nutrientes inorgânicos para os produtores.",
+      "dica_memoria": "Fecham o ciclo da matéria."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Por que o fluxo de energia numa cadeia alimentar é unidirecional e decrescente?",
+      "resposta": "Porque grande parte da energia é perdida como calor na respiração a cada nível trófico.",
+      "dica_memoria": "Pirâmide de energia NUNCA é invertida!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "O que é Magnificação Trófica (Bioacumulação)?",
+      "resposta": "Acúmulo crescente de substâncias tóxicas não biodegradáveis (ex.: mercúrio, DDT) nos predadores do topo da cadeia.",
+      "dica_memoria": "Topo da cadeia acumula mais veneno!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "O que é Eutrofização de lagos e rios?",
+      "resposta": "Excesso de nutrientes (esgoto/fertilizantes) → explosão de algas → morte/decomposição consome todo o O₂ → mortandade de peixes.",
+      "dica_memoria": "Falta de O₂ mata os peixes."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a diferença entre Mutualismo e Comensalismo?",
+      "resposta": "Mutualismo: ambos se beneficiam em associação obrigatória (+/+); Comensalismo: um se beneficia sem prejudicar o outro (+/0).",
+      "dica_memoria": "Liquens = mutualismo; Rêmora/tubarão = comensalismo."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "O que é Fixação de Nitrogênio no Ciclo do Nitrogênio?",
+      "resposta": "Conversão do gás N₂ atmosférico em amônia por bactérias (como Rhizobium nas raízes de leguminosas).",
+      "dica_memoria": "Plantas não absorvem N₂ puro do ar!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Quais são os 6 Biomas continentais do Brasil?",
+      "resposta": "Amazônia, Cerrado, Caatinga, Mata Atlântica, Pampa e Pantanal.",
+      "dica_memoria": "Cerrado = savana mais biodiversa; Caatinga = exclusivo do BR."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Quais adaptações as plantas do Cerrado têm ao fogo natural?",
+      "resposta": "Cascas grossas (súber), troncos retorcidos e raízes profundas que permitem rebrota após queimadas naturais.",
+      "dica_memoria": "Cerrado evoluiu com fogo natural sazonal."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a diferença entre Briófitas, Pteridófitas, Gimnospermas e Angiospermas?",
+      "resposta": "Briófitas: avasculares (musgos); Pteridófitas: vasos (samambaias); Gimnospermas: sementes nuas (pinheiro); Angiospermas: flores e FRUTOS!",
+      "dica_memoria": "Só Angiosperma tem fruto!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a diferença entre Seleção Natural (Darwin) e Lamarckismo?",
+      "resposta": "Darwin: o ambiente seleciona variações preexistentes mais adaptadas; Lamarck: uso/desuso e herança de características adquiridas (refutado).",
+      "dica_memoria": "Ambiente seleciona, não cria a mutação!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Quais são os 4 tecidos básicos do corpo humano?",
+      "resposta": "Epitelial (revestimento/glândulas), Conjuntivo (sustentação/sangue/ossos), Muscular (movimento) e Nervoso (impulsos).",
+      "dica_memoria": "Sangue e osso são tecidos conjuntivos!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Quais os 3 tipos de tecido muscular?",
+      "resposta": "Estriado Esquelético (voluntário — TAF!), Estriado Cardíaco (involuntário, coração) e Liso (involuntário, vísceras/vasos).",
+      "dica_memoria": "Só esquelético é voluntário."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Por que a pele atua como primeira barreira contra infecções e desidratação?",
+      "resposta": "Epiderme queratinizada impede entrada de patógenos e perda excessiva de água (por isso grandes queimados têm alto risco de choque e infecção!).",
+      "dica_memoria": "Queimadura grave = risco de choque hipovolêmico!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "O que são Vitaminas Lipossolúveis vs Hidrossolúveis?",
+      "resposta": "Lipossolúveis: A, D, E, K (estocadas na gordura); Hidrossolúveis: Complexo B e Vitamina C.",
+      "dica_memoria": "K-E-D-A são lipossolúveis!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual vitamina atua na coagulação sanguínea e qual atua na visão?",
+      "resposta": "Vitamina K = coagulação; Vitamina A = visão (falta causa cegueira noturna); Vitamina D = absorção de cálcio.",
+      "dica_memoria": "K de Koagulação!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual a diferença entre Digestão Mecânica e Química?",
+      "resposta": "Mecânica fragmenta fisicamente (mastigação, peristaltismo); Química quebra moléculas por enzimas (amilase, pepsina, lipase).",
+      "dica_memoria": "Amilase salivar inicia digestão do amido na boca."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Onde atua a Bile e qual sua função?",
+      "resposta": "Produzida no fígado (armazenada na vesícula), atua no duodeno EMULSIFICANDO gorduras (não tem enzimas digestivas!).",
+      "dica_memoria": "Bile age como detergente nas gorduras!"
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "O que é Homeostase?",
+      "resposta": "Capacidade do organismo manter seu meio interno equilibrado (temperatura, pH, glicemia) mesmo com variações externas.",
+      "dica_memoria": "Equilíbrio interno vital."
+    },
+    {
+      "disciplina": "Biologia",
+      "pergunta": "Qual é a função do Baço e dos Linfonodos?",
+      "resposta": "Defesa imunológica (produção/maturação de linfócitos) e, no baço, filtração do sangue e destruição de hemácias velhas.",
+      "dica_memoria": "Parte do sistema linfático."
+    }
+  ],
+  "Direito Constitucional": [
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quais são os 5 fundamentos da República (Art. 1º — SO-CI-DI-VA-PLU)?",
+      "resposta": "Soberania, Cidadania, Dignidade da pessoa humana, Valores sociais do trabalho e da livre iniciativa, Pluralismo político.",
+      "dica_memoria": "SO-CI-DI-VA-PLU."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quais são os 4 objetivos fundamentais da República (Art. 3º — CON-GA-ER-PRO)?",
+      "resposta": "Construir sociedade livre/justa/solidária; Garantir desenvolvimento; Erradicar pobreza/reduzir desigualdades; Promover o bem de todos sem preconceitos.",
+      "dica_memoria": "Objetivos são sempre VERBOS!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quais são os 3 Poderes da União (Art. 2º)?",
+      "resposta": "Legislativo, Executivo e Judiciário — independentes e harmônicos entre si.",
+      "dica_memoria": "Independência + Harmonia."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quando se pode entrar na casa de alguém SEM consentimento (Art. 5º, XI)?",
+      "resposta": "A qualquer hora (dia ou noite): flagrante delito, desastre ou prestar socorro. Por ordem judicial: SOMENTE DURANTE O DIA.",
+      "dica_memoria": "Desastre/socorro (bombeiro!) = 24h!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quais crimes são inafiançáveis e IMPRESCRITÍVEIS (Art. 5º)?",
+      "resposta": "Racismo (XLII) e Ação de grupos armados contra a ordem constitucional e o Estado Democrático (XLIV).",
+      "dica_memoria": "Mnemônico: RAÇÃO!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quais crimes são inafiançáveis e insuscetíveis de graça ou anistia (Art. 5º, XLIII)?",
+      "resposta": "Tortura, Tráfico ilícito de entorpecentes, Terrorismo e crimes Hediondos.",
+      "dica_memoria": "Mnemônico: 3T + H!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "A criação de associações depende de autorização estatal (Art. 5º, XVIII)?",
+      "resposta": "Não! Independe de autorização, sendo vedada a interferência estatal em seu funcionamento (proibida a paramilitar).",
+      "dica_memoria": "Dissolução compulsória só por sentença transitada em julgado."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual a diferença entre direito de reunião e de associação?",
+      "resposta": "Reunião: pacífica, sem armas, em local aberto ao público, independe de autorização (basta prévio aviso!).",
+      "dica_memoria": "Aviso prévio ≠ autorização!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quando cabe Habeas Corpus (HC)?",
+      "resposta": "Sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua LIBERDADE DE LOCOMOÇÃO (gratuito!).",
+      "dica_memoria": "HC = ir e vir."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quando cabe Habeas Data (HD)?",
+      "resposta": "Para assegurar o conhecimento ou retificação de informações PESSOAIS constantes em bancos de dados governamentais ou de caráter público (gratuito!).",
+      "dica_memoria": "HD = Dados pessoais do próprio impetrante."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quando cabe Mandado de Segurança (MS)?",
+      "resposta": "Para proteger direito líquido e certo NÃO amparado por HC ou HD, contra ilegalidade ou abuso de poder de autoridade.",
+      "dica_memoria": "MS = subsidiário (prova pré-constituída)."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quem pode propor Ação Popular (Art. 5º, LXXIII)?",
+      "resposta": "Qualquer CIDADÃO (eleitor em dia com direitos políticos) para anular ato lesivo ao patrimônio público, moralidade ou meio ambiente.",
+      "dica_memoria": "Pessoa jurídica NÃO pode propor Ação Popular!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Há pena de morte no Brasil?",
+      "resposta": "Regra: proibida. Exceção única: em caso de guerra declarada (Art. 5º, XLVII, 'a').",
+      "dica_memoria": "Proibidas perpétua, trabalhos forçados, banimento e cruéis."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Brasileiro NATO pode ser extraditado?",
+      "resposta": "Nunca! Em nenhuma hipótese (Art. 5º, LI).",
+      "dica_memoria": "Nato nunca sai extraditado."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quando o brasileiro NATURALIZADO pode ser extraditado?",
+      "resposta": "Por crime comum praticado ANTES da naturalização, ou por tráfico ilícito de drogas a QUALQUER tempo.",
+      "dica_memoria": "Tráfico = a qualquer tempo."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quais cargos são privativos de Brasileiro Nato (Art. 12, §3º)?",
+      "resposta": "Presidente e Vice, Pres. Câmara, Pres. Senado, Min. STF, Carreira Diplomática, Oficial das Forças Armadas e Ministro da Defesa.",
+      "dica_memoria": "MP3.COM!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Para quem o voto é obrigatório e para quem é facultativo (Art. 14)?",
+      "resposta": "Obrigatório: maiores de 18 anos. Facultativo: analfabetos, maiores de 70 anos e maiores de 16 e menores de 18.",
+      "dica_memoria": "Conscritos durante serviço militar obrigatório são inalistáveis!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quais são as idades mínimas para cargos eletivos (Art. 14, §3º)?",
+      "resposta": "35 (Pres./Senador), 30 (Governador), 21 (Deputado/Prefeito), 18 (Vereador).",
+      "dica_memoria": "Telefone do político: 35-30-21-18!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quais são os 5 princípios expressos da Administração Pública (Art. 37)?",
+      "resposta": "Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência.",
+      "dica_memoria": "LIMPE."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual o prazo de validade de um concurso público (Art. 37, III)?",
+      "resposta": "Até 2 anos, prorrogável UMA vez por igual período.",
+      "dica_memoria": "Se foi 1 ano, prorroga por +1 ano."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quando é permitida acumulação remunerada de cargos públicos (Art. 37, XVI)?",
+      "resposta": "Havendo compatibilidade de horários: 2 de professor; 1 de professor + 1 técnico/científico; ou 2 de saúde com profissões regulamentadas.",
+      "dica_memoria": "Regra geral é vedada; essas são as exceções!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Militares estaduais (PM/CBM) podem acumular cargo de professor ou saúde?",
+      "resposta": "Sim! A EC 101/2019 estendeu o art. 37, XVI aos militares dos Estados/DF, com prevalência da atividade militar.",
+      "dica_memoria": "Cai demais em provas de CBM!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Militar da ativa pode fazer greve ou sindicalizar-se?",
+      "resposta": "Não! A Constituição proíbe expressamente sindicalização e greve aos militares (Art. 142, §3º, IV c/c Art. 42).",
+      "dica_memoria": "Disciplina e hierarquia impedem greve."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Militar da ativa pode filiar-se a partido político?",
+      "resposta": "Não! Enquanto em serviço ativo é proibida a filiação partidária (Art. 142, §3º, V).",
+      "dica_memoria": "Pode concorrer se preencher requisitos do Art. 14, §8º."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "O que diz o Art. 142, §2º sobre Habeas Corpus em punições disciplinares militares?",
+      "resposta": "Não caberá habeas corpus em relação a punições disciplinares militares (salvo análise de LEGALIDADE/competência, segundo o STF).",
+      "dica_memoria": "Não cabe quanto ao mérito da punição."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quem compõe o rol dos órgãos de Segurança Pública no Art. 144 da CF/88?",
+      "resposta": "PF, PRF, PFF, Polícias Civis, Polícias Militares e Corpos de Bombeiros Militares, e Polícias Penais (federal, estaduais e distrital).",
+      "dica_memoria": "Rol taxativo (6 incisos)."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual a atribuição constitucional expressa dos Corpos de Bombeiros Militares (Art. 144, §5º)?",
+      "resposta": "Além das atribuições definidas em lei, incumbe a execução de atividades de DEFESA CIVIL.",
+      "dica_memoria": "CBM = Defesa Civil!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "A quem são subordinados as PMs e os CBMs (Art. 144, §6º)?",
+      "resposta": "Aos Governadores dos Estados, do Distrito Federal e dos Territórios — sendo forças auxiliares e reserva do Exército.",
+      "dica_memoria": "Reserva do EXÉRCITO (nunca Marinha/FAB)."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual a competência constitucional da União sobre o CBMDF (Art. 21, XIV)?",
+      "resposta": "Organizar e manter a Polícia Civil, Polícia Penal, PM e o Corpo de Bombeiros Militar do Distrito Federal.",
+      "dica_memoria": "União mantém; Governador do DF comanda."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual a função constitucional das Guardas Municipais (Art. 144, §8º)?",
+      "resposta": "Proteção de bens, serviços e instalações do Município, conforme dispuser a lei.",
+      "dica_memoria": "Municípios podem constituir (facultativo)."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual a diferença entre Polícia Judiciária e Polícia Ostensiva?",
+      "resposta": "Judiciária (PC/PF) investiga infrações penais; Ostensiva (PM) realiza policiamento preventivo e preservação da ordem pública.",
+      "dica_memoria": "PC apura crimes (exceto os militares!)."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "A Polícia Civil apura infrações penais militares?",
+      "resposta": "Não! O Art. 144, §4º ressalva expressamente a competência da União e exclui as infrações penais militares.",
+      "dica_memoria": "Crime militar → IPM (Polícia Judiciária Militar)."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "O que são Cláusulas Pétreas (Art. 60, §4º)?",
+      "resposta": "Não será objeto de deliberação PEC tendente a abolir: Forma federativa; Voto direto/secreto/universal/periódico; Separação dos Poderes; Direitos e garantias individuais.",
+      "dica_memoria": "FO-VO-SE-DI!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual o quórum para aprovar uma Emenda Constitucional (PEC)?",
+      "resposta": "2 turnos em cada Casa do Congresso (Câmara e Senado), por 3/5 dos votos dos respectivos membros.",
+      "dica_memoria": "2 turnos × 2 Casas × 3/5."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual a diferença entre Estado de Defesa e Estado de Sítio?",
+      "resposta": "Estado de Defesa: locais restritos e determinados (calamidade/instabilidade), decretado pelo Presidente e submetido ao Congresso em 24h. Estado de Sítio: mais grave, exige AUTORIZAÇÃO prévia do Congresso.",
+      "dica_memoria": "Defesa = comunica depois; Sítio = autorização antes!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "O que significa a Responsabilidade Civil Objetiva do Estado (Art. 37, §6º)?",
+      "resposta": "Pessoas jurídicas de direito público e prestadoras de serviço público respondem pelos danos causados por seus agentes, independentemente de culpa, assegurado regresso nos casos de dolo ou culpa.",
+      "dica_memoria": "Teoria do Risco Administrativo."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual a idade para aposentadoria compulsória do servidor público civil?",
+      "resposta": "75 anos de idade (conforme LC 152/2015).",
+      "dica_memoria": "Atenção: militares seguem regras próprias de transferência para reserva!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "O que são Direitos Sociais previstos no Art. 6º da CF/88?",
+      "resposta": "Educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência, proteção à maternidade/infância e assistência aos desamparados.",
+      "dica_memoria": "Segurança está no Art. 6º!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual o princípio do Art. 5º que proíbe criar tribunal após o fato?",
+      "resposta": "Princípio do Juiz Natural: não haverá juízo ou tribunal de exceção (Art. 5º, XXXVII).",
+      "dica_memoria": "Ninguém será processado senão pela autoridade competente."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "O que diz o princípio da anterioridade penal (Art. 5º, XXXIX)?",
+      "resposta": "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+      "dica_memoria": "Nullum crimen, nulla poena sine lege."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "A lei penal pode retroagir (Art. 5º, XL)?",
+      "resposta": "Regra: não retroage. Exceção: salvo para BENEFICIAR o réu!",
+      "dica_memoria": "Retroatividade benéfica."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Nenhuma pena passará da pessoa do condenado — qual a exceção patrimonial?",
+      "resposta": "A obrigação de reparar o dano e a decretação do perdimento de bens podem ser estendidas aos sucessores ATÉ O LIMITE DO PATRIMÔNIO TRANSFERIDO.",
+      "dica_memoria": "Herdeiro nunca paga do próprio bolso."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "O que é o Princípio da Presunção de Inocência (Art. 5º, LVII)?",
+      "resposta": "Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
+      "dica_memoria": "Trânsito em julgado = não cabe mais recurso."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Quando a prisão de alguém é admitida constitucionalmente (Art. 5º, LXI)?",
+      "resposta": "Em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, SALVO nos casos de transgressão militar ou crime propriamente militar definidos em lei!",
+      "dica_memoria": "Atenção à ressalva militar no inciso LXI!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "São admissíveis no processo provas obtidas por meios ilícitos?",
+      "resposta": "Não! São inadmissíveis (Art. 5º, LVI — Teoria dos Frutos da Árvore Envenenada).",
+      "dica_memoria": "Prova ilícita contamina as derivadas."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual a competência da Justiça Militar Estadual (Art. 125, §4º)?",
+      "resposta": "Processar e julgar os militares dos Estados nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares militares (ressalvada competência do Júri quando vítima for civil).",
+      "dica_memoria": "Crime doloso contra vida de civil → Tribunal do Júri!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "O que diz o Art. 225 sobre o Meio Ambiente?",
+      "resposta": "Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo, impondo-se ao Poder Público e à coletividade o dever de defendê-lo.",
+      "dica_memoria": "Base ambiental da atuação contra incêndios florestais."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "Qual a diferença entre Lei Complementar e Lei Ordinária?",
+      "resposta": "Lei Complementar exige maioria ABSOLUTA e trata de matérias expressamente reservadas na CF; Lei Ordinária exige maioria SIMPLES (relativa).",
+      "dica_memoria": "LC = maioria absoluta; LO = simples."
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "O que é Medida Provisória (Art. 62) e seu prazo?",
+      "resposta": "Editada pelo Presidente em relevância e urgência, com força de lei; prazo de 60 dias prorrogável uma vez por igual período (vedada em Direito Penal!).",
+      "dica_memoria": "MP não pode criar crimes!"
+    },
+    {
+      "disciplina": "Direito Constitucional",
+      "pergunta": "O que significa que a República Federativa do Brasil é indissolúvel (Art. 1º)?",
+      "resposta": "Não existe direito de secessão (nenhum Estado pode se separar da Federação).",
+      "dica_memoria": "Pacto federativo indissolúvel."
+    }
+  ],
+  "Direito Administrativo": [
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Quais são os 5 requisitos (elementos) do Ato Administrativo?",
+      "resposta": "Competência, Finalidade, Forma, Motivo e Objeto.",
+      "dica_memoria": "CO-FI-FO-MO-OB."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Quais elementos do Ato Administrativo são SEMPRE vinculados?",
+      "resposta": "Competência, Finalidade e Forma (Motivo e Objeto podem ser discricionários).",
+      "dica_memoria": "CO-FI-FO sempre vinculados!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Quais são os 4 atributos clássicos do Ato Administrativo?",
+      "resposta": "Presunção de legitimidade/veracidade, Autoexecutoriedade, Tipicidade e Imperatividade.",
+      "dica_memoria": "PATI."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "A presunção de legitimidade dos atos administrativos é absoluta?",
+      "resposta": "Não! É relativa (juris tantum) — admite prova em contrário pelo particular.",
+      "dica_memoria": "Inverte o ônus da prova."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é Autoexecutoriedade?",
+      "resposta": "Possibilidade de a Administração executar diretamente seus atos sem precisar de ordem judicial prévia (ex.: interdição de boate irregular pelo CBM).",
+      "dica_memoria": "Presente quando prevista em lei ou em urgência."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual a diferença entre Anulação e Revogação do ato administrativo?",
+      "resposta": "Anulação = vício de ILEGALIDADE (ex tunc — retroage; Adm ou Judiciário). Revogação = mérito/conveniência (ex nunc — não retroage; SÓ a Administração).",
+      "dica_memoria": "Súmula 473 do STF!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Pode o Poder Judiciário revogar um ato administrativo discricionário válido?",
+      "resposta": "Não! O Judiciário controla apenas a LEGALIDADE (pode anular se ilegal), nunca o mérito administrativo.",
+      "dica_memoria": "Mérito = só a própria Administração revoga."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é Convalidação de ato administrativo?",
+      "resposta": "Correção retroativa (ex tunc) de ato com vício sanável (Competência não exclusiva e Forma não essencial), sem lesão ao interesse público.",
+      "dica_memoria": "FO-CO (Forma e Competência) são convalidáveis!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que diz a Teoria dos Motivos Determinantes?",
+      "resposta": "A validade do ato vincula-se aos motivos declarados pela Administração; se forem falsos ou inexistentes, o ato é NULO (mesmo se a motivação não fosse obrigatória).",
+      "dica_memoria": "Declarou o motivo, ficou preso a ele!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que caracteriza o Desvio de Finalidade?",
+      "resposta": "Agente competente pratica ato buscando fim diverso do interesse público previsto em lei (espécie de abuso de poder → ato nulo!).",
+      "dica_memoria": "Excesso de poder = vício de competência; Desvio = vício de finalidade."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Quais são os 6 Poderes da Administração Pública?",
+      "resposta": "Vinculado, Discricionário, Hierárquico, Disciplinar, Regulamentar e de Polícia.",
+      "dica_memoria": "São poderes-deveres (irrenunciáveis!)."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é o Poder de Polícia Administrativa?",
+      "resposta": "Atividade estatal que condiciona e restringe direitos/bens individuais em favor do interesse coletivo (vistorias, alvarás, multas e interdições de SCI).",
+      "dica_memoria": "Atributos: D-A-C (Discricionariedade, Autoexecutoriedade, Coercibilidade)."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual a diferença entre Poder Disciplinar e Poder de Polícia?",
+      "resposta": "Disciplinar aplica sanções a quem tem VÍNCULO específico (servidores/contratados); Poder de Polícia alcança particulares em geral sem vínculo.",
+      "dica_memoria": "Multar prédio sem extintor = Poder de Polícia."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Quais são as prerrogativas do Poder Hierárquico?",
+      "resposta": "Dar ordens, fiscalizar, rever atos, delegar e avocar atribuições dentro da mesma pessoa jurídica.",
+      "dica_memoria": "Não existe hierarquia entre Adm Direta e Indireta!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que NÃO pode ser delegado segundo a Lei nº 9.784/1999 (Art. 13)?",
+      "resposta": "Edição de atos de caráter normativo, decisão de recursos administrativos e matérias de competência exclusiva.",
+      "dica_memoria": "Mnemônico: CE-NO-RA (Competência Exclusiva, Normativos, Recursos)!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual a diferença entre Desconcentração e Descentralização?",
+      "resposta": "Desconcentração cria ÓRGÃOS na mesma pessoa jurídica (com hierarquia); Descentralização transfere a OUTRA pessoa jurídica (sem hierarquia).",
+      "dica_memoria": "DesCONcentração = CO (dentro); DesCENtralização = cria entidade."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Quem compõe a Administração Indireta?",
+      "resposta": "Autarquias, Fundações Públicas, Empresas Públicas e Sociedades de Economia Mista.",
+      "dica_memoria": "FASE."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Como são criadas as Autarquias vs Empresas Públicas/SEM?",
+      "resposta": "Autarquias são CRIADAS diretamente por lei específica; EP e SEM têm sua criação AUTORIZADA por lei (precisam de registro).",
+      "dica_memoria": "Autarquia = criada; EP/SEM = autorizada."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual a diferença entre Empresa Pública e Sociedade de Economia Mista?",
+      "resposta": "EP: capital 100% público, qualquer forma societária, foro Justiça Federal (se federal). SEM: capital misto (>50% público), SÓ forma S/A, foro Justiça Estadual.",
+      "dica_memoria": "Caixa = EP; Banco do Brasil/Petrobras = SEM."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é o Princípio da Supremacia do Interesse Público?",
+      "resposta": "Em conflito, o interesse público prevalece sobre o interesse particular (prerrogativas estatais).",
+      "dica_memoria": "Equilibrado pela Indisponibilidade!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é o Princípio da Indisponibilidade do Interesse Público?",
+      "resposta": "O administrador não é dono da coisa pública — não pode abrir mão de bens, créditos ou direitos públicos sem autorização legal.",
+      "dica_memoria": "Impõe limites/sujeições ao gestor."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é o Princípio da Autotutela (Súmula 473 STF)?",
+      "resposta": "Poder-dever de a Administração rever seus próprios atos: anular os ilegais e revogar os inconvenientes/inoportunos, sem depender do Judiciário.",
+      "dica_memoria": "Autotutela ≠ Tutela (controle ministerial)."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é o Princípio da Impessoalidade em seus 2 sentidos?",
+      "resposta": "1) Vedação de favorecimento/perseguição (finalidade pública); 2) Proibição de promoção pessoal de autoridades em publicidade oficial.",
+      "dica_memoria": "A obra é do Estado, não do político."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual a teoria de Responsabilidade Civil adotada pelo Brasil para o Estado?",
+      "resposta": "Teoria do Risco Administrativo (objetiva: dispensa culpa, mas admite excludentes como culpa exclusiva da vítima ou força maior).",
+      "dica_memoria": "Exceção: Risco Integral (dano nuclear)."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual a responsabilidade civil do Estado por OMISSÃO?",
+      "resposta": "Em regra, subjetiva (culpa anônima / falta do serviço); exceção: objetiva quando há dever específico de guarda/custódia (presos, alunos em escola pública).",
+      "dica_memoria": "Omissão genérica = subjetiva."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "A vítima pode processar diretamente o agente público pelo dano causado em serviço?",
+      "resposta": "Segundo o STF (Tema 940), NÃO! A ação deve ser movida contra o Estado, que depois ajuíza ação regressiva contra o agente se houve dolo ou culpa.",
+      "dica_memoria": "Tese da dupla garantia (STF)."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Quais são as 5 modalidades de licitação na Nova Lei (Lei nº 14.133/2021)?",
+      "resposta": "Pregão, Concorrência, Concurso, Leilão e Diálogo Competitivo.",
+      "dica_memoria": "Tomada de Preços e Convite foram extintas!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Para que serve a modalidade Pregão na Lei 14.133/2021?",
+      "resposta": "Obrigatória para aquisição de bens e serviços COMUNS (critério menor preço ou maior desconto).",
+      "dica_memoria": "Bem/serviço comum = Pregão."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual a diferença entre Inexigibilidade e Dispensa de licitação?",
+      "resposta": "Inexigibilidade (Art. 74): competição INVIÁVEL (fornecedor exclusivo, rol exemplificativo). Dispensa (Art. 75): competição VIÁVEL, mas lei permite dispensar (emergência, baixo valor, rol taxativo).",
+      "dica_memoria": "Inexigível = impossível competir."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Na Lei 14.133/2021, qual a ordem padrão das fases de Julgamento e Habilitação?",
+      "resposta": "Primeiro ocorre o JULGAMENTO das propostas, e depois a HABILITAÇÃO apenas do licitante vencedor (salvo inversão motivada).",
+      "dica_memoria": "Inverteu a antiga Lei 8.666!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que são Cláusulas Exorbitantes nos contratos administrativos?",
+      "resposta": "Prerrogativas exclusivas da Administração (alteração unilateral, rescisão unilateral, fiscalização, aplicação de sanções) que não existiriam em contratos privados.",
+      "dica_memoria": "Decorrem da supremacia do interesse público."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é a exceção do contrato não cumprido nos contratos administrativos?",
+      "resposta": "Na Lei 14.133/2021, o contratado só pode suspender/extinguir por atraso de pagamento da Administração superior a 2 MESES.",
+      "dica_memoria": "Na 8.666 eram 90 dias; na 14.133 são 2 meses!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual a diferença entre Permissão e Concessão de serviço público?",
+      "resposta": "Concessão: contrato bilateral por concorrência/diálogo competitivo, só pessoa jurídica/consórcio. Permissão: delegação a título precário, contrato de adesão, pode ser pessoa física ou jurídica.",
+      "dica_memoria": "Ambas exigem licitação prévia!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual a diferença entre Cargo, Emprego e Função Pública?",
+      "resposta": "Cargo = regime estatutário (efetivo ou comissão); Emprego = regime celetista (CLT); Função = atribuições (ex.: função de confiança exclusiva de efetivos).",
+      "dica_memoria": "Função de confiança = só servidor efetivo!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual a diferença entre Provimento Originário e Derivado?",
+      "resposta": "Originário: nomeação (primeiro vínculo via concurso ou comissão). Derivado: depende de vínculo anterior (readaptação, reversão, aproveitamento, reintegração, recondução).",
+      "dica_memoria": "Único originário = Nomeação!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é Reintegração vs Reversão vs Readaptação?",
+      "resposta": "Reintegração = retorno do demitido ilegalmente; Reversão = retorno do aposentado; Readaptação = nova função por limitação física/mental.",
+      "dica_memoria": "Reversão = velhinho voltando da aposentadoria!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é Recondução?",
+      "resposta": "Retorno do servidor estável ao cargo anterior por inabilitação em estágio probatório de outro cargo ou reintegração do anterior ocupante.",
+      "dica_memoria": "Só para servidor já estável!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Após quanto tempo de efetivo exercício o servidor civil adquire Estabilidade?",
+      "resposta": "3 anos de efetivo exercício em cargo efetivo + aprovação em avaliação especial de desempenho (Art. 41 CF).",
+      "dica_memoria": "Concurso + 3 anos + avaliação."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "As instâncias civil, penal e administrativa são independentes?",
+      "resposta": "Sim! Exceção: absolvição penal por INEXISTÊNCIA DO FATO ou NEGATIVA DE AUTORIA vincula e afasta a punição administrativa e civil.",
+      "dica_memoria": "Falta de provas no penal NÃO absolve no administrativo!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é Improbidade Administrativa (Lei 8.429/92 atualizada pela 14.230/21)?",
+      "resposta": "Ato DOLOSO que cause enriquecimento ilícito, prejuízo ao erário ou atente contra princípios da Administração (não existe mais improbidade culposa!).",
+      "dica_memoria": "Lei 14.230/21 exige DOLO específico!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Improbidade administrativa tem natureza penal?",
+      "resposta": "Não! Tem natureza CÍVEL/político-administrativa (sem prejuízo da ação penal cabível).",
+      "dica_memoria": "Suspensão direitos políticos, perda da função, multa."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual a classificação dos Bens Públicos (Código Civil Art. 99)?",
+      "resposta": "Uso Comum do Povo (praças, praias, ruas), Uso Especial (quartéis, hospitais, viaturas) e Dominicais (terrenos sem destinação).",
+      "dica_memoria": "Quartel do CBM = Bem de Uso Especial!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Bens públicos podem ser adquiridos por usucapião?",
+      "resposta": "Nunca! Todos os bens públicos são IMPRESCRITÍVEIS e IMPENHORÁVEIS (Art. 183 §3º e 191 CF).",
+      "dica_memoria": "Usucapião em bem público = proibido."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Quais bens públicos podem ser alienados (vendidos)?",
+      "resposta": "Apenas bens DOMINICAIS (desafetados), cumpridos os requisitos legais. Uso comum e uso especial são inalienáveis enquanto afetados.",
+      "dica_memoria": "Precisa desafetar antes de vender!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "Qual o prazo decadencial para a Administração Federal anular atos favoráveis ao administrado (Lei 9.784/99)?",
+      "resposta": "5 anos contados da prática do ato, salvo comprovada má-fé.",
+      "dica_memoria": "Segurança jurídica (Art. 54)."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é o Princípio da Razoabilidade e Proporcionalidade?",
+      "resposta": "Exige adequação, necessidade e equilíbrio entre o meio empregado pela Administração e a finalidade pública (veda excessos nas sanções).",
+      "dica_memoria": "Não se usa canhão para matar mosca."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é o Princípio da Continuidade do Serviço Público?",
+      "resposta": "Os serviços públicos essenciais (como bombeiros e saúde) não podem sofrer interrupção indevida.",
+      "dica_memoria": "Justifica restrições à greve e cláusulas exorbitantes."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é Desapropriação por Necessidade/Utilidade Pública?",
+      "resposta": "Intervenção supressiva na propriedade mediante prévia e justa indenização em dinheiro (regra geral).",
+      "dica_memoria": "Diferente da Requisição Administrativa (uso temporário em perigo iminente, indenização posterior se houver dano!)."
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é Requisição Administrativa (Art. 5º, XXV CF)?",
+      "resposta": "No caso de iminente perigo público (incêndio/enchente!), a autoridade competente pode usar propriedade particular, assegurada indenização ULTERIOR, se houver dano.",
+      "dica_memoria": "Muito usada em grandes operações de Bombeiros!"
+    },
+    {
+      "disciplina": "Direito Administrativo",
+      "pergunta": "O que é Controle Externo da Administração Pública?",
+      "resposta": "Exercido pelo Poder Legislativo com auxílio do Tribunal de Contas (TCU/TCEs) e pelo Poder Judiciário quando provocado.",
+      "dica_memoria": "Controle Interno é da própria Administração."
+    }
+  ],
+  "Legislação, APH e Bombeiros": [
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual lei instituiu a Lei Orgânica Nacional das PMs e CBMs?",
+      "resposta": "Lei Federal nº 14.751/2023.",
+      "dica_memoria": "Marco nacional das corporações militares estaduais."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Quais são os 2 pilares constitucionais da organização militar?",
+      "resposta": "Hierarquia e Disciplina.",
+      "dica_memoria": "Base de todos os estatutos militares."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Hierarquia Militar?",
+      "resposta": "Ordenação da autoridade em níveis diferentes, por postos (oficiais) e graduações (praças).",
+      "dica_memoria": "Posto = Oficial; Graduação = Praça."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Disciplina Militar?",
+      "resposta": "Rigorosa observância e acatamento integral das leis, regulamentos, normas e disposições que fundamentam o organismo militar.",
+      "dica_memoria": "Obediência consciente e voluntária."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual a diferença entre Posto e Graduação?",
+      "resposta": "Posto é o grau hierárquico do OFICIAL (conferido por ato do Governador); Graduação é o grau hierárquico da PRAÇA.",
+      "dica_memoria": "Soldado/Cabo/Sargento = Graduação; Tenente/Capitão = Posto."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Quais são os 4 elementos do Tetraedro do Fogo?",
+      "resposta": "Combustível, Comburente (em regra O₂), Calor (energia de ativação) e Reação em Cadeia.",
+      "dica_memoria": "Tire qualquer 1 dos 4 e o fogo apaga!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Quais são os 4 métodos de extinção de incêndio?",
+      "resposta": "Resfriamento (retira calor), Abafamento (retira oxigênio), Isolamento (retira combustível) e Quebra da Reação em Cadeia (extinção química).",
+      "dica_memoria": "Cada método ataca 1 face do tetraedro."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que caracteriza um incêndio Classe A e qual o melhor extintor?",
+      "resposta": "Materiais sólidos fibrosos que queimam em superfície e profundidade deixando brasas (madeira, papel, tecido). Melhor: Água (resfriamento).",
+      "dica_memoria": "A = Água / Sólidos."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que caracteriza um incêndio Classe B e qual extintor usar?",
+      "resposta": "Líquidos e gases inflamáveis que queimam em superfície sem deixar resíduo (gasolina, óleo, GLP). Usar: Espuma, PQS ou CO₂ (abafamento).",
+      "dica_memoria": "Nunca use jato pleno de água em Classe B!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que caracteriza um incêndio Classe C e qual extintor usar?",
+      "resposta": "Equipamentos elétricos energizados. Usar agentes NÃO condutores: CO₂ ou Pó Químico Seco (PQS).",
+      "dica_memoria": "C = Corrente elétrica!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que caracteriza um incêndio Classe D?",
+      "resposta": "Metais pirofóricos/combustíveis (magnésio, sódio, potássio, titânio). Exige pós especiais secos (jamais água!).",
+      "dica_memoria": "Água reage violentamente com Classe D."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que caracteriza um incêndio Classe K?",
+      "resposta": "Óleos e gorduras vegetais/animais em cozinhas industriais. Extintor Classe K (acetato de potássio — saponificação/abafamento).",
+      "dica_memoria": "K = Kitchen (cozinha)."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Flashover (Ignição Generalizada)?",
+      "resposta": "Transição súbita em que todos os combustíveis de um ambiente confinado atingem a temperatura de ignição simultaneamente.",
+      "dica_memoria": "Fenômeno extremo de incêndio estrutural."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Backdraft (Explosão Ambiental)?",
+      "resposta": "Explosão súbita causada pela entrada repentina de oxigênio em ambiente confinado superaquecido, rico em gases combustíveis e pobre em O₂.",
+      "dica_memoria": "Sinais: fumaça densa pulsando, vidros escurecidos quentes."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual a diferença entre BLEVE e Boilover?",
+      "resposta": "BLEVE: explosão de vaso pressurizado contendo líquido em ebulição (ex.: esfera de GLP); Boilover: projeção violenta de óleo queimando ao água no fundo do tanque ferver.",
+      "dica_memoria": "Dois grandes riscos industriais!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que significa cada letra do protocolo XABCDE (PHTLS 10ª ed.)?",
+      "resposta": "X: Hemorragia exsanguinante; A: Vias aéreas + cervical; B: Ventilação; C: Circulação; D: Déficit neurológico; E: Exposição + controle de hipotermia.",
+      "dica_memoria": "X sempre vem primeiro!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Quando aplicar um Torniquete tático no APH?",
+      "resposta": "Em hemorragias arteriais graves (exsanguinantes) em extremidades (braços/pernas) quando pressão direta não controla ou em ambiente hostil/tático.",
+      "dica_memoria": "Anotar sempre o horário da aplicação!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Como abrir vias aéreas em vítima de trauma com suspeita de lesão cervical?",
+      "resposta": "Manobra de tração da mandíbula (Jaw-Thrust), mantendo a coluna cervical alinhada/estabilizada.",
+      "dica_memoria": "Nunca hiperextender pescoço em vítima de trauma!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual a pontuação mínima e máxima da Escala de Coma de Glasgow?",
+      "resposta": "Mínima = 3 (coma profundo/irresponsivo); Máxima = 15 (alerta e orientado). Avalia abertura ocular (4), resposta verbal (5) e motora (6).",
+      "dica_memoria": "Glasgow ≤ 8 = grave (indicação de via aérea avançada)."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual a frequência e profundidade das compressões torácicas na RCP adulto?",
+      "resposta": "100 a 120 compressões por minuto, profundidade de 5 a 6 cm, permitindo retorno total do tórax.",
+      "dica_memoria": "Padrão AHA de alta qualidade."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual a relação compressão/ventilação na RCP adulto (1 socorrista)?",
+      "resposta": "30 compressões para 2 ventilações (30:2).",
+      "dica_memoria": "Em crianças com 2 socorristas: 15:2."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que fazer imediatamente quando o DEA (Desfibrilador) indica 'choque recomendado'?",
+      "resposta": "Certificar-se de que NINGUÉM está tocando na vítima ('Afasta todo mundo!'), aplicar o choque e retomar imediatamente as compressões torácicas.",
+      "dica_memoria": "Minimizar pausas na RCP (< 10s)."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual o sinal clássico de obstrução TOTAL de vias aéreas (OVACE) em adulto consciente?",
+      "resposta": "Vítima não consegue falar, tossir nem respirar e leva as mãos ao pescoço (sinal universal de engasgo) → Manobra de Heimlich (compressões abdominais).",
+      "dica_memoria": "Se conseguir tossir forte, apenas incentive a tosse!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Triagem START em Incidentes com Múltiplas Vítimas (IMV)?",
+      "resposta": "Sistema rápido (30s) que classifica vítimas em 4 cores: Verde (anda), Amarelo (pode aguardar), Vermelho (imediata — risco de vida), Preto (óbito/expectante).",
+      "dica_memoria": "Regra 30-2-Pode (Respiração, Perfusão, Estado Mental)."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Como classificar Queimaduras em 1º, 2º e 3º graus?",
+      "resposta": "1º grau: epiderme (vermelhidão/dor, sem bolha); 2º grau: derme (BOLHAS/flictenas, dor intensa); 3º grau: todas as camadas (aspecto branco/carbonizado, indolor no centro).",
+      "dica_memoria": "Nunca estoure bolhas nem passe manteiga/pasta de dente!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é a Regra dos 9 de Wallace em queimados adultos?",
+      "resposta": "Estima a superfície corporal queimada: cabeça 9%, cada braço 9%, tronco anterior 18%, posterior 18%, cada perna 18%, períneo 1%.",
+      "dica_memoria": "Soma = 100%."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Choque Hipovolêmico?",
+      "resposta": "Queda grave da perfusão tecidual causada por perda intensa de volume (hemorragia ou desidratação/queimadura extensa). Sinais: taquicardia, pele fria/pegajosa, palidez.",
+      "dica_memoria": "Controlar hemorragia e prevenir hipotermia."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Afogamento Grau 1 a 6 (Szpilman)?",
+      "resposta": "Classificação clínica que vai de tosse sem espuma (Grau 1) até Parada Cardiorrespiratória (Grau 6); orienta a conduta imediata de oxigênio/RCP.",
+      "dica_memoria": "Em afogamento, comece com 5 ventilações de resgate (hipóxia)!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Corrente de Retorno no salvamento aquático?",
+      "resposta": "Fluxo forte de água que retorna da praia para o mar aberto em canais estreitos — nunca nade contra ela; nade PARALELO à praia para sair!",
+      "dica_memoria": "Principal causa de afogamentos em praias."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual é a função do nó Oito Duplo e do nó Lais de Guia em salvamento em altura?",
+      "resposta": "Oito Duplo: alça segura e resistente para ancoragem/encordoamento (fácil de conferir). Lais de Guia: alça fixa que não corre/aperta sob carga.",
+      "dica_memoria": "Fiel = fixação em postes; Pescador Duplo = emendar cordas."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é o Fator de Queda em operações verticais?",
+      "resposta": "Razão entre a altura da queda e o comprimento da corda disponível (FQ = H / L). Varia de 0 a 2; sempre ancorar ACIMA do socorrista para manter FQ baixo.",
+      "dica_memoria": "Menor FQ = menor impacto no corpo."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Em produtos perigosos, o que indica o Painel de Segurança laranja (nº ONU)?",
+      "resposta": "Parte superior = Número de Risco (ex.: 33 = líquido muito inflamável; X = reage perigosamente com água!); Parte inferior = Número ONU (identifica o produto).",
+      "dica_memoria": "Letra X no topo = PROIBIDO ÁGUA!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "No Diamante de Hommel (NFPA 704), o que significam as 4 cores?",
+      "resposta": "Azul = Saúde; Vermelho = Inflamabilidade; Amarelo = Reatividade/Instabilidade; Branco = Risco Específico (ex.: W cortado = sem água).",
+      "dica_memoria": "Escala vai de 0 (mínimo) a 4 (extremo)."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Sistema de Comando de Incidentes (SCI / ICS)?",
+      "resposta": "Modelo padronizado de gestão de emergências baseado em comando unificado, amplitude de controle (3 a 7 subordinados, ideal 5) e terminologia comum.",
+      "dica_memoria": "Evita caos em grandes desastres."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "No Código Penal Militar (CPM), qual teoria rege o Tempo do Crime (Art. 5º)?",
+      "resposta": "Teoria da Atividade: considera-se praticado o crime no momento da ação ou omissão.",
+      "dica_memoria": "Tempo = Atividade."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "No CPM, qual teoria rege o Lugar do Crime comissivo (Art. 6º)?",
+      "resposta": "Teoria da Ubiquidade: tanto o lugar da ação/omissão quanto onde se produziu ou deveria produzir-se o resultado.",
+      "dica_memoria": "Lugar = Ubiquidade."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual a diferença entre Crime Propriamente Militar e Impropriamente Militar?",
+      "resposta": "Propriamente militar só pode ser cometido por militar (ex.: deserção, dormir em serviço); impropriamente militar tem previsão comum e pode envolver civil (ex.: furto em quartel).",
+      "dica_memoria": "Deserção = clássico propriamente militar."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que alterou a Lei nº 13.491/2017 no Art. 9º do CPM?",
+      "resposta": "Ampliou o conceito de crime militar para abarcar crimes previstos na legislação penal comum (ex.: abuso de autoridade, drogas, tortura) quando presentes as hipóteses do Art. 9º, II.",
+      "dica_memoria": "Chamados crimes militares por extensão."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual é o prazo para conclusão do Inquérito Policial Militar (IPM)?",
+      "resposta": "20 dias se o indiciado estiver preso; 40 dias se estiver solto (prorrogáveis por mais 20 dias).",
+      "dica_memoria": "20 preso / 40+20 solto."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Crime de Deserção no CPM (Art. 187)?",
+      "resposta": "Ausentar-se o militar, sem licença, da unidade em que serve por mais de 8 DIAS (prazo de graça).",
+      "dica_memoria": "Passou de 8 dias = deserção!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Motim vs Revolta no CPM?",
+      "resposta": "Motim: militares reunidos agindo contra ordem superior ou recusando obediência. Se estiverem ARMADOS, qualifica-se como REVOLTA!",
+      "dica_memoria": "Motim armado = Revolta!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Defesa Civil segundo a Lei nº 12.608/2012 (PNPDEC)?",
+      "resposta": "Conjunto de ações de prevenção, mitigação, preparação, resposta e recuperação destinadas a evitar ou minimizar desastres.",
+      "dica_memoria": "5 ações: Prevenção, Mitigação, Preparação, Resposta, Recuperação."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual o telefone nacional de emergência do Corpo de Bombeiros Militar?",
+      "resposta": "193 (atendimento 24h em todo o Brasil). Defesa Civil: 199; SAMU: 192; PM: 190.",
+      "dica_memoria": "193 = Bombeiros."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é um Hidrante Urbano vs Hidrante de Recalque?",
+      "resposta": "Urbano: instalado em via pública para abastecer viaturas. De Recalque: instalado na calçada do prédio para o CBM pressurizar a rede interna do edifício.",
+      "dica_memoria": "Recalque permite bombeamento externo."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual a diferença entre Combate Direto e Combate Indireto a incêndio florestal?",
+      "resposta": "Direto: atua diretamente na linha de fogo (água, abafadores) quando chamas são baixas. Indireto: constrói aceiros a distância para isolar o combustível em grandes frentes.",
+      "dica_memoria": "Aceiro = isolamento de combustível."
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é a Regra dos 30/30/30 em incêndios florestais?",
+      "resposta": "Temperatura > 30°C, Umidade Relativa < 30% e Ventos > 30 km/h indicam risco extremo de propagação rápida do fogo.",
+      "dica_memoria": "Alerta máximo de estiagem!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Espaço Confinado segundo a NR-33?",
+      "resposta": "Área não projetada para ocupação humana contínua, com meios limitados de entrada/saída e ventilação insuficiente (risco atmosférico de falta de O₂ ou gases tóxicos).",
+      "dica_memoria": "Sempre monitorar atmosfera antes de entrar!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual a porcentagem normal de Oxigênio no ar atmosférico e o limite seguro mínimo?",
+      "resposta": "Normal ≈ 20,9%. Abaixo de 19,5% já é considerada atmosfera deficiente em oxigênio (exige EPR — Equipamento de Proteção Respiratória autônomo!).",
+      "dica_memoria": "Abaixo de 19,5% = obrigatório EPR!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "O que é Síndrome da Suspensão Inerte (trauma de suspensão)?",
+      "resposta": "Acúmulo de sangue nas pernas de vítima suspensa imóvel em cinto de segurança, podendo levar a choque e óbito rapidamente se não resgatada e posicionada corretamente.",
+      "dica_memoria": "Exige resgate vertical célere!"
+    },
+    {
+      "disciplina": "Legislação, APH e Bombeiros",
+      "pergunta": "Qual a cor padrão da mangueira e do abrigo de incêndio conforme normas técnicas?",
+      "resposta": "Abrigo vermelho com sinalização fotoluminescente; mangueiras tipo 1 (residencial) a tipo 5 (industrial) conforme pressão de trabalho.",
+      "dica_memoria": "Sempre checar validade do teste hidrostático."
+    }
+  ],
+  "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)": [
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-AL: Qual lei estadual instituiu o Estatuto dos Militares de Alagoas?",
+      "resposta": "Lei Estadual nº 5.346/1992.",
+      "dica_memoria": "5346/92 = Estatuto AL."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-AL: Qual decreto instituiu o Regulamento Disciplinar em Alagoas?",
+      "resposta": "Decreto Estadual nº 37.042/1996.",
+      "dica_memoria": "Regulamento disciplinar de AL."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-AL: Qual a principal diferença de matérias entre Soldado e Oficial no edital Cebraspe?",
+      "resposta": "Soldado cobra Mecânica Geral; Oficial cobra Direito Constitucional e Direito Administrativo.",
+      "dica_memoria": "Básicas são iguais (50 itens); Específicas mudam!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-AL: Na prova Cebraspe (120 itens), quanto vale deixar um item em branco vs errar?",
+      "resposta": "Em branco = 0 ponto; Errado = -1 ponto (anula 1 item certo).",
+      "dica_memoria": "Gestão de chute define aprovação no Cebraspe."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-AL: Quais são os 4 tempos de um motor de combustão interna (Mecânica Soldado)?",
+      "resposta": "Admissão, Compressão, Explosão (Combustão — único tempo motor) e Escape.",
+      "dica_memoria": "2 voltas completas do virabrequim."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-AL: Qual a diferença entre ciclo Otto e ciclo Diesel (Mecânica Soldado)?",
+      "resposta": "Otto usa centelha elétrica (vela); Diesel usa autoignição por altíssima compressão do ar + injeção de diesel.",
+      "dica_memoria": "Diesel não tem vela de ignição!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-AL: Qual rio separa Alagoas de Sergipe em seu baixo curso?",
+      "resposta": "Rio São Francisco (divisa sul de AL com SE; ao norte AL faz divisa com PE).",
+      "dica_memoria": "Pegadinha clássica de geografia de AL!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-AL: Onde se localiza a Serra da Barriga (Quilombo dos Palmares)?",
+      "resposta": "Em União dos Palmares, na Zona da Mata alagoana (tombada pelo IPHAN).",
+      "dica_memoria": "Marco histórico de resistência em AL."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-AL: Quais são as duas lagoas famosas do complexo estuarino de Maceió?",
+      "resposta": "Lagoas Mundaú e Manguaba (CELMM).",
+      "dica_memoria": "Mundaú e Manguaba."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-AL: Qual a prova aquática eliminatória do TAF do CBM-AL?",
+      "resposta": "Natação de 50 metros em piscina (estilo livre).",
+      "dica_memoria": "Não deixe para treinar natação em cima da hora!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-PR: Qual a faixa etária de criança e adolescente no ECA (Lei 8.069/90)?",
+      "resposta": "Criança: até 12 anos incompletos; Adolescente: entre 12 e 18 anos.",
+      "dica_memoria": "Art. 2º do ECA — cai sempre no PR!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-PR: Criança que pratica ato infracional recebe medida socioeducativa?",
+      "resposta": "Não! A criança recebe apenas MEDIDAS DE PROTEÇÃO (Art. 101). Medidas socioeducativas aplicam-se somente a adolescentes!",
+      "dica_memoria": "Pegadinha campeã de ECA!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-PR: Qual o prazo máximo de internação de adolescente pelo ECA?",
+      "resposta": "Máximo de 3 anos (com reavaliação a cada 6 meses) e liberação compulsória aos 21 anos.",
+      "dica_memoria": "3 anos máx. / 21 anos compulsória."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-PR: Em qual planalto paranaense localiza-se a capital Curitiba?",
+      "resposta": "Primeiro Planalto Paranaense (Planalto de Curitiba).",
+      "dica_memoria": "1º Curitiba | 2º Ponta Grossa | 3º Guarapuava/Terra Roxa."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-PR: Qual a origem geológica da famosa 'Terra Roxa' do Paraná?",
+      "resposta": "Decomposição de rochas basálticas (derrames vulcânicos) no Terceiro Planalto Paranaense.",
+      "dica_memoria": "Solo extremamente fértil no Norte/Oeste do PR."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-PR: Quais são os 2 dias de testes do ECAFI (TAF) do CBM-PR?",
+      "resposta": "1º Dia: Barra, Remador, 300m, 2.400m e Simulação de Resgate (kettlebells 10kg). 2º Dia: Natação 100m (até 2min20s).",
+      "dica_memoria": "6 testes oficiais em 2 dias!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-PR: Qual o tempo máximo na Simulação de Resgate (kettlebells 10kg) do CBM-PR?",
+      "resposta": "3 minutos e 56 segundos (referência do edital retificado).",
+      "dica_memoria": "Treine pegada e deslocamento rápido com carga!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-PR: Qual o nome da Academia de formação de Oficiais no Paraná?",
+      "resposta": "Academia Policial Militar do Guatupê (APMG), em São José dos Pinhais.",
+      "dica_memoria": "Guatupê = referência histórica do PR."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-BA: Qual lei estadual instituiu o Estatuto da Igualdade Racial da Bahia?",
+      "resposta": "Lei Estadual nº 13.182/2014 (Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa).",
+      "dica_memoria": "Obrigatória no concurso CBM-BA!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-BA: Quais são as 5 formas de violência doméstica na Lei Maria da Penha (11.340/06)?",
+      "resposta": "Física, Psicológica, Sexual, Patrimonial e Moral.",
+      "dica_memoria": "F-P-S-P-M."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-BA: A injúria racial foi equiparada ao crime de racismo?",
+      "resposta": "Sim! Pela Lei nº 14.532/2023, a injúria racial passou a integrar a Lei 7.716/89 (inafiançável e imprescritível).",
+      "dica_memoria": "Atualização legislativa quente para BA!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-BA: O que se celebra na Bahia no dia 2 de Julho?",
+      "resposta": "A Independência da Bahia (2 de julho de 1823), expulsão definitiva das tropas portuguesas de Salvador.",
+      "dica_memoria": "Data magna baiana."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-BA: O que foi a Conjuração Baiana (1798)?",
+      "resposta": "Também chamada Revolta dos Alfaiates, teve forte caráter popular (artesãos, soldados, libertos) defendendo república e abolição.",
+      "dica_memoria": "Diferente da Inconfidência Mineira (elitista)."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-BA: O que foi a Revolta dos Malês (1835)?",
+      "resposta": "Levante em Salvador organizado por africanos escravizados e libertos de religião muçulmana (islâmica).",
+      "dica_memoria": "Fato histórico recorrente na FCC/UNEB."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-BA: O que avalia o THE no concurso do CBM-BA?",
+      "resposta": "Teste de Habilidade Específica: passagem em espaço confinado e pórtico de altura (em até 60 segundos cada).",
+      "dica_memoria": "Avalia controle de claustrofobia e acrofobia."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-BA: Qual o centro de formação de Soldados do CBM-BA?",
+      "resposta": "CFAP (Centro de Formação e Aperfeiçoamento de Praças) em Simões Filho — BA.",
+      "dica_memoria": "Rege-se pelo RUBM-BA."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-ES: Qual lei instituiu o Estatuto dos Militares Estaduais do Espírito Santo?",
+      "resposta": "Lei Estadual nº 3.196/1978.",
+      "dica_memoria": "3.196/78 = Estatuto ES."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-ES: Qual a prova aquática mais característica do TAF do CBM-ES?",
+      "resposta": "Natação aplicada no MAR (águas abertas — referência de 200 metros no 2º dia).",
+      "dica_memoria": "Exige respiração bilateral e visada/navegação no mar!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-ES: Qual o centro de ensino responsável pela formação no CBM-ES?",
+      "resposta": "CEIB (Centro de Ensino e Instrução dos Bombeiros), em Vitória/ES.",
+      "dica_memoria": "CEIB/ES."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBM-ES: Qual banca organizou os últimos certames recentes do CBM-ES?",
+      "resposta": "IDECAN (80 questões de múltipla escolha no CFO, exigindo não zerar nenhuma disciplina e mínimo de 50%).",
+      "dica_memoria": "Forte cobrança gramatical e de ciências da natureza."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMMG: Qual lei instituiu o Estatuto dos Militares de Minas Gerais (EMEMG)?",
+      "resposta": "Lei Estadual nº 5.301/1969.",
+      "dica_memoria": "EMEMG = Lei 5.301/69."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMMG: O TAF do CBMMG é apenas eliminatório?",
+      "resposta": "Em regra é eliminatório E classificatório (gera pontuação própria nas 5 provas, incluindo Shuttle-Run e Natação 50m).",
+      "dica_memoria": "Cada segundo/repetição a mais conta!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMMG: Qual a pegada exigida na Barra Fixa masculina do CBMMG?",
+      "resposta": "Pegada em PRONAÇÃO (palmas das mãos voltadas para frente / dorso voltado para o rosto).",
+      "dica_memoria": "Pronação é mais exigente — treine desde já!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMMG: O que é proibido fazer ao deixar o bloco no Shuttle-Run?",
+      "resposta": "Arremessar/jogar o bloco — é obrigatório colocá-lo no chão atrás da linha demarcada.",
+      "dica_memoria": "Jogar o bloco gera eliminação!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMERJ: Qual lei instituiu o Estatuto dos Bombeiros Militares do RJ?",
+      "resposta": "Lei Estadual nº 880/1985.",
+      "dica_memoria": "Lei 880/85 = Estatuto CBMERJ."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMERJ: Qual instituição aplica a fase acadêmica do CFO do CBMERJ?",
+      "resposta": "UERJ (DSEA/UERJ), com formação militar posterior na ABMDP II (Guadalupe).",
+      "dica_memoria": "Vestibular UERJ + etapas específicas CBMERJ."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMERJ: Quantas tentativas o candidato tem na Natação 100m do TAF CBMERJ?",
+      "resposta": "Tradicionalmente apenas UMA tentativa (tempo limite 2min20s–2min30s conforme edital).",
+      "dica_memoria": "Zero margem para erro na saída!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMERJ: Por que o enxoval do CBMERJ alerta contra camisetas 100% sintéticas?",
+      "resposta": "Pelo risco térmico em instruções próximas ao calor/fogo (algodão ou tecido misto são mais seguros).",
+      "dica_memoria": "Segurança operacional desde o curso."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBPMESP (SP): Como ingressar no Corpo de Bombeiros de São Paulo?",
+      "resposta": "Via concursos da PMESP (banca VUNESP): Soldado 2ª Classe (ESSd → ESB) ou Oficial no Barro Branco (APMBB).",
+      "dica_memoria": "Banca tradicional: VUNESP."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBPMESP (SP): Quais matérias têm maior peso na prova de Soldado VUNESP?",
+      "resposta": "Língua Portuguesa (20 questões) e Matemática (15 questões) = 35 de 60 questões (58% da prova!).",
+      "dica_memoria": "Dominar Port + Mat VUNESP garante corte!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBPMESP (SP): Quais são os 4 testes clássicos do TAF PMESP?",
+      "resposta": "Flexão/apoio de braços, Abdominal remador (1 min), Corrida de velocidade 50m e Corrida de 12 minutos (Cooper em metros).",
+      "dica_memoria": "Pontuação de 0 a 100 por exercício."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBPMESP (SP): Qual cor de sunga tradicionalmente aparece no enxoval de SP?",
+      "resposta": "Sunga azul-royal (masculino) e maiô + touca preta (feminino) — sempre confirmar no manual da turma.",
+      "dica_memoria": "Além de protetor auditivo com CA!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMSC: Quais 2 matérias técnicas de bombeiro caem já na prova objetiva de Soldado SC?",
+      "resposta": "Noções Básicas de Primeiros Socorros (APH) e Segurança e Proteção Contra Incêndios (SCI).",
+      "dica_memoria": "Diferencial forte de Santa Catarina!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMSC: Qual lei instituiu o Estatuto dos Policiais/Bombeiros Militares de SC?",
+      "resposta": "Lei Estadual nº 6.218/1983.",
+      "dica_memoria": "Estatuto Militar de SC."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMSC: Qual exercício específico de agilidade/força faz parte do TAF de SC?",
+      "resposta": "Apoio de 4 tempos (Meio-Sugado) em 60 segundos, além de Barra, Remador, 50m, Cooper 12 min e Natação 50m.",
+      "dica_memoria": "6 provas clássicas no TAF SC."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMSC: Qual o nome do Centro de Ensino do CBMSC?",
+      "resposta": "CEBM (Centro de Ensino Bombeiro Militar), localizado em Florianópolis/SC.",
+      "dica_memoria": "Forma Soldados (CFP) e Oficiais (CFO)."
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMDF: Qual lei aprovou o Estatuto dos Bombeiros Militares do Distrito Federal?",
+      "resposta": "Lei Federal nº 7.479/1986.",
+      "dica_memoria": "Lei federal porque a União organiza o CBMDF!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMDF: O que é a RIDE-DF cobrada nas provas do Distrito Federal?",
+      "resposta": "Região Integrada de Desenvolvimento do Distrito Federal e Entorno (abrangendo o DF e municípios de GO e MG).",
+      "dica_memoria": "Tema obrigatório em concursos do DF!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMDF: Como funciona o formato do TAF do CBMDF?",
+      "resposta": "Realizado em UM ÚNICO DIA, filmado, com 1 tentativa por teste: Barra, 2.400m (12:00 M / 13:05 F) e Natação 100m (2:07 M / 2:27 F).",
+      "dica_memoria": "Índices muito competitivos!"
+    },
+    {
+      "disciplina": "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)",
+      "pergunta": "CBMDF: Qual o nome da Academia de Formação de Oficiais do CBMDF?",
+      "resposta": "ABMil (Academia de Bombeiros Militar do Distrito Federal).",
+      "dica_memoria": "Enxoval tradicional inclui tênis branco e jeans sem elastano."
+    }
+  ]
+}

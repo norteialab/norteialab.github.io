@@ -1,0 +1,1830 @@
+{
+  "Língua Portuguesa": [
+    {
+      "titulo": "Crase Sem Chute — A Regra de Ouro",
+      "icone": "target",
+      "cor": "#ef4444",
+      "grad": "linear-gradient(135deg,#ef4444,#b91c1c)",
+      "centro": "CRASE (a + a)",
+      "mnemonico": "Troque a palavra feminina por uma MASCULINA: se virar 'AO', tem crase! Ex.: Vou à praia → Vou ao clube ✅",
+      "pegadinha": "NUNCA use crase antes de verbo ('a partir'), palavra masculina ('a prazo') ou no singular antes de plural ('a pessoas').",
+      "ramos": [
+        {
+          "t": "Obrigatória",
+          "itens": [
+            "Locuções femininas (à noite, às vezes, à vista)",
+            "Horas exatas (às 14h)",
+            "Moda de / maneira de (bife à milanesa)"
+          ]
+        },
+        {
+          "t": "Proibida (Zero Crase)",
+          "itens": [
+            "Antes de verbo (a fazer, a partir)",
+            "Antes de masculino (a pé, a cavalo)",
+            "Palavras repetidas (cara a cara, gota a gota)"
+          ]
+        },
+        {
+          "t": "Facultativa (MNEMÔNICO: Até Minha Maria)",
+          "itens": [
+            "Depois de ATÉ (até a / à esquina)",
+            "Antes de pronome possessivo fem. sing. (a / à minha farda)",
+            "Antes de nome próprio feminino (a / à Maria)"
+          ]
+        },
+        {
+          "t": "Cidades/Estados",
+          "itens": [
+            "Volto DA = Crase HÁ (Vou à Bahia, volto da Bahia)",
+            "Volto DE = Crase PRA QUÊ? (Vou a Curitiba, volto de Curitiba)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Conjunções — O GPS da Interpretação",
+      "icone": "compass",
+      "cor": "#f97316",
+      "grad": "linear-gradient(135deg,#f97316,#c2410c)",
+      "centro": "CONJUNÇÕES",
+      "mnemonico": "Concessiva = 'MESMO ASSIM!' (Embora, Ainda que, Conquanto, Posto que). Adversativa = 'PORÉM!' (Mas, Todavia, Contudo, Entretanto, No entanto).",
+      "pegadinha": "'Conquanto' NÃO é conclusão! É CONCESSIVA (equivale a 'embora'). 'Porquanto' é EXPLICATIVA/CAUSAL (equivale a 'porque').",
+      "ramos": [
+        {
+          "t": "Adversativas (Oposição forte)",
+          "itens": [
+            "Mas, porém, todavia, contudo",
+            "Entretanto, no entanto, não obstante"
+          ]
+        },
+        {
+          "t": "Concessivas (Fato contrário sem impedir)",
+          "itens": [
+            "Embora, ainda que, mesmo que",
+            "Conquanto, posto que, malgrado"
+          ]
+        },
+        {
+          "t": "Conclusivas (Fechamento)",
+          "itens": [
+            "Logo, portanto, por conseguinte",
+            "Pois (DEPOIS do verbo: 'Estudou; passou, pois.')"
+          ]
+        },
+        {
+          "t": "Causais vs Explicativas",
+          "itens": [
+            "Causa acontece ANTES do efeito (já que, visto que)",
+            "Explicação justifica ordem/afirmação (pois antes do verbo)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Concordância Verbal — Os Verbos Pegadinha",
+      "icone": "flame",
+      "cor": "#eab308",
+      "grad": "linear-gradient(135deg,#eab308,#a16207)",
+      "centro": "CONCORDÂNCIA",
+      "mnemonico": "HAVER (existir/tempo) e FAZER (tempo/clima) são SOLTEIRÕES: ficam SEMPRE no SINGULAR! 'Houve vagas' / 'Faz dois anos'.",
+      "pegadinha": "O verbo EXISTIR NÃO é impessoal! Ele vai para o plural normalmente: 'Existem vagas' ✅ ('Houveram vagas' ❌).",
+      "ramos": [
+        {
+          "t": "Impessoais (Sempre Singular)",
+          "itens": [
+            "Haver = existir/ocorrer (Houve vários simulados)",
+            "Fazer = tempo decorrido (Faz 3 meses)",
+            "Fenômenos da natureza (Choveu muito)"
+          ]
+        },
+        {
+          "t": "Partícula SE (VTD vs VTI)",
+          "itens": [
+            "VTD + SE = Apassivadora → CONCORDA (Alugam-se casas)",
+            "VTI/VI + SE = Indeterminação → SINGULAR (Precisa-se de bombeiros)"
+          ]
+        },
+        {
+          "t": "Porcentagem e Frações",
+          "itens": [
+            "Concorda com o número ou com o especificador (1% dos alunos faltou / faltaram)"
+          ]
+        },
+        {
+          "t": "Locução Verbal com Haver",
+          "itens": [
+            "Verbo auxiliar herda a impessoalidade: 'Deve haver vagas' ✅ ('Devem haver' ❌)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Colocação Pronominal — Imãs da Próclise",
+      "icone": "magnet",
+      "cor": "#ec4899",
+      "grad": "linear-gradient(135deg,#ec4899,#9d174d)",
+      "centro": "PRÓCLISE / ÊNCLISE",
+      "mnemonico": "NA-PR-I-S-E (Palavras Atrativas): Negação, Advérbio (sem vírgula), Pronomes (relativo/indefinido/interrogativo), Subordinativas e Em+gerúndio.",
+      "pegadinha": "JAMAIS comece uma frase com pronome oblíquo átono! 'Me disseram' ❌ → 'Disseram-me' ✅. E NUNCA use ênclise em verbo no FUTURO ('Far-se-á', nunca 'Fará-se').",
+      "ramos": [
+        {
+          "t": "Próclise Obrigatória (Antes)",
+          "itens": [
+            "Negação: Não, nunca, jamais ('Não se atrasou')",
+            "Relativos/Indefinidos: Que, quem, todos, ninguém",
+            "Conjunções subordinativas: Quando, embora, se"
+          ]
+        },
+        {
+          "t": "Ênclise (Depois)",
+          "itens": [
+            "Início de frase ('Entregaram-me o edital')",
+            "Após vírgula/pausa ('Ontem, inscrevi-me')",
+            "Imperativo afirmativo ('Prepare-se!')"
+          ]
+        },
+        {
+          "t": "Mesóclise (No meio)",
+          "itens": [
+            "Futuro do presente/pretérito SEM atrativo",
+            "Ex.: 'Realizar-se-á a prova em janeiro'"
+          ]
+        },
+        {
+          "t": "Proibição de Ouro",
+          "itens": [
+            "Nunca ênclise após particípio ('Tinha feito-se' ❌)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Pontuação & Vírgula — Onde NÃO Errar",
+      "icone": "shield",
+      "cor": "#8b5cf6",
+      "grad": "linear-gradient(135deg,#8b5cf6,#5b21b6)",
+      "centro": "VÍRGULA",
+      "mnemonico": "S-V-C (Sujeito + Verbo + Complemento) são UM CASAL FELIZ: NÃO meta uma vírgula única no meio deles!",
+      "pegadinha": "Oração adjetiva COM vírgula = Explicativa (todos). SEM vírgula = Restritiva (só alguns). Tirar a vírgula MUDA O SENTIDO!",
+      "ramos": [
+        {
+          "t": "Proibido Separar",
+          "itens": [
+            "Sujeito do verbo (mesmo sujeito longo!)",
+            "Verbo do objeto direto ou indireto"
+          ]
+        },
+        {
+          "t": "Obrigatória",
+          "itens": [
+            "Aposto explicativo e vocativo ('Cadete, atenção!')",
+            "Adjunto adverbial deslocado longo (3+ palavras)",
+            "Orações coordenadas adversativas/conclusivas"
+          ]
+        },
+        {
+          "t": "Sentido nas Adjetivas",
+          "itens": [
+            "'Os candidatos, que treinaram, passaram' (todos)",
+            "'Os candidatos que treinaram passaram' (apenas os que treinaram)"
+          ]
+        },
+        {
+          "t": "Ponto e Vírgula (;)",
+          "itens": [
+            "Separa itens de listas ou orações já com vírgulas internas"
+          ]
+        }
+      ]
+    }
+  ],
+  "Matemática e RLM": [
+    {
+      "titulo": "Tabela-Verdade & Conectivos Lógicos",
+      "icone": "brain",
+      "cor": "#38bdf8",
+      "grad": "linear-gradient(135deg,#38bdf8,#0369a1)",
+      "centro": "CONECTIVOS",
+      "mnemonico": "Vera Fischer é FALSA! Na condicional (P → Q), o ÚNICO caso FALSO é V → F (Vera Fischer). Todo o resto é Verdadeiro!",
+      "pegadinha": "Na disjunção exclusiva ('OU... OU...'), V com V dá FALSO! Só é verdadeiro quando os valores são DIFERENTES.",
+      "ramos": [
+        {
+          "t": "Conjunção (E / ∧)",
+          "itens": [
+            "Só é V se TUDO for V (exigente)"
+          ]
+        },
+        {
+          "t": "Disjunção Inclusiva (OU / ∨)",
+          "itens": [
+            "Só é F se TUDO for F (boazinha)"
+          ]
+        },
+        {
+          "t": "Condicional (SE... ENTÃO / →)",
+          "itens": [
+            "Só é F na Vera Fischer (V → F = F)"
+          ]
+        },
+        {
+          "t": "Bicondicional (SE E SOMENTE SE / ↔)",
+          "itens": [
+            "V quando iguais (V↔V ou F↔F)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Negações & Equivalências (Cai em 95% das Provas!)",
+      "icone": "zap",
+      "cor": "#06b6d4",
+      "grad": "linear-gradient(135deg,#06b6d4,#0e7490)",
+      "centro": "NEGAÇÃO & EQUIV.",
+      "mnemonico": "Negar SE→ENTÃO = MANÉ (MAntém a 1ª E NEga a 2ª). Equivalência do SE→ENTÃO = NEYMAR (NEga a 1ª OU MAntém a 2ª) ou Contrapositiva (Volta Negando!).",
+      "pegadinha": "A negação de 'TODO bombeiro nada' NÃO é 'NENHUM bombeiro nada'! É 'PELO MENOS UM bombeiro NÃO nada' (PEA: Pelo menos um / Existe / Algum + não).",
+      "ramos": [
+        {
+          "t": "Leis de De Morgan",
+          "itens": [
+            "~(P ∧ Q) ≡ ~P ∨ ~Q (nega tudo e troca E por OU)",
+            "~(P ∨ Q) ≡ ~P ∧ ~Q (nega tudo e troca OU por E)"
+          ]
+        },
+        {
+          "t": "Negação da Condicional (MANÉ)",
+          "itens": [
+            "~(P → Q) ≡ P ∧ ~Q"
+          ]
+        },
+        {
+          "t": "Equivalências da Condicional",
+          "itens": [
+            "Contrapositiva: P → Q ≡ ~Q → ~P (inverte e nega)",
+            "NEYMAR: P → Q ≡ ~P ∨ Q"
+          ]
+        },
+        {
+          "t": "Negação de Quantificadores",
+          "itens": [
+            "Todo A é B ↔ Algum A NÃO é B",
+            "Nenhum A é B ↔ Algum A é B"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Porcentagem, Aumentos & Descontos Sucessivos",
+      "icone": "percent",
+      "cor": "#10b981",
+      "grad": "linear-gradient(135deg,#10b981,#047857)",
+      "centro": "PORCENTAGEM",
+      "mnemonico": "Aumentou 20% e depois baixou 20%? NÃO volta ao mesmo valor! Multiplique fatores: 1,20 × 0,80 = 0,96 (queda líquida de 4%!).",
+      "pegadinha": "Bancas adoram afirmar que +10% seguido de -10% mantém o preço. Sempre use o fator multiplicador: (1 + i) e (1 - i).",
+      "ramos": [
+        {
+          "t": "Fatores de Aumento",
+          "itens": [
+            "+15% → × 1,15",
+            "+100% → × 2,00 (dobra)"
+          ]
+        },
+        {
+          "t": "Fatores de Desconto",
+          "itens": [
+            "-20% → × 0,80",
+            "-35% → × 0,65"
+          ]
+        },
+        {
+          "t": "Juros Simples vs Compostos",
+          "itens": [
+            "Simples: J = C·i·t (cresce linear)",
+            "Compostos: M = C·(1+i)^t (juros sobre juros)"
+          ]
+        },
+        {
+          "t": "Regra de 3 Composta",
+          "itens": [
+            "Direta: mantém fração | Inversa: inverte (ex.: mais bombeiros = menos tempo)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Análise Combinatória & Probabilidade",
+      "icone": "dice",
+      "cor": "#6366f1",
+      "grad": "linear-gradient(135deg,#6366f1,#3730a3)",
+      "centro": "CONTAGEM",
+      "mnemonico": "A ORDEM IMPORTA? Sim = ARRANJO (A de 'A ordem importa', ex.: pódio/senha). Não = COMBINAÇÃO (C de 'Comissão/Equipe', ordem tanto faz!).",
+      "pegadinha": "Na Probabilidade, lembre: E = MULTIPLICA (∩); OU = SOMA (∪) descontando a interseção.",
+      "ramos": [
+        {
+          "t": "Princípio Multiplicativo",
+          "itens": [
+            "Multiplique as escolhas independentes (ex.: 4 portões × 3 saídas = 12)"
+          ]
+        },
+        {
+          "t": "Permutação (Anagamas)",
+          "itens": [
+            "P_n = n! | Com repetição: divide pelo fatorial das letras repetidas"
+          ]
+        },
+        {
+          "t": "Arranjo vs Combinação",
+          "itens": [
+            "Arranjo: ordem muda o resultado (Presidente/Vice)",
+            "Combinação: C(n,p) = n! / [p!(n-p)!] (Duplas/Grupos)"
+          ]
+        },
+        {
+          "t": "Probabilidade Clássica",
+          "itens": [
+            "P = Casos Favoráveis / Casos Possíveis (sempre entre 0 e 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Geometria Plana & Espacial (Áreas e Volumes)",
+      "icone": "box",
+      "cor": "#a855f7",
+      "grad": "linear-gradient(135deg,#a855f7,#6b21a8)",
+      "centro": "GEOMETRIA",
+      "mnemonico": "1 m³ = 1.000 LITROS! E 1 dm³ = 1 LITRO! Memorize isso para qualquer questão de reservatório de caminhão-pipa/bombeiros!",
+      "pegadinha": "Área de triângulo divide por 2; volume de cone e pirâmide divide por 3 (em relação ao cilindro/prisma de mesma base e altura).",
+      "ramos": [
+        {
+          "t": "Áreas Clássicas",
+          "itens": [
+            "Triângulo: (b·h)/2 | Trapézio: (B+b)·h/2",
+            "Círculo: π·r² | Comprimento: 2·π·r"
+          ]
+        },
+        {
+          "t": "Teorema de Pitágoras",
+          "itens": [
+            "a² = b² + c² | Triângulos pitagóricos: (3,4,5) e (6,8,10)"
+          ]
+        },
+        {
+          "t": "Volumes de Reservatórios",
+          "itens": [
+            "Paralelepípedo: a·b·c | Cilindro: π·r²·h",
+            "Cone / Pirâmide: (Área base · h) / 3"
+          ]
+        },
+        {
+          "t": "Escalas em Mapas",
+          "itens": [
+            "E = d (mapa) / D (real) — 1 km = 100.000 cm"
+          ]
+        }
+      ]
+    }
+  ],
+  "Informática": [
+    {
+      "titulo": "Malwares & Ameaças (A Favorita das Bancas!)",
+      "icone": "shield",
+      "cor": "#ef4444",
+      "grad": "linear-gradient(135deg,#ef4444,#991b1b)",
+      "centro": "MALWARES",
+      "mnemonico": "RANSOMWARE = 'Ransom' (RESGATE): sequestra/criptografa seus arquivos e cobra resgate! WORM = Minhoca que se espalha SOZINHA pela rede sem hospedeiro!",
+      "pegadinha": "Vírus PRECISA de arquivo hospedeiro e ação do usuário; Worm NÃO precisa de hospedeiro; Trojan (Cavalo de Troia) NÃO se autorreplica sozinho!",
+      "ramos": [
+        {
+          "t": "Vírus vs Worm",
+          "itens": [
+            "Vírus: infecta arquivo hospedeiro, depende de execução",
+            "Worm: explora vulnerabilidades e se propaga sozinho na rede"
+          ]
+        },
+        {
+          "t": "Trojan & Backdoor",
+          "itens": [
+            "Trojan: disfarçado de programa útil/presente",
+            "Backdoor: porta dos fundos para retorno do invasor"
+          ]
+        },
+        {
+          "t": "Ransomware & Phishing",
+          "itens": [
+            "Ransomware: criptografa dados e exige resgate",
+            "Phishing: 'pescaria' por e-mail/site falso para roubar senhas"
+          ]
+        },
+        {
+          "t": "Spyware",
+          "itens": [
+            "Keylogger (teclas digitadas) | Screenlogger (prints de tela)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Segurança da Informação — Pilares CID+A",
+      "icone": "lock",
+      "cor": "#f59e0b",
+      "grad": "linear-gradient(135deg,#f59e0b,#b45309)",
+      "centro": "PILARES C-I-D",
+      "mnemonico": "C-I-D-A: Confidencialidade (segredo/criptografia), Integridade (não alterado/hash), Disponibilidade (sempre no ar/backup), Autenticidade (quem assinou).",
+      "pegadinha": "Assinatura Digital usa a CHAVE PRIVADA do remetente (garante Autenticidade, Integridade e Não Repúdio — mas NÃO garante sigilo/confidencialidade sozinha!).",
+      "ramos": [
+        {
+          "t": "Confidencialidade",
+          "itens": [
+            "Acesso só por autorizados — garantida por Criptografia"
+          ]
+        },
+        {
+          "t": "Integridade",
+          "itens": [
+            "Dado não modificado no caminho — função Hash"
+          ]
+        },
+        {
+          "t": "Disponibilidade",
+          "itens": [
+            "Sistema acessível quando necessário — Backup e Nobreak"
+          ]
+        },
+        {
+          "t": "Criptografia",
+          "itens": [
+            "Simétrica: 1 chave única | Assimétrica: Par Pública + Privada"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Excel & Calc — Fórmulas Que Sempre Caem",
+      "icone": "grid",
+      "cor": "#22c55e",
+      "grad": "linear-gradient(135deg,#22c55e,#15803d)",
+      "centro": "PLANILHAS",
+      "mnemonico": "DOIS PONTOS (:) = ATÉ (intervalo contínuo A1:A5). PONTO E VÍRGULA (;) = E (células isoladas A1;A5). $ = CADEADO (trava linha/coluna!).",
+      "pegadinha": "=SOMA(A1:A3) soma A1+A2+A3; =SOMA(A1;A3) soma APENAS A1 e A3! Sempre olhe se tem ':' ou ';'.",
+      "ramos": [
+        {
+          "t": "Referência Absoluta ($)",
+          "itens": [
+            "$A$1 trava coluna e linha ao arrastar a fórmula"
+          ]
+        },
+        {
+          "t": "Funções Clássicas",
+          "itens": [
+            "=SOMA(), =MÉDIA(), =MÁXIMO(), =MÍNIMO()",
+            "=SE(teste; se_verdadeiro; se_falso)"
+          ]
+        },
+        {
+          "t": "Contagem Inteligente",
+          "itens": [
+            "CONT.NÚM (só números) | CONT.VALORES (não vazias)",
+            "CONT.SE(intervalo; critério)"
+          ]
+        },
+        {
+          "t": "Busca",
+          "itens": [
+            "PROCV (vertical) | PROCH (horizontal)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Redes, Protocolos & Navegação",
+      "icone": "globe",
+      "cor": "#3b82f6",
+      "grad": "linear-gradient(135deg,#3b82f6,#1d4ed8)",
+      "centro": "PROTOCOLOS",
+      "mnemonico": "SMTP = 'Sua Mensagem Tá Partindo' (ENVIA e-mail!). POP3 = 'Puxa' (baixa e apaga do servidor). IMAP = 'Interage/Mantém' (sincroniza no servidor!).",
+      "pegadinha": "Navegação Anônima (Ctrl+Shift+N) NÃO te deixa invisível para o provedor, chefe ou site — apenas não salva histórico/cookies no seu PC!",
+      "ramos": [
+        {
+          "t": "Web Segura",
+          "itens": [
+            "HTTP (porta 80, sem criptografia) vs HTTPS (porta 443, SSL/TLS)"
+          ]
+        },
+        {
+          "t": "E-mail",
+          "itens": [
+            "SMTP (envio) | POP3 (recebe/baixa) | IMAP (sincroniza)"
+          ]
+        },
+        {
+          "t": "Infraestrutura",
+          "itens": [
+            "DNS (traduz nome em IP) | DHCP (distribui IP automático)",
+            "FTP (transferência de arquivos)"
+          ]
+        },
+        {
+          "t": "Intranet vs Extranet",
+          "itens": [
+            "Intranet: rede privada interna | Extranet: acesso externo autorizado"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Windows, Linux & Backup",
+      "icone": "cpu",
+      "cor": "#6366f1",
+      "grad": "linear-gradient(135deg,#6366f1,#4338ca)",
+      "centro": "SISTEMAS & BACKUP",
+      "mnemonico": "Shift + Del = APAGA DIRETO sem passar pela Lixeira! Ctrl+Shift+Esc = Gerenciador de Tarefas direto!",
+      "pegadinha": "Backup INCREMENTAL marca/limpa o bit de arquivo (rápido pra salvar, lento pra restaurar). DIFERENCIAL NÃO limpa o bit (copia tudo desde o último Completo!).",
+      "ramos": [
+        {
+          "t": "Atalhos Windows",
+          "itens": [
+            "Win+L (bloquear) | Win+D (área de trabalho) | Win+E (Explorador)",
+            "Ctrl+Z (desfazer) | Alt+Tab (alternar janelas)"
+          ]
+        },
+        {
+          "t": "Linux Básico",
+          "itens": [
+            "Código aberto (GPL) | Raiz é '/' | Superusuário é 'root'",
+            "ls (listar), cd (entrar pasta), mkdir (criar), rm (apagar)"
+          ]
+        },
+        {
+          "t": "Tipos de Backup",
+          "itens": [
+            "Completo (tudo) | Incremental (só o novo, marca bit)",
+            "Diferencial (tudo desde o último completo, não marca)"
+          ]
+        },
+        {
+          "t": "Nuvem (Cloud)",
+          "itens": [
+            "IaaS (infraestrutura), PaaS (plataforma), SaaS (software pronto)"
+          ]
+        }
+      ]
+    }
+  ],
+  "Física": [
+    {
+      "titulo": "Cinemática — Movimento & Velocidade",
+      "icone": "zap",
+      "cor": "#f59e0b",
+      "grad": "linear-gradient(135deg,#f59e0b,#b45309)",
+      "centro": "CINEMÁTICA",
+      "mnemonico": "De km/h para m/s: DIVIDE por 3,6! De m/s para km/h: MULTIPLICA por 3,6! (Ex.: 72 km/h = 20 m/s!).",
+      "pegadinha": "Sem tempo no enunciado? Use TORRICELLI: v² = v₀² + 2·a·Δs!",
+      "ramos": [
+        {
+          "t": "MRU (Velocidade constante)",
+          "itens": [
+            "v = Δs / Δt | S = S₀ + v·t (Sorvete)"
+          ]
+        },
+        {
+          "t": "MRUV (Aceleração constante)",
+          "itens": [
+            "v = v₀ + a·t (Vovô Ateu)",
+            "S = S₀ + v₀·t + (a·t²)/2 (Sorvetão)"
+          ]
+        },
+        {
+          "t": "Equação de Torricelli",
+          "itens": [
+            "v² = v₀² + 2·a·Δs (não precisa do tempo!)"
+          ]
+        },
+        {
+          "t": "Queda Livre",
+          "itens": [
+            "g ≈ 10 m/s² — no vácuo, corpos caem juntos independente da massa"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Leis de Newton & Trabalho/Energia",
+      "icone": "flame",
+      "cor": "#ef4444",
+      "grad": "linear-gradient(135deg,#ef4444,#b91c1c)",
+      "centro": "DINÂMICA",
+      "mnemonico": "F = m·a (Força = massa × aceleração). Peso = m·g! Ação e Reação têm mesma intensidade, sentidos opostos e atuam em CORPOS DIFERENTES (nunca se anulam!).",
+      "pegadinha": "Massa (kg) NÃO muda na Lua; o que muda é o PESO (N), porque a gravidade muda!",
+      "ramos": [
+        {
+          "t": "3 Leis de Newton",
+          "itens": [
+            "1ª Inércia | 2ª F = m·a | 3ª Ação e Reação (corpos distintos)"
+          ]
+        },
+        {
+          "t": "Energia Mecânica",
+          "itens": [
+            "Cinética: Ec = (m·v²)/2 | Potencial Grav.: Ep = m·g·h"
+          ]
+        },
+        {
+          "t": "Trabalho e Potência",
+          "itens": [
+            "τ = F·d·cosθ (Joules) | P = τ / Δt (Watts)"
+          ]
+        },
+        {
+          "t": "Conservação",
+          "itens": [
+            "Sem atrito: Em_inicial = Em_final"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Hidrostática — A Física do Bombeiro!",
+      "icone": "droplet",
+      "cor": "#0ea5e9",
+      "grad": "linear-gradient(135deg,#0ea5e9,#0369a1)",
+      "centro": "HIDROSTÁTICA",
+      "mnemonico": "Cada 10 metros de profundidade na água = +1 atm de pressão! Empuxo = d·V·g (peso do líquido deslocado!).",
+      "pegadinha": "Pressão hidrostática (P = d·g·h) depende APENAS da profundidade 'h', NÃO depende do formato ou largura do tanque!",
+      "ramos": [
+        {
+          "t": "Pressão e Stevin",
+          "itens": [
+            "P = F / A | P_abs = P_atm + d·g·h"
+          ]
+        },
+        {
+          "t": "Princípio de Pascal",
+          "itens": [
+            "Prensa hidráulica e mangueiras: F1/A1 = F2/A2"
+          ]
+        },
+        {
+          "t": "Princípio de Arquimedes",
+          "itens": [
+            "Empuxo (E = d_liq · V_sub · g) aponta sempre para cima"
+          ]
+        },
+        {
+          "t": "Flutuação",
+          "itens": [
+            "d_corpo < d_liq → flutua | d_corpo > d_liq → afunda"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Termologia & Calorimetria (Combate a Incêndio!)",
+      "icone": "flame",
+      "cor": "#f97316",
+      "grad": "linear-gradient(135deg,#f97316,#c2410c)",
+      "centro": "CALOR & FOGO",
+      "mnemonico": "Que Macete (Q = m·c·ΔT = muda temperatura)! Que Moleza (Q = m·L = muda estado físico sem mudar temperatura!).",
+      "pegadinha": "Convecção (fumaça quente sobe!) só ocorre em FLUIDOS (líquidos e gases); Irradiação é a ÚNICA que se propaga no vácuo!",
+      "ramos": [
+        {
+          "t": "Escalas Termométricas",
+          "itens": [
+            "C/5 = (F-32)/9 | K = C + 273"
+          ]
+        },
+        {
+          "t": "Calor Sensível vs Latente",
+          "itens": [
+            "Sensível: Q = m·c·ΔT | Latente: Q = m·L (ebulição/fusão)"
+          ]
+        },
+        {
+          "t": "3 Formas de Propagação",
+          "itens": [
+            "Condução (sólidos/contato) | Convecção (fluidos/fumaça sobe)",
+            "Irradiação (ondas eletromagnéticas — atravessa vácuo)"
+          ]
+        },
+        {
+          "t": "Aplicação Bombeiros",
+          "itens": [
+            "Água tem alto calor específico → excelente no resfriamento!"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Eletricidade & Circuitos Básicos",
+      "icone": "zap",
+      "cor": "#eab308",
+      "grad": "linear-gradient(135deg,#eab308,#854d0e)",
+      "centro": "ELETRICIDADE",
+      "mnemonico": "1ª Lei de Ohm: U = R·i ('Você Ri'!). Potência Elétrica: P = U·i ('Piu!' / 'P=R·i²' / 'P=U²/R').",
+      "pegadinha": "Em SÉRIE: a corrente (i) é IGUAL em tudo e Req = R1+R2. Em PARALELO: a tensão (U) é IGUAL (como tomadas de casa!) e Req é MENOR que o menor resistor.",
+      "ramos": [
+        {
+          "t": "1ª Lei de Ohm",
+          "itens": [
+            "U (Volts) = R (Ohms) × i (Ampères)"
+          ]
+        },
+        {
+          "t": "Potência e Consumo",
+          "itens": [
+            "P = U·i (Watts) | Energia (kWh) = P(kW) × tempo(h)"
+          ]
+        },
+        {
+          "t": "Associação de Resistores",
+          "itens": [
+            "Série: soma direta | Paralelo (2): (R1·R2)/(R1+R2)"
+          ]
+        },
+        {
+          "t": "Segurança Elétrica",
+          "itens": [
+            "Disjuntor/fusível sempre em SÉRIE para cortar a corrente em sobrecarga"
+          ]
+        }
+      ]
+    }
+  ],
+  "Química": [
+    {
+      "titulo": "Átomos, Tabela Periódica & Ligações",
+      "icone": "atom",
+      "cor": "#8b5cf6",
+      "grad": "linear-gradient(135deg,#8b5cf6,#5b21b6)",
+      "centro": "ESTRUTURA ATÔMICA",
+      "mnemonico": "IÔNICA = Metal DOA + Ametal RECEBE (roubo de elétron!). COVALENTE = Ametal + Ametal COMPARTILHAM! METÁLICA = Mar de elétrons!",
+      "pegadinha": "Isótopos = mesmo Próton (Z); Isóbaros = mesma Massa (A); Isótonos = mesmo Nêutron (N).",
+      "ramos": [
+        {
+          "t": "Partículas",
+          "itens": [
+            "Próton (+) e Nêutron (0) no núcleo | Elétron (-) na eletrosfera"
+          ]
+        },
+        {
+          "t": "Semelhanças Atômicas",
+          "itens": [
+            "IsótoPos (P), IsóbAros (A = massa), IsótoNos (N)"
+          ]
+        },
+        {
+          "t": "Eletronegatividade",
+          "itens": [
+            "F O N Cl Br I S C P H ('Fui Ontem No Clube...')"
+          ]
+        },
+        {
+          "t": "Ligações Químicas",
+          "itens": [
+            "Iônica (alto PF, conduz fundido/aquoso) | Covalente (moléculas)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Funções Inorgânicas & Escala de pH",
+      "icone": "flask",
+      "cor": "#ec4899",
+      "grad": "linear-gradient(135deg,#ec4899,#9d174d)",
+      "centro": "ÁCIDOS & BASES",
+      "mnemonico": "Ácido começa com H+ (pH < 7, azedo). Base termina com OH- (pH > 7, adstringente). Ácido + Base = SAL + ÁGUA (Neutralização!).",
+      "pegadinha": "pH = 7 é neutro (a 25°C). Quanto MENOR o pH (ex.: pH 1), MAIS ÁCIDO! Cada unidade de pH muda a acidez em 10 vezes.",
+      "ramos": [
+        {
+          "t": "Ácidos (Arrhenius)",
+          "itens": [
+            "Liberam H+ em água (HCl, H2SO4, HNO3)"
+          ]
+        },
+        {
+          "t": "Bases / Hidróxidos",
+          "itens": [
+            "Liberam OH- em água (NaOH, Ca(OH)2)"
+          ]
+        },
+        {
+          "t": "Sais e Óxidos",
+          "itens": [
+            "Sal: NaCl | Óxido: binário com Oxigênio mais eletronegativo (CO2, H2O)"
+          ]
+        },
+        {
+          "t": "Chuva Ácida",
+          "itens": [
+            "Óxidos de enxofre (SO2/SO3) e nitrogênio (NOx) + água"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Combustão, Estequiometria & Gases",
+      "icone": "flame",
+      "cor": "#ef4444",
+      "grad": "linear-gradient(135deg,#ef4444,#991b1b)",
+      "centro": "COMBUSTÃO & MOL",
+      "mnemonico": "Combustão COMPLETA libera CO₂ + H₂O. Combustão INCOMPLETA (falta O₂) libera CO (monóxido de carbono — TÓXICO!) ou fuligem (C)!",
+      "pegadinha": "1 mol de qualquer gás nas CNTP ocupa 22,4 L e contém 6,02 × 10²³ partículas (Número de Avogadro). SEMPRE balanceie a equação antes de calcular!",
+      "ramos": [
+        {
+          "t": "Reação de Combustão",
+          "itens": [
+            "Combustível + O2 → CO2 + H2O + Calor (Exotérmica, ΔH < 0)"
+          ]
+        },
+        {
+          "t": "Risco do CO (Bombeiros)",
+          "itens": [
+            "Monóxido de carbono liga-se à hemoglobina com afinidade ~200x maior que O2"
+          ]
+        },
+        {
+          "t": "Regra de Balanceamento",
+          "itens": [
+            "MACHO: Metais → Ametais → Carbono → Hidrogênio → Oxigênio"
+          ]
+        },
+        {
+          "t": "Gases Ideais",
+          "itens": [
+            "P·V = n·R·T ('Por Você Nunca Rezei Tanto')"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Soluções & Concentração",
+      "icone": "droplet",
+      "cor": "#06b6d4",
+      "grad": "linear-gradient(135deg,#06b6d4,#0e7490)",
+      "centro": "SOLUÇÕES",
+      "mnemonico": "Diluição (adicionar água): C₁·V₁ = C₂·V₂! A massa do soluto NÃO muda, só aumenta o volume!",
+      "pegadinha": "Concentração Comum (g/L) = m_soluto / V_solução. Molaridade (mol/L) = n_soluto / V_solução.",
+      "ramos": [
+        {
+          "t": "Coeficiente de Solubilidade",
+          "itens": [
+            "Insaturada (< CS) | Saturada (= CS) | Supersaturada (instável)"
+          ]
+        },
+        {
+          "t": "Concentração Comum",
+          "itens": [
+            "C = m₁ / V (em g/L)"
+          ]
+        },
+        {
+          "t": "Molaridade (M)",
+          "itens": [
+            "M = m₁ / (MM · V) (em mol/L)"
+          ]
+        },
+        {
+          "t": "Diluição",
+          "itens": [
+            "C₁·V₁ = C₂·V₂ (sempre usar mesmas unidades de volume)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Química Orgânica & Polímeros/Combustíveis",
+      "icone": "leaf",
+      "cor": "#10b981",
+      "grad": "linear-gradient(135deg,#10b981,#047857)",
+      "centro": "ORGÂNICA",
+      "mnemonico": "Carbono faz SEMPRE 4 LIGAÇÕES! Álcool = OH em carbono saturado; Fenol = OH no anel aromático; Ácido Carboxílico = COOH!",
+      "pegadinha": "Hidrocarbonetos são APOLARES (não misturam com água — por isso gasolina/óleo boiam e espalham fogo se jogar água pura!).",
+      "ramos": [
+        {
+          "t": "Hidrocarbonetos",
+          "itens": [
+            "Alcanos (simples), Alcenos (dupla), Alcinos (tripla), Aromáticos (benzeno)"
+          ]
+        },
+        {
+          "t": "Funções Oxigenadas",
+          "itens": [
+            "Álcool (-OH), Aldeído (-CHO), Cetona (-CO-), Ácido (-COOH), Éster (-COO-)"
+          ]
+        },
+        {
+          "t": "Combustíveis",
+          "itens": [
+            "Etanol (renovável/polar) vs Gasolina/Diesel (petróleo/apolar)"
+          ]
+        },
+        {
+          "t": "Prefixos de Carbono",
+          "itens": [
+            "1 Met, 2 Et, 3 Prop, 4 But, 5 Pent, 6 Hex"
+          ]
+        }
+      ]
+    }
+  ],
+  "Biologia": [
+    {
+      "titulo": "Citologia — Organelas & Transporte",
+      "icone": "leaf",
+      "cor": "#22c55e",
+      "grad": "linear-gradient(135deg,#22c55e,#15803d)",
+      "centro": "CÉLULA",
+      "mnemonico": "Mitocôndria = USINA DE ENERGIA (ATP). Ribossomo = FÁBRICA DE PROTEÍNA. Lisossomo = LIXEIRO (digestão). Complexo de Golgi = CORREIOS (empacota e secreta)!",
+      "pegadinha": "Procariontes (bactérias) NÃO têm núcleo organizado nem organelas membranosas — mas TÊM RIBOSSOMOS!",
+      "ramos": [
+        {
+          "t": "Organelas Principais",
+          "itens": [
+            "Mitocôndria (respiração/ATP) | Cloroplasto (fotossíntese)",
+            "Ribossomo (proteína) | Lisossomo (digestão intracelular)"
+          ]
+        },
+        {
+          "t": "Transporte Passivo (Sem ATP)",
+          "itens": [
+            "Difusão (soluto do + para -) | Osmose (água do hipo para o hipertônico)"
+          ]
+        },
+        {
+          "t": "Transporte Ativo (Com ATP)",
+          "itens": [
+            "Bomba de Sódio e Potássio (contra o gradiente)"
+          ]
+        },
+        {
+          "t": "Divisão Celular",
+          "itens": [
+            "Mitose: 2 células idênticas (crescimento/regeneração)",
+            "Meiose: 4 células haploides (gametas — variabilidade)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Fisiologia Humana — Circulação & Respiração (APH!)",
+      "icone": "heart",
+      "cor": "#ef4444",
+      "grad": "linear-gradient(135deg,#ef4444,#991b1b)",
+      "centro": "CORPO HUMANO",
+      "mnemonico": "ARTÉRIA = SAEM do coração (A de Afastam!). VEIA = VOLTAM para o coração (V de Voltam!). Hematose = troca gasosa nos ALVÉOLOS pulmonares!",
+      "pegadinha": "Nem toda artéria leva sangue arterial! A Artéria Pulmonar leva sangue VENOSO (pobre em O₂) do ventrículo direito aos pulmões!",
+      "ramos": [
+        {
+          "t": "Coração (4 Cavidades)",
+          "itens": [
+            "Lado Direito: sangue venoso (CO2) | Lado Esquerdo: sangue arterial (O2)"
+          ]
+        },
+        {
+          "t": "Sangue",
+          "itens": [
+            "Hemácias (O2/hemoglobina), Leucócitos (defesa), Plaquetas (coagulação)"
+          ]
+        },
+        {
+          "t": "Respiração",
+          "itens": [
+            "Inspiração: diafragma contrai/desce | Expiração: relaxa/sobe"
+          ]
+        },
+        {
+          "t": "Sistema Nervoso",
+          "itens": [
+            "Simpático (luta/fuga — adrenalina) vs Parassimpático (repouso)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Imunologia, Vacinas & Soros (Cai Demais!)",
+      "icone": "shield",
+      "cor": "#38bdf8",
+      "grad": "linear-gradient(135deg,#38bdf8,#0369a1)",
+      "centro": "VACINA vs SORO",
+      "mnemonico": "VACINA = Preventiva, contém ANTÍGENO, cria MEMÓRIA (ativa!). SORO = Curativo/urgência (picada de cobra!), contém ANTICORPOS PRONTOS (passiva, sem memória!).",
+      "pegadinha": "Picada de serpente peçonhenta exige SORO antiofídico (anticorpos prontos), NUNCA vacina!",
+      "ramos": [
+        {
+          "t": "Imunização Ativa (Vacina)",
+          "itens": [
+            "Contém antígeno atenuado/inativado",
+            "Estimula produção de anticorpos e células de memória (longa duração)"
+          ]
+        },
+        {
+          "t": "Imunização Passiva (Soro)",
+          "itens": [
+            "Contém anticorpos prontos (ação imediata)",
+            "Não gera memória imunológica (ex.: soro antiofídico, antitetânico)"
+          ]
+        },
+        {
+          "t": "Vírus vs Bactérias",
+          "itens": [
+            "Antibióticos combatem BACTÉRIAS, nunca vírus!"
+          ]
+        },
+        {
+          "t": "Doenças Vetoriais",
+          "itens": [
+            "Aedes aegypti: Dengue, Zika, Chikungunya, Febre Amarela urbana"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ecologia — Cadeias, Ciclos & Biomas",
+      "icone": "globe",
+      "cor": "#10b981",
+      "grad": "linear-gradient(135deg,#10b981,#047857)",
+      "centro": "ECOLOGIA",
+      "mnemonico": "ENERGIA é UNIDIRECIONAL e DIMINUI a cada nível trófico (pirâmide nunca invertida!). MATÉRIA é CÍCLICA (reciclada pelos decompositores)!",
+      "pegadinha": "Eutrofização (excesso de esgoto/nutrientes) faz proliferar algas → bactérias aeróbicas consomem o O₂ → peixes morrem por asfixia!",
+      "ramos": [
+        {
+          "t": "Níveis Tróficos",
+          "itens": [
+            "Produtores (autótrofos) → Consumidores → Decompositores (fungos/bactérias)"
+          ]
+        },
+        {
+          "t": "Relações Ecológicas",
+          "itens": [
+            "Mutualismo (+/+ obrigatório) | Comensalismo (+/0) | Parasitismo (+/-)"
+          ]
+        },
+        {
+          "t": "Ciclo do Nitrogênio",
+          "itens": [
+            "Bactérias Rhizobium fixam N2 atmosférico nas raízes de leguminosas"
+          ]
+        },
+        {
+          "t": "Biomas Brasileiros",
+          "itens": [
+            "Amazônia, Cerrado (fogo natural/savana), Caatinga, Mata Atlântica, Pampa, Pantanal"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Genética Básica & Sistema ABO",
+      "icone": "dna",
+      "cor": "#a855f7",
+      "grad": "linear-gradient(135deg,#a855f7,#6b21a8)",
+      "centro": "GENÉTICA & ABO",
+      "mnemonico": "O- é DOADOR UNIVERSAL (não tem antígenos A, B nem Rh!). AB+ é RECEPTOR UNIVERSAL (tem tudo e não rejeita nada!).",
+      "pegadinha": "Fenótipo = Genótipo + Ambiente! Uma característica dominante aparece tanto em AA (homozigoto) quanto em Aa (heterozigoto).",
+      "ramos": [
+        {
+          "t": "1ª Lei de Mendel",
+          "itens": [
+            "Cruzamento Aa × Aa → 25% AA, 50% Aa, 25% aa (3:1 fenotípico)"
+          ]
+        },
+        {
+          "t": "Sistema ABO",
+          "itens": [
+            "A (IA IA ou IA i), B (IB IB ou IB i), AB (codominância IA IB), O (ii)"
+          ]
+        },
+        {
+          "t": "Fator Rh",
+          "itens": [
+            "Rh+ dominante (RR/Rr) | Rh- recessivo (rr) — atenção à eritroblastose fetal"
+          ]
+        },
+        {
+          "t": "DNA vs RNA",
+          "itens": [
+            "DNA: fita dupla, A-T / C-G | RNA: fita simples, Uracila (U) no lugar de T"
+          ]
+        }
+      ]
+    }
+  ],
+  "Direito Constitucional": [
+    {
+      "titulo": "Art. 144 — Segurança Pública & Bombeiros Militares",
+      "icone": "flame",
+      "cor": "#dc2626",
+      "grad": "linear-gradient(135deg,#dc2626,#991b1b)",
+      "centro": "ART. 144 CF/88",
+      "mnemonico": "Os 6 órgãos do rol taxativo: PF, PRF, PFF, PC, PM/CBM e Polícias Penais (EC 104/2019)! Guardas Municipais estão no §8º (proteção de bens/serviços).",
+      "pegadinha": "Aos CBMs incumbe a execução de atividades de DEFESA CIVIL (§5º)! E PMs/CBMs são forças auxiliares e reserva do EXÉRCITO, subordinadas aos GOVERNADORES (§6º)!",
+      "ramos": [
+        {
+          "t": "Órgãos Federais",
+          "itens": [
+            "Polícia Federal, Rodoviária Federal, Ferroviária Federal e Penal Federal"
+          ]
+        },
+        {
+          "t": "Órgãos Estaduais/DF",
+          "itens": [
+            "Polícia Civil (judiciária), PM (ostensiva), CBM (defesa civil) e Polícia Penal"
+          ]
+        },
+        {
+          "t": "Força Auxiliar (§6º)",
+          "itens": [
+            "PM e CBM = forças auxiliares e reserva do Exército",
+            "Subordinados aos Governadores dos Estados, do DF e Territórios"
+          ]
+        },
+        {
+          "t": "CBMDF (Pegadinha!)",
+          "itens": [
+            "Organizado e mantido pela UNIÃO (Art. 21, XIV), subordinado ao Governador do DF"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Art. 5º — Direitos Fundamentais & Remédios",
+      "icone": "scale",
+      "cor": "#f59e0b",
+      "grad": "linear-gradient(135deg,#f59e0b,#b45309)",
+      "centro": "ART. 5º & REMÉDIOS",
+      "mnemonico": "Inafiançáveis e IMPRESCRITÍVEIS = RAÇÃO (RAcismo + AÇÃo de grupos armados!). Inafiançáveis e INSUSCETÍVEIS de graça/anistia = 3TH (Tortura, Tráfico, Terrorismo, Hediondos)!",
+      "pegadinha": "Casa é asilo inviolável: em FLAGRANTE, DESASTRE ou PRESTAR SOCORRO pode entrar a QUALQUER HORA (dia ou noite!). Por ORDEM JUDICIAL, somente DURANTE O DIA!",
+      "ramos": [
+        {
+          "t": "Casa Inviolável (XI)",
+          "itens": [
+            "Flagrante, desastre, socorro: 24h | Ordem judicial: só de DIA"
+          ]
+        },
+        {
+          "t": "Crimes Inafiançáveis",
+          "itens": [
+            "Imprescritíveis: RAÇÃO (Racismo + Ação armada)",
+            "Sem graça/anistia: 3TH (Tortura, Tráfico, Terrorismo, Hediondos)"
+          ]
+        },
+        {
+          "t": "Remédios Constitucionais",
+          "itens": [
+            "HC (liberdade de locomoção — grátis) | HD (dados pessoais — grátis)",
+            "MS (direito líquido e certo) | MI (falta de norma) | Ação Popular (cidadão)"
+          ]
+        },
+        {
+          "t": "Associação (XVII/XVIII)",
+          "itens": [
+            "Independe de autorização! Vedada a de caráter paramilitar"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Art. 37 — Administração Pública (LIMPE)",
+      "icone": "building",
+      "cor": "#3b82f6",
+      "grad": "linear-gradient(135deg,#3b82f6,#1d4ed8)",
+      "centro": "ART. 37 — LIMPE",
+      "mnemonico": "Princípios Expressos = L-I-M-P-E: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência!",
+      "pegadinha": "Validade do concurso: ATÉ 2 anos, prorrogável UMA vez por IGUAL período (ex.: se o edital fixou 1 ano, prorroga por +1 ano, NÃO por +2!).",
+      "ramos": [
+        {
+          "t": "Princípios LIMPE",
+          "itens": [
+            "Legalidade (só faz o que a lei permite) | Impessoalidade (sem promoção pessoal)",
+            "Moralidade | Publicidade | Eficiência (EC 19/98)"
+          ]
+        },
+        {
+          "t": "Concurso Público",
+          "itens": [
+            "Regra para cargo/emprego efetivo | Exceção: cargo em comissão"
+          ]
+        },
+        {
+          "t": "Acumulação Remunerada",
+          "itens": [
+            "Regra: proibida | Exceções (compatibilidade): 2 prof., 1 prof + 1 téc., 2 saúde"
+          ]
+        },
+        {
+          "t": "Responsabilidade Civil (§6º)",
+          "itens": [
+            "Objetiva do Estado (Risco Administrativo) | Regresso subjetivo (dolo/culpa)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Art. 42 & 142 — Militares dos Estados",
+      "icone": "award",
+      "cor": "#10b981",
+      "grad": "linear-gradient(135deg,#10b981,#047857)",
+      "centro": "MILITARES (ART. 42)",
+      "mnemonico": "Militar da ativa NÃO pode fazer greve, NÃO pode sindicalizar-se e NÃO pode filiar-se a partido político! (Trinca da Disciplina!).",
+      "pegadinha": "Militar pode acumular cargo de professor ou profissional de saúde com compatibilidade de horários (EC 101/2019 — prevalecendo a atividade militar)!",
+      "ramos": [
+        {
+          "t": "Pilares Institucionais",
+          "itens": [
+            "Hierarquia e Disciplina são a base constitucional"
+          ]
+        },
+        {
+          "t": "Proibições Expressas",
+          "itens": [
+            "Proibida sindicalização e greve",
+            "Proibida filiação a partido político enquanto na ativa"
+          ]
+        },
+        {
+          "t": "Habeas Corpus Disciplinar",
+          "itens": [
+            "Não cabe HC contra o MÉRITO de punição disciplinar militar (cabe só legalidade)"
+          ]
+        },
+        {
+          "t": "EC 101/2019 (Acumulação)",
+          "itens": [
+            "Permite acumulação nos moldes do art. 37, XVI (saúde/magistério)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Nacionalidade & Direitos Políticos (Art. 12–14)",
+      "icone": "flag",
+      "cor": "#8b5cf6",
+      "grad": "linear-gradient(135deg,#8b5cf6,#5b21b6)",
+      "centro": "NACIONALIDADE",
+      "mnemonico": "Cargos PRIVATIVOS de Brasileiro NATO = MP3.COM: Ministro STF, Presidente/Vice, Presidente Câmara, Presidente Senado, Carreira Diplomática, Oficial das Forças Armadas, Ministro da Defesa!",
+      "pegadinha": "Brasileiro NATO NUNCA será extraditado! Naturalizado pode ser extraditado por crime comum ANTES da naturalização ou tráfico de drogas a qualquer tempo.",
+      "ramos": [
+        {
+          "t": "Brasileiro Nato (Art. 12, I)",
+          "itens": [
+            "Jus Solis (nasceu no BR, salvo pais a serviço de outro país)",
+            "Jus Sanguinis (filho de brasileiro no exterior a serviço ou registrado/optou)"
+          ]
+        },
+        {
+          "t": "Privativos de Nato (MP3.COM)",
+          "itens": [
+            "Presidente/Vice, Pres. Câmara/Senado, Min. STF, Diplomata, Oficial FA, Min. Defesa"
+          ]
+        },
+        {
+          "t": "Voto no Brasil",
+          "itens": [
+            "Obrigatório: 18 a 70 anos | Facultativo: 16–18, >70 e analfabetos"
+          ]
+        },
+        {
+          "t": "Militar Alistável",
+          "itens": [
+            "< 10 anos de serviço: afasta-se | > 10 anos: agregado e passa à inatividade se eleito"
+          ]
+        }
+      ]
+    }
+  ],
+  "Direito Administrativo": [
+    {
+      "titulo": "Atos Administrativos — Requisitos & Atributos",
+      "icone": "file",
+      "cor": "#38bdf8",
+      "grad": "linear-gradient(135deg,#38bdf8,#0369a1)",
+      "centro": "ATOS ADM.",
+      "mnemonico": "Requisitos = CO-FI-FO-MO-OB (Competência, Finalidade, Forma, Motivo, Objeto). Atributos = P-A-T-I (Presunção, Autoexecutoriedade, Tipicidade, Imperatividade)!",
+      "pegadinha": "Anulação = ILEGALIDADE (efeito EX TUNC, retroage; Adm ou Judiciário). Revogação = MÉRITO/conveniência (efeito EX NUNC, daqui pra frente; SÓ a Administração!).",
+      "ramos": [
+        {
+          "t": "Elementos (COFIFOMOOB)",
+          "itens": [
+            "Vinculados sempre: Competência, Finalidade e Forma",
+            "Podem ser discricionários: Motivo e Objeto"
+          ]
+        },
+        {
+          "t": "Atributos (PATI)",
+          "itens": [
+            "Presunção de legitimidade (relativa/juris tantum)",
+            "Autoexecutoriedade, Tipicidade e Imperatividade"
+          ]
+        },
+        {
+          "t": "Extinção (Súmula 473 STF)",
+          "itens": [
+            "Anulação (ilegal → ex tunc) vs Revogação (mérito → ex nunc)"
+          ]
+        },
+        {
+          "t": "Convalidação",
+          "itens": [
+            "Sana vícios sanáveis: Competência (não exclusiva) e Forma (não essencial)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Poderes da Administração Pública",
+      "icone": "shield",
+      "cor": "#ef4444",
+      "grad": "linear-gradient(135deg,#ef4444,#b91c1c)",
+      "centro": "PODERES ADM.",
+      "mnemonico": "Atributos do Poder de Polícia = D-A-C (Discricionariedade, Autoexecutoriedade, Coercibilidade)! Vistoria e interdição pelo Corpo de Bombeiros = PODER DE POLÍCIA!",
+      "pegadinha": "Poder Disciplinar pune servidores E particulares com VÍNCULO específico (ex.: contratado). Multar cidadão comum sem vínculo é PODER DE POLÍCIA!",
+      "ramos": [
+        {
+          "t": "Vinculado vs Discricionário",
+          "itens": [
+            "Vinculado: lei não dá margem | Discricionário: conveniência e oportunidade"
+          ]
+        },
+        {
+          "t": "Hierárquico",
+          "itens": [
+            "Organiza, fiscaliza, delega e avoca dentro da mesma pessoa jurídica"
+          ]
+        },
+        {
+          "t": "Disciplinar",
+          "itens": [
+            "Aplica sanções a servidores e contratados com vínculo específico"
+          ]
+        },
+        {
+          "t": "Poder de Polícia (Bombeiros)",
+          "itens": [
+            "Limita direitos individuais pelo interesse público (PPCI, vistorias, interdição)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Organização Administrativa — Direta vs Indireta",
+      "icone": "building",
+      "cor": "#f59e0b",
+      "grad": "linear-gradient(135deg,#f59e0b,#b45309)",
+      "centro": "ADM. INDIRETA",
+      "mnemonico": "Indireta = F-A-S-E (Fundação, Autarquia, Sociedade de Economia Mista, Empresa Pública). DesCONcentração = Cria ÓRGÃOS (CO = dentro!). DesCENtralização = Cria PESSOAS!",
+      "pegadinha": "Entre a Administração Direta e a Indireta NÃO existe hierarquia! Existe apenas VINCULAÇÃO (controle finalístico / tutela administrativa).",
+      "ramos": [
+        {
+          "t": "Desconcentração vs Descentralização",
+          "itens": [
+            "Desconcentração: mesma pessoa jurídica (órgãos, com hierarquia)",
+            "Descentralização: outra pessoa jurídica (sem hierarquia, só tutela)"
+          ]
+        },
+        {
+          "t": "Autarquia",
+          "itens": [
+            "Direito público, criada por lei específica, patrimônio e receita próprios"
+          ]
+        },
+        {
+          "t": "EP vs SEM",
+          "itens": [
+            "Ambas direito privado e autorizadas por lei",
+            "EP: 100% capital público, qualquer forma | SEM: misto (>50% público), só S/A"
+          ]
+        },
+        {
+          "t": "Órgãos Públicos",
+          "itens": [
+            "Sem personalidade jurídica própria (Teoria do Órgão — imputação volitiva)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Responsabilidade Civil do Estado",
+      "icone": "scale",
+      "cor": "#10b981",
+      "grad": "linear-gradient(135deg,#10b981,#047857)",
+      "centro": "RESP. CIVIL",
+      "mnemonico": "Estado responde OBJETIVAMENTE (não precisa provar culpa do bombeiro, só Conduta + Dano + Nexo!). Mas pode excluir/atenuar por Culpa Exclusiva da Vítima, Caso Fortuito/Força Maior!",
+      "pegadinha": "Regra no Brasil é RISCO ADMINISTRATIVO (admite excludentes). Risco Integral (sem excludentes) é exceção raríssima (dano nuclear, atentado em aeronave).",
+      "ramos": [
+        {
+          "t": "Teoria Adotada (Art. 37 §6º)",
+          "itens": [
+            "Risco Administrativo (responsabilidade objetiva do Estado)"
+          ]
+        },
+        {
+          "t": "Ação de Regresso",
+          "itens": [
+            "Estado cobra do agente APENAS se provar DOLO ou CULPA (subjetiva)"
+          ]
+        },
+        {
+          "t": "Excludentes",
+          "itens": [
+            "Culpa exclusiva da vítima, força maior, fato exclusivo de terceiro"
+          ]
+        },
+        {
+          "t": "Omissão Estatal",
+          "itens": [
+            "Em regra subjetiva (culpa anônima / falta do serviço), salvo custódia (presos)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Nova Lei de Licitações (Lei nº 14.133/2021)",
+      "icone": "file",
+      "cor": "#6366f1",
+      "grad": "linear-gradient(135deg,#6366f1,#3730a3)",
+      "centro": "LEI 14.133/21",
+      "mnemonico": "5 Modalidades da Nova Lei = P-C-C-L-D: Pregão, Concorrência, Concurso, Leilão e Diálogo Competitivo! (Tomada de Preços e Convite MORRERAM!).",
+      "pegadinha": "Inexigibilidade = competição INVIÁVEL (fornecedor exclusivo, artista consagrado). Dispensa = competição VIÁVEL, mas a lei permite não licitar (emergência, baixo valor).",
+      "ramos": [
+        {
+          "t": "5 Modalidades Atuais",
+          "itens": [
+            "Pregão (bens/serviços comuns), Concorrência, Concurso, Leilão, Diálogo Competitivo"
+          ]
+        },
+        {
+          "t": "Inexigibilidade (Art. 74)",
+          "itens": [
+            "Inviabilidade de competição (rol exemplificativo)"
+          ]
+        },
+        {
+          "t": "Dispensa (Art. 75)",
+          "itens": [
+            "Competição viável (rol taxativo: emergência/calamidade, valor)"
+          ]
+        },
+        {
+          "t": "Fases (Inversão padrão)",
+          "itens": [
+            "Regra atual: Julgamento ANTES da Habilitação!"
+          ]
+        }
+      ]
+    }
+  ],
+  "Legislação, APH e Bombeiros": [
+    {
+      "titulo": "Lei Orgânica Nacional (Lei nº 14.751/2023)",
+      "icone": "flame",
+      "cor": "#dc2626",
+      "grad": "linear-gradient(135deg,#dc2626,#991b1b)",
+      "centro": "LEI 14.751/2023",
+      "mnemonico": "A nova 'Constituição' das PMs e CBMs de todo o Brasil! Cai em TODOS os concursos de 2026/2027!",
+      "pegadinha": "Os CBMs exercem poder de polícia administrativa em segurança contra incêndio, pânico, busca/salvamento e defesa civil!",
+      "ramos": [
+        {
+          "t": "Princípios Básicos",
+          "itens": [
+            "Hierarquia, disciplina, legalidade, proteção à vida e direitos humanos"
+          ]
+        },
+        {
+          "t": "Competências CBM",
+          "itens": [
+            "Prevenção/combate a incêndio, busca e salvamento, APH e defesa civil"
+          ]
+        },
+        {
+          "t": "Poder de Polícia",
+          "itens": [
+            "Vistorias, fiscalização, notificações, multas e interdições"
+          ]
+        },
+        {
+          "t": "Ingresso e Carreira",
+          "itens": [
+            "Concurso público de provas ou provas e títulos; autonomia estadual complementar"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Teoria do Fogo & Classes de Incêndio",
+      "icone": "flame",
+      "cor": "#f97316",
+      "grad": "linear-gradient(135deg,#f97316,#c2410c)",
+      "centro": "TETRAEDRO DO FOGO",
+      "mnemonico": "4 Elementos do Tetraedro: Combustível + Comburente (O₂) + Calor + Reação em Cadeia! Classes: A (sólidos/cinza), B (líquidos/boiam), C (corrente elétrica), D (metais), K (cozinha/óleo)!",
+      "pegadinha": "NUNCA jogue água jato pleno em Classe B (espalha o líquido pegando fogo!) nem em Classe C (choque elétrico!).",
+      "ramos": [
+        {
+          "t": "Métodos de Extinção",
+          "itens": [
+            "Resfriamento (tira calor) | Abafamento (tira O2) | Isolamento (tira combustível) | Quebra da reação em cadeia"
+          ]
+        },
+        {
+          "t": "Classe A (Sólidos)",
+          "itens": [
+            "Madeira, papel, tecido (deixam brasa) → Água (resfriamento)"
+          ]
+        },
+        {
+          "t": "Classe B e C",
+          "itens": [
+            "B: líquidos inflamáveis → Espuma/PQS/CO2",
+            "C: elétricos energizados → CO2 / PQS (não condutores)"
+          ]
+        },
+        {
+          "t": "Classe D e K",
+          "itens": [
+            "D: metais pirofóricos (pó especial) | K: óleos/gorduras de cozinha"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "APH — Avaliação Primária XABCDE (PHTLS)",
+      "icone": "heart",
+      "cor": "#ef4444",
+      "grad": "linear-gradient(135deg,#ef4444,#b91c1c)",
+      "centro": "PROTOCOLO XABCDE",
+      "mnemonico": "X (eXsanguinante/sangramento grave) → A (Airway/vias aéreas + cervical) → B (Breathing/ventilação) → C (Circulação/choque) → D (Déficit neurológico) → E (Exposição + hipotermia)!",
+      "pegadinha": "Na 10ª edição do PHTLS, o 'X' vem ANTES do 'A' porque hemorragia arterial maciça mata em menos de 3 minutos!",
+      "ramos": [
+        {
+          "t": "X — Hemorragia Exsanguinante",
+          "itens": [
+            "Pressão direta, torniquete em extremidades, preenchimento de ferida"
+          ]
+        },
+        {
+          "t": "A — Vias Aéreas + Cervical",
+          "itens": [
+            "Elevação do mento / tração da mandíbula (trauma) + estabilização cervical"
+          ]
+        },
+        {
+          "t": "B e C — Respiração/Circulação",
+          "itens": [
+            "Ver/ouvir/sentir ventilação | Avaliar pulso, perfusão capilar e pele"
+          ]
+        },
+        {
+          "t": "D e E — Neuro/Exposição",
+          "itens": [
+            "Escala de Coma de Glasgow (3 a 15) + pupilas | Prevenir hipotermia"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "RCP de Alta Qualidade & Uso do DEA",
+      "icone": "zap",
+      "cor": "#22c55e",
+      "grad": "linear-gradient(135deg,#22c55e,#15803d)",
+      "centro": "RCP + DEA",
+      "mnemonico": "Ritmo: 100 a 120 compressões/min! Profundidade adulto: 5 a 6 cm! Relação 1 socorrista adulto: 30 compressões para 2 ventilações!",
+      "pegadinha": "Permitir o RETORNO TOTAL do tórax entre compressões e minimizar interrupções (< 10s). No choque do DEA: AFASTE TODOS da vítima!",
+      "ramos": [
+        {
+          "t": "Frequência e Profundidade",
+          "itens": [
+            "100 a 120/min | Adulto: 5 a 6 cm | Retorno total do tórax"
+          ]
+        },
+        {
+          "t": "Relação Compressão/Ventilação",
+          "itens": [
+            "Adulto: 30:2 | Criança/Lactente com 2 socorristas: 15:2"
+          ]
+        },
+        {
+          "t": "DEA (Desfibrilador)",
+          "itens": [
+            "Ligar → colar pás no tórax seco → analisar ritmo → afastar e chocar se indicado"
+          ]
+        },
+        {
+          "t": "Cadeia de Sobrevivência",
+          "itens": [
+            "Reconhecimento rápido → RCP imediata → DEA → Suporte Avançado"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Direito Penal Militar — Conceitos Essenciais",
+      "icone": "scale",
+      "cor": "#f59e0b",
+      "grad": "linear-gradient(135deg,#f59e0b,#b45309)",
+      "centro": "CPM (DL 1.001/69)",
+      "mnemonico": "Tempo do Crime = ATIVIDADE (momento da ação!). Lugar do Crime = UBIQUIDADE (ação ou resultado!). Lei 13.491/2017 ampliou crimes militares por extensão!",
+      "pegadinha": "Crime propriamente militar = SÓ militar pode cometer (ex.: deserção, dormir em serviço). Crime impropriamente militar = civil também pode (ex.: furto em quartel).",
+      "ramos": [
+        {
+          "t": "Tempo e Lugar (Art. 5º e 6º)",
+          "itens": [
+            "Tempo: Teoria da Atividade | Lugar: Ubiquidade (comissivos)"
+          ]
+        },
+        {
+          "t": "Crimes Próprios vs Impróprios",
+          "itens": [
+            "Próprio: só militar (deserção, insubordinação) | Impróprio: militar ou civil"
+          ]
+        },
+        {
+          "t": "Lei 13.491/2017",
+          "itens": [
+            "Crimes da legislação penal comum podem ser militares se presentes requisitos do Art. 9º"
+          ]
+        },
+        {
+          "t": "IPM (CPPM)",
+          "itens": [
+            "Inquérito Policial Militar: apuração sumária (prazo 20d preso / 40d+20 solto)"
+          ]
+        }
+      ]
+    }
+  ],
+  "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)": [
+    {
+      "titulo": "Mecânica Geral (Exclusivo Soldado CBM-AL)",
+      "icone": "cog",
+      "cor": "#38bdf8",
+      "grad": "linear-gradient(135deg,#38bdf8,#0369a1)",
+      "centro": "MOTORES 4 TEMPOS",
+      "mnemonico": "A-C-E-E: Admissão → Compressão → Explosão (Combustão) → Escape! Otto = Faísca (vela). Diesel = Alta compressão (sem vela)!",
+      "pegadinha": "O sistema de freios hidráulicos usa o Princípio de Pascal; o radiador + bomba d'água + válvula termostática controlam o arrefecimento.",
+      "ramos": [
+        {
+          "t": "Ciclo Otto vs Diesel",
+          "itens": [
+            "Otto: gasolina/etanol, vela de ignição | Diesel: autoignição por compressão"
+          ]
+        },
+        {
+          "t": "4 Tempos (2 voltas virabrequim)",
+          "itens": [
+            "Admissão, Compressão, Explosão (único tempo motor!), Escape"
+          ]
+        },
+        {
+          "t": "Transmissão & Embreagem",
+          "itens": [
+            "Embreagem acopla/desacopla motor do câmbio suavemente"
+          ]
+        },
+        {
+          "t": "Arrefecimento & Lubrificação",
+          "itens": [
+            "Reduz atrito (óleo) e evita superaquecimento (fluido refrigerante)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "ECA — Lei nº 8.069/1990 (Forte no CBM-PR)",
+      "icone": "shield",
+      "cor": "#10b981",
+      "grad": "linear-gradient(135deg,#10b981,#047857)",
+      "centro": "ECA (8.069/90)",
+      "mnemonico": "Criança = até 12 anos INCOMPLETOS! Adolescente = 12 a 18 anos! Ato infracional por criança = Medida de PROTEÇÃO (nunca internação!).",
+      "pegadinha": "Internação de adolescente (ato infracional grave) tem prazo MÁXIMO de 3 anos e liberação compulsória aos 21 anos!",
+      "ramos": [
+        {
+          "t": "Faixas Etárias (Art. 2º)",
+          "itens": [
+            "Criança: até 12 incompletos | Adolescente: 12 a 18 anos"
+          ]
+        },
+        {
+          "t": "Prioridade Absoluta (Art. 4º)",
+          "itens": [
+            "Primazia de receber proteção e socorro em quaisquer circunstâncias!"
+          ]
+        },
+        {
+          "t": "Ato Infracional",
+          "itens": [
+            "Criança: só medidas de proteção | Adolescente: proteção + socioeducativas"
+          ]
+        },
+        {
+          "t": "Conselho Tutelar",
+          "itens": [
+            "Órgão permanente, autônomo e NÃO jurisdicional"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Igualdade Racial e de Gênero (Obrigatória CBM-BA)",
+      "icone": "scale",
+      "cor": "#f59e0b",
+      "grad": "linear-gradient(135deg,#f59e0b,#b45309)",
+      "centro": "IGUALDADE (BA)",
+      "mnemonico": "Trinca da Bahia: Lei 12.288/2010 (Estatuto Nacional) + Lei 13.182/2014 (Estatuto da Bahia!) + Lei 11.340/2006 (Maria da Penha — 5 violências: F-P-S-P-M)!",
+      "pegadinha": "As 5 formas de violência na Maria da Penha: Física, Psicológica, Sexual, Patrimonial e Moral! E injúria racial foi equiparada ao crime de racismo (Lei 14.532/2023)!",
+      "ramos": [
+        {
+          "t": "Lei Estadual 13.182/2014 (BA)",
+          "itens": [
+            "Estatuto da Igualdade Racial e Combate à Intolerância Religiosa da Bahia"
+          ]
+        },
+        {
+          "t": "Lei 7.716/1989 (Racismo)",
+          "itens": [
+            "Crime inafiançável e imprescritível, pena de reclusão"
+          ]
+        },
+        {
+          "t": "Maria da Penha (11.340/06)",
+          "itens": [
+            "Violência Física, Psicológica, Sexual, Patrimonial e Moral"
+          ]
+        },
+        {
+          "t": "Igualdade Constitucional",
+          "itens": [
+            "Art. 3º IV (promover o bem de todos sem preconceito) e Art. 5º XLII"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "História & Geografia Regionais (AL, PR, BA, ES, DF)",
+      "icone": "compass",
+      "cor": "#8b5cf6",
+      "grad": "linear-gradient(135deg,#8b5cf6,#5b21b6)",
+      "centro": "GEO-HISTÓRIA",
+      "mnemonico": "AL = Palmares/Serra da Barriga + São Francisco/Mundaú. PR = 3 Planaltos (3º = Terra Roxa). BA = 2 de Julho (1823) + Malês. DF = RIDE-DF + Cerrado!",
+      "pegadinha": "Em AL, o Rio São Francisco separa Alagoas de SERGIPE (não de Pernambuco!). No PR, Curitiba está no 1º Planalto!",
+      "ramos": [
+        {
+          "t": "Alagoas (CBM-AL)",
+          "itens": [
+            "Quilombo dos Palmares (União dos Palmares), Lagoas Mundaú/Manguaba"
+          ]
+        },
+        {
+          "t": "Paraná (CBM-PR)",
+          "itens": [
+            "1º Planalto (Curitiba), 2º (Campos Gerais), 3º (Basalto/Terra Roxa)"
+          ]
+        },
+        {
+          "t": "Bahia (CBM-BA)",
+          "itens": [
+            "Conjuração Baiana (1798), Independência (2 de Julho 1823), Canudos"
+          ]
+        },
+        {
+          "t": "ES & DF",
+          "itens": [
+            "ES: vocação portuária e Região Serrana | DF: RIDE e Brasília (1960)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Estratégia das Bancas (Cebraspe, VUNESP, IDECAN, FCC, AOCP)",
+      "icone": "target",
+      "cor": "#ec4899",
+      "grad": "linear-gradient(135deg,#ec4899,#9d174d)",
+      "centro": "PERFIL DA BANCA",
+      "mnemonico": "Cebraspe (AL): 1E anula 1C (deixe dúvida em branco!). IDECAN (ES/MG/DF): gramática pura e letra de lei. VUNESP (SP): Português + Matemática decidem. FCC (BA): interpretação + lei seca!",
+      "pegadinha": "Nunca use a mesma tática de chute no Cebraspe e na VUNESP/AOCP: em múltipla escolha sem penalidade, NUNCA deixe questão em branco!",
+      "ramos": [
+        {
+          "t": "Cebraspe (AL)",
+          "itens": [
+            "Certo/Errado (120 itens) — controlar chute é metade da aprovação"
+          ]
+        },
+        {
+          "t": "IDECAN (ES/MG/DF)",
+          "itens": [
+            "Enunciados técnicos, atenção máxima à pontuação e sintaxe"
+          ]
+        },
+        {
+          "t": "VUNESP (SP) & AOCP (PE/RJ/PR)",
+          "itens": [
+            "Padrão previsível — resolver provas anteriores multiplica acertos"
+          ]
+        },
+        {
+          "t": "FCC / UNEB (BA)",
+          "itens": [
+            "Foco em texto, concordância, reescrita e legislação literal"
+          ]
+        }
+      ]
+    }
+  ]
+}
