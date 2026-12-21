@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guia estadual de concursos dos Bombeiros Militares, enxoval, TAF e simulado de base nacional.">
+  <meta name="theme-color" content="#10161f">
+  <title>NorteiaLab — Guia Estadual</title>
+  <link rel="stylesheet" href="../estilo.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
+  <script src="../analytics.js" defer></script>
+  <script src="./simulado.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-content">
+      <a class="brand" href="../" data-event="navegacao" data-uf="BR" data-destination="radar">Norteia<span>Lab</span></a>
+      <a class="header-link" href="../#busca" data-event="navegacao" data-uf="BR" data-destination="busca">Todos os estados</a>
+    </div>
+  </header>
+  <section class="hero sub-hero" aria-labelledby="titulo">
+    <div class="radar" aria-hidden="true"></div>
+    <div class="wrap hero-content">
+      <p class="edition" id="edicao">Panorama de dezembro de 2026</p>
+      <h1 id="titulo">Guia estadual</h1>
+      <p class="hero-detail" id="subtitulo">Enxoval, simulado e guia do TAF</p>
+    </div>
+  </section>
+  <main class="wrap">
+    <p id="carregamento" role="status">Carregando guia estadual…</p>
+    <noscript><p>Ative o JavaScript para abrir o guia estadual.</p></noscript>
+    <div id="portal" hidden>
+      <section class="daily" aria-labelledby="daily-title" hidden>
+        <h2 id="daily-title">Itens do Dia</h2>
+        <div class="daily-scroll"></div>
+      </section>
+      <p class="notice">Confirme o edital e a Nota de Matrícula oficiais antes de treinar para os índices exigidos ou comprar itens. O portal pode receber comissão por compras feitas pelos links de afiliados.</p>
+      <div class="tabs" role="tablist" aria-label="Seções do guia estadual">
+        <button class="tab" type="button" id="tab-enxoval" role="tab" aria-controls="enxoval" aria-selected="false" tabindex="-1">Enxoval Específico do Estado</button>
+        <button class="tab" type="button" id="tab-simulado" role="tab" aria-controls="simulado" aria-selected="false" tabindex="-1">Simulado Base Nacional (10 questões)</button>
+        <button class="tab" type="button" id="tab-guia" role="tab" aria-controls="guia" aria-selected="false" tabindex="-1">Guia TAF &amp; Status do Concurso</button>
+      </div>
+      <section class="tab-panel" id="enxoval" role="tabpanel" aria-labelledby="tab-enxoval" tabindex="0" hidden>
+        <div class="panel-box">
+          <h2 id="padrao-titulo">Quadro de Padrão Oficial</h2>
+          <p class="muted">Referências do levantamento editorial. Confirme o padrão e as quantidades na Nota de Matrícula oficial do seu curso.</p>
+          <dl class="facts" id="padrao"></dl>
+          <ul id="particularidades" hidden></ul>
+        </div>
+        <p id="enxoval-storage" role="status" hidden></p>
+        <p id="catalogo-status" role="status">Carregando catálogo…</p>
+        <p class="muted" id="catalogo-info" hidden>Compare Econômico e Pro. As faixas de preço são estimativas do catálogo. Quando falta uma oferta Pro, a seleção usa links de busca.</p>
+        <div id="catalogo"></div>
+      </section>
+      <section class="tab-panel quiz" id="simulado" role="tabpanel" aria-labelledby="tab-simulado" tabindex="0" hidden>
+        <h2>Simulado Base Nacional</h2>
+        <p class="muted">Questões autorais de Português, RLM, Matemática, Física e Direito Constitucional. Consulte o conteúdo programático do edital oficial.</p>
+        <p id="placar" class="notice" role="status"></p>
+        <div id="questoes"></div>
+        <button id="refazer" class="action" type="button">Refazer simulado</button>
+      </section>
+      <section class="tab-panel" id="guia" role="tabpanel" aria-labelledby="tab-guia" tabindex="0" hidden>
+        <article class="panel-box">
+          <h2>Status do concurso</h2>
+          <p id="resumo"></p>
+          <dl class="facts" id="dados-estado"></dl>
+          <a class="action primary" id="portal-pe" href="/simulado-cbm-pe-2027/" data-event="navegacao" data-destination="portal_pe" hidden>Abrir Portal Completo do CBM-PE</a>
+        </article>
+        <h2>Checklist de preparação para o TAF</h2>
+        <p class="muted">Use os lembretes para revisar o protocolo. Confirme no edital quais testes, distâncias, índices e formas de execução se aplicam ao cargo.</p>
+        <p id="taf-storage" role="status" hidden></p>
+        <div class="taf-grid">
+          <div class="panel-box"><label><input type="checkbox" value="corrida">Corrida de 2.400 m</label><p class="muted">Confira tempo, percurso, forma de largada e regras de aferição.</p></div>
+          <div class="panel-box"><label><input type="checkbox" value="barra">Barra fixa</label><p class="muted">Confira pegada, posição inicial e critérios para validar a execução.</p></div>
+          <div class="panel-box"><label><input type="checkbox" value="natacao">Natação</label><p class="muted">Confira distância, estilo permitido, saída e regras de virada.</p></div>
+          <div class="panel-box"><label><input type="checkbox" value="abdominal">Abdominal</label><p class="muted">Confira posição, tempo e critérios para validar as repetições.</p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap">NorteiaLab · Guia editorial de concursos</div></footer>
+
+  <script>
+    const tabs = [...document.querySelectorAll('[role=tab]')];
+    const requested = new URLSearchParams(location.search).get('uf')?.trim().toUpperCase();
+    const status = document.querySelector('#carregamento');
+    const select = (id) => document.getElementById(id);
+
+    function element(tag, className = '', text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text != null) node.textContent = text;
+      return node;
+    }
+
+    function activate(tab, track = false) {
+      for (const button of tabs) {
+        const active = button === tab;
+        button.setAttribute('aria-selected', String(active));
+        button.tabIndex = active ? 0 : -1;
+        select(button.getAttribute('aria-controls')).hidden = !active;
+      }
+      if (track) gtag('event', 'navegacao', { uf: tab.dataset.uf, destino: tab.getAttribute('aria-controls') });
+    }
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activate(tab, true));
+      tab.addEventListener('keydown', (event) => {
+        const next = { ArrowLeft: index - 1, ArrowUp: index - 1, ArrowRight: index + 1,
+          ArrowDown: index + 1, Home: 0, End: tabs.length - 1 }[event.key];
+        if (next === undefined) return;
+        event.preventDefault();
+        const target = tabs[(next + tabs.length) % tabs.length];
+        target.focus();
+        activate(target, true);
+      });
+    });
+
+    function facts(target, entries) {
+      for (const [name, value] of Object.entries(entries)) {
+        const fact = element('div', 'fact');
+        fact.append(element('dt', '', name), element('dd', '', value ?? 'A confirmar'));
+        target.append(fact);
+      }
+    }
+
+    function storedChecklist(key) {
+      try {
+        const values = JSON.parse(localStorage.getItem(key));
+        return new Set(Array.isArray(values) ? values : []);
+      } catch {
+        return new Set();
+      }
+    }
+
+    function updateChecklist(key, values, input, id) {
+      input.checked = values.has(id);
+      input.addEventListener('change', () => {
+        if (input.checked) values.add(id);
+        else values.delete(id);
+        try {
+          localStorage.setItem(key, JSON.stringify([...values]));
+        } catch {
+          const message = key.startsWith('norteia_enxoval') ? select('enxoval-storage') : select('taf-storage');
+          message.hidden = false;
+          message.textContent = 'O navegador bloqueou o armazenamento. As marcações valem até fechar ou recarregar a página.';
+        }
+      });
+    }
+
+    function imageFor(item) {
+      const image = element('img');
+      image.alt = item.nome;
+      image.loading = 'lazy';
+      image.decoding = 'async';
+      image.src = /^(?:\.\/)?img\//.test(item.img) ? '../' + item.img.replace(/^\.\//, '') : item.img;
+      image.addEventListener('error', () => {
+        const fallback = element('p', 'muted', 'Imagem indisponível');
+        image.replaceWith(fallback);
+      }, { once: true });
+      return image;
+    }
+
+    function merchants(item, uf, tier) {
+      const premium = tier === 'pro';
+      const search = (premium ? item.busca_prem : item.busca_eco) ?? (premium ? item.busca + ' premium' : item.busca);
+      const linkSet = [
+        ['Amazon', premium ? null : item.url_amazon, 'https://www.amazon.com.br/s', 'k', 'tag', 'tudoprolarofi-20'],
+        ['Mercado Livre', premium ? item.url_ml_prem : item.url_ml_eco || item.url_ml,
+          'https://lista.mercadolivre.com.br/' + encodeURIComponent(search)],
+        ['Shopee', premium ? null : item.url_shopee, 'https://shopee.com.br/search', 'keyword', 'affiliate_id', '18395760890']
+      ];
+      const container = element('div', 'merchants');
+      for (const [name, direct, base, searchParam, tag, id] of linkSet) {
+        const url = new URL(direct || base);
+        if (!direct && searchParam) url.searchParams.set(searchParam, search);
+        if (tag) url.searchParams.set(tag, id);
+        const label = !direct && name === 'Mercado Livre' ? 'Buscar no Mercado Livre' : name;
+        const link = element('a', 'merchant', label);
+        link.href = url;
+        link.target = '_blank';
+        link.rel = 'sponsored noopener noreferrer';
+        Object.assign(link.dataset, { event: 'clique_afiliado', uf, destination: name, item: item.id, tier });
+        link.setAttribute('aria-label', `${label} — ${item.nome}, ${tier === 'pro' ? 'Pro' : tier === 'economico' ? 'Econômico' : 'Itens do Dia'}`);
+        container.append(link);
+      }
+      return container;
+    }
+
+    function mountCatalog(catalog, state) {
+      const key = `norteia_enxoval_${state.uf}`;
+      const values = storedChecklist(key);
+      const highlights = catalog.destaques_lateral;
+      const groups = [...catalog.categorias, { nome: 'Itens do Dia', itens: highlights }];
+      const count = groups.reduce((sum, group) => sum + group.itens.length, 0);
+      const progress = () => {
+        const checked = groups.reduce((sum, group) => sum + group.itens.filter(({ id }) => values.has(id)).length, 0);
+        select('catalogo-status').textContent = `${checked} de ${count} itens marcados`;
+      };
+      for (const item of highlights) {
+        const card = element('article', 'daily-card');
+        const header = element('header');
+        header.append(imageFor(item), element('h3', '', item.nome));
+        card.append(header, merchants(item, state.uf, 'dia'));
+        document.querySelector('.daily-scroll').append(card);
+      }
+      document.querySelector('.daily').hidden = highlights.length === 0;
+      for (const [index, group] of groups.entries()) {
+        const details = element('details', 'catalog-group');
+        details.open = index === 0;
+        const grid = element('div', 'product-grid');
+        for (const item of group.itens) {
+          const card = element('article', 'product panel-box');
+          card.append(imageFor(item), element('h3', '', item.nome));
+          if (item.qtd_padrao != null) card.append(element('p', 'muted', `Quantidade de referência: ${item.qtd_padrao}`));
+          if (item.obs) card.append(element('p', 'muted', item.obs));
+          const note = state.enxoval_especifico.overrides[item.id]?.obs_extra;
+          if (note) card.append(element('p', 'notice', note));
+          const label = element('label');
+          const input = element('input');
+          input.type = 'checkbox';
+          updateChecklist(key, values, input, item.id);
+          input.addEventListener('change', progress);
+          label.append(input, 'Marcar como separado');
+          input.setAttribute('aria-label', `Marcar como separado: ${item.nome}`);
+          const variants = element('div', 'variants');
+          for (const [i, tier] of ['economico', 'pro'].entries()) {
+            const box = element('div', 'variant');
+            box.append(element('h4', '', i === 0 ? 'Econômico' : 'Pro'));
+            box.append(element('p', '', item.faixas?.[i] ? `Faixa estimada: R$ ${item.faixas[i]}` : 'Consulte os preços nas lojas'));
+            box.append(merchants(item, state.uf, tier));
+            variants.append(box);
+          }
+          card.append(label, variants);
+          grid.append(card);
+        }
+        details.append(element('summary', '', `${group.nome} (${group.itens.length})`), grid);
+        select('catalogo').append(details);
+      }
+      select('catalogo-info').hidden = false;
+      progress();
+    }
+
+    async function readJson(url) {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error('Dados indisponíveis');
+      return response.json();
+    }
+
+    async function loadPortal() {
+      const catalog = readJson('../enxoval_afiliados.json').catch(() => null);
+      const states = await readJson('../dados/cbms_brasil.json');
+      const state = states.find(({ uf }) => uf === requested) ?? states.find(({ uf }) => uf === 'AL');
+      document.title = `${state.sigla} — ${state.estado} | NorteiaLab`;
+      select('titulo').textContent = `${state.sigla} — ${state.estado}`;
+      select('subtitulo').textContent = `${state.regiao} · ${state.status_curto}`;
+      document.querySelectorAll('.site-header [data-uf], .tab').forEach((control) => { control.dataset.uf = state.uf; });
+      select('padrao-titulo').textContent = `Quadro de Padrão Oficial do ${state.sigla}`;
+      const standard = state.enxoval_especifico;
+      facts(select('padrao'), {
+        'Centro de formação': standard.centro_formacao, 'Calção de TFM': standard.calcao_tfm,
+        'Camiseta de TFM': standard.camiseta_tfm, 'Tênis': standard.tenis, 'Toalha': standard.toalha
+      });
+      const particularities = select('particularidades');
+      particularities.append(...standard.particularidades.map((note) => element('li', '', note)));
+      particularities.hidden = !standard.particularidades.length;
+      select('resumo').textContent = state.resumo;
+      facts(select('dados-estado'), {
+        Etapa: state.status_curto, Vagas: state.vagas, Banca: state.banca, Escolaridade: state.escolaridade,
+        Remuneração: state.remuneracao, 'Data da prova': state.data_prova?.split('-').reverse().join('/')
+      });
+      const pe = select('portal-pe');
+      pe.hidden = !state.url_externa;
+      pe.dataset.uf = state.uf;
+      const tafKey = `norteia_taf_${state.uf}`;
+      const taf = storedChecklist(tafKey);
+      document.querySelectorAll('.taf-grid input').forEach((input) => updateChecklist(tafKey, taf, input, input.value));
+      const initialTab = state.grupo === 'prova_feita_taf' ? 'tab-enxoval' : 'tab-guia';
+      activate(select(initialTab));
+      select('portal').hidden = false;
+      status.hidden = true;
+
+      const data = await catalog;
+      if (data) mountCatalog(data, state);
+      else select('catalogo-status').textContent = 'Catálogo indisponível. Recarregue a página para tentar novamente.';
+    }
+
+    loadPortal().catch(() => {
+      const target = status.hidden ? select('catalogo-status') : status;
+      target.textContent = 'Parte do guia está indisponível. Recarregue a página para tentar novamente.';
+    });
+  </script>
+</body>
+</html>

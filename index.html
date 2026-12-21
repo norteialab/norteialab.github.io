@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Acompanhe concursos de Bombeiros Militares nas 27 UFs. Consulte editais, vagas, bancas, TAF e guias estaduais.">
+  <meta name="theme-color" content="#10161f">
+  <title>NorteiaLab — Radar Nacional dos Concursos de Bombeiros Militares</title>
+  <link rel="canonical" href="https://norteialab.github.io/">
+  <link rel="stylesheet" href="./estilo.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
+  <script src="./analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-content">
+      <a class="brand" href="./" data-event="navegacao" data-uf="BR" data-destination="radar">Norteia<span>Lab</span></a>
+      <a class="header-link" href="#busca" data-event="navegacao" data-uf="BR" data-destination="busca">Buscar concurso</a>
+    </div>
+  </header>
+  <section class="hero" aria-labelledby="titulo">
+    <div class="radar" aria-hidden="true"></div>
+    <div class="wrap hero-content">
+      <p class="edition">Panorama de dezembro de 2026</p>
+      <h1 id="titulo">Radar Nacional dos Concursos de Bombeiros Militares</h1>
+      <p class="hero-detail">Acompanhe as seleções em todos os 26 estados e no Distrito Federal, da autorização à convocação para o curso de formação.</p>
+      <dl class="metrics">
+        <div class="metric"><dt>Editais abertos</dt><dd><strong data-count="edital_publicado">–</strong></dd></div>
+        <div class="metric"><dt>Autorizados / comissão</dt><dd><strong data-count="autorizado_comissao">–</strong></dd></div>
+        <div class="metric"><dt>Fase TAF e etapas seguintes</dt><dd><strong data-count="prova_feita_taf">–</strong></dd></div>
+        <div class="metric"><dt>Total de CBMs</dt><dd><strong data-count="total">–</strong></dd></div>
+      </dl>
+    </div>
+  </section>
+  <main class="wrap">
+    <p class="notice">Confirme datas, vagas, requisitos e etapas no edital oficial. Para o enxoval, consulte a Nota de Matrícula oficial antes de comprar.</p>
+    <section class="filters" aria-label="Filtros do radar">
+      <label for="busca">Busque por estado, sigla ou banca</label>
+      <input id="busca" type="search" placeholder="Ex.: Alagoas, CBM-AL ou Cebraspe" autocomplete="off" disabled>
+      <div class="regions" role="group" aria-label="Filtrar por região">
+        <button class="chip" type="button" data-region="" aria-pressed="true" disabled>Todos</button>
+        <button class="chip" type="button" data-region="Nordeste" aria-pressed="false" disabled>Nordeste</button>
+        <button class="chip" type="button" data-region="Sudeste" aria-pressed="false" disabled>Sudeste</button>
+        <button class="chip" type="button" data-region="Sul" aria-pressed="false" disabled>Sul</button>
+        <button class="chip" type="button" data-region="Centro-Oeste" aria-pressed="false" disabled>Centro-Oeste</button>
+        <button class="chip" type="button" data-region="Norte" aria-pressed="false" disabled>Norte</button>
+      </div>
+    </section>
+    <p class="results" id="resultado" role="status">Carregando concursos…</p>
+    <noscript><p>Ative o JavaScript para consultar o radar e os guias estaduais.</p></noscript>
+    <section class="group" data-group="edital_publicado" hidden>
+      <h2><span aria-hidden="true">🔥</span> Concursos com Edital Publicado</h2>
+      <div class="cards"></div>
+    </section>
+    <section class="group" data-group="autorizado_comissao" hidden>
+      <h2><span aria-hidden="true">⚡</span> Autorizados, Comissão Formada ou Banca Definida</h2>
+      <div class="cards"></div>
+    </section>
+    <section class="group" data-group="prova_feita_taf" hidden>
+      <h2><span aria-hidden="true">🏃</span> Prova Objetiva Já Feita (Foco TAF, Exames &amp; Enxoval)</h2>
+      <div class="cards"></div>
+    </section>
+    <section class="group" data-group="previsto_sem_edital" hidden>
+      <h2><span aria-hidden="true">🔭</span> Previstos no Orçamento / Sem Edital Publicado</h2>
+      <div class="cards"></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap">NorteiaLab · Radar editorial de concursos</div></footer>
+
+  <template id="card">
+    <article class="state-card">
+      <div class="card-meta"><span class="sigla"></span><span class="badge"></span></div>
+      <h3></h3>
+      <dl><dt>Vagas</dt><dd class="vagas"></dd><dt>Banca</dt><dd class="banca"></dd></dl>
+      <p class="countdown" hidden></p>
+      <a class="action" data-event="navegacao"></a>
+    </article>
+  </template>
+
+  <script>
+    const search = document.querySelector('#busca');
+    const results = document.querySelector('#resultado');
+    const chips = [...document.querySelectorAll('[data-region]')];
+    const sections = [...document.querySelectorAll('[data-group]')];
+    const stateCard = document.querySelector('#card');
+    const normalize = (value) => (value ?? '').normalize('NFD').replace(/\p{Diacritic}/gu, '')
+      .toLowerCase().replace(/[^a-z0-9]/g, '');
+    let region = '';
+    let indexedCards = [];
+
+    function tick() {
+      const now = Date.now();
+      const day = Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo' }).format(now);
+      document.querySelectorAll('[data-exam]').forEach((label) => {
+        const date = label.dataset.exam;
+        const display = date.split('-').reverse().join('/');
+        const total = Math.max(0, Math.floor((Date.parse(date + 'T00:00:00-03:00') - now) / 1000));
+        const remaining = date < day ? 'Data já transcorrida' : date === day ? 'Data prevista para hoje'
+          : `Faltam ${Math.floor(total / 86400)}d ${Math.floor(total / 3600) % 24}h ${Math.floor(total / 60) % 60}min ${total % 60}s`;
+        label.textContent = `Prova prevista para ${display} · ${remaining}`;
+      });
+    }
+
+    function applyFilters() {
+      const term = normalize(search.value);
+      let count = 0;
+      for (const { card, state, terms } of indexedCards) {
+        const visible = (!region || state.regiao === region) && terms.some((text) => text.includes(term));
+        card.hidden = !visible;
+        count += Number(visible);
+      }
+      for (const section of sections) section.hidden = !section.querySelector('.state-card:not([hidden])');
+      results.textContent = count ? `${count} ${count === 1 ? 'concurso no radar' : 'concursos no radar'}`
+        : 'Nenhum resultado. Experimente outro termo ou selecione o filtro Todos.';
+    }
+
+    function mountCard(state, section) {
+      const card = stateCard.content.firstElementChild.cloneNode(true);
+      for (const [selector, value] of Object.entries({
+        '.sigla': state.sigla, '.badge': state.status_curto, h3: state.estado,
+        '.vagas': state.vagas ?? 'A confirmar', '.banca': state.banca ?? 'A confirmar'
+      })) card.querySelector(selector).textContent = value;
+      const link = card.querySelector('a');
+      link.href = state.url_externa ?? `./cbm/?uf=${state.uf}`;
+      link.dataset.uf = state.uf;
+      link.dataset.destination = state.url_externa ? 'portal_pe' : 'guia_estadual';
+      link.textContent = state.url_externa ? 'Abrir Portal Completo' : 'Abrir Guia + Enxoval + Simulado';
+      link.setAttribute('aria-label', `${link.textContent} — ${state.estado}`);
+      link.classList.toggle('primary', state.destaque);
+      if (state.data_prova && state.grupo === 'edital_publicado') {
+        const countdown = card.querySelector('.countdown');
+        countdown.dataset.exam = state.data_prova;
+        countdown.hidden = false;
+      }
+      section.querySelector('.cards').append(card);
+      return { card, state, terms: [state.estado, state.uf, state.sigla, state.banca].map(normalize) };
+    }
+
+    async function loadRadar() {
+      const response = await fetch('./dados/cbms_brasil.json');
+      if (!response.ok) throw new Error('Falha ao carregar o radar');
+      const states = await response.json();
+      for (const section of sections) {
+        const group = section.dataset.group;
+        const entries = states.filter((state) => state.grupo === group);
+        const counter = document.querySelector(`[data-count="${group}"]`);
+        if (counter) counter.textContent = entries.length;
+        indexedCards.push(...entries.map((state) => mountCard(state, section)));
+      }
+      document.querySelector('[data-count="total"]').textContent = states.length;
+      search.disabled = false;
+      search.addEventListener('input', applyFilters);
+      for (const chip of chips) {
+        chip.disabled = false;
+        chip.addEventListener('click', () => {
+          region = chip.dataset.region;
+          for (const other of chips) other.setAttribute('aria-pressed', String(other === chip));
+          applyFilters();
+        });
+      }
+      applyFilters();
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    loadRadar().catch(() => {
+      results.textContent = 'O radar está indisponível. Recarregue a página para tentar novamente.';
+    });
+  </script>
+</body>
+</html>

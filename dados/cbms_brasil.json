@@ -1,0 +1,720 @@
+[
+  {
+    "uf": "PE",
+    "sigla": "CBM-PE",
+    "estado": "Pernambuco",
+    "regiao": "Nordeste",
+    "grupo": "edital_publicado",
+    "status_curto": "Edital publicado",
+    "vagas": "570 (510 Soldados + 60 Oficiais)",
+    "banca": "Instituto AOCP",
+    "escolaridade": null,
+    "remuneracao": "R$ 5.617 a R$ 12.937",
+    "data_prova": "2027-02-28",
+    "url_externa": "/simulado-cbm-pe-2027/",
+    "destaque": true,
+    "resumo": "O edital prevê 510 vagas para Soldado e 60 para Oficial. A prova está prevista para 28 de fevereiro de 2027.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "AL",
+    "sigla": "CBM-AL",
+    "estado": "Alagoas",
+    "regiao": "Nordeste",
+    "grupo": "edital_publicado",
+    "status_curto": "Edital publicado",
+    "vagas": "344 (Praças e Oficiais)",
+    "banca": "Cebraspe",
+    "escolaridade": null,
+    "remuneracao": "Até R$ 11.563",
+    "data_prova": "2027-01-24",
+    "url_externa": null,
+    "destaque": true,
+    "resumo": "O edital reúne vagas para Praças e Oficiais. A prova está prevista para 24 de janeiro de 2027.",
+    "enxoval_especifico": {
+      "centro_formacao": "CE/Maceió",
+      "calcao_tfm": "Vermelho",
+      "camiseta_tfm": "Vermelha ou branca",
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [
+        "Meias de marcha anti-bolha e bermuda térmica preta."
+      ],
+      "overrides": {
+        "enx_meias": {
+          "obs_extra": "Priorize meias de marcha anti-bolha."
+        },
+        "enx_shorts_termico": {
+          "obs_extra": "Referência de cor: preta."
+        }
+      }
+    }
+  },
+  {
+    "uf": "PB",
+    "sigla": "CBM-PB",
+    "estado": "Paraíba",
+    "regiao": "Nordeste",
+    "grupo": "edital_publicado",
+    "status_curto": "Edital CFO 2027 publicado",
+    "vagas": "20 (CFO)",
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "O CFO 2027 oferece 20 vagas. A seleção usa a nota do ENEM 2026, com etapas de TAF, saúde e avaliação psicológica.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "RJ",
+    "sigla": "CBM-RJ",
+    "estado": "Rio de Janeiro",
+    "regiao": "Sudeste",
+    "grupo": "edital_publicado",
+    "status_curto": "Edital SMTV publicado",
+    "vagas": "192 (SMTV) + 50 (CFO autorizado)",
+    "banca": "Instituto AOCP (SMTV)",
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "O SMTV oferece 192 vagas temporárias com o Instituto AOCP. O CFO 2027 tem autorização para 50 vagas.",
+    "enxoval_especifico": {
+      "centro_formacao": "ABMDP II/CFAP",
+      "calcao_tfm": "Shorts preto de tactel",
+      "camiseta_tfm": "Vermelha lisa, de algodão ou tecido misto",
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [
+        "Rede preta para coque.",
+        "Para a camiseta, evite tecido sintético pelo risco térmico."
+      ],
+      "overrides": {
+        "enx_camiseta_tfm": {
+          "obs_extra": "Confira composição e cor na Nota de Matrícula."
+        }
+      }
+    }
+  },
+  {
+    "uf": "BA",
+    "sigla": "CBM-BA",
+    "estado": "Bahia",
+    "regiao": "Nordeste",
+    "grupo": "autorizado_comissao",
+    "status_curto": "Autorizado",
+    "vagas": "660 (600 Soldados + 60 Oficiais)",
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": true,
+    "resumo": "O concurso tem autorização para 660 vagas e aguarda definição da banca.",
+    "enxoval_especifico": {
+      "centro_formacao": "CFAP/RUBM-BA",
+      "calcao_tfm": "Vermelho ou preto",
+      "camiseta_tfm": null,
+      "tenis": "Predominantemente preto ou branco",
+      "toalha": "Vermelha ou azul-escura",
+      "particularidades": [
+        "Kit rancho com prato, caneca e talheres."
+      ],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "ES",
+    "sigla": "CBM-ES",
+    "estado": "Espírito Santo",
+    "regiao": "Sudeste",
+    "grupo": "autorizado_comissao",
+    "status_curto": "Autorizado",
+    "vagas": "100 (Soldado)",
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": true,
+    "resumo": "O concurso para Soldado tem autorização com crédito suplementar. A banca está em definição.",
+    "enxoval_especifico": {
+      "centro_formacao": "CEIB",
+      "calcao_tfm": "Vermelho sem bolsos",
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": "Azul-escura ou vermelha",
+      "particularidades": [
+        "Jeans azul-escuro, frequentemente com vinco."
+      ],
+      "overrides": {
+        "enx_jeans": {
+          "obs_extra": "Confira a exigência de vinco."
+        }
+      }
+    }
+  },
+  {
+    "uf": "PR",
+    "sigla": "CBM-PR",
+    "estado": "Paraná",
+    "regiao": "Sul",
+    "grupo": "autorizado_comissao",
+    "status_curto": "Comissão formada",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": "Nível superior (Soldado)",
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": true,
+    "resumo": "A Portaria 119 formou a comissão para o concurso de Soldado, com exigência de nível superior.",
+    "enxoval_especifico": {
+      "centro_formacao": "CEI/DP",
+      "calcao_tfm": "Preto liso",
+      "camiseta_tfm": "Branca lisa",
+      "tenis": "Todo preto, com tolerância a solado branco",
+      "toalha": null,
+      "particularidades": [
+        "Coturno de couro sem verniz.",
+        "Traje social preto para solenidades: terno ou tailleur e sapato social."
+      ],
+      "overrides": {
+        "enx_coturno": {
+          "obs_extra": "Referência de acabamento: couro sem verniz."
+        }
+      }
+    }
+  },
+  {
+    "uf": "AC",
+    "sigla": "CBM-AC",
+    "estado": "Acre",
+    "regiao": "Norte",
+    "grupo": "autorizado_comissao",
+    "status_curto": "Banca definida",
+    "vagas": null,
+    "banca": "IDECAN",
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "O IDECAN foi definido para a seleção de Oficiais Combatentes e de Saúde.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "PI",
+    "sigla": "CBM-PI",
+    "estado": "Piauí",
+    "regiao": "Nordeste",
+    "grupo": "autorizado_comissao",
+    "status_curto": "Comissão formada",
+    "vagas": "Cerca de 40 (Oficial)",
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "A comissão foi formada para a seleção de Oficial, com cerca de 40 vagas previstas.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "MA",
+    "sigla": "CBM-MA",
+    "estado": "Maranhão",
+    "regiao": "Nordeste",
+    "grupo": "prova_feita_taf",
+    "status_curto": "Exames e TAF",
+    "vagas": "800",
+    "banca": "Cebraspe",
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "O certame de 800 vagas teve prova em 2026 e segue para exames e TAF.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "RR",
+    "sigla": "CBM-RR",
+    "estado": "Roraima",
+    "regiao": "Norte",
+    "grupo": "prova_feita_taf",
+    "status_curto": "Exames e TAF",
+    "vagas": "300",
+    "banca": "IDECAN",
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "A prova do certame de 300 vagas ocorreu em setembro de 2026. A seleção está na fase de exames e TAF.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "MG",
+    "sigla": "CBM-MG",
+    "estado": "Minas Gerais",
+    "regiao": "Sudeste",
+    "grupo": "prova_feita_taf",
+    "status_curto": "Resultados finais e CFSD",
+    "vagas": "449",
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Resultados finais em 2026 e convocações para o Curso de Formação de Soldados (CFSD).",
+    "enxoval_especifico": {
+      "centro_formacao": "ABM",
+      "calcao_tfm": "Preto",
+      "camiseta_tfm": null,
+      "tenis": "Preto ou branco",
+      "toalha": "Vermelha ou branca",
+      "particularidades": [
+        "Marcação interna com nome de guerra."
+      ],
+      "overrides": {
+        "enx_marcador": {
+          "obs_extra": "Confira instruções de marcação interna."
+        }
+      }
+    }
+  },
+  {
+    "uf": "DF",
+    "sigla": "CBM-DF",
+    "estado": "Distrito Federal",
+    "regiao": "Centro-Oeste",
+    "grupo": "prova_feita_taf",
+    "status_curto": "TAF e homologação",
+    "vagas": "356",
+    "banca": "IDECAN",
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "O certame de 356 vagas passa por TAF e homologação. Há também previsão no PLOA.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "SC",
+    "sigla": "CBM-SC",
+    "estado": "Santa Catarina",
+    "regiao": "Sul",
+    "grupo": "prova_feita_taf",
+    "status_curto": "Certame em andamento",
+    "vagas": null,
+    "banca": "IDIB",
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "O certame de 2026 para Praças e Oficiais está em andamento.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "CE",
+    "sigla": "CBM-CE",
+    "estado": "Ceará",
+    "regiao": "Nordeste",
+    "grupo": "prova_feita_taf",
+    "status_curto": "Certames recentes",
+    "vagas": null,
+    "banca": "UECE / Consulpam",
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Certames recentes foram organizados pela UECE e pelo Consulpam. A Lei 19.714/2026 amplia as convocações de excedentes.",
+    "enxoval_especifico": {
+      "centro_formacao": "AESP/CE",
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "RS",
+    "sigla": "CBM-RS",
+    "estado": "Rio Grande do Sul",
+    "regiao": "Sul",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Seleções periódicas",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Há seleções periódicas para o efetivo e oportunidades vinculadas à Operação Verão.",
+    "enxoval_especifico": {
+      "centro_formacao": "ABM/RS",
+      "calcao_tfm": "Preto liso",
+      "camiseta_tfm": null,
+      "tenis": "Preto",
+      "toalha": "Azul-escura lisa, sem listras",
+      "particularidades": [
+        "Talheres de inox e caneca."
+      ],
+      "overrides": {
+        "enx_toalha": {
+          "obs_extra": "Confira a referência de toalha lisa, sem listras."
+        }
+      }
+    }
+  },
+  {
+    "uf": "SP",
+    "sigla": "CBM-SP",
+    "estado": "São Paulo",
+    "regiao": "Sudeste",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Ingresso via PMSP",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "O ingresso ocorre pelos concursos da PMSP para Soldado e Barro Branco, com periodicidade anual ou semestral.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "RN",
+    "sigla": "CBM-RN",
+    "estado": "Rio Grande do Norte",
+    "regiao": "Nordeste",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Previsto na LOA/PPA",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Há previsão na LOA/PPA. A publicação do edital deve ser acompanhada nos canais oficiais.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "MT",
+    "sigla": "CBM-MT",
+    "estado": "Mato Grosso",
+    "regiao": "Centro-Oeste",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Previsto no PLOA",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Há previsão no PLOA. A publicação do edital deve ser acompanhada nos canais oficiais.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "MS",
+    "sigla": "CBM-MS",
+    "estado": "Mato Grosso do Sul",
+    "regiao": "Centro-Oeste",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Validade prorrogada",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "O certame teve a validade prorrogada e há previsão na LOA.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "SE",
+    "sigla": "CBM-SE",
+    "estado": "Sergipe",
+    "regiao": "Nordeste",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Sem novo edital no radar",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Panorama de certames vigentes ou cadastro de reserva, sem indicação de novo edital iminente no recorte editorial.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "PA",
+    "sigla": "CBM-PA",
+    "estado": "Pará",
+    "regiao": "Norte",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Sem novo edital no radar",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Panorama de certames vigentes ou cadastro de reserva, sem indicação de novo edital iminente no recorte editorial.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "AM",
+    "sigla": "CBM-AM",
+    "estado": "Amazonas",
+    "regiao": "Norte",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Sem novo edital no radar",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Panorama de certames vigentes ou cadastro de reserva, sem indicação de novo edital iminente no recorte editorial.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "GO",
+    "sigla": "CBM-GO",
+    "estado": "Goiás",
+    "regiao": "Centro-Oeste",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Sem novo edital no radar",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Panorama de certames vigentes ou cadastro de reserva, sem indicação de novo edital iminente no recorte editorial.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "TO",
+    "sigla": "CBM-TO",
+    "estado": "Tocantins",
+    "regiao": "Norte",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Sem novo edital no radar",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Panorama de certames vigentes ou cadastro de reserva, sem indicação de novo edital iminente no recorte editorial.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "AP",
+    "sigla": "CBM-AP",
+    "estado": "Amapá",
+    "regiao": "Norte",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Sem novo edital no radar",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Panorama de certames vigentes ou cadastro de reserva, sem indicação de novo edital iminente no recorte editorial.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  },
+  {
+    "uf": "RO",
+    "sigla": "CBM-RO",
+    "estado": "Rondônia",
+    "regiao": "Norte",
+    "grupo": "previsto_sem_edital",
+    "status_curto": "Sem novo edital no radar",
+    "vagas": null,
+    "banca": null,
+    "escolaridade": null,
+    "remuneracao": null,
+    "data_prova": null,
+    "url_externa": null,
+    "destaque": false,
+    "resumo": "Panorama de certames vigentes ou cadastro de reserva, sem indicação de novo edital iminente no recorte editorial.",
+    "enxoval_especifico": {
+      "centro_formacao": null,
+      "calcao_tfm": null,
+      "camiseta_tfm": null,
+      "tenis": null,
+      "toalha": null,
+      "particularidades": [],
+      "overrides": {}
+    }
+  }
+]
