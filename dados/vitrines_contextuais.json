@@ -1,0 +1,53 @@
+{
+  "rotacao_dias": 3,
+  "taf": {
+    "titulo": "🏋️ Vitrine TAF — Performance, Meias & Suplementação",
+    "sub": "Itens rotativos selecionados para quem está treinando corrida, barra fixa e natação (Econômico vs. Pro).",
+    "itens": [
+      { "id": "vtaf_meia_alg", "nome": "Meia Preta de Algodão Cano Alto (Treino & Coturno)", "faixas": ["25–45", "55–90"], "busca_eco": "kit meia preta algodao cano alto esportiva", "busca_prem": "kit meia algodao lupo preta cano alto", "obs": "Conforto térmico no dia a dia e corrida leve." },
+      { "id": "vtaf_meia_poli", "nome": "Meia de Poliamida Anti-Bolha (Corrida 2.400m)", "faixas": ["30–55", "70–120"], "busca_eco": "meia poliamida corrida anti bolha preta", "busca_prem": "meia corrida poliamida compressao lupo nike", "obs": "Evita bolhas e reduz atrito em treinos longos e TAF." },
+      { "id": "vtaf_whey", "nome": "Whey Protein (Recuperação Muscular Pós-TAF)", "faixas": ["85–125", "160–240"], "busca_eco": "whey protein concentrado 900g growth max titanium", "busca_prem": "whey protein isolado 900g dux optimum", "obs": "Acelera recuperação entre treinos de barra, corrida e natação." },
+      { "id": "vtaf_creatina", "nome": "Creatina Monohidratada 300g (Força & Explosão)", "faixas": ["45–75", "95–150"], "busca_eco": "creatina monohidratada 300g pura soldado", "busca_prem": "creatina creapure 300g integralmedica dux", "obs": "Ajuda no ganho de repetições na barra fixa e tiro de 50m." },
+      { "id": "vtaf_magnesio", "nome": "Magnésio Líquido ou Grip de Barra Fixa", "faixas": ["35–60", "80–130"], "busca_eco": "magnesio liquido barra fixa escalada crossfit", "busca_prem": "grip luva barra fixa crossfit couro pro", "obs": "Evita escorregar na barra pronada durante o treino." },
+      { "id": "vtaf_barra_porta", "nome": "Barra Fixa de Porta ou Parede (Treino em Casa)", "faixas": ["65–110", "160–280"], "busca_eco": "barra fixa de porta ajustavel sem parafuso", "busca_prem": "barra fixa de parede profissional reforçada", "obs": "Permite treinar pegada e isometria todo dia em casa." },
+      { "id": "vtaf_superband", "nome": "Faixa Elástica Super Band (Assistência Barra Fixa)", "faixas": ["35–65", "90–150"], "busca_eco": "super band elastico assistencia barra fixa", "busca_prem": "kit super band elastico treino barra 3 intensidades", "obs": "Ideal para quem está saindo do zero até a 1ª repetição na barra." },
+      { "id": "vtaf_oculos_nat", "nome": "Óculos de Natação Antiembaçante + Touca Silicone", "faixas": ["45–80", "120–210"], "busca_eco": "oculos natacao speedo antiembaçante touca silicone", "busca_prem": "oculos natacao arena speedo aguas abertas uv", "obs": "Essencial para natação 50m/100m e treinos em águas abertas." },
+      { "id": "vtaf_tenis", "nome": "Tênis de Corrida Leve (2.400m / Cooper 12 min)", "faixas": ["140–230", "290–490"], "busca_eco": "tenis corrida olympikus leve amortecimento preto", "busca_prem": "tenis corrida olympikus corre 4 fila kr6", "obs": "Amacie pelo menos 30 dias antes do dia do TAF." },
+      { "id": "vtaf_cronometro", "nome": "Relógio Cronômetro Esportivo à Prova d'Água", "faixas": ["40–85", "180–350"], "busca_eco": "relogio digital cronometro a prova dagua corrida", "busca_prem": "relogio casio g-shock esportivo corrida natacao", "obs": "Controle exato de pace na corrida e tempo na piscina." },
+      { "id": "vtaf_corda", "nome": "Corda de Pular com Rolamento (Fôlego & Agilidade)", "faixas": ["25–45", "70–120"], "busca_eco": "corda de pular rolamento cabo aço treino", "busca_prem": "speed rope corda pular profissional rolamento", "obs": "Excelente para melhorar fôlego no Meio-Sugado e Shuttle-Run." },
+      { "id": "vtaf_squeeze", "nome": "Garrafa Térmica Esportiva 1 Litro (Hidratação)", "faixas": ["50–90", "140–230"], "busca_eco": "garrafa termica inox 1 litro academia esporte", "busca_prem": "garrafa termica stanley kouda 1 litro", "obs": "Mantém água gelada durante todo o treino físico." }
+    ]
+  },
+  "redacao": {
+    "titulo": "✍️ Vitrine Redação & Setup de Estudos",
+    "sub": "Itens rotativos exclusivos para montar seu cantinho de estudos e treinar redação com foco (Econômico vs. Pro).",
+    "itens": [
+      { "id": "vred_escrivaninha", "nome": "Escrivaninha Compacta de Estudo (Cabe em Quarto Pequeno)", "faixas": ["150–260", "350–620"], "busca_eco": "escrivaninha pequena mesa estudo compacta", "busca_prem": "escrivaninha mesa estudo industrial gavetas 120cm", "obs": "Espaço dedicado aumenta drasticamente a constância nos estudos." },
+      { "id": "vred_cadeira", "nome": "Cadeira Ergonômica de Estudo / Escritório", "faixas": ["260–420", "650–1200"], "busca_eco": "cadeira escritorio ergonomica tela mesh giratoria", "busca_prem": "cadeira ergonomica presidente apoio lombar regulavel", "obs": "Protege sua lombar para não prejudicar o treino de TAF!" },
+      { "id": "vred_luminaria", "nome": "Luminária de Mesa LED Articulada (Foco Noturno)", "faixas": ["35–70", "110–190"], "busca_eco": "luminaria de mesa led articulada estudo garra", "busca_prem": "luminaria mesa led dimerizavel temperatura cor estudo", "obs": "Evita fadiga ocular estudando à noite ou de madrugada." },
+      { "id": "vred_suporte_note", "nome": "Suporte Ergonômico para Notebook / Tablet", "faixas": ["25–50", "85–150"], "busca_eco": "suporte ergonomico notebook dobravel regulavel", "busca_prem": "suporte notebook aluminio articulado mesa", "obs": "Alinha a tela na altura dos olhos e alivia dor no pescoço." },
+      { "id": "vred_abafador", "nome": "Fone Abafador de Ruído (Concentre-se em Casa)", "faixas": ["35–65", "180–350"], "busca_eco": "abafador de ruido concha estudo biblioteca 3m", "busca_prem": "fone bluetooth cancelamento de ruido ativo anc", "obs": "Bloqueia barulho externo durante simulados e redação." },
+      { "id": "vred_caneta", "nome": "Kit Canetas Esferográficas Pretas (Tubo Transparente)", "faixas": ["15–30", "45–80"], "busca_eco": "caixa caneta bic cristal preta tubo transparente", "busca_prem": "kit caneta compactor 07 bic cristal preta ponta fina", "obs": "Treine redação com a mesma caneta exigida pela banca!" },
+      { "id": "vred_marcatexto", "nome": "Kit Marca-Texto Neon / Pastel (Edital & Lei Seca)", "faixas": ["18–35", "55–95"], "busca_eco": "kit marca texto stabilo faber castell 6 cores", "busca_prem": "kit marca texto stabilo boss original 15 cores", "obs": "Perfeito para destacar palavras-chave e exceções da lei." },
+      { "id": "vred_caderno", "nome": "Caderno de Redação / Folhas Pautadas 30 Linhas", "faixas": ["20–40", "55–90"], "busca_eco": "caderno redacao pautado 30 linhas concurso", "busca_prem": "caderno inteligente discos folhas pautadas a4", "obs": "Simule o espaço real de 20 a 30 linhas da prova discursiva." },
+      { "id": "vred_apoio_pes", "nome": "Apoio Ergonômico para os Pés (Horas Sentado)", "faixas": ["45–80", "110–180"], "busca_eco": "apoio para pes ergonomico escritorio regulavel", "busca_prem": "apoio pes ergonomico inclinação antiderrapante pro", "obs": "Melhora a circulação durante sessões longas de revisão." },
+      { "id": "vred_planner", "nome": "Quadro Branco / Planner Semanal de Mesa", "faixas": ["30–65", "110–190"], "busca_eco": "planner semanal mesa concurseiro bloco", "busca_prem": "quadro branco magnetico parede 90x60 planejamento", "obs": "Deixe suas metas 24h/7d/30d sempre visíveis na parede." },
+      { "id": "vred_caneca", "nome": "Caneca Térmica / Garrafa para Café (Madrugada)", "faixas": ["40–75", "130–220"], "busca_eco": "copo termico inox tampa cafe 450ml", "busca_prem": "caneca termica stanley camp mug original", "obs": "Café quente do primeiro ao último parágrafo da redação." },
+      { "id": "vred_organizador", "nome": "Organizador de Mesa para Canetas & Post-its", "faixas": ["25–50", "75–130"], "busca_eco": "organizador mesa escritorio aramado canetas post it", "busca_prem": "organizador mesa madeira acrilico gavetas estudo", "obs": "Mesa limpa = mente focada no que cai na prova." }
+    ]
+  },
+  "simulado": {
+    "titulo": "🎯 Vitrine Simulado & Dia da Prova",
+    "sub": "Itens práticos rotativos para simular condições reais de exame e manter o foco (Econômico vs. Pro).",
+    "itens": [
+      { "id": "vsim_relogio", "nome": "Relógio Analógico Simples (Controle de Tempo)", "faixas": ["35–70", "120–220"], "busca_eco": "relogio analogico simples pulso barato", "busca_prem": "relogio casio analogico classico resistente agua", "obs": "Verifique sempre se o edital permite relógio analógico na sala." },
+      { "id": "vsim_prancheta", "nome": "Prancheta Acrílico Transparente A4", "faixas": ["18–35", "45–75"], "busca_eco": "prancheta acrilico transparente a4 prendedor metal", "busca_prem": "prancheta plastica acrilico reforçada a4 cristal", "obs": "Ótima para resolver simulados impressos em qualquer lugar." },
+      { "id": "vsim_cafe", "nome": "Café Extra Forte / Gourmet em Grãos ou Moído", "faixas": ["20–38", "55–95"], "busca_eco": "cafe extra forte 500g vacuo tradicional", "busca_prem": "cafe especial gourmet 100 arabica torra media", "obs": "Combustível clássico para simulados de domingo." },
+      { "id": "vsim_cafeina", "nome": "Cafeína 200mg em Cápsulas (Energia & Foco)", "faixas": ["25–45", "65–110"], "busca_eco": "cafeina 200mg 60 capsulas foco energia", "busca_prem": "cafeina anidra 210mg growth dux 120 capsulas", "obs": "Use com moderação e nunca teste pela primeira vez no dia da prova." },
+      { "id": "vsim_estojo", "nome": "Estojo / Saco Transparente para Dia da Prova", "faixas": ["15–30", "40–70"], "busca_eco": "estojo transparente pvc cristal concurso", "busca_prem": "kit organizador transparente ziper resistente", "obs": "Facilita a vistoria do fiscal na entrada da sala." },
+      { "id": "vsim_garrafa", "nome": "Garrafa Transparente Sem Rótulo (Permitida em Prova)", "faixas": ["20–40", "55–95"], "busca_eco": "garrafa agua transparente sem rotulo 500ml", "busca_prem": "garrafa tritan transparente livre bpa 750ml", "obs": "A maioria das bancas só permite garrafa 100% transparente." },
+      { "id": "vsim_protetor", "nome": "Protetor Auricular de Silicone (Estudo Silencioso)", "faixas": ["15–28", "45–80"], "busca_eco": "protetor auricular silicone espuma 3m estudo", "busca_prem": "protetor auricular redutor ruido reutilizavel estojo", "obs": "Excelente para treinar simulados sem distrações." },
+      { "id": "vsim_postit", "nome": "Bloco Post-it / Notas Adesivas (Caderno de Erros)", "faixas": ["15–30", "45–80"], "busca_eco": "kit bloco notas adesivas post it colorido", "busca_prem": "kit post it 3m original super sticky colorido", "obs": "Marque as questões que você errou para revisar em 24h e 7d." }
+    ]
+  }
+}

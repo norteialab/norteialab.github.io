@@ -499,6 +499,7 @@
     let flashcardsBanco = {};
     let bancoNacional = { cebraspe_120: [], multipla_escolha: [] };
     let charlieMikeVideos = [];
+    let vitrinesCtx = null;
     let currentCronText = '';
     let simFullList = [];
     let simPage = 0;
@@ -1770,19 +1771,29 @@
     }
 
     function renderContextualVitrines() {
-      if (!catalogData) return;
-      const cats = catalogData.categorias || [];
-      const tafItems = (cats[0]?.itens || []).slice(0, 4);
-      const estudoItems = (cats[5]?.itens || []).concat((cats[0]?.itens || []).slice(0, 1)).slice(0, 4);
+      if (!vitrinesCtx) return;
+      const rotDays = vitrinesCtx.rotacao_dias || 3;
+      const slot = Math.floor(Date.now() / (rotDays * 86400000));
 
-      const mountBox = (targetId, titulo, sub, items, extraCta) => {
+      const pickRotating = (arr, count) => {
+        if (!arr || !arr.length) return [];
+        const start = (slot * count) % arr.length;
+        const out = [];
+        for (let i = 0; i < Math.min(count, arr.length); i++) {
+          out.push(arr[(start + i) % arr.length]);
+        }
+        return out;
+      };
+
+      const mountBox = (targetId, cfg, count, extraCta) => {
         const host = document.getElementById(targetId);
-        if (!host || !items.length) return;
+        if (!host || !cfg?.itens?.length) return;
+        const items = pickRotating(cfg.itens, count);
         const wrap = el('div', 'ctx-vitrine');
         const head = el('div');
         head.style.cssText = 'display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;';
         const left = el('div');
-        left.append(el('h3', '', titulo), el('p', '', sub));
+        left.append(el('h3', '', cfg.titulo), el('p', '', `${cfg.sub} (Atualiza automaticamente a cada ${rotDays} dias)`));
         left.firstChild.style.fontSize = '0.96rem';
         left.lastChild.style.cssText = 'font-size:0.8rem;color:var(--muted);margin-top:2px;';
         const btnAll = el('button', 'btn btn-outline btn-sm', 'Ver Enxoval Completo →');
@@ -1795,32 +1806,38 @@
 
         const grid = el('div', 'ctx-grid');
         items.forEach(it => {
-          const d = el('div', 'deal-item');
-          d.style.marginBottom = '0';
-          const img = el('img', 'prod-thumb');
-          img.src = /^(?:\.\/)?img\//.test(it.img) ? '../' + it.img.replace(/^\.\//, '') : it.img;
-          img.alt = it.nome; img.loading = 'lazy';
-          const info = el('div');
+          const card = el('div', 'stat-card');
+          card.style.cssText = 'display:flex;flex-direction:column;justify-content:space-between;gap:8px;';
+          const top = el('div');
           const t = el('div', '', it.nome);
-          t.style.cssText = 'font-size:0.78rem;font-weight:700;line-height:1.25;color:#fff;';
-          info.append(t);
-          if (it.faixas?.[0]) {
-            const p = el('div', '', `Faixa: R$ ${it.faixas[0]}`);
-            p.style.cssText = 'font-size:0.72rem;color:#fcd34d;margin-top:2px;';
-            info.append(p);
+          t.style.cssText = 'font-size:0.84rem;font-weight:800;line-height:1.3;color:#fff;';
+          top.append(t);
+          if (it.obs) {
+            const po = el('div', '', it.obs);
+            po.style.cssText = 'font-size:0.74rem;color:var(--muted);margin-top:3px;';
+            top.append(po);
           }
-          info.append(affiliateButtons(it, 'contextual'));
-          d.append(img, info);
-          grid.append(d);
+
+          const tiers = el('div');
+          tiers.style.cssText = 'display:grid;gap:6px;margin-top:4px;';
+          [['economico', 'Econômico', it.faixas?.[0]], ['pro', 'Pro', it.faixas?.[1]]].forEach(([tierKey, lbl, faixa]) => {
+            const row = el('div');
+            row.style.cssText = 'background:var(--bg);padding:6px 8px;border-radius:8px;border:1px solid var(--border);';
+            const rTop = el('div', '', `${lbl}${faixa ? ` · R$ ${faixa}` : ''}`);
+            rTop.style.cssText = 'font-size:0.72rem;font-weight:800;color:#fcd34d;margin-bottom:3px;';
+            row.append(rTop, affiliateButtons(it, tierKey));
+            tiers.append(row);
+          });
+
+          card.append(top, tiers);
+          grid.append(card);
         });
         wrap.append(grid);
         host.replaceChildren(wrap);
       };
 
-      mountBox('vitrineTaf', '🏋️ Equipamentos Recomendados para Bater o Índice do TAF',
-        'Itens mais buscados por aprovados para corrida, barra fixa e natação (links oficiais de afiliado).', tafItems);
-      mountBox('vitrineRedacao', '✍️ Kit de Mesa & Dia da Prova (Reta Final)',
-        'Canetas transparentes, marca-texto e itens essenciais para treinar redação e levar no dia do exame.', estudoItems);
+      mountBox('vitrineTaf', vitrinesCtx.taf, 4);
+      mountBox('vitrineRedacao', vitrinesCtx.redacao, 4);
 
       let simCta = null;
       const mat = kiwifyData?.[currentState.uf];
@@ -1829,12 +1846,11 @@
         simCta.style.cssText = 'margin:10px 0 4px;padding:10px 12px;border-radius:10px;background:var(--gold-soft);border:1px solid rgba(245,158,11,0.45);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;';
         simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 3 Simulados Completos no padrão da banca + Redações Nota 10?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="noopener noreferrer">Garantir Kit PDF ↗</a>`;
       }
-      mountBox('vitrineSimulado', '🎯 Próximo Passo & Itens do Dia da Prova',
-        'Combine o treino de simulados com os materiais permitidos pela banca no dia da prova.', estudoItems.slice(0, 3), simCta);
+      mountBox('vitrineSimulado', vitrinesCtx.simulado, 4, simCta);
     }
 
     async function init() {
-      const [states, portais, editais, kiwify, catalog, qEstaduais, mapasJson, fcJson, bancoJson, cmJson] = await Promise.all([
+      const [states, portais, editais, kiwify, catalog, qEstaduais, mapasJson, fcJson, bancoJson, cmJson, vitCtxJson] = await Promise.all([
         fetch('../dados/cbms_brasil.json').then(r => r.json()),
         fetch('../dados/portais_estaduais.json').then(r => r.json()).catch(() => ({})),
         fetch('../dados/editais_prioritarios.json').then(r => r.json()).catch(() => ({})),
@@ -1844,7 +1860,8 @@
         fetch('../dados/mapas_banco.json').then(r => r.json()).catch(() => ({})),
         fetch('../dados/flashcards_banco.json').then(r => r.json()).catch(() => ({})),
         fetch('../dados/banco_questoes_nacional.json').then(r => r.json()).catch(() => ({ cebraspe_120: [], multipla_escolha: [] })),
-        fetch('../dados/charlie_mike.json').then(r => r.json()).catch(() => ({ videos: [] }))
+        fetch('../dados/charlie_mike.json').then(r => r.json()).catch(() => ({ videos: [] })),
+        fetch('../dados/vitrines_contextuais.json').then(r => r.json()).catch(() => null)
       ]);
 
       currentState = states.find(s => s.uf === requestedUf) || states.find(s => s.uf === 'AL');
@@ -1857,6 +1874,7 @@
       flashcardsBanco = fcJson;
       bancoNacional = bancoJson;
       charlieMikeVideos = cmJson?.videos || [];
+      vitrinesCtx = vitCtxJson;
 
       document.title = `${currentState.sigla} 2027 — Portal Preparatório | NorteiaLab`;
       document.getElementById('brandTitle').textContent = `${currentState.sigla} 2027`;
