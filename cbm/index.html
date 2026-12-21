@@ -6,10 +6,11 @@
   <meta name="description" content="Guia estadual de concursos dos Bombeiros Militares, enxoval, TAF e simulado de base nacional.">
   <meta name="theme-color" content="#0b0d0c">
   <title>NorteiaLab — Guia Estadual</title>
-  <link rel="stylesheet" href="../estilo.css?v=20261221b">
+  <link rel="stylesheet" href="../estilo.css?v=20261221c">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
   <script src="./simulado.js" defer></script>
+  <script src="./simulado_cebraspe.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -36,6 +37,7 @@
       <p class="notice">Confirme o edital e a Nota de Matrícula oficiais antes de treinar para os índices exigidos ou comprar itens. O portal pode receber comissão por compras feitas pelos links de afiliados.</p>
       <div class="tabs" role="tablist" aria-label="Seções do guia estadual">
         <button class="tab" type="button" id="tab-enxoval" role="tab" aria-controls="enxoval" aria-selected="false" tabindex="-1">Enxoval Específico do Estado</button>
+        <button class="tab" type="button" id="tab-edital" role="tab" aria-controls="edital" aria-selected="false" tabindex="-1">Edital Verticalizado</button>
         <button class="tab" type="button" id="tab-simulado" role="tab" aria-controls="simulado" aria-selected="false" tabindex="-1">Simulado Base Nacional (10 questões)</button>
         <button class="tab" type="button" id="tab-guia" role="tab" aria-controls="guia" aria-selected="false" tabindex="-1">Guia TAF &amp; Status do Concurso</button>
       </div>
@@ -51,9 +53,24 @@
         <p class="muted" id="catalogo-info" hidden>Compare Econômico e Pro. As faixas de preço são estimativas do catálogo. Quando falta uma oferta Pro, a seleção usa links de busca.</p>
         <div id="catalogo"></div>
       </section>
+      <section class="tab-panel" id="edital" role="tabpanel" aria-labelledby="tab-edital" tabindex="0" hidden>
+        <h2 id="edital-titulo">Edital Verticalizado</h2>
+        <p id="edital-contexto" class="muted" role="status">Carregando roteiro de estudos…</p>
+        <p class="notice">Confira o conteúdo do seu cargo no edital oficial e nas retificações da banca.</p>
+        <a id="edital-referencia" class="action" hidden>Consultar referência oficial</a>
+        <div id="edital-cronograma" class="panel-box official-standard" hidden></div>
+        <div id="edital-progresso" class="panel-box" hidden>
+          <p id="edital-contagem" role="status"></p>
+          <progress id="edital-barra" aria-label="Progresso do edital" value="0"></progress>
+          <p id="edital-storage" class="notice" role="status" hidden></p>
+        </div>
+        <div id="edital-disciplinas"></div>
+      </section>
       <section class="tab-panel quiz" id="simulado" role="tabpanel" aria-labelledby="tab-simulado" tabindex="0" hidden>
-        <h2>Simulado Base Nacional</h2>
-        <p class="muted">Questões autorais de Português, RLM, Matemática, Física e Direito Constitucional. Consulte o conteúdo programático do edital oficial.</p>
+        <h2 id="simulado-titulo">Simulado Base Nacional</h2>
+        <p id="simulado-banca" class="badge" hidden></p>
+        <p id="simulado-intro" class="muted">Questões autorais de Português, RLM, Matemática, Física e Direito Constitucional. Consulte o conteúdo programático do edital oficial.</p>
+        <div id="simulado-cronograma" class="panel-box official-standard" hidden></div>
         <p id="placar" class="notice" role="status"></p>
         <div id="questoes"></div>
         <button id="refazer" class="action" type="button">Refazer simulado</button>
@@ -140,11 +157,73 @@
         try {
           localStorage.setItem(key, JSON.stringify([...values]));
         } catch {
-          const message = key.startsWith('norteia_enxoval') ? select('enxoval-storage') : select('taf-storage');
+          const message = select(`${key.split('_')[1]}-storage`);
           message.hidden = false;
           message.textContent = 'O navegador bloqueou o armazenamento. As marcações valem até fechar ou recarregar a página.';
         }
       });
+    }
+
+    function displayDate(date) {
+      return date.split('-').reverse().join('/');
+    }
+
+    function mountEdict(data, uf) {
+      const edict = data[uf] ?? data.BASE;
+      select('edital-titulo').textContent = edict.titulo;
+      select('edital-contexto').textContent = edict.contexto;
+      if (edict.referencia) {
+        const link = select('edital-referencia');
+        link.href = edict.referencia;
+        link.hidden = false;
+      }
+      if (edict.cronograma) {
+        for (const id of ['edital-cronograma', 'simulado-cronograma']) {
+          const box = select(id);
+          const dates = element('dl', 'facts');
+          facts(dates, Object.fromEntries(edict.cronograma.map(({ marco, data, detalhe }) =>
+            [marco, `${displayDate(data)} · ${detalhe}`])));
+          box.append(element('h3', '', id === 'simulado-cronograma' ? 'Reta final · Cronograma previsto' : 'Cronograma previsto'), dates);
+          box.hidden = false;
+        }
+      }
+
+      const key = `norteia_edital_${uf}`;
+      const values = storedChecklist(key);
+      const stages = [['teoria', 'Teoria'], ['24h', 'Revisão 24h'], ['7d', 'Revisão 7d'], ['30d', 'Revisão 30d']];
+      const bar = select('edital-barra');
+      const inputs = [];
+      const updateProgress = () => {
+        const checked = inputs.filter((input) => input.checked).length;
+        bar.value = checked;
+        select('edital-contagem').textContent =
+          `${Math.round(checked / bar.max * 100)}% concluído · ${checked} de ${bar.max} etapas marcadas`;
+      };
+
+      for (const [discipline, topics] of Object.entries(edict.disciplinas)) {
+        const group = element('details', 'catalog-group');
+        group.open = inputs.length === 0;
+        group.append(element('summary', '', discipline));
+        for (const [topic, title] of Object.entries(topics)) {
+          const row = element('fieldset', 'edital-topico');
+          row.append(element('legend', '', title));
+          for (const [stage, name] of stages) {
+            const label = element('label');
+            const input = element('input');
+            input.type = 'checkbox';
+            updateChecklist(key, values, input, `${discipline}/${topic}/${stage}`);
+            input.addEventListener('change', updateProgress);
+            inputs.push(input);
+            label.append(input, name);
+            row.append(label);
+          }
+          group.append(row);
+        }
+        select('edital-disciplinas').append(group);
+      }
+      bar.max = inputs.length;
+      updateProgress();
+      select('edital-progresso').hidden = false;
     }
 
     function imageFor(item) {
@@ -248,6 +327,7 @@
 
     async function loadPortal() {
       const catalog = readJson('../enxoval_afiliados.json').catch(() => null);
+      const edicts = readJson('../dados/editais_prioritarios.json').catch(() => null);
       const states = await readJson('../dados/cbms_brasil.json');
       const state = states.find(({ uf }) => uf === requested) ?? states.find(({ uf }) => uf === 'AL');
       document.title = `${state.sigla} — ${state.estado} | NorteiaLab`;
@@ -266,7 +346,7 @@
       select('resumo').textContent = state.resumo;
       facts(select('dados-estado'), {
         Etapa: state.status_curto, Vagas: state.vagas, Banca: state.banca, Escolaridade: state.escolaridade,
-        Remuneração: state.remuneracao, 'Data da prova': state.data_prova?.split('-').reverse().join('/')
+        Remuneração: state.remuneracao, 'Data da prova': state.data_prova ? displayDate(state.data_prova) : null
       });
       const pe = select('portal-pe');
       pe.hidden = !state.url_externa;
@@ -274,19 +354,40 @@
       const tafKey = `norteia_taf_${state.uf}`;
       const taf = storedChecklist(tafKey);
       document.querySelectorAll('.taf-grid input').forEach((input) => updateChecklist(tafKey, taf, input, input.value));
+      const cebraspe = state.uf === 'AL';
+      if (cebraspe) {
+        select('tab-simulado').textContent = 'Simulado Cebraspe (15 itens)';
+        select('simulado-titulo').textContent = 'Simulado Cebraspe';
+        const badge = select('simulado-banca');
+        badge.textContent = `Banca Cebraspe • Prova ${displayDate(state.data_prova)}`;
+        badge.hidden = false;
+        select('simulado-intro').textContent = 'Julgue os 15 itens autorais como Certo ou Errado. No treino, cada acerto vale +1, cada erro vale −1 e itens em branco valem 0. Um chute aleatório tem ganho esperado zero: se você estiver sem evidência a favor de uma opção, deixe em branco para evitar perder um ponto. Confira no edital da banca o conteúdo do seu cargo e a fórmula oficial de pontuação.';
+      }
+      mountQuiz(cebraspe);
       const initialTab = state.grupo === 'prova_feita_taf' ? 'tab-enxoval' : 'tab-guia';
       activate(select(initialTab));
       select('portal').hidden = false;
       status.hidden = true;
 
-      const data = await catalog;
-      if (data) mountCatalog(data, state);
-      else select('catalogo-status').textContent = 'Catálogo indisponível. Recarregue a página para tentar novamente.';
+      await Promise.all([
+        catalog.then((data) => {
+          if (data) mountCatalog(data, state);
+          else select('catalogo-status').textContent = 'Catálogo indisponível. Recarregue a página para tentar novamente.';
+        }),
+        edicts.then((data) => {
+          if (!data) throw new Error('Roteiro indisponível');
+          mountEdict(data, state.uf);
+        }).catch(() => {
+          select('edital-contexto').textContent = 'Roteiro indisponível. Recarregue a página para tentar novamente.';
+        })
+      ]);
     }
 
-    loadPortal().catch(() => {
-      const target = status.hidden ? select('catalogo-status') : status;
-      target.textContent = 'Parte do guia está indisponível. Recarregue a página para tentar novamente.';
+    document.addEventListener('DOMContentLoaded', () => {
+      loadPortal().catch(() => {
+        const target = status.hidden ? select('catalogo-status') : status;
+        target.textContent = 'Parte do guia está indisponível. Recarregue a página para tentar novamente.';
+      });
     });
   </script>
 </body>

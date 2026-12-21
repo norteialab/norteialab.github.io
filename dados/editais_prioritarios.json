@@ -1,0 +1,235 @@
+{
+  "AL": {
+    "titulo": "Edital Verticalizado — CBM-AL 2027",
+    "contexto": "Cebraspe · 344 oportunidades (172 vagas imediatas e 172 em cadastro de reserva). História e Geografia de Alagoas entram como complemento de estudo.",
+    "referencia": "https://www.cebraspe.org.br/concursos/CBM_AL_26",
+    "cronograma": [
+      { "marco": "Locais de prova", "data": "2027-01-08", "detalhe": "Edital sobre a disponibilização da consulta aos locais." },
+      { "marco": "Prova", "data": "2027-01-24", "detalhe": "Aplicação das provas objetivas e discursiva." },
+      { "marco": "Gabarito preliminar", "data": "2027-01-26", "detalhe": "Início da consulta individual, às 19h (horário de Brasília)." }
+    ],
+    "disciplinas": {
+      "Língua Portuguesa": {
+        "interpretacao": "Interpretação, tipologia e gêneros textuais",
+        "coesao": "Coesão, referenciação e conectivos",
+        "sintaxe": "Pontuação, concordância, regência e crase",
+        "reescrita": "Reescrita de frases e preservação do sentido"
+      },
+      "Matemática e RLM": {
+        "aritmetica": "Números, divisão proporcional, porcentagem e regra de três",
+        "juros": "Juros simples e compostos, taxas e descontos",
+        "proposicoes": "Proposições, tabelas-verdade, equivalências e falácias",
+        "probabilidade": "Contagem, probabilidade, média, moda, mediana e desvio-padrão"
+      },
+      "Noções de Informática": {
+        "sistemas": "Windows, Linux e organização de arquivos e pastas",
+        "escritorio": "Edição de textos, planilhas e apresentações",
+        "redes": "Internet, intranet, navegadores, e-mail e computação em nuvem",
+        "seguranca": "Malware, ferramentas de proteção e cópias de segurança"
+      },
+      "História e Geografia de Alagoas · Complemento": {
+        "historia": "Formação territorial, emancipação e economia açucareira",
+        "palmares": "Quilombo dos Palmares e Serra da Barriga",
+        "territorio": "Divisas estaduais, litoral, agreste e sertão",
+        "hidrografia": "Rio São Francisco, lagoas Mundaú e Manguaba"
+      },
+      "Legislação Específica BM-AL": {
+        "estatuto": "Lei Estadual nº 5.346/1992 e alterações",
+        "disciplina": "Decreto Estadual nº 37.042/1996",
+        "promocoes": "Leis Estaduais nº 6.514/2004 e nº 6.544/2004 e alterações",
+        "organica": "Lei Orgânica Nacional (Lei Federal nº 14.751/2023)"
+      },
+      "Ciências da Natureza (Física, Química e Biologia)": {
+        "mecanica": "Física: cinemática, leis de Newton, trabalho e energia",
+        "ondas": "Física: fluidos, calor, óptica, ondas e circuitos",
+        "atomos": "Química: estrutura atômica, tabela periódica e ligações",
+        "reacoes": "Química: funções químicas, estequiometria, soluções e química orgânica",
+        "celulas": "Biologia: células, tecidos, anatomia e fisiologia humana",
+        "ecologia": "Biologia: ecossistemas, cadeias alimentares e ciclos da matéria"
+      },
+      "Direito Constitucional e Administrativo (Oficial)": {
+        "direitos": "Direitos e garantias fundamentais, organização do Estado e segurança pública",
+        "administracao": "Administração pública, entidades administrativas e agentes públicos",
+        "atos": "Atos e poderes administrativos, controle e responsabilidade civil do Estado",
+        "licitacoes": "Princípios de licitação, modalidades e contratação direta"
+      },
+      "Cidadania, Direitos Humanos e Discursiva": {
+        "etica": "Ética, cidadania, função pública e responsabilidade estatal em direitos humanos",
+        "atualidades": "Atualidades e organização de argumentos para a prova discursiva"
+      },
+      "Língua Inglesa": {
+        "leitura": "Compreensão de textos, vocabulário em contexto e estruturas gramaticais"
+      },
+      "Mecânica Geral (Soldado)": {
+        "motores": "Motores de quatro tempos, ciclos Otto e Diesel, transmissão e freios",
+        "sistemas": "Suspensão, sistemas elétrico, de alimentação e de arrefecimento"
+      }
+    }
+  },
+  "BA": {
+    "titulo": "Edital Verticalizado — CBM-BA",
+    "contexto": "Autorizado · 660 vagas (600 para Soldado e 60 para Oficial). Roteiro preliminar com base em editais anteriores e tópicos complementares de estudo.",
+    "referencia": "https://www.ba.gov.br/bombeiros/concursos/curso-de-formacao-de-soldado-cfsd-2022",
+    "disciplinas": {
+      "Língua Portuguesa": {
+        "interpretacao": "Interpretação, gêneros textuais, coesão e coerência",
+        "gramatica": "Ortografia, pontuação, concordância, regência e crase",
+        "sintaxe": "Sintaxe da oração e do período e reescrita"
+      },
+      "Matemática e RLM": {
+        "aritmetica": "Frações, porcentagens, razões e proporções",
+        "algebra": "Equações, funções e leitura de gráficos",
+        "logica": "Proposições, sequências, contagem e probabilidade"
+      },
+      "Ciências Naturais (Física, Química e Biologia)": {
+        "fisica": "Física: movimento, forças, fluidos, calor e eletricidade",
+        "quimica": "Química: ligações, reações, soluções e estequiometria",
+        "biologia": "Biologia: citologia, fisiologia humana e ecologia"
+      },
+      "Igualdade Racial e de Gênero": {
+        "igualdade": "Igualdade constitucional e combate à discriminação",
+        "racial": "Estatuto da Igualdade Racial (Lei nº 12.288/2010) e Lei nº 7.716/1989",
+        "genero": "Lei Maria da Penha (Lei nº 11.340/2006)",
+        "bahia": "Estatuto baiano da Igualdade Racial e de Combate à Intolerância Religiosa (Lei nº 13.182/2014)"
+      },
+      "Direito Constitucional, Administrativo e Penal Militar": {
+        "constitucional": "Direitos fundamentais, administração pública e segurança pública",
+        "administrativo": "Atos e poderes administrativos e responsabilidade estatal",
+        "penal": "Aplicação da lei penal militar e hipóteses de crime militar"
+      },
+      "Legislação BM-BA": {
+        "estatuto": "Estatuto estadual e disposições aplicáveis ao CBM-BA",
+        "organizacao": "Organização e competências do CBM-BA",
+        "organica": "Normas gerais da Lei Orgânica Nacional (Lei nº 14.751/2023)"
+      }
+    }
+  },
+  "ES": {
+    "titulo": "Edital Verticalizado — CBM-ES",
+    "contexto": "Autorizado · 100 vagas para Soldado, com crédito suplementar. Roteiro preliminar com referência no edital anterior e tópicos complementares.",
+    "referencia": "https://cb.es.gov.br/cfsd2023",
+    "disciplinas": {
+      "Língua Portuguesa": {
+        "interpretacao": "Interpretação, gêneros textuais e coesão",
+        "gramatica": "Ortografia, acentuação e classes de palavras",
+        "sintaxe": "Pontuação, concordância, regência e crase"
+      },
+      "Matemática": {
+        "aritmetica": "Porcentagens, proporções e grandezas",
+        "algebra": "Funções, equações e sistemas",
+        "geometria": "Áreas, volumes e conversão de unidades"
+      },
+      "Raciocínio Lógico": {
+        "logica": "Proposições, conectivos, negações e equivalências",
+        "padroes": "Sequências e interpretação de tabelas",
+        "contagem": "Princípios de contagem e probabilidade"
+      },
+      "Física": {
+        "mecanica": "Cinemática, dinâmica, energia e potência",
+        "fluidos": "Densidade, pressão e empuxo",
+        "calor": "Temperatura, calor e circuitos elétricos"
+      },
+      "Química": {
+        "estrutura": "Estrutura atômica, periodicidade e ligações",
+        "reacoes": "Funções inorgânicas e balanceamento de reações",
+        "solucoes": "Estequiometria e concentração de soluções"
+      },
+      "Biologia": {
+        "celulas": "Organização celular, tecidos e genética básica",
+        "fisiologia": "Fisiologia humana e integração entre sistemas",
+        "ecologia": "Relações ecológicas e ciclos biogeoquímicos"
+      },
+      "Informática": {
+        "sistemas": "Sistemas operacionais e organização de arquivos",
+        "escritorio": "Editores de texto e planilhas",
+        "redes": "Navegação, correio eletrônico e cópias de segurança"
+      },
+      "Legislação Básica": {
+        "constitucional": "Direitos fundamentais e arts. 37 e 144 da Constituição Federal",
+        "estatuto": "Estatuto estadual (Lei nº 3.196/1978) e alterações",
+        "organica": "Lei Orgânica Nacional (Lei nº 14.751/2023)"
+      },
+      "História e Geografia · Referência do edital anterior": {
+        "historia": "Formação histórica do Brasil e do Espírito Santo",
+        "geografia": "Território, população e economia do Espírito Santo"
+      }
+    }
+  },
+  "PR": {
+    "titulo": "Edital Verticalizado — CBM-PR",
+    "contexto": "Comissão formada pela Portaria nº 119/2026 · Soldado de nível superior. Roteiro preliminar com referência no edital de 2025 e tópicos complementares.",
+    "referencia": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-09/edital_no_01_-_cbmpr_-_retificado_0.pdf",
+    "disciplinas": {
+      "Língua Portuguesa": {
+        "interpretacao": "Interpretação, ortografia e coesão",
+        "gramatica": "Pontuação, concordância, regência e crase",
+        "verbos": "Tempos e modos verbais e reescrita"
+      },
+      "Raciocínio Matemático": {
+        "aritmetica": "Proporcionalidade, porcentagens e regra de três",
+        "logica": "Sequências, proposições e equivalências lógicas",
+        "contagem": "Contagem, probabilidade e interpretação de gráficos"
+      },
+      "Física": {
+        "mecanica": "Cinemática, forças, trabalho e conservação de energia",
+        "fluidos": "Pressão, hidrostática e empuxo",
+        "calor": "Termologia, óptica e circuitos"
+      },
+      "Química": {
+        "estrutura": "Estrutura atômica, ligações e funções inorgânicas",
+        "reacoes": "Balanceamento, estequiometria e soluções",
+        "organica": "Funções orgânicas e reações de oxirredução"
+      },
+      "Biologia": {
+        "celulas": "Citologia e genética básica",
+        "fisiologia": "Anatomia e fisiologia humana",
+        "ecologia": "Ecossistemas, cadeias alimentares e conservação"
+      },
+      "Geografia e História do Paraná": {
+        "historia": "Formação territorial, povoamento e ciclos econômicos",
+        "fisica": "Relevo, clima, vegetação e bacias hidrográficas",
+        "humana": "População, urbanização e economia paranaense"
+      },
+      "Informática": {
+        "sistemas": "Sistemas operacionais e organização de arquivos",
+        "escritorio": "Editores de texto, planilhas e apresentações",
+        "redes": "Navegação, correio eletrônico e segurança da informação"
+      },
+      "Legislação e ECA": {
+        "constitucional": "Direitos fundamentais e segurança pública na Constituição Federal",
+        "estadual": "Normas estaduais de organização e atribuições do CBM-PR",
+        "eca": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990): proteção integral, direitos e medidas de proteção"
+      }
+    }
+  },
+  "BASE": {
+    "titulo": "Edital Base Nacional de Bombeiros",
+    "contexto": "Roteiro inicial com seis matérias de base. Ajuste as prioridades ao conteúdo oficial da sua seleção.",
+    "disciplinas": {
+      "Língua Portuguesa": {
+        "interpretacao": "Interpretação de textos e coesão",
+        "gramatica": "Pontuação, concordância, regência e crase"
+      },
+      "Matemática": {
+        "aritmetica": "Razões, proporções, porcentagens e regra de três",
+        "geometria": "Equações, áreas e volumes"
+      },
+      "Raciocínio Lógico": {
+        "proposicoes": "Proposições, conectivos e equivalências",
+        "contagem": "Sequências, contagem e probabilidade"
+      },
+      "Física": {
+        "mecanica": "Movimento, forças e energia",
+        "fluidos": "Pressão, densidade, empuxo e calor"
+      },
+      "Noções de Informática": {
+        "sistemas": "Arquivos, sistemas operacionais e ferramentas de escritório",
+        "redes": "Navegação, correio eletrônico e cópias de segurança"
+      },
+      "Direito Constitucional": {
+        "direitos": "Direitos fundamentais e princípios da administração pública",
+        "seguranca": "Organização da segurança pública e defesa civil"
+      }
+    }
+  }
+}

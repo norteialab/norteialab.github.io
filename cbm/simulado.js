@@ -54,21 +54,27 @@ const questions = [
 const questionList = select('questoes');
 const score = select('placar');
 
-function renderQuiz() {
+function renderQuiz(cebraspe) {
+  const items = cebraspe ? cebraspeQuestions : questions;
   let answered = 0;
   let correct = 0;
   const updateScore = () => {
-    score.textContent = `Acertos: ${correct} de ${questions.length} · Respondidas: ${answered} de ${questions.length}`;
+    const errors = answered - correct;
+    score.textContent = cebraspe
+      ? `Acertos: ${correct} · Erros: ${errors} · Nota líquida: ${correct - errors} · Em branco: ${items.length - answered}`
+      : `Acertos: ${correct} de ${items.length} · Respondidas: ${answered} de ${items.length}`;
   };
   questionList.replaceChildren();
   updateScore();
-  for (const [index, question] of questions.entries()) {
+  for (const [index, question] of items.entries()) {
     const card = element('article', 'question panel-box');
     const answers = element('div', 'answers');
     const feedback = element('p', 'feedback');
     feedback.setAttribute('aria-live', 'polite');
-    const buttons = question.choices.map((choice, option) => {
-      const button = element('button', 'answer', `${String.fromCharCode(65 + option)}. ${choice}`);
+    const choices = cebraspe ? ['Certo', 'Errado']
+      : question.choices.map((choice, option) => `${String.fromCharCode(65 + option)}. ${choice}`);
+    const buttons = choices.map((choice, option) => {
+      const button = element('button', 'answer', choice);
       button.type = 'button';
       button.addEventListener('click', () => {
         if (button.getAttribute('aria-disabled') === 'true') return;
@@ -81,8 +87,8 @@ function renderQuiz() {
         });
         button.classList.toggle('incorrect', !right);
         buttons[question.correct].classList.add('correct');
-        const letter = String.fromCharCode(65 + question.correct);
-        feedback.textContent = right ? `Correto. ${question.reason}` : `Resposta correta: ${letter}. ${question.reason}`;
+        const answer = cebraspe ? choices[question.correct] : String.fromCharCode(65 + question.correct);
+        feedback.textContent = right ? `Correto. ${question.reason}` : `Resposta correta: ${answer}. ${question.reason}`;
         updateScore();
       });
       return button;
@@ -94,8 +100,10 @@ function renderQuiz() {
   }
 }
 
-select('refazer').addEventListener('click', () => {
-  renderQuiz();
-  questionList.querySelector('button').focus();
-});
-renderQuiz();
+function mountQuiz(cebraspe) {
+  select('refazer').addEventListener('click', () => {
+    renderQuiz(cebraspe);
+    questionList.querySelector('button').focus();
+  });
+  renderQuiz(cebraspe);
+}
