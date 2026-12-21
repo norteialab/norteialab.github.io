@@ -119,7 +119,7 @@
       <div class="card" style="background:linear-gradient(135deg, rgba(220,38,38,0.16), rgba(22,25,34,0.95));border-color:rgba(245,158,11,0.4);">
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:6px;">
           <span class="pill pill-gold">🔥 MOTIVAÇÃO DO DIA</span>
-          <span style="font-size:0.76rem;color:var(--muted);">Disciplina gera aprovação</span>
+          <button class="btn btn-outline btn-sm" type="button" id="btnShareMotiv">📤 Compartilhar no WhatsApp</button>
         </div>
         <h2 id="motivTitulo" style="font-size:1.15rem;margin-bottom:5px;color:#fff;"></h2>
         <p id="motivTexto" style="font-size:0.88rem;color:#e5e7eb;"></p>
@@ -146,6 +146,7 @@
           <p id="editalSub">Marque os tópicos estudados e controle suas revisões espaçadas. Tudo fica salvo automaticamente no seu navegador.</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-green btn-sm" type="button" id="btnShareEdital">📤 Compartilhar Progresso</button>
           <button class="btn btn-outline btn-sm" type="button" id="btnEditalReset">Limpar marcações</button>
         </div>
       </div>
@@ -232,6 +233,7 @@
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
           <span class="pill pill-gold" id="simTimer">⏱️ 00:00</span>
           <span class="pill pill-green" id="simPlacar">Acertos: 0 / 0</span>
+          <button class="btn btn-green btn-sm" type="button" id="btnShareSim">📤 Compartilhar Placar</button>
           <button class="btn btn-outline btn-sm" type="button" id="btnRefazerSim">Refazer Simulado</button>
         </div>
       </div>
@@ -289,19 +291,23 @@
       </div>
     </section>
 
-    <!-- 7. REDAÇÃO / DISCURSIVA -->
+    <!-- 7. REDAÇÃO / DISCURSIVA (OFICINA ATIVA PADRÃO CBM-PE) -->
     <section class="view" id="view-redacao">
       <div class="page-head">
         <div>
-          <h1>Guia de Redação &amp; Temas Exclusivos</h1>
-          <p id="redFormato">Estrutura e temas inéditos direcionados à realidade operacional do estado.</p>
+          <h1>✍️ Oficina Ativa de Redação &amp; Modelo Nota 10</h1>
+          <p id="redFormato">Leia o comando, escreva seu rascunho no espaço abaixo com contador automático de linhas e revele a Redação Modelo Nota 10 para comparar!</p>
         </div>
+        <button class="btn btn-green btn-sm" type="button" id="btnShareRed">📤 Compartilhar Oficina</button>
       </div>
       <div class="card">
-        <h3 style="margin-bottom:8px;">Critérios decisivos da banca</h3>
-        <ul id="redCriterios" style="padding-left:18px;font-size:0.89rem;color:#d1d5db;display:grid;gap:6px;"></ul>
+        <h3 style="margin-bottom:8px;">Critérios decisivos da banca &amp; Repertórios Curinga</h3>
+        <ul id="redCriterios" style="padding-left:18px;font-size:0.88rem;color:#d1d5db;display:grid;gap:6px;margin-bottom:10px;"></ul>
+        <div style="background:var(--surface-2);padding:10px 12px;border-radius:9px;font-size:0.82rem;color:#fde68a;">
+          <strong>Repertórios Curinga:</strong> Art. 144 §5º CF/88 (Defesa Civil) · Lei Orgânica Nacional nº 14.751/2023 · Lei nº 12.608/2012 (PNPDEC) · Ulrich Beck ("Sociedade de Risco").
+        </div>
       </div>
-      <div class="grid-3" id="redTemasGrid"></div>
+      <div id="redTemasGrid" style="display:grid;gap:16px;"></div>
     </section>
 
     <!-- 8. SIMULADOR TAF -->
@@ -326,7 +332,10 @@
           <h3 id="tafStatusGeral">Preencha suas marcas abaixo para calcular seu resultado</h3>
           <p id="tafObsDia" style="color:var(--muted);font-size:0.85rem;margin-top:4px;"></p>
         </div>
-        <button class="btn btn-outline btn-sm" type="button" id="btnLimparTaf">Limpar Marcas</button>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-green btn-sm" type="button" id="btnShareTaf">📤 Compartilhar no WhatsApp</button>
+          <button class="btn btn-outline btn-sm" type="button" id="btnLimparTaf">Limpar Marcas</button>
+        </div>
       </div>
 
       <div class="grid-2" id="tafGrid"></div>
@@ -390,13 +399,14 @@
       </div>
     </section>
 
-    <!-- 11. CHARLIE MIKE (20 VÍDEOS YOUTUBE LAZY-LOAD) -->
+    <!-- 11. CHARLIE MIKE (20 VÍDEOS YOUTUBE LAZY-LOAD + CHECK DECORADAS) -->
     <section class="view" id="view-charliemike">
       <div class="page-head">
         <div>
           <h1>🔥 Charlie Mike — 20 Vídeos de Motivação &amp; Canções de TFM</h1>
-          <p><strong>Continue a Missão!</strong> Vídeos reais do YouTube de canções de corrida, vibração de pelotão e espírito de corpo. <em>Carregamento leve: o player só abre quando você clica!</em></p>
+          <p><strong>Continue a Missão!</strong> Marque as canções que você já decorou para chegar afiado no Curso de Formação (+5 pts no Ranking cada).</p>
         </div>
+        <span class="pill pill-gold" id="cmDecoradasCount">0 / 20 decoradas</span>
       </div>
       <div class="grid-2" id="cmGrid"></div>
     </section>
@@ -651,61 +661,87 @@
       }
     }
 
+    function splitStudyTopics(raw) {
+      const s = String(raw || '').trim().replace(/\.$/, '');
+      if (!s) return [];
+      const prefix = s.includes(':') ? s.split(':', 1)[0].trim() : '';
+      const rest = s.includes(':') ? s.slice(s.indexOf(':') + 1).trim() : s;
+      // Split compound multi-day topics into 1-day study micro-topics
+      const parts = rest.split(/;|,\s+(?![^()]*\))|\s+e\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕ]|organização|sistemas|edição|planilhas|apresentações|segurança|cópias|backup|probabilidade|estatística|equivalências|regras|crase|regência|concordância|pontuação|reescrita|direito|licitações|responsabilidade|ecologia|genética|fisiologia|anatomia|hidrostática|termologia|circuitos|estequiometria|soluções|orgânica)/g)
+        .map(x => x.trim().replace(/^e\s+/i, '').replace(/\.$/, ''))
+        .filter(x => x.length > 2);
+      const out = (parts.length > 1 ? parts : [rest]).map(p => {
+        const cap = p.charAt(0).toUpperCase() + p.slice(1);
+        return prefix && !cap.toLowerCase().startsWith(prefix.toLowerCase()) ? `${prefix}: ${cap}` : cap;
+      });
+      return out;
+    }
+
+    function shareWhatsApp(text) {
+      window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    }
+
     function renderEdital(disciplinas) {
       const storeKey = `norteia_edital_${currentState.uf}_${currentCargo}`;
       const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
       const box = document.getElementById('editalLista');
       box.replaceChildren();
-      let total = 0, doneCount = 0;
+
+      const expandedDiscs = Object.entries(disciplinas).map(([disc, tops]) => {
+        const micro = [];
+        Object.entries(tops).forEach(([k, label]) => {
+          splitStudyTopics(label).forEach((m, mi) => micro.push({ id: `${disc}::${k}_${mi}`, label: m }));
+        });
+        return [disc, micro];
+      });
 
       const updateMetrics = () => {
         let t = 0, d = 0;
-        for (const [disc, tops] of Object.entries(disciplinas)) {
-          for (const k of Object.keys(tops)) {
+        for (const [, micro] of expandedDiscs) {
+          for (const item of micro) {
             t++;
-            if (saved[`${disc}::${k}`]?.ok) d++;
+            if (saved[item.id]?.ok) d++;
           }
         }
         const pct = t ? Math.round((d / t) * 100) : 0;
         document.getElementById('badgeEdital').textContent = `${pct}%`;
         document.getElementById('kpiEditalVal').textContent = `${pct}%`;
-        document.getElementById('kpiEditalSub').textContent = `${d} de ${t} tópicos marcados`;
+        document.getElementById('kpiEditalSub').textContent = `${d} de ${t} metas diárias marcadas`;
+        document.getElementById('btnShareEdital').onclick = () => shareWhatsApp(
+          `🔥 Já concluí ${pct}% (${d}/${t} metas diárias) do Edital Verticalizado do ${currentState.sigla} (${getCargoConfig().nome}) no NorteiaLab!\n\nOrganize o seu grátis: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
+        );
       };
 
-      Object.entries(disciplinas).forEach(([disc, tops], idx) => {
+      expandedDiscs.forEach(([disc, micro], idx) => {
         const det = el('details', 'disc-group');
         det.open = idx < 2;
         const sum = el('summary');
-        sum.append(el('span', '', disc), el('span', 'pill pill-blue', `${Object.keys(tops).length} tópicos`));
+        sum.append(el('span', '', disc), el('span', 'pill pill-blue', `${micro.length} metas (1/dia)`));
         det.append(sum);
 
-        for (const [k, label] of Object.entries(tops)) {
-          total++;
-          const id = `${disc}::${k}`;
-          const st = saved[id] || { ok: false, r24: false, r7: false, r30: false };
-          if (st.ok) doneCount++;
-
+        for (const item of micro) {
+          const st = saved[item.id] || { ok: false, r24: false, r7: false, r30: false };
           const row = el('div', 'topic-row');
           const left = el('label', 'topic-left');
           const cb = el('input');
           cb.type = 'checkbox';
           cb.checked = !!st.ok;
           cb.addEventListener('change', () => {
-            const was = !!saved[id]?.ok;
-            saved[id] = { ...(saved[id] || {}), ok: cb.checked };
+            const was = !!saved[item.id]?.ok;
+            saved[item.id] = { ...(saved[item.id] || {}), ok: cb.checked };
             localStorage.setItem(storeKey, JSON.stringify(saved));
             if (cb.checked && !was) addPoints(10);
             updateMetrics();
           });
-          left.append(cb, el('span', '', label));
+          left.append(cb, el('span', '', item.label));
 
           const revs = el('div', 'rev-btns');
           for (const [rk, rlbl] of [['r24', '24h'], ['r7', '7d'], ['r30', '30d']]) {
             const btn = el('button', `rev-chip${st[rk] ? ' done' : ''}`, rlbl);
             btn.type = 'button';
             btn.addEventListener('click', () => {
-              const cur = !saved[id]?.[rk];
-              saved[id] = { ...(saved[id] || {}), [rk]: cur };
+              const cur = !saved[item.id]?.[rk];
+              saved[item.id] = { ...(saved[item.id] || {}), [rk]: cur };
               localStorage.setItem(storeKey, JSON.stringify(saved));
               btn.classList.toggle('done', cur);
               if (cur) addPoints(5);
@@ -997,6 +1033,9 @@
           ? `Líquida: ${liq} (${acertos}C / ${erros}E)`
           : `Acertos: ${acertos} / ${respondidas}`;
         document.getElementById('kpiAcertosVal').textContent = `${acertos} / ${respondidas}`;
+        document.getElementById('btnShareSim').onclick = () => shareWhatsApp(
+          `🎯 Meu placar no Simulado ${currentState.sigla} (${getCargoConfig().nome}) no NorteiaLab: ${isCebraspe ? `Nota líquida ${liq} (${acertos}C / ${erros}E)` : `${acertos} acertos em ${respondidas} questões`}!\n\nTreine grátis: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
+        );
       };
       updatePlacar();
 
@@ -1147,6 +1186,17 @@
       drawCartao();
     }
 
+    function buildModelEssay(tema) {
+      const ufNome = currentState.estado;
+      const sigla = currentState.sigla;
+      return [
+        `Introdução (Contextualização + Tese): A Constituição Federal de 1988, em seu artigo 144, § 5º, consagra os Corpos de Bombeiros Militares como pilares da proteção à vida e da execução das atividades de Defesa Civil. Nesse cenário, refletir sobre "${tema.titulo}" revela-se estratégico para o ${ufNome}, uma vez que a prevenção técnica e a resposta ágil constituem fatores determinantes para reduzir vulnerabilidades sociais e salvar vidas.`,
+        `Desenvolvimento 1 (Causas e Desafios): Em primeira análise, observa-se que o crescimento urbano acelerado e os eventos climáticos extremos ampliam os cenários de risco enfrentados diariamente pelas guarnições. Conforme aponta o sociólogo Ulrich Beck ao conceituar a "Sociedade de Risco", a modernidade produz ameaças complexas que exigem atuação estatal qualificada. No contexto do ${ufNome}, ${tema.dica.charAt(0).toLowerCase() + tema.dica.slice(1)}`,
+        `Desenvolvimento 2 (Atuação Técnica e Legalidade): Ademais, a consolidação da Lei Orgânica Nacional das Polícias Militares e Corpos de Bombeiros Militares (Lei nº 14.751/2023) fortalece o poder de polícia administrativa, as vistorias preventivas e a integração operacional com órgãos municipais e estaduais. Quando o ${sigla} alia capacitação contínua, equipamentos adequados e educação comunitária, a cultura de prevenção substitui a reação tardia e multiplica a confiança da população.`,
+        `Conclusão (Encaminhamento Factível): Portanto, enfrentar os desafios ligados a "${tema.titulo}" demanda planejamento contínuo e cooperação interfederativa. Cabe ao Governo do ${ufNome}, em parceria com o ${sigla} e a Defesa Civil, ampliar investimentos em monitoramento, vistorias técnicas e campanhas educativas nas escolas e comunidades, garantindo uma atuação eficiente, humanizada e alinhada à proteção integral da vida.`
+      ];
+    }
+
     function renderRedacao() {
       const red = portalData?.redacao || {
         formato: 'Texto dissertativo-argumentativo (20 a 30 linhas) focado em segurança pública, defesa civil e cidadania.',
@@ -1160,18 +1210,58 @@
       document.getElementById('redFormato').textContent = red.formato;
       const ul = document.getElementById('redCriterios');
       ul.replaceChildren(...red.criterios.map(c => el('li', '', c)));
+      document.getElementById('btnShareRed').onclick = () => shareWhatsApp(
+        `✍️ Estou treinando na Oficina Ativa de Redação Nota 10 do ${currentState.sigla} no NorteiaLab!\n\nAcesse grátis: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
+      );
+
       const grid = document.getElementById('redTemasGrid');
       grid.replaceChildren();
       red.temas.forEach((t, i) => {
+        const storeKey = `norteia_red_${currentState.uf}_${i}`;
         const card = el('div', 'card');
         card.style.marginBottom = '0';
         card.append(
-          el('span', 'pill pill-red', `Tema ${i + 1} · ${t.eixo}`),
+          el('span', 'pill pill-red', `Oficina ${i + 1} · ${t.eixo}`),
           el('h3', '', t.titulo),
-          el('p', '', `💡 Direcionamento: ${t.dica}`)
+          el('p', '', `💡 Direcionamento da banca: ${t.dica}`)
         );
-        card.querySelector('h3').style.cssText = 'font-size:0.95rem;margin:8px 0 6px;color:#fff;';
-        card.querySelector('p').style.cssText = 'font-size:0.84rem;color:#d1d5db;';
+        card.querySelector('h3').style.cssText = 'font-size:1.05rem;margin:8px 0 6px;color:#fff;';
+        card.querySelector('p').style.cssText = 'font-size:0.86rem;color:#d1d5db;margin-bottom:10px;';
+
+        const ta = document.createElement('textarea');
+        ta.rows = 8;
+        ta.placeholder = 'Escreva aqui seu rascunho (entre 20 e 30 linhas)... Seu texto fica salvo automaticamente no navegador!';
+        ta.value = localStorage.getItem(storeKey) || '';
+        ta.style.cssText = 'width:100%;background:var(--bg);border:1px solid var(--border);color:#fff;padding:11px;border-radius:10px;font-size:0.87rem;line-height:1.5;resize:vertical;';
+
+        const counter = el('div', '', '');
+        counter.style.cssText = 'font-size:0.78rem;color:#fcd34d;margin:6px 0 10px;font-weight:700;';
+        const updCount = () => {
+          const txt = ta.value.trim();
+          const words = txt ? txt.split(/\s+/).length : 0;
+          const estLines = txt ? Math.max(txt.split('\n').length, Math.ceil(txt.length / 72)) : 0;
+          counter.textContent = `📝 ${words} palavras · ~${estLines} linhas estimadas (meta: 20 a 30 linhas)`;
+        };
+        ta.addEventListener('input', () => { localStorage.setItem(storeKey, ta.value); updCount(); });
+        updCount();
+
+        const btnModel = el('button', 'btn btn-gold btn-sm', '👁️ Revelar Redação Modelo Nota 10 (4 parágrafos)');
+        btnModel.type = 'button';
+        const modelBox = el('div');
+        modelBox.style.cssText = 'display:none;margin-top:12px;background:var(--bg);border:1px solid rgba(34,197,94,0.45);border-radius:10px;padding:14px;font-size:0.86rem;color:#e5e7eb;line-height:1.6;';
+        const paras = buildModelEssay(t);
+        paras.forEach(pr => {
+          const pEl = el('p', '', pr);
+          pEl.style.marginBottom = '8px';
+          modelBox.append(pEl);
+        });
+        btnModel.onclick = () => {
+          const open = modelBox.style.display === 'none';
+          modelBox.style.display = open ? 'block' : 'none';
+          btnModel.textContent = open ? '✕ Ocultar Redação Modelo' : '👁️ Revelar Redação Modelo Nota 10 (4 parágrafos)';
+        };
+
+        card.append(ta, counter, btnModel, modelBox);
         grid.append(card);
       });
     }
@@ -1205,6 +1295,9 @@
         if (filled === 0) h.textContent = 'Preencha suas marcas abaixo para calcular seu resultado';
         else if (aptos === taf.testes.length) h.textContent = `✅ APTO EM TODOS OS ${taf.testes.length} TESTES! Mantenha o ritmo.`;
         else h.textContent = `⚠️ Apto em ${aptos} de ${taf.testes.length} testes — foque nos itens em vermelho.`;
+        document.getElementById('btnShareTaf').onclick = () => shareWhatsApp(
+          `🏃 Meu diagnóstico no Simulador TAF do ${currentState.sigla} (${sexo === 'M' ? 'Masculino' : 'Feminino'}): já estou APTO em ${aptos} de ${taf.testes.length} testes!\n\nSimule o seu grátis: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
+        );
       };
 
       taf.testes.forEach(t => {
@@ -1516,6 +1609,13 @@
       const grid = document.getElementById('cmGrid');
       grid.replaceChildren();
       const videos = charlieMikeVideos.length ? charlieMikeVideos : [];
+      const storeKey = `norteia_cm_decoradas`;
+      const savedSet = new Set(JSON.parse(localStorage.getItem(storeKey) || '[]'));
+      const updCmCount = () => {
+        document.getElementById('cmDecoradasCount').textContent = `${savedSet.size} / ${videos.length} decoradas`;
+      };
+      updCmCount();
+
       videos.forEach((v, i) => {
         const card = el('article', 'cm-card');
         const wrap = el('div', 'cm-thumb-wrap');
@@ -1538,11 +1638,33 @@
         const meta = el('div', 'cm-meta');
         const h = el('strong', '', `${String(i + 1).padStart(2, '0')}. ${v.titulo}`);
         h.style.cssText = 'font-size:0.86rem;color:#fff;line-height:1.3;';
+        const foot = el('div');
+        foot.style.cssText = 'display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:4px;';
         const link = el('a', '', 'Assistir no YouTube ↗');
         link.href = `https://www.youtube.com/watch?v=${v.id}`;
         link.target = '_blank'; link.rel = 'noopener noreferrer';
         link.style.cssText = 'font-size:0.76rem;color:#fcd34d;font-weight:700;text-decoration:none;';
-        meta.append(h, link);
+
+        const has = savedSet.has(v.id);
+        const btnDec = el('button', `btn btn-sm ${has ? 'btn-green' : 'btn-outline'}`, has ? '✅ Já decorei!' : '☐ Marcar decorada');
+        btnDec.type = 'button';
+        btnDec.onclick = () => {
+          if (savedSet.has(v.id)) {
+            savedSet.delete(v.id);
+            btnDec.className = 'btn btn-sm btn-outline';
+            btnDec.textContent = '☐ Marcar decorada';
+          } else {
+            savedSet.add(v.id);
+            btnDec.className = 'btn btn-sm btn-green';
+            btnDec.textContent = '✅ Já decorei!';
+            addPoints(5);
+          }
+          localStorage.setItem(storeKey, JSON.stringify([...savedSet]));
+          updCmCount();
+        };
+
+        foot.append(link, btnDec);
+        meta.append(h, foot);
         card.append(wrap, meta);
         grid.append(card);
       });
@@ -1664,6 +1786,9 @@
       const motiv = MOTIVACOES[new Date().getDate() % MOTIVACOES.length];
       document.getElementById('motivTitulo').textContent = motiv.t;
       document.getElementById('motivTexto').textContent = motiv.p;
+      document.getElementById('btnShareMotiv').onclick = () => shareWhatsApp(
+        `🔥 "${motiv.t}"\n${motiv.p}\n\nEstou me preparando para o ${currentState.sigla} no NorteiaLab: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
+      );
 
       document.getElementById('btnCargoPraca').onclick = () => {
         currentCargo = 'praca';
