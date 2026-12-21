@@ -8,6 +8,10 @@
       { "marco": "Prova", "data": "2027-01-24", "detalhe": "Aplicação das provas objetivas e discursiva." },
       { "marco": "Gabarito preliminar", "data": "2027-01-26", "detalhe": "Início da consulta individual, às 19h (horário de Brasília)." }
     ],
+    "foco_cargos": {
+      "praca": ["Língua Portuguesa", "Matemática e RLM", "Ciências da Natureza (Física, Química e Biologia)", "Mecânica Geral (Soldado)"],
+      "oficial": ["Direito Constitucional e Administrativo (Oficial)", "Cidadania, Direitos Humanos e Discursiva"]
+    },
     "disciplinas": {
       "Língua Portuguesa": {
         "interpretacao": "Interpretação, tipologia e gêneros textuais",
@@ -70,6 +74,10 @@
     "titulo": "Edital Verticalizado — CBM-BA",
     "contexto": "Autorizado · 660 vagas (600 para Soldado e 60 para Oficial). Roteiro preliminar com base em editais anteriores e tópicos complementares de estudo.",
     "referencia": "https://www.ba.gov.br/bombeiros/concursos/curso-de-formacao-de-soldado-cfsd-2022",
+    "foco_cargos": {
+      "praca": ["Língua Portuguesa", "Matemática e RLM", "Ciências Naturais (Física, Química e Biologia)"],
+      "oficial": ["Direito Constitucional, Administrativo e Penal Militar", "Legislação BM-BA"]
+    },
     "disciplinas": {
       "Língua Portuguesa": {
         "interpretacao": "Interpretação, gêneros textuais, coesão e coerência",
@@ -108,6 +116,10 @@
     "titulo": "Edital Verticalizado — CBM-ES",
     "contexto": "Autorizado · 100 vagas para Soldado, com crédito suplementar. Roteiro preliminar com referência no edital anterior e tópicos complementares.",
     "referencia": "https://cb.es.gov.br/cfsd2023",
+    "foco_cargos": {
+      "praca": ["Língua Portuguesa", "Matemática", "Raciocínio Lógico", "Física", "Química", "Biologia"],
+      "oficial": ["Legislação Básica"]
+    },
     "disciplinas": {
       "Língua Portuguesa": {
         "interpretacao": "Interpretação, gêneros textuais e coesão",
@@ -159,6 +171,10 @@
     "titulo": "Edital Verticalizado — CBM-PR",
     "contexto": "Comissão formada pela Portaria nº 119/2026 · Soldado de nível superior. Roteiro preliminar com referência no edital de 2025 e tópicos complementares.",
     "referencia": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-09/edital_no_01_-_cbmpr_-_retificado_0.pdf",
+    "foco_cargos": {
+      "praca": ["Língua Portuguesa", "Raciocínio Matemático", "Física", "Química", "Biologia"],
+      "oficial": ["Legislação e ECA"]
+    },
     "disciplinas": {
       "Língua Portuguesa": {
         "interpretacao": "Interpretação, ortografia e coesão",
@@ -205,6 +221,10 @@
   "BASE": {
     "titulo": "Edital Base Nacional de Bombeiros",
     "contexto": "Roteiro inicial com seis matérias de base. Ajuste as prioridades ao conteúdo oficial da sua seleção.",
+    "foco_cargos": {
+      "praca": ["Língua Portuguesa", "Matemática", "Raciocínio Lógico", "Física"],
+      "oficial": ["Direito Constitucional"]
+    },
     "disciplinas": {
       "Língua Portuguesa": {
         "interpretacao": "Interpretação de textos e coesão",

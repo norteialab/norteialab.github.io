@@ -12,7 +12,12 @@
       "img": "https://http2.mlstatic.com/D_Q_NP_2X_897197-MLB118967034136_112026-E--relogio-masculino-esportivo-c-shock-a-prova-dagua-led-alarme.webp",
       "url_ml": "https://meli.la/2dGGFw6",
       "url_amazon": "",
-      "url_shopee": ""
+      "url_shopee": "",
+      "o_que_observar": [
+        "Confira se o cronômetro mede parciais e se há memória de voltas",
+        "Procure resistência declarada de 50 m ou 100 m e consulte as condições de uso",
+        "Teste a leitura com o LED ligado"
+      ]
     },
     {
       "id": "dest_oculos",
@@ -22,7 +27,12 @@
       "img": "https://http2.mlstatic.com/D_Q_NP_2X_769816-MLA123517943945_122026-E.webp",
       "url_ml": "https://meli.la/2bcvkbo",
       "url_amazon": "",
-      "url_shopee": ""
+      "url_shopee": "",
+      "o_que_observar": [
+        "Confira se os óculos vedam sem marcas fortes no rosto",
+        "Escolha lente clara para piscina coberta ou escura para sol",
+        "Confirme o tamanho da touca e quais acessórios vêm no kit"
+      ]
     },
     {
       "id": "dest_lanterna",
@@ -32,7 +42,12 @@
       "img": "https://http2.mlstatic.com/D_Q_NP_2X_924183-MLA109106577905_032026-E.webp",
       "url_ml": "https://meli.la/1Uaor8v",
       "url_amazon": "",
-      "url_shopee": ""
+      "url_shopee": "",
+      "o_que_observar": [
+        "Confira autonomia no modo contínuo e tipo de cabo de recarga",
+        "Prefira feixe útil a curta distância para o alojamento",
+        "Verifique a vedação da tampa da porta de recarga"
+      ]
     },
     {
       "id": "dest_estudo",
@@ -42,7 +57,12 @@
       "img": "https://http2.mlstatic.com/D_Q_NP_2X_760249-MLB89484835340_082025-E--2-kit-3-canetas-bic-azul-preta-vermelha-1-pincel-marca-texto.webp",
       "url_ml": "https://meli.la/2zAR9aJ",
       "url_amazon": "",
-      "url_shopee": ""
+      "url_shopee": "",
+      "o_que_observar": [
+        "Confirme se o kit inclui duas esferográficas transparentes na cor exigida",
+        "Confira a espessura da ponta para redação",
+        "Escolha marca-texto com ponta chanfrada para revisão"
+      ]
     },
     {
       "id": "dest_gshock",
@@ -52,7 +72,12 @@
       "img": "https://http2.mlstatic.com/D_Q_NP_2X_706172-MLA99515765974_112025-E.webp",
       "url_ml": "https://meli.la/1FQ42Tu",
       "url_amazon": "",
-      "url_shopee": ""
+      "url_shopee": "",
+      "o_que_observar": [
+        "Confira o código exato do modelo e a garantia do vendedor",
+        "Verifique se a resistência declarada é de 200 m",
+        "Teste a legibilidade e o acesso direto ao cronômetro"
+      ]
     }
   ],
   "categorias": [
@@ -75,7 +100,12 @@
             "260–450"
           ],
           "busca_prem": "tenis corrida olympikus corre 4 amortecimento",
-          "url_ml_prem": "https://meli.la/1ov8C8w"
+          "url_ml_prem": "https://meli.la/1ov8C8w",
+          "o_que_observar": [
+            "Amortecimento confortável para correr em piso firme",
+            "Peso baixo e espaço para mover os dedos",
+            "Cor discreta ou a cor exigida na Nota de Matrícula"
+          ]
         },
         {
           "id": "enx_oculos",
@@ -92,7 +122,12 @@
             "110–200"
           ],
           "busca_prem": "kit oculos speedo antiembacante touca silicone natacao",
-          "url_ml_prem": "https://meli.la/2PtKvED"
+          "url_ml_prem": "https://meli.la/2PtKvED",
+          "o_que_observar": [
+            "Vedação testada no rosto, sem apertar demais a tira",
+            "Lente antiembaçante adequada à iluminação da piscina",
+            "Touca de silicone no tamanho certo"
+          ]
         },
         {
           "id": "enx_relogio",
@@ -109,7 +144,12 @@
             "110–200"
           ],
           "busca_prem": "relogio casio w-800h cronometro 100m",
-          "url_ml_prem": "https://meli.la/279T3w3"
+          "url_ml_prem": "https://meli.la/279T3w3",
+          "o_que_observar": [
+            "Cronômetro com memória de voltas se quiser comparar parciais",
+            "Resistência de 50 m ou 100 m com uso em piscina previsto no manual",
+            "Pulseira firme e dígitos legíveis em movimento"
+          ]
         },
         {
           "id": "enx_gshock",
@@ -128,7 +168,12 @@
           "busca_prem": "relogio casio g-shock dw-5600 preto",
           "busca_eco": "relogio casio w-800h digital preto cronometro",
           "url_ml_prem": "https://meli.la/32GDvLj",
-          "url_ml_eco": "https://meli.la/1X2FW1V"
+          "url_ml_eco": "https://meli.la/1X2FW1V",
+          "o_que_observar": [
+            "Confira o código DW-5600 e o manual da variante",
+            "Verifique a resistência declarada de 200 m e a garantia",
+            "Teste a leitura da tela e o acesso aos botões do cronômetro"
+          ]
         },
         {
           "id": "enx_barra",
@@ -145,7 +190,12 @@
             "90–170"
           ],
           "busca_prem": "grip barra fixa couro 3 furos reforcado",
-          "url_ml_prem": "https://meli.la/1RneE1X"
+          "url_ml_prem": "https://meli.la/1RneE1X",
+          "o_que_observar": [
+            "Escolha um grip que não gire na palma durante a pegada",
+            "Confira a medida da mão e o ajuste do fecho",
+            "Prefira espessura que mantenha o controle da barra"
+          ]
         },
         {
           "id": "enx_sunga_maio",
@@ -162,7 +212,12 @@
             "110–220"
           ],
           "busca_prem": "speedo sunga ou maio preto natacao resistente cloro",
-          "url_ml_prem": "https://meli.la/19AYHML"
+          "url_ml_prem": "https://meli.la/19AYHML",
+          "o_que_observar": [
+            "Tecido resistente ao cloro e com forro opaco",
+            "Elástico, cordão ou alças que se mantenham firmes no mergulho",
+            "Cor preta lisa conforme a padronização aplicável"
+          ]
         },
         {
           "id": "enx_shorts_termico",
@@ -179,7 +234,12 @@
             "80–150"
           ],
           "busca_prem": "bermuda compressao segunda pele lupo sport preta",
-          "url_ml_prem": "https://meli.la/2HQdYBh"
+          "url_ml_prem": "https://meli.la/2HQdYBh",
+          "o_que_observar": [
+            "Costuras planas nas áreas de atrito",
+            "Cós que não enrola durante corrida ou agachamento",
+            "Comprimento que caiba sob o calção de TFM"
+          ]
         }
       ]
     },
@@ -202,7 +262,11 @@
             "180–320"
           ],
           "busca_prem": "calca jeans azul escuro reta wrangler sem rasgos",
-          "url_ml_prem": "https://meli.la/1aie3jF"
+          "url_ml_prem": "https://meli.la/1aie3jF",
+          "o_que_observar": [
+            "Azul escuro uniforme, sem rasgos nem lavagens marcadas",
+            "Corte reto com folga para agachar"
+          ]
         },
         {
           "id": "enx_camiseta_branca",
@@ -219,7 +283,12 @@
             "130–220"
           ],
           "busca_prem": "kit camisetas brancas gola careca algodao penteado",
-          "url_ml_prem": "https://meli.la/2uteYA9"
+          "url_ml_prem": "https://meli.la/2uteYA9",
+          "o_que_observar": [
+            "Gola careca e tecido branco liso, sem estampa",
+            "Confira a opacidade do tecido e a composição exigida",
+            "Veja se a gola mantém a forma após lavar"
+          ]
         },
         {
           "id": "enx_camiseta_tfm",
@@ -236,7 +305,12 @@
             "75–150"
           ],
           "busca_prem": "camiseta vermelha lisa protecao uv 50 dry fit",
-          "url_ml_prem": "https://meli.la/2HJFmY1"
+          "url_ml_prem": "https://meli.la/2HJFmY1",
+          "o_que_observar": [
+            "Tom de vermelho e modelo conforme a Nota de Matrícula",
+            "Tecido respirável e costuras confortáveis nos ombros",
+            "Se optar por camisa UV, confira o FPU informado na etiqueta"
+          ]
         },
         {
           "id": "enx_calcao_tfm",
@@ -253,7 +327,12 @@
             "70–130"
           ],
           "busca_prem": "bermuda esportiva tactel secagem rapida com forro",
-          "url_ml_prem": "https://meli.la/2oHURoC"
+          "url_ml_prem": "https://meli.la/2oHURoC",
+          "o_que_observar": [
+            "Cor e comprimento conforme a Nota de Matrícula",
+            "Cós elástico com cordão e liberdade para subir o joelho",
+            "Tactel de secagem rápida com forro confortável"
+          ]
         },
         {
           "id": "enx_moletom",
@@ -270,7 +349,12 @@
             "150–280"
           ],
           "busca_prem": "conjunto moletom liso flanelado reforcado",
-          "url_ml_prem": "https://meli.la/2sgqLXB"
+          "url_ml_prem": "https://meli.la/2sgqLXB",
+          "o_que_observar": [
+            "Cor uniforme e ausência de estampas aparentes",
+            "Confirme se capuz e zíper são aceitos",
+            "Prove sobre a camiseta para conferir a mobilidade"
+          ]
         },
         {
           "id": "enx_cinto_lona",
@@ -287,7 +371,12 @@
             "55–110"
           ],
           "busca_prem": "cinto lona tatico preto fivela metal reforcada",
-          "url_ml_prem": "https://meli.la/17jsC4v"
+          "url_ml_prem": "https://meli.la/17jsC4v",
+          "o_que_observar": [
+            "Largura compatível com os passadores da calça",
+            "Fivela preta que trave sem deslizar",
+            "Lona firme com ponta bem acabada"
+          ]
         },
         {
           "id": "enx_gorro",
@@ -304,7 +393,12 @@
             "55–100"
           ],
           "busca_prem": "bone esportivo liso uv 50 preto vermelho",
-          "url_ml_prem": "https://meli.la/1YJZfDd"
+          "url_ml_prem": "https://meli.la/1YJZfDd",
+          "o_que_observar": [
+            "Cor lisa e discreta conforme a padronização",
+            "Ajuste firme sem apertar a testa",
+            "Confira se a Nota de Matrícula prevê gorro ou boné"
+          ]
         },
         {
           "id": "enx_chinelo",
@@ -321,7 +415,12 @@
             "50–85"
           ],
           "busca_prem": "chinelo preto havaianas top antiderrapante",
-          "url_ml_prem": "https://meli.la/1WJvqsR"
+          "url_ml_prem": "https://meli.la/1WJvqsR",
+          "o_que_observar": [
+            "Solado com ranhuras para piso molhado",
+            "Tira bem presa e tamanho que acomode o calcanhar",
+            "Borracha preta lisa e fácil de lavar"
+          ]
         },
         {
           "id": "enx_fem_top",
@@ -338,7 +437,12 @@
             "95–170"
           ],
           "busca_prem": "top esportivo alto impacto preto lupo",
-          "url_ml_prem": "https://meli.la/1w2LPLs"
+          "url_ml_prem": "https://meli.la/1w2LPLs",
+          "o_que_observar": [
+            "Sustentação compatível com corrida e sem costuras que raspem",
+            "Rede de coque ajustada ao volume do cabelo",
+            "Grampos pretos firmes e com pontas protegidas"
+          ]
         }
       ]
     },
@@ -361,7 +465,12 @@
             "220–390"
           ],
           "busca_prem": "mochila tatica 40l cordura resistente agua preta",
-          "url_ml_prem": "https://meli.la/2q8svuC"
+          "url_ml_prem": "https://meli.la/2q8svuC",
+          "o_que_observar": [
+            "Confira as dimensões úteis e o conforto das alças com carga",
+            "Procure costuras reforçadas na base e nas alças",
+            "Confira se a proteção contra água inclui zíperes e costuras"
+          ]
         },
         {
           "id": "enx_lanterna",
@@ -378,7 +487,12 @@
             "80–180"
           ],
           "busca_prem": "lanterna led recarregavel aluminio ipx6 usb c",
-          "url_ml_prem": "https://meli.la/29xHtPC"
+          "url_ml_prem": "https://meli.la/29xHtPC",
+          "o_que_observar": [
+            "Compare autonomia no modo médio, além do brilho máximo",
+            "Confira se a porta de recarga tem vedação",
+            "Teste se o botão é fácil de acionar com luvas"
+          ]
         },
         {
           "id": "enx_canivete",
@@ -395,7 +509,12 @@
             "140–280"
           ],
           "busca_prem": "alicate multifuncional inox travas com bolsa",
-          "url_ml_prem": "https://meli.la/1UsfeHU"
+          "url_ml_prem": "https://meli.la/1UsfeHU",
+          "o_que_observar": [
+            "Confira a folga nas articulações e a trava das ferramentas",
+            "Priorize as funções que você usa, como alicate e chave",
+            "Confira se o estojo fecha bem e prende no cinto"
+          ]
         },
         {
           "id": "enx_cantil",
@@ -412,7 +531,12 @@
             "110–200"
           ],
           "busca_prem": "garrafa termica inox preta parede dupla 1l",
-          "url_ml_prem": "https://meli.la/2qb3572"
+          "url_ml_prem": "https://meli.la/2qb3572",
+          "o_que_observar": [
+            "Tampa com vedação verificável e boca fácil de limpar",
+            "No modelo com caneco, confira se as peças encaixam sem folga",
+            "Escolha capacidade e tamanho compatíveis com o bolso da mochila"
+          ]
         },
         {
           "id": "enx_paracord",
@@ -429,7 +553,12 @@
             "60–105"
           ],
           "busca_prem": "corda paracord 550 nylon 7 filamentos 30 metros",
-          "url_ml_prem": "https://meli.la/1siMeMo"
+          "url_ml_prem": "https://meli.la/1siMeMo",
+          "o_que_observar": [
+            "Confira diâmetro e metragem adequados ao treino de nós",
+            "Prefira acabamento que não desfie ao manusear",
+            "Compre corda certificada para qualquer uso de sustentação de pessoas"
+          ]
         },
         {
           "id": "enx_luva_vaqueta",
@@ -446,7 +575,12 @@
             "55–110"
           ],
           "busca_prem": "luva vaqueta reforco palma com ca",
-          "url_ml_prem": "https://meli.la/2r8226e"
+          "url_ml_prem": "https://meli.la/2r8226e",
+          "o_que_observar": [
+            "Confira o CA e a indicação de uso do fabricante",
+            "Prove o tamanho com a mão fechada para testar a destreza",
+            "Observe costuras e reforços na palma"
+          ]
         },
         {
           "id": "enx_oculos_epi",
@@ -463,7 +597,12 @@
             "40–85"
           ],
           "busca_prem": "oculos protecao incolor antiembacante antirrisco com ca",
-          "url_ml_prem": "https://meli.la/2JiDhxV"
+          "url_ml_prem": "https://meli.la/2JiDhxV",
+          "o_que_observar": [
+            "Confira o CA e a cobertura lateral da lente",
+            "Teste se as hastes ajustam bem com os demais EPIs",
+            "Prefira lente incolor com tratamento antirrisco declarado"
+          ]
         },
         {
           "id": "enx_apito",
@@ -480,7 +619,12 @@
             "60–100"
           ],
           "busca_prem": "apito fox 40 sonik blast preto cordao",
-          "url_ml_prem": "https://meli.la/2fBZfj2"
+          "url_ml_prem": "https://meli.la/2fBZfj2",
+          "o_que_observar": [
+            "Modelo sem esfera para funcionar mesmo molhado",
+            "Confira se o cordão tem fecho de segurança",
+            "Escolha corpo compacto que possa ser limpo facilmente"
+          ]
         }
       ]
     },
@@ -503,7 +647,12 @@
             "280–500"
           ],
           "busca_prem": "coturno preto couro ziper lateral solado borracha costurado",
-          "url_ml_prem": "https://meli.la/2jc7keL"
+          "url_ml_prem": "https://meli.la/2jc7keL",
+          "o_que_observar": [
+            "Couro liso que aceite graxa e cor preta conforme o padrão",
+            "Confira costura e aderência do solado",
+            "Considere zíper lateral quando permitido pela Nota de Matrícula"
+          ]
         },
         {
           "id": "enx_engraxe",
@@ -520,7 +669,11 @@
             "60–110"
           ],
           "busca_prem": "kit limpeza coturno graxa preta escova crina flanela",
-          "url_ml_prem": "https://meli.la/1JszsK3"
+          "url_ml_prem": "https://meli.la/1JszsK3",
+          "o_que_observar": [
+            "Graxa compatível com a cor e o tipo de couro",
+            "Escova macia para polir e flanela que não solte fiapos"
+          ]
         },
         {
           "id": "enx_meias",
@@ -537,7 +690,12 @@
             "65–120"
           ],
           "busca_prem": "kit meias esportivas algodao reforcado cano alto branca preta",
-          "url_ml_prem": "https://meli.la/24neCxi"
+          "url_ml_prem": "https://meli.la/24neCxi",
+          "o_que_observar": [
+            "Meia branca respirável para TFM e preta de cano alto para coturno",
+            "Costura plana nos dedos e reforço no calcanhar",
+            "Cano da meia preta acima da borda do coturno"
+          ]
         },
         {
           "id": "enx_costura",
@@ -554,7 +712,12 @@
             "45–80"
           ],
           "busca_prem": "kit costura viagem estojo completo tesoura metal",
-          "url_ml_prem": "https://meli.la/2aweYFW"
+          "url_ml_prem": "https://meli.la/2aweYFW",
+          "o_que_observar": [
+            "Linhas nas cores previstas para as peças do enxoval",
+            "Agulhas de tamanhos diferentes para tecido fino e grosso",
+            "Estojo rígido ou compartimento que prenda as pontas"
+          ]
         },
         {
           "id": "enx_organizador",
@@ -571,7 +734,12 @@
             "65–120"
           ],
           "busca_prem": "kit organizador transparente pvc ziper reforcado",
-          "url_ml_prem": "https://meli.la/14cy48i"
+          "url_ml_prem": "https://meli.la/14cy48i",
+          "o_que_observar": [
+            "Escolha medidas que aproveitem a largura da mochila ou armário",
+            "Prefira plástico flexível com costuras bem acabadas",
+            "Teste o zíper de ponta a ponta com o estojo cheio"
+          ]
         },
         {
           "id": "enx_cabides",
@@ -588,7 +756,12 @@
             "65–120"
           ],
           "busca_prem": "kit 10 cabides pretos aveludados reforcados",
-          "url_ml_prem": "https://meli.la/1srWAkU"
+          "url_ml_prem": "https://meli.la/1srWAkU",
+          "o_que_observar": [
+            "Confira a largura e a altura úteis do armário",
+            "Escolha modelo preto uniforme com gancho firme",
+            "Use ombros reforçados para peças mais pesadas"
+          ]
         },
         {
           "id": "enx_cadeado",
@@ -605,7 +778,12 @@
             "55–95"
           ],
           "busca_prem": "cadeado papaiz 35mm latao chaves reservas",
-          "url_ml_prem": "https://meli.la/2gKJLnU"
+          "url_ml_prem": "https://meli.la/2gKJLnU",
+          "o_que_observar": [
+            "Meça o furo do armário e confira diâmetro e altura da haste",
+            "Verifique se o corpo de 30 ou 35 mm cabe no fecho",
+            "Confira o número de chaves que acompanham o cadeado"
+          ]
         },
         {
           "id": "enx_marcador",
@@ -622,7 +800,12 @@
             "30–60"
           ],
           "busca_prem": "marcador tecido permanente acrilex ponta fina",
-          "url_ml_prem": "https://meli.la/1X59iFL"
+          "url_ml_prem": "https://meli.la/1X59iFL",
+          "o_que_observar": [
+            "Tinta permanente própria para tecido e resistente à lavagem",
+            "Ponta fina para caber na etiqueta",
+            "Escolha cor que contraste com a etiqueta"
+          ]
         }
       ]
     },
@@ -645,7 +828,12 @@
             "180–310"
           ],
           "busca_prem": "jogo lencol branco solteiro algodao 200 fios colcha pique",
-          "url_ml_prem": "https://meli.la/2zey6Js"
+          "url_ml_prem": "https://meli.la/2zey6Js",
+          "o_que_observar": [
+            "Meça largura, comprimento e altura do colchão",
+            "Confira se a colcha piquet cobre as laterais na altura exigida",
+            "Prefira tecido branco liso que suporte lavagens frequentes"
+          ]
         },
         {
           "id": "enx_travesseiro",
@@ -662,7 +850,12 @@
             "110–190"
           ],
           "busca_prem": "travesseiro solteiro fibra siliconada capa impermeavel",
-          "url_ml_prem": "https://meli.la/12G61w9"
+          "url_ml_prem": "https://meli.la/12G61w9",
+          "o_que_observar": [
+            "Altura adequada ao seu jeito de dormir",
+            "Capa impermeável com zíper e medida compatível",
+            "Confira se a capa branca pode ser lavada em máquina"
+          ]
         },
         {
           "id": "enx_toalha",
@@ -679,7 +872,12 @@
             "85–155"
           ],
           "busca_prem": "kit toalha banho rosto microfibra secagem rapida alta absorcao",
-          "url_ml_prem": "https://meli.la/2rrYvYj"
+          "url_ml_prem": "https://meli.la/2rrYvYj",
+          "o_que_observar": [
+            "Confira a cor e o tamanho das duas peças na Nota de Matrícula",
+            "Prefira tecido absorvente que seque bem pendurado",
+            "Veja quanto volume ocupam quando dobradas"
+          ]
         },
         {
           "id": "enx_higiene",
@@ -696,7 +894,12 @@
             "90–160"
           ],
           "busca_prem": "kit higiene viagem completo necessaire impermeavel barbeador",
-          "url_ml_prem": "https://meli.la/1dL2B5M"
+          "url_ml_prem": "https://meli.la/1dL2B5M",
+          "o_que_observar": [
+            "Nécessaire lavável com espaço para separar itens úmidos",
+            "Barbeador com protetor para a lâmina",
+            "Cortador de unha com articulação firme"
+          ]
         },
         {
           "id": "enx_protetor_solar",
@@ -713,7 +916,12 @@
             "100–165"
           ],
           "busca_prem": "kit protetor solar esportivo fps 50 resistente suor repelente",
-          "url_ml_prem": "https://meli.la/2oHnwcT"
+          "url_ml_prem": "https://meli.la/2oHnwcT",
+          "o_que_observar": [
+            "Protetor FPS 50+ com resistência à água ou ao suor informada no rótulo",
+            "Confira registro, validade e instruções de reaplicação dos produtos",
+            "Embalagens com tampa firme para levar na mochila"
+          ]
         },
         {
           "id": "enx_psocorros",
@@ -730,7 +938,12 @@
             "70–130"
           ],
           "busca_prem": "kit primeiros socorros compacto estojo rigido",
-          "url_ml_prem": "https://meli.la/1AZ3Sh6"
+          "url_ml_prem": "https://meli.la/1AZ3Sh6",
+          "o_que_observar": [
+            "Verifique o lacre e a validade dos curativos e demais itens",
+            "Confira os tamanhos de gaze e curativo do kit",
+            "Escolha um estojo compacto com acesso rápido ao conteúdo"
+          ]
         }
       ]
     },
@@ -753,7 +966,12 @@
             "35–65"
           ],
           "busca_prem": "kit bic cristal transparente stabilo boss marca texto",
-          "url_ml_prem": "https://meli.la/1f9b1rg"
+          "url_ml_prem": "https://meli.la/1f9b1rg",
+          "o_que_observar": [
+            "Caneta esferográfica de corpo transparente e tinta na cor exigida",
+            "Teste duas unidades antes da prova",
+            "Para revisão, escolha marca-texto que não atravesse o papel"
+          ]
         },
         {
           "id": "enx_caderneta",
@@ -770,7 +988,12 @@
             "55–110"
           ],
           "busca_prem": "caderneta impermeavel papel sintetico bolso bloco adesivo",
-          "url_ml_prem": "https://meli.la/2b6tKKw"
+          "url_ml_prem": "https://meli.la/2b6tKKw",
+          "o_que_observar": [
+            "Confira se o papel tolera umidade e qual caneta funciona nele",
+            "Tamanho que caiba no bolso e capa que proteja as folhas",
+            "Teste a aderência dos marcadores adesivos no papel seco"
+          ]
         },
         {
           "id": "enx_protetor",
@@ -787,7 +1010,12 @@
             "35–75"
           ],
           "busca_prem": "protetor auricular silicone reutilizavel com estojo",
-          "url_ml_prem": "https://meli.la/2vehZVY"
+          "url_ml_prem": "https://meli.la/2vehZVY",
+          "o_que_observar": [
+            "Compare a atenuação informada e o conforto no seu ouvido",
+            "Confira se o modelo é descartável ou lavável",
+            "Verifique se o estojo mantém os protetores limpos"
+          ]
         }
       ]
     },
@@ -810,7 +1038,12 @@
             "180–360"
           ],
           "busca_prem": "saco dormir nautika compacto ultraleve camping",
-          "url_ml_prem": "https://meli.la/2e1xMPA"
+          "url_ml_prem": "https://meli.la/2e1xMPA",
+          "o_que_observar": [
+            "Compare a temperatura de conforto com o clima previsto",
+            "Confira comprimento interno e volume quando embalado",
+            "Teste o zíper com o tecido esticado"
+          ]
         },
         {
           "id": "bizu_necessaire_cabide",
@@ -827,7 +1060,12 @@
             "75–135"
           ],
           "busca_prem": "necessaire viagem com gancho impermeavel compartimentos",
-          "url_ml_prem": "https://meli.la/2anDR8t"
+          "url_ml_prem": "https://meli.la/2anDR8t",
+          "o_que_observar": [
+            "Gancho compatível com barra ou porta do alojamento",
+            "Bolsos que fiquem acessíveis com a bolsa pendurada",
+            "Forro lavável que seque rápido"
+          ]
         },
         {
           "id": "bizu_palmilha_gel",
@@ -844,7 +1082,12 @@
             "60–110"
           ],
           "busca_prem": "palmilha gel calcanhar amortecimento para bota recortavel",
-          "url_ml_prem": "https://meli.la/1yqbMsp"
+          "url_ml_prem": "https://meli.la/1yqbMsp",
+          "o_que_observar": [
+            "Espessura que preserve folga para os dedos no coturno",
+            "Confira se a palmilha pode ser recortada no seu tamanho",
+            "Superfície firme que não deslize no interior do calçado"
+          ]
         },
         {
           "id": "bizu_headlamp",
@@ -861,7 +1104,12 @@
             "85–180"
           ],
           "busca_prem": "lanterna cabeca led usb c ipx4 faixa ajustavel",
-          "url_ml_prem": "https://meli.la/1WQehw4"
+          "url_ml_prem": "https://meli.la/1WQehw4",
+          "o_que_observar": [
+            "Compare autonomia no modo baixo e tempo de recarga",
+            "Faixa ajustável que fique firme sem apertar",
+            "Inclinação regulável para iluminar perto dos pés"
+          ]
         },
         {
           "id": "bizu_saco_estanque",
@@ -878,7 +1126,12 @@
             "80–150"
           ],
           "busca_prem": "saco estanque 20l pvc costura selada fecho roll top",
-          "url_ml_prem": "https://meli.la/1pwctLk"
+          "url_ml_prem": "https://meli.la/1pwctLk",
+          "o_que_observar": [
+            "Volume útil considerando a folga para enrolar o fecho",
+            "Costuras seladas e fecho de enrolar com presilha firme",
+            "Confira se a proteção declarada cobre chuva ou imersão"
+          ]
         },
         {
           "id": "bizu_silvertape",
@@ -895,7 +1148,12 @@
             "55–95"
           ],
           "busca_prem": "fita silver tape 3m abracadeiras nylon reforcadas",
-          "url_ml_prem": "https://meli.la/2uunjFF"
+          "url_ml_prem": "https://meli.la/2uunjFF",
+          "o_que_observar": [
+            "Fita preta com largura compatível com os reparos previstos",
+            "Confira se o adesivo funciona no material a reparar",
+            "Abraçadeiras de diferentes comprimentos com trava firme"
+          ]
         },
         {
           "id": "bizu_powerbank",
@@ -912,7 +1170,12 @@
             "130–250"
           ],
           "busca_prem": "power bank 20000mah usb c power delivery 20w",
-          "url_ml_prem": "https://meli.la/342yKUG"
+          "url_ml_prem": "https://meli.la/342yKUG",
+          "o_que_observar": [
+            "Confira a capacidade em Wh e a potência de saída em W",
+            "Portas e protocolos de recarga compatíveis com o celular",
+            "Compare peso, dimensões e tempo para recarregar o próprio aparelho"
+          ]
         },
         {
           "id": "bizu_antifriccao",
@@ -929,7 +1192,12 @@
             "60–110"
           ],
           "busca_prem": "bastao antiatrito esportivo corrida fita micropore 3m",
-          "url_ml_prem": "https://meli.la/1fXF9db"
+          "url_ml_prem": "https://meli.la/1fXF9db",
+          "o_que_observar": [
+            "Creme que espalhe bem e não deixe resíduo grosso na meia",
+            "Fita suave, respirável e com largura adequada à região de atrito",
+            "Confira a validade e as condições de uso no rótulo"
+          ]
         },
         {
           "id": "bizu_saco_lavanderia",
@@ -946,7 +1214,12 @@
             "40–75"
           ],
           "busca_prem": "saco lavanderia respiravel ziper reforcado lavavel",
-          "url_ml_prem": "https://meli.la/1uk6Bdj"
+          "url_ml_prem": "https://meli.la/1uk6Bdj",
+          "o_que_observar": [
+            "Tela respirável com costuras reforçadas",
+            "Zíper que não abra sozinho durante o transporte",
+            "Volume que comporte as peças usadas entre lavagens"
+          ]
         },
         {
           "id": "bizu_benjamim",
@@ -965,7 +1238,12 @@
             "25–50",
             "65–115"
           ],
-          "url_ml_prem": "https://meli.la/26ZkwEa"
+          "url_ml_prem": "https://meli.la/26ZkwEa",
+          "o_que_observar": [
+            "Confira o padrão e a corrente nominal das tomadas",
+            "Compare a potência das portas USB com a exigida pelos dispositivos",
+            "Escolha formato que deixe espaço para plugues maiores"
+          ]
         },
         {
           "id": "bizu_barraca",
@@ -984,7 +1262,12 @@
             "110–190",
             "320–550"
           ],
-          "url_ml_prem": "https://meli.la/2V5U3dH"
+          "url_ml_prem": "https://meli.la/2V5U3dH",
+          "o_que_observar": [
+            "Confira a coluna d’água e a vedação das costuras do sobreteto",
+            "Meça o piso interno com dois isolantes lado a lado",
+            "Compare peso completo e volume na mochila"
+          ]
         },
         {
           "id": "bizu_secador_botina",
@@ -1003,7 +1286,12 @@
             "45–80",
             "115–190"
           ],
-          "url_ml_prem": "https://meli.la/1eLjiDF"
+          "url_ml_prem": "https://meli.la/1eLjiDF",
+          "o_que_observar": [
+            "Confira se os tubos entram no cano e chegam à biqueira",
+            "Escolha temperatura compatível com as orientações do coturno",
+            "Confira tensão, temporizador e desligamento automático"
+          ]
         },
         {
           "id": "bizu_varal_porta",
@@ -1022,7 +1310,12 @@
             "25–50",
             "65–115"
           ],
-          "url_ml_prem": "https://meli.la/2w3CF6u"
+          "url_ml_prem": "https://meli.la/2w3CF6u",
+          "o_que_observar": [
+            "Meça a espessura da porta ou o vão disponível",
+            "Confira a carga suportada com roupa molhada",
+            "Prefira ganchos revestidos para proteger a superfície"
+          ]
         },
         {
           "id": "bizu_extensao",
@@ -1041,7 +1334,12 @@
             "25–45",
             "60–105"
           ],
-          "url_ml_prem": "https://meli.la/1APqkAL"
+          "url_ml_prem": "https://meli.la/1APqkAL",
+          "o_que_observar": [
+            "Meça o trajeto e escolha 3 m ou 5 m conforme a distância",
+            "Compare a corrente nominal com a carga e o padrão dos plugues",
+            "Confira se as tomadas têm espaço para os plugues lado a lado"
+          ]
         },
         {
           "id": "bizu_rotulador",
@@ -1060,7 +1358,12 @@
             "65–120",
             "190–320"
           ],
-          "url_ml_prem": "https://meli.la/2QtZbxE"
+          "url_ml_prem": "https://meli.la/2QtZbxE",
+          "o_que_observar": [
+            "Confirme se há fita termocolante para tecido ou adesiva para objetos",
+            "Compare largura da fita, legibilidade e preço do refil",
+            "Para roupas, confira a resistência declarada às lavagens"
+          ]
         },
         {
           "id": "bizu_isolante",
@@ -1079,7 +1382,12 @@
             "35–65",
             "105–185"
           ],
-          "url_ml_prem": "https://meli.la/1ygmug9"
+          "url_ml_prem": "https://meli.la/1ygmug9",
+          "o_que_observar": [
+            "Compare espessura e valor R informado para o clima de uso",
+            "Confira se o comprimento apoia o corpo todo",
+            "Meça o volume dobrado em relação à mochila"
+          ]
         },
         {
           "id": "bizu_cronometro_taf",
@@ -1095,7 +1403,12 @@
           "opcional": true,
           "img": "img/enxoval/bizu_cronometro_taf.svg",
           "url_ml": "https://meli.la/1iTMS8k",
-          "url_ml_prem": "https://meli.la/1cTfVp4"
+          "url_ml_prem": "https://meli.la/1cTfVp4",
+          "o_que_observar": [
+            "Acionamento simples de iniciar, pausar e zerar",
+            "Memória de voltas para guardar parciais",
+            "Dígitos fáceis de ler em movimento"
+          ]
         },
         {
           "id": "bizu_mochila_estudo",
@@ -1111,7 +1424,12 @@
           "opcional": true,
           "img": "img/enxoval/bizu_mochila_estudo.svg",
           "url_ml": "https://meli.la/2Dgi4mo",
-          "url_ml_prem": "https://meli.la/1gyVfkg"
+          "url_ml_prem": "https://meli.la/1gyVfkg",
+          "o_que_observar": [
+            "Compartimento que acomode cadernos sem dobrar as capas",
+            "Alças acolchoadas e bem costuradas",
+            "Bolso de garrafa que segure o recipiente ao caminhar"
+          ]
         },
         {
           "id": "bizu_garrafa_1l",
@@ -1127,7 +1445,12 @@
           "opcional": true,
           "img": "img/enxoval/bizu_garrafa_1l.svg",
           "url_ml": "https://meli.la/1ZfnHb1",
-          "url_ml_prem": "https://meli.la/21CaZ4t"
+          "url_ml_prem": "https://meli.la/21CaZ4t",
+          "o_que_observar": [
+            "Meça a base para conferir se encaixa no bolso da mochila",
+            "Confira se a tampa veda com a garrafa deitada",
+            "Prefira bocal que permita limpar o interior com escova"
+          ]
         },
         {
           "id": "bizu_caderno_erros",
@@ -1143,7 +1466,12 @@
           "opcional": true,
           "img": "img/enxoval/bizu_caderno_erros.svg",
           "url_ml": "https://meli.la/1BsCk5t",
-          "url_ml_prem": "https://meli.la/1XHFCTG"
+          "url_ml_prem": "https://meli.la/1XHFCTG",
+          "o_que_observar": [
+            "Páginas com espaço para registrar o erro, a correção e a revisão",
+            "Papel que não manche no verso ao usar marca-texto",
+            "Teste se o caderno fica bem aberto na mesa"
+          ]
         },
         {
           "id": "bizu_meias_corrida",
@@ -1159,7 +1487,12 @@
           "opcional": true,
           "img": "img/enxoval/bizu_meias_corrida.svg",
           "url_ml": "https://meli.la/24ieREe",
-          "url_ml_prem": "https://meli.la/1JgMWtf"
+          "url_ml_prem": "https://meli.la/1JgMWtf",
+          "o_que_observar": [
+            "Confira a tabela por medida de panturrilha e pé",
+            "Escolha biqueira com costura plana e tecido respirável",
+            "Teste se o punho fica firme sem enrolar nem apertar"
+          ]
         },
         {
           "id": "bizu_fone_estudo",
@@ -1175,7 +1508,12 @@
           "opcional": true,
           "img": "img/enxoval/bizu_fone_estudo.svg",
           "url_ml": "https://meli.la/2jbCvoc",
-          "url_ml_prem": "https://meli.la/25aP8e7"
+          "url_ml_prem": "https://meli.la/25aP8e7",
+          "o_que_observar": [
+            "Ponteiras de tamanhos variados para vedar sem pressionar",
+            "Teste o conforto para uso prolongado",
+            "Confira se o conector ou Bluetooth é compatível com seu aparelho"
+          ]
         }
       ]
     }

@@ -6,7 +6,7 @@
   <meta name="description" content="Guia estadual de concursos dos Bombeiros Militares, enxoval, TAF e simulado de base nacional.">
   <meta name="theme-color" content="#0b0d0c">
   <title>NorteiaLab — Guia Estadual</title>
-  <link rel="stylesheet" href="../estilo.css?v=20261221c">
+  <link rel="stylesheet" href="../estilo.css?v=20261221d">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
   <script src="./simulado.js" defer></script>
@@ -30,11 +30,22 @@
     <p id="carregamento" role="status">Carregando guia estadual…</p>
     <noscript><p>Ative o JavaScript para abrir o guia estadual.</p></noscript>
     <div id="portal" hidden>
+      <div id="seletor-cargo" class="panel-box cargo-panel">
+        <div class="cargo-controls" role="group" aria-label="Cargo em foco">
+          <button class="chip" type="button" data-cargo="praca" aria-pressed="false">Praça (Soldado)</button>
+          <button class="chip" type="button" data-cargo="oficial" aria-pressed="false">Oficial (CFO)</button>
+        </div>
+        <p id="cargo-resumo" class="muted" role="status"></p>
+      </div>
       <section class="daily" aria-labelledby="daily-title" hidden>
         <h2 id="daily-title">Itens do Dia</h2>
         <div class="daily-scroll"></div>
       </section>
       <p class="notice">Confirme o edital e a Nota de Matrícula oficiais antes de treinar para os índices exigidos ou comprar itens. O portal pode receber comissão por compras feitas pelos links de afiliados.</p>
+      <section id="materiais" class="panel-box materiais" aria-labelledby="materiais-titulo" hidden>
+        <h2 id="materiais-titulo">Material Completo em PDF (Kit + Redação)</h2>
+        <div id="materiais-links" class="materiais-links"></div>
+      </section>
       <div class="tabs" role="tablist" aria-label="Seções do guia estadual">
         <button class="tab" type="button" id="tab-enxoval" role="tab" aria-controls="enxoval" aria-selected="false" tabindex="-1">Enxoval Específico do Estado</button>
         <button class="tab" type="button" id="tab-edital" role="tab" aria-controls="edital" aria-selected="false" tabindex="-1">Edital Verticalizado</button>
@@ -56,7 +67,7 @@
       <section class="tab-panel" id="edital" role="tabpanel" aria-labelledby="tab-edital" tabindex="0" hidden>
         <h2 id="edital-titulo">Edital Verticalizado</h2>
         <p id="edital-contexto" class="muted" role="status">Carregando roteiro de estudos…</p>
-        <p class="notice">Confira o conteúdo do seu cargo no edital oficial e nas retificações da banca.</p>
+        <p class="notice">As marcações indicam prioridades de estudo. Confira o conteúdo do seu cargo no edital oficial e nas retificações da banca.</p>
         <a id="edital-referencia" class="action" hidden>Consultar referência oficial</a>
         <div id="edital-cronograma" class="panel-box official-standard" hidden></div>
         <div id="edital-progresso" class="panel-box" hidden>
@@ -98,7 +109,8 @@
 
   <script>
     const tabs = [...document.querySelectorAll('[role=tab]')];
-    const requested = new URLSearchParams(location.search).get('uf')?.trim().toUpperCase();
+    const params = new URLSearchParams(location.search);
+    const requested = params.get('uf')?.trim().toUpperCase();
     const status = document.querySelector('#carregamento');
     const select = (id) => document.getElementById(id);
 
@@ -168,6 +180,74 @@
       return date.split('-').reverse().join('/');
     }
 
+    function mountRole(state) {
+      const controls = [...select('seletor-cargo').querySelectorAll('button[data-cargo]')];
+      const key = 'norteia_cargo';
+      const valid = (value) => controls.some((button) => button.dataset.cargo === value);
+      const requestedRole = params.get('cargo')?.trim().toLowerCase();
+      let savedRole;
+      try {
+        savedRole = localStorage.getItem(key);
+      } catch {
+        // A seleção continua disponível durante a visita.
+      }
+
+      const summaries = {
+        praca: `${state.escolaridade ?? 'Ensino médio é um requisito comum, com variações por estado'}. Priorize Português, RLM/Matemática e Ciências. No TAF, treine agilidade, ritmo e execução conforme as provas e os índices do edital.`,
+        oficial: 'A escolaridade do CFO varia conforme o estado. O ingresso pode exigir ensino médio ou graduação. Priorize Direito Constitucional, Administrativo e Penal Militar quando previstos e pratique redação discursiva com argumentação mais aprofundada.'
+      };
+      const choose = (role, save) => {
+        for (const button of controls) {
+          button.setAttribute('aria-pressed', String(button.dataset.cargo === role));
+        }
+        select('cargo-resumo').textContent = summaries[role];
+        select('edital-disciplinas').dataset.cargo = role;
+        if (save) {
+          try {
+            localStorage.setItem(key, role);
+          } catch {
+            // A URL também conserva a seleção ao recarregar a página.
+          }
+        }
+      };
+      choose(valid(requestedRole) ? requestedRole : valid(savedRole) ? savedRole : 'praca', valid(requestedRole));
+      for (const button of controls) {
+        button.addEventListener('click', () => {
+          const role = button.dataset.cargo;
+          choose(role, true);
+          const url = new URL(location.href);
+          url.searchParams.set('cargo', role);
+          history.replaceState(history.state, '', url);
+        });
+      }
+    }
+
+    function mountMaterials(materials, uf) {
+      const products = materials?.[uf];
+      const checkout = (value) => {
+        if (!value) return null;
+        try {
+          const url = new URL(value);
+          return url.protocol === 'https:' ? url.href : null;
+        } catch {
+          return null;
+        }
+      };
+      const kitUrl = checkout(products?.url_kit);
+      if (!kitUrl) return;
+
+      for (const [product, url] of [['kit', kitUrl], ['redacao', checkout(products.url_redacao)]]) {
+        if (!url) continue;
+        const link = element('a', 'action primary', `${products[`titulo_${product}`]} · ${products[`preco_${product}`]}`);
+        link.href = url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        Object.assign(link.dataset, { event: 'click_kiwify', uf, destination: product });
+        select('materiais-links').append(link);
+      }
+      select('materiais').hidden = false;
+    }
+
     function mountEdict(data, uf) {
       const edict = data[uf] ?? data.BASE;
       select('edital-titulo').textContent = edict.titulo;
@@ -202,8 +282,14 @@
 
       for (const [discipline, topics] of Object.entries(edict.disciplinas)) {
         const group = element('details', 'catalog-group');
+        const focus = Object.keys(edict.foco_cargos ?? {}).find((role) => edict.foco_cargos[role].includes(discipline));
         group.open = inputs.length === 0;
-        group.append(element('summary', '', discipline));
+        const summary = element('summary', '', discipline);
+        if (focus) {
+          group.dataset.foco = focus;
+          summary.append(element('span', 'badge cargo-badge', focus === 'oficial' ? 'Foco Oficial' : 'Foco Praça'));
+        }
+        group.append(summary);
         for (const [topic, title] of Object.entries(topics)) {
           const row = element('fieldset', 'edital-topico');
           row.append(element('legend', '', title));
@@ -237,6 +323,15 @@
         image.replaceWith(fallback);
       }, { once: true });
       return image;
+    }
+
+    function appendBuyingGuide(card, item) {
+      if (!item.o_que_observar?.length) return;
+      const details = element('details', 'buy-guide');
+      const list = element('ul');
+      list.append(...item.o_que_observar.map((point) => element('li', '', point)));
+      details.append(element('summary', '', 'O que observar ao comprar?'), list);
+      card.append(details);
     }
 
     function merchants(item, uf, tier) {
@@ -280,6 +375,7 @@
         const header = element('header');
         header.append(imageFor(item), element('h3', '', item.nome));
         card.append(header, merchants(item, state.uf, 'dia'));
+        appendBuyingGuide(card, item);
         document.querySelector('.daily-scroll').append(card);
       }
       document.querySelector('.daily').hidden = highlights.length === 0;
@@ -310,6 +406,7 @@
             variants.append(box);
           }
           card.append(label, variants);
+          appendBuyingGuide(card, item);
           grid.append(card);
         }
         details.append(element('summary', '', `${group.nome} (${group.itens.length})`), grid);
@@ -328,11 +425,13 @@
     async function loadPortal() {
       const catalog = readJson('../enxoval_afiliados.json').catch(() => null);
       const edicts = readJson('../dados/editais_prioritarios.json').catch(() => null);
+      const materials = readJson('../dados/kiwify_links.json').catch(() => null);
       const states = await readJson('../dados/cbms_brasil.json');
       const state = states.find(({ uf }) => uf === requested) ?? states.find(({ uf }) => uf === 'AL');
       document.title = `${state.sigla} — ${state.estado} | NorteiaLab`;
       select('titulo').textContent = `${state.sigla} — ${state.estado}`;
       select('subtitulo').textContent = `${state.regiao} · ${state.status_curto}`;
+      mountRole(state);
       document.querySelectorAll('.site-header [data-uf], .tab').forEach((control) => { control.dataset.uf = state.uf; });
       select('padrao-titulo').textContent = `Quadro de Padrão Oficial do ${state.sigla}`;
       const standard = state.enxoval_especifico;
@@ -370,6 +469,7 @@
       status.hidden = true;
 
       await Promise.all([
+        materials.then((data) => mountMaterials(data, state.uf)),
         catalog.then((data) => {
           if (data) mountCatalog(data, state);
           else select('catalogo-status').textContent = 'Catálogo indisponível. Recarregue a página para tentar novamente.';
