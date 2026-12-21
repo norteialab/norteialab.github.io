@@ -16,7 +16,10 @@
   <header class="site-header">
     <div class="wrap header-content">
       <a class="brand" href="./" data-event="navegacao" data-uf="BR" data-destination="radar">Norteia<span>Lab</span></a>
-      <a class="header-link" href="#busca" data-event="navegacao" data-uf="BR" data-destination="busca">Buscar concurso</a>
+      <div style="display:flex;gap:16px;align-items:center">
+        <a class="header-link" href="#vitrine" data-event="navegacao" data-uf="BR" data-destination="vitrine">Vitrine Enxoval</a>
+        <a class="header-link" href="#busca" data-event="navegacao" data-uf="BR" data-destination="busca">Buscar concurso</a>
+      </div>
     </div>
   </header>
   <section class="hero radar-hero" aria-labelledby="titulo">
@@ -66,6 +69,13 @@
     <section class="group" data-group="previsto_sem_edital" hidden>
       <h2>Previstos no Orçamento / Sem Edital Publicado</h2>
       <div class="cards"></div>
+    </section>
+
+    <section id="vitrine" class="group" aria-labelledby="vitrine-titulo" hidden>
+      <h2 id="vitrine-titulo">Vitrine Tática — Enxoval &amp; TAF (Todos os Estados)</h2>
+      <p class="muted" style="margin:0 0 14px">Equipamentos essenciais para TAF, curso de formação e instrução de campo. Compare preços na Amazon, Mercado Livre e Shopee.</p>
+      <div class="regions" id="vitrine-filtros" role="group" aria-label="Filtrar categoria da vitrine" style="margin-bottom:16px"></div>
+      <div class="product-grid" id="vitrine-grid"></div>
     </section>
   </main>
   <footer class="site-footer"><div class="wrap">NorteiaLab · Radar editorial de concursos</div></footer>
@@ -169,6 +179,97 @@
     loadRadar().catch(() => {
       results.textContent = 'O radar está indisponível. Recarregue a página para tentar novamente.';
     });
+
+    function createEl(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+
+    function vitrineMerchants(item) {
+      const search = item.busca_eco ?? item.busca ?? item.nome;
+      const linkSet = [
+        ['Mercado Livre', item.url_ml_eco || item.url_ml, 'https://lista.mercadolivre.com.br/' + encodeURIComponent(search)],
+        ['Amazon', item.url_amazon, 'https://www.amazon.com.br/s', 'k', 'tag', 'tudoprolarofi-20'],
+        ['Shopee', item.url_shopee, 'https://shopee.com.br/search', 'keyword', 'affiliate_id', '18395760890']
+      ];
+      const container = createEl('div', 'merchants');
+      for (const [name, direct, base, searchParam, tag, id] of linkSet) {
+        const url = new URL(direct || base);
+        if (!direct && searchParam) url.searchParams.set(searchParam, search);
+        if (tag) url.searchParams.set(tag, id);
+        const link = createEl('a', 'merchant', name);
+        link.href = url;
+        link.target = '_blank';
+        link.rel = 'sponsored noopener noreferrer';
+        Object.assign(link.dataset, { event: 'clique_afiliado', uf: 'BR', destination: name, item: item.id, tier: 'vitrine' });
+        link.setAttribute('aria-label', `${name} — ${item.nome}`);
+        container.append(link);
+      }
+      return container;
+    }
+
+    async function loadVitrine() {
+      const response = await fetch('./enxoval_afiliados.json');
+      if (!response.ok) return;
+      const catalog = await response.json();
+      const vitrine = document.querySelector('#vitrine');
+      const filtros = document.querySelector('#vitrine-filtros');
+      const grid = document.querySelector('#vitrine-grid');
+      const groups = [
+        { id: 'destaques', label: 'Destaques', itens: catalog.destaques_lateral ?? [] },
+        ...(catalog.categorias ?? []).map((cat, idx) => ({
+          id: `cat_${idx}`,
+          label: cat.nome.replace(/^\d+\.\s*/, '').split('(')[0].trim(),
+          itens: cat.itens ?? []
+        }))
+      ].filter((g) => g.itens.length > 0);
+
+      let activeId = groups[0]?.id;
+      function renderGroup(id) {
+        activeId = id;
+        for (const btn of filtros.querySelectorAll('button')) {
+          btn.setAttribute('aria-pressed', String(btn.dataset.cat === id));
+        }
+        const group = groups.find((g) => g.id === id) ?? groups[0];
+        grid.replaceChildren();
+        for (const item of group.itens) {
+          const card = createEl('article', 'product panel-box');
+          const img = createEl('img');
+          img.alt = item.nome;
+          img.loading = 'lazy';
+          img.decoding = 'async';
+          img.src = item.img;
+          img.addEventListener('error', () => img.replaceWith(createEl('p', 'muted', 'Imagem indisponível')), { once: true });
+          card.append(img, createEl('h3', '', item.nome));
+          if (item.faixas?.[0]) card.append(createEl('p', 'muted', `Faixa estimada: R$ ${item.faixas[0]}`));
+          else if (item.obs) card.append(createEl('p', 'muted', item.obs));
+          card.append(vitrineMerchants(item));
+          if (item.o_que_observar?.length) {
+            const details = createEl('details', 'buy-guide');
+            const list = createEl('ul');
+            list.append(...item.o_que_observar.map((pt) => createEl('li', '', pt)));
+            details.append(createEl('summary', '', 'O que observar ao comprar?'), list);
+            card.append(details);
+          }
+          grid.append(card);
+        }
+      }
+
+      for (const group of groups) {
+        const btn = createEl('button', 'chip', `${group.label} (${group.itens.length})`);
+        btn.type = 'button';
+        btn.dataset.cat = group.id;
+        btn.setAttribute('aria-pressed', String(group.id === activeId));
+        btn.addEventListener('click', () => renderGroup(group.id));
+        filtros.append(btn);
+      }
+      renderGroup(activeId);
+      vitrine.hidden = false;
+    }
+
+    loadVitrine().catch(() => {});
   </script>
 </body>
 </html>
