@@ -352,13 +352,23 @@
     "destaque": false,
     "resumo": "O certame de 356 vagas passa por TAF e homologação. Há também previsão no PLOA.",
     "enxoval_especifico": {
-      "centro_formacao": null,
-      "calcao_tfm": null,
-      "camiseta_tfm": null,
-      "tenis": null,
-      "toalha": null,
-      "particularidades": [],
-      "overrides": {}
+      "centro_formacao": "ABMil (Oficiais) e CEFAP (Praças)",
+      "calcao_tfm": "Padrão TFM CBMDF *verificar modelo específico do edital",
+      "camiseta_tfm": "Vermelha de malha (com identificação) *verificar modelo específico do edital",
+      "tenis": "Predominantemente branco",
+      "toalha": "Padrão internato ABMil/CEFAP",
+      "particularidades": [
+        "Calça jeans azul-escuro sem elastano, cinto nylon vermelho com fivela dourada e meias brancas sem detalhes (*verificar modelo específico do edital).",
+        "Cabides pretos padronizados, organizadores transparentes e kit de graxa para coturnos."
+      ],
+      "overrides": {
+        "enx_tenis": {
+          "obs_extra": "Referência CBMDF: tênis predominantemente branco *verificar modelo específico do edital."
+        },
+        "enx_cinto_lona": {
+          "obs_extra": "Referência CBMDF: cinto de nylon vermelho *verificar modelo específico do edital."
+        }
+      }
     }
   },
   {
@@ -377,12 +387,14 @@
     "destaque": false,
     "resumo": "O certame de 2026 para Praças e Oficiais está em andamento.",
     "enxoval_especifico": {
-      "centro_formacao": null,
-      "calcao_tfm": null,
-      "camiseta_tfm": null,
-      "tenis": null,
-      "toalha": null,
-      "particularidades": [],
+      "centro_formacao": "CEBM (Centro de Ensino Bombeiro Militar — Florianópolis)",
+      "calcao_tfm": "Padrão CEBM (vermelho/preto) *verificar modelo específico do edital",
+      "camiseta_tfm": "Padrão CEBM com identificação (Nome de Guerra e tipo sanguíneo) *verificar modelo específico do edital",
+      "tenis": "Esportivo discreto (preto/branco)",
+      "toalha": "Padrão alojamento CEBM",
+      "particularidades": [
+        "A Nota de Matrícula do CEBM detalha cores, tipografia de identificação (Nome de Guerra/tipo sanguíneo) e itens obrigatórios para o Dia Zero."
+      ],
       "overrides": {}
     }
   },
@@ -458,13 +470,23 @@
     "destaque": false,
     "resumo": "O ingresso ocorre pelos concursos da PMSP para Soldado e Barro Branco, com periodicidade anual ou semestral.",
     "enxoval_especifico": {
-      "centro_formacao": null,
-      "calcao_tfm": null,
-      "camiseta_tfm": null,
-      "tenis": null,
-      "toalha": null,
-      "particularidades": [],
-      "overrides": {}
+      "centro_formacao": "ESSd / ESB (Soldado) e APMBB Barro Branco (Oficial)",
+      "calcao_tfm": "Preto (liso) *verificar modelo específico do edital",
+      "camiseta_tfm": "Branca gola careca lisa *verificar modelo específico do edital",
+      "tenis": "Preto (para TFM e rotina)",
+      "toalha": "Cor discreta padrão alojamento",
+      "particularidades": [
+        "Calça jeans azul-marinho tradicional, sunga azul-royal (M) / maiô + touca preta (F), meias e sandálias pretas.",
+        "Protetor auditivo com CA e NRR adequado + cadeado com segredo para armário (*verificar modelo específico do edital)."
+      ],
+      "overrides": {
+        "enx_sunga_maio": {
+          "obs_extra": "Referência SP: sunga azul-royal (M) / maiô padrão + touca preta (F) *verificar modelo específico do edital."
+        },
+        "enx_cadeado": {
+          "obs_extra": "SP costuma pedir cadeado com segredo para armário."
+        }
+      }
     }
   },
   {

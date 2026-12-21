@@ -172,7 +172,7 @@
         '.vagas': state.vagas ?? 'A confirmar', '.banca': state.banca ?? 'A confirmar'
       })) card.querySelector(selector).textContent = value;
       const link = card.querySelector('a');
-      const fullPortals = new Set(['PE', 'AL', 'PR', 'BA', 'ES']);
+      const fullPortals = new Set(['PE', 'AL', 'PR', 'BA', 'ES', 'MG', 'RJ', 'SP', 'SC', 'DF']);
       link.href = state.url_externa ?? `./cbm/?uf=${state.uf}`;
       link.dataset.uf = state.uf;
       link.dataset.destination = state.url_externa ? 'portal_pe' : 'portal_estadual';
@@ -282,6 +282,11 @@
           img.src = item.img;
           img.addEventListener('error', () => img.replaceWith(createEl('p', 'muted', 'Imagem indisponível')), { once: true });
           card.append(img, createEl('h3', '', item.nome));
+          if (item.verificar_modelo) {
+            const note = createEl('p', '', '*verificar modelo específico do edital');
+            note.style.cssText = 'font-size:0.78rem;color:#fcd34d;font-style:italic;margin:2px 0 6px';
+            card.append(note);
+          }
           if (item.faixas?.[0]) card.append(createEl('p', 'muted', `Faixa estimada: R$ ${item.faixas[0]}`));
           else if (item.obs) card.append(createEl('p', 'muted', item.obs));
           card.append(vitrineMerchants(item));

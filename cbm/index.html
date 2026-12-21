@@ -9,7 +9,7 @@
   <link rel="icon" type="image/jpeg" href="../img/logo_norteialab.jpg" />
   <link rel="apple-touch-icon" href="../img/logo_norteialab.jpg" />
   <link rel="preload" as="image" href="../img/hero_militar_tatico.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="./portal.css?v=20261221e" />
+  <link rel="stylesheet" href="./portal.css?v=20261221f" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
   <script src="./simulado.js" defer></script>
@@ -276,7 +276,7 @@
       </div>
 
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;" id="enxCatFiltros"></div>
-      <div class="grid-3" id="enxGrid"></div>
+      <div class="enx-list" id="enxGrid"></div>
     </section>
 
     <!-- 10. FLASHCARDS -->
@@ -382,7 +382,7 @@
     let catalogData = null;
     let stateQuestions = [];
     let currentCargo = localStorage.getItem(`norteia_cargo_${requestedUf}`) || 'praca';
-    let currentEnxCat = 'destaques';
+    let currentEnxCat = 'todas';
     let simTimerInterval = null;
     let simSeconds = 0;
 
@@ -929,13 +929,10 @@
         rail.append(d);
       });
 
-      const groups = [
-        { id: 'destaques', label: 'Destaques', itens: catalogData.destaques_lateral || [] },
-        ...(catalogData.categorias || []).map((c, i) => ({
-          id: `cat_${i}`, label: c.nome.replace(/^\d+\.\s*/, '').split('(')[0].trim(), itens: c.itens || []
-        }))
-      ];
-      const totalItems = groups.reduce((s, g) => s + g.itens.length, 0);
+      const cats = (catalogData.categorias || []).map((c, i) => ({
+        id: `cat_${i}`, fullLabel: c.nome, label: c.nome.replace(/^\d+\.\s*/, '').split('(')[0].trim(), itens: c.itens || []
+      }));
+      const totalItems = cats.reduce((s, g) => s + g.itens.length, 0);
       document.getElementById('badgeEnxoval').textContent = totalItems;
 
       const storeKey = `norteia_enxoval_${currentState.uf}`;
@@ -947,63 +944,92 @@
       const drawGrid = () => {
         const statusFilter = document.getElementById('filtroEnxStatus').value;
         filtros.replaceChildren();
-        for (const g of groups) {
+        const btnAll = el('button', `btn btn-sm ${currentEnxCat === 'todas' ? 'btn-primary' : 'btn-outline'}`, `Ordem completa (${totalItems})`);
+        btnAll.type = 'button';
+        btnAll.onclick = () => { currentEnxCat = 'todas'; drawGrid(); };
+        filtros.append(btnAll);
+
+        for (const g of cats) {
           const b = el('button', `btn btn-sm ${g.id === currentEnxCat ? 'btn-primary' : 'btn-outline'}`, `${g.label} (${g.itens.length})`);
           b.type = 'button';
           b.onclick = () => { currentEnxCat = g.id; drawGrid(); };
           filtros.append(b);
         }
-        const activeGroup = groups.find(g => g.id === currentEnxCat) || groups[0];
+
+        const groupsToShow = currentEnxCat === 'todas' ? cats : cats.filter(g => g.id === currentEnxCat);
         grid.replaceChildren();
-        for (const it of activeGroup.itens) {
-          const has = checkedSet.has(it.id);
-          if (statusFilter === 'tenho' && !has) continue;
-          if (statusFilter === 'comprar' && has) continue;
+        let seq = 0;
 
-          const card = el('article', 'card');
-          card.style.marginBottom = '0';
-          const img = el('img', 'prod-thumb-lg');
-          img.src = /^(?:\.\/)?img\//.test(it.img) ? '../' + it.img.replace(/^\.\//, '') : it.img;
-          img.alt = it.nome; img.loading = 'lazy';
-          card.append(img);
+        for (const grp of groupsToShow) {
+          const visibleItems = grp.itens.filter(it => {
+            const has = checkedSet.has(it.id);
+            if (statusFilter === 'tenho' && !has) return false;
+            if (statusFilter === 'comprar' && has) return false;
+            return true;
+          });
+          if (!visibleItems.length) continue;
 
-          const h = el('h3', '', it.nome);
-          h.style.cssText = 'font-size:0.93rem;margin-bottom:5px;color:#fff;';
-          card.append(h);
+          grid.append(el('div', 'enx-cat-header', grp.fullLabel));
 
-          if (it.faixas?.[0]) {
-            const p = el('p', '', `Econômico: R$ ${it.faixas[0]}${it.faixas[1] ? ` · Pro: R$ ${it.faixas[1]}` : ''}`);
-            p.style.cssText = 'font-size:0.78rem;color:#fcd34d;margin-bottom:6px;font-weight:700;';
-            card.append(p);
+          for (const it of visibleItems) {
+            seq++;
+            const has = checkedSet.has(it.id);
+            const row = el('article', `enx-row${has ? ' checked' : ''}`);
+
+            const img = el('img', 'enx-thumb');
+            img.src = /^(?:\.\/)?img\//.test(it.img) ? '../' + it.img.replace(/^\.\//, '') : it.img;
+            img.alt = it.nome; img.loading = 'lazy';
+
+            const body = el('div', 'enx-body');
+            body.append(el('div', 'enx-title', `${String(seq).padStart(2, '0')}. ${it.nome}`));
+            if (it.verificar_modelo) {
+              body.append(el('div', 'enx-verify', '*verificar modelo específico do edital'));
+            }
+            const metaParts = [];
+            if (it.qtd_padrao != null) metaParts.push(`Qtd. ref.: ${it.qtd_padrao}`);
+            if (it.obs) metaParts.push(it.obs);
+            if (metaParts.length) body.append(el('div', 'enx-meta', metaParts.join(' · ')));
+
+            const override = std.overrides?.[it.id]?.obs_extra;
+            if (override) {
+              const po = el('div', '', `📌 ${currentState.sigla}: ${override}`);
+              po.style.cssText = 'font-size:0.79rem;color:#86efac;margin-top:4px;font-weight:600;';
+              body.append(po);
+            }
+
+            if (it.o_que_observar?.length) {
+              const det = el('details');
+              det.style.cssText = 'margin-top:6px;font-size:0.77rem;color:var(--muted);';
+              det.append(el('summary', '', 'O que observar ao comprar?'));
+              const ul = el('ul'); ul.style.cssText = 'padding-left:16px;margin-top:4px;';
+              it.o_que_observar.forEach(o => ul.append(el('li', '', o)));
+              det.append(ul);
+              body.append(det);
+            }
+
+            const actions = el('div', 'enx-actions');
+            const lbl = el('label');
+            lbl.style.cssText = 'display:flex;align-items:center;gap:6px;font-size:0.79rem;color:#d1d5db;cursor:pointer;';
+            const cb = el('input'); cb.type = 'checkbox'; cb.checked = has; cb.style.accentColor = '#22c55e';
+            cb.onchange = () => {
+              if (cb.checked) checkedSet.add(it.id); else checkedSet.delete(it.id);
+              localStorage.setItem(storeKey, JSON.stringify([...checkedSet]));
+              row.classList.toggle('checked', cb.checked);
+              if (statusFilter) drawGrid();
+            };
+            lbl.append(cb, 'Já tenho / separado');
+            actions.append(lbl);
+
+            if (it.faixas?.[0]) {
+              const pr = el('div', '', `Faixa: R$ ${it.faixas[0]}${it.faixas[1] ? ` · Pro: R$ ${it.faixas[1]}` : ''}`);
+              pr.style.cssText = 'font-size:0.76rem;color:#fcd34d;font-weight:700;';
+              actions.append(pr);
+            }
+            actions.append(affiliateButtons(it, 'economico'));
+
+            row.append(img, body, actions);
+            grid.append(row);
           }
-          const override = std.overrides?.[it.id]?.obs_extra;
-          if (override) {
-            const po = el('p', '', `📌 ${currentState.sigla}: ${override}`);
-            po.style.cssText = 'font-size:0.79rem;color:#86efac;margin-bottom:6px;';
-            card.append(po);
-          }
-
-          const lbl = el('label');
-          lbl.style.cssText = 'display:flex;align-items:center;gap:7px;font-size:0.8rem;color:var(--muted);margin:6px 0;cursor:pointer;';
-          const cb = el('input'); cb.type = 'checkbox'; cb.checked = has; cb.style.accentColor = '#22c55e';
-          cb.onchange = () => {
-            if (cb.checked) checkedSet.add(it.id); else checkedSet.delete(it.id);
-            localStorage.setItem(storeKey, JSON.stringify([...checkedSet]));
-            if (statusFilter) drawGrid();
-          };
-          lbl.append(cb, 'Já tenho / separado');
-          card.append(lbl, affiliateButtons(it, 'economico'));
-
-          if (it.o_que_observar?.length) {
-            const det = el('details');
-            det.style.cssText = 'margin-top:9px;font-size:0.78rem;color:var(--muted);';
-            det.append(el('summary', '', 'O que observar ao comprar?'));
-            const ul = el('ul'); ul.style.cssText = 'padding-left:16px;margin-top:5px;';
-            it.o_que_observar.forEach(o => ul.append(el('li', '', o)));
-            det.append(ul);
-            card.append(det);
-          }
-          grid.append(card);
         }
       };
 

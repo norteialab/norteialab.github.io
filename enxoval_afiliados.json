@@ -181,7 +181,7 @@
           "qtd_padrao": 1,
           "obs": "Para treinar barra dinâmica ou isometria sem rasgar as mãos.",
           "busca": "grip luva treino barra fixa crossfit",
-          "img": "img/enxoval/enx_barra.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_809740-MLB89219797003_082025-P.webp",
           "url_ml": "https://meli.la/2WowXsi",
           "url_amazon": "",
           "url_shopee": "",
@@ -203,7 +203,7 @@
           "qtd_padrao": 2,
           "obs": "Obrigatório no TAF (100m natação) e nas instruções aquáticas do curso.",
           "busca": "sunga natacao preta maio natacao preto liso",
-          "img": "img/enxoval/enx_sunga_maio.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_868763-CBT107995033218_032026-P.webp",
           "url_ml": "https://meli.la/2nEAEp7",
           "url_amazon": "",
           "url_shopee": "",
@@ -217,7 +217,8 @@
             "Tecido resistente ao cloro e com forro opaco",
             "Elástico, cordão ou alças que se mantenham firmes no mergulho",
             "Cor preta lisa conforme a padronização aplicável"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_shorts_termico",
@@ -225,7 +226,7 @@
           "qtd_padrao": 3,
           "obs": "Usado sob o calção de TFM para evitar assaduras em corridas e marchas.",
           "busca": "bermuda compressao termica preta segunda pele corrida",
-          "img": "img/enxoval/enx_shorts_termico.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_839542-MLB115660343334_092026-P.webp",
           "url_ml": "https://meli.la/1FuguHD",
           "url_amazon": "",
           "url_shopee": "",
@@ -239,7 +240,8 @@
             "Costuras planas nas áreas de atrito",
             "Cós que não enrola durante corrida ou agachamento",
             "Comprimento que caiba sob o calção de TFM"
-          ]
+          ],
+          "verificar_modelo": true
         }
       ]
     },
@@ -253,7 +255,7 @@
           "qtd_padrao": 2,
           "obs": "Padrão de apresentação civil e semana de adaptação no curso.",
           "busca": "calca jeans azul escuro corte reto tradicional sem rasgos",
-          "img": "img/enxoval/enx_jeans.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_996599-MLB88495135003_072025-P.webp",
           "url_ml": "https://meli.la/2iBkhyD",
           "url_amazon": "",
           "url_shopee": "",
@@ -266,7 +268,8 @@
           "o_que_observar": [
             "Azul escuro uniforme, sem rasgos nem lavagens marcadas",
             "Corte reto com folga para agachar"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_camiseta_branca",
@@ -274,7 +277,7 @@
           "qtd_padrao": 5,
           "obs": "Sem estampas; usada na adaptação e sob a gandola.",
           "busca": "kit camiseta branca lisa gola careca algodao",
-          "img": "img/enxoval/enx_camiseta_branca.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_884241-MLB116426418092_092026-P.webp",
           "url_ml": "https://meli.la/2v2Xtc6",
           "url_amazon": "",
           "url_shopee": "",
@@ -288,15 +291,16 @@
             "Gola careca e tecido branco liso, sem estampa",
             "Confira a opacidade do tecido e a composição exigida",
             "Veja se a gola mantém a forma após lavar"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_camiseta_tfm",
-          "nome": "Camiseta Vermelha TFM / Camisa UV Proteção Solar (Lisa)",
+          "nome": "Camiseta Vermelha TFM Lisa (Algodão / UV)",
           "qtd_padrao": 4,
           "obs": "Para TFM e instruções ao ar livre (confirme modelo oficial na matrícula).",
           "busca": "camiseta dry fit vermelha lisa protecao uv",
-          "img": "img/enxoval/enx_camiseta_tfm.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_808329-MLB120630870340_112026-P.webp",
           "url_ml": "https://meli.la/14KTNVx",
           "url_amazon": "",
           "url_shopee": "",
@@ -310,7 +314,8 @@
             "Tom de vermelho e modelo conforme a Nota de Matrícula",
             "Tecido respirável e costuras confortáveis nos ombros",
             "Se optar por camisa UV, confira o FPU informado na etiqueta"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_calcao_tfm",
@@ -318,7 +323,7 @@
           "qtd_padrao": 3,
           "obs": "Leve e de secagem rápida para educação física diária.",
           "busca": "calcao tactel masculino esporte vermelho preto",
-          "img": "img/enxoval/enx_calcao_tfm.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_638518-MLB98303171600_112025-P.webp",
           "url_ml": "https://meli.la/1MxhU31",
           "url_amazon": "",
           "url_shopee": "",
@@ -332,15 +337,16 @@
             "Cor e comprimento conforme a Nota de Matrícula",
             "Cós elástico com cordão e liberdade para subir o joelho",
             "Tactel de secagem rápida com forro confortável"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_moletom",
-          "nome": "Moletom / Conjunto de Agasalho Liso (Preto ou Vermelho)",
+          "nome": "Moletom / Conjunto de Agasalho Liso (Vermelho ou Preto)",
           "qtd_padrao": 1,
           "obs": "Item específico para noites frias, formaturas e deslocamentos (link genérico para referência).",
           "busca": "moletom liso preto agasalho esportivo sem estampa",
-          "img": "img/enxoval/enx_moletom.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_955269-MLB116046410182_092026-P.webp",
           "url_ml": "https://meli.la/2AH2uwB",
           "url_amazon": "",
           "url_shopee": "",
@@ -354,15 +360,16 @@
             "Cor uniforme e ausência de estampas aparentes",
             "Confirme se capuz e zíper são aceitos",
             "Prove sobre a camiseta para conferir a mobilidade"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_cinto_lona",
-          "nome": "Cinto Tático de Lona / Cadarço Preto com Fivela Preta",
+          "nome": "Cinto Tático de Lona com Fivela (Preto ou Vermelho)",
           "qtd_padrao": 2,
           "obs": "Para uso diário com jeans ou uniforme.",
           "busca": "cinto tatico lona preto fivela preta",
-          "img": "img/enxoval/enx_cinto_lona.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_982699-MLB92268589438_092025-P.webp",
           "url_ml": "https://meli.la/1UnAwLy",
           "url_amazon": "",
           "url_shopee": "",
@@ -376,7 +383,8 @@
             "Largura compatível com os passadores da calça",
             "Fivela preta que trave sem deslizar",
             "Lona firme com ponta bem acabada"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_gorro",
@@ -384,7 +392,7 @@
           "qtd_padrao": 1,
           "obs": "Proteção solar em instruções externas (o oficial com brasão é adquirido na matrícula).",
           "busca": "bone tatico liso preto vermelho",
-          "img": "img/enxoval/enx_gorro.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_880839-MLB46672421107_072021-P.webp",
           "url_ml": "https://meli.la/1GDzSXm",
           "url_amazon": "",
           "url_shopee": "",
@@ -398,7 +406,8 @@
             "Cor lisa e discreta conforme a padronização",
             "Ajuste firme sem apertar a testa",
             "Confira se a Nota de Matrícula prevê gorro ou boné"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_chinelo",
@@ -406,7 +415,7 @@
           "qtd_padrao": 1,
           "obs": "Uso obrigatório no banho e circulação interna no alojamento.",
           "busca": "chinelo borracha preto liso tradicional",
-          "img": "img/enxoval/enx_chinelo.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_661784-MLB99617642473_112025-P.webp",
           "url_ml": "https://meli.la/28fgfp3",
           "url_amazon": "",
           "url_shopee": "",
@@ -420,7 +429,8 @@
             "Solado com ranhuras para piso molhado",
             "Tira bem presa e tamanho que acomode o calcanhar",
             "Borracha preta lisa e fácil de lavar"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_fem_top",
@@ -428,7 +438,7 @@
           "qtd_padrao": 3,
           "obs": "Padrão de apresentação pessoal feminina em TFM e serviço.",
           "busca": "top esportivo preto reforcado rede coque grampo preto",
-          "img": "img/enxoval/enx_fem_top.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_917310-MLB99125459354_112025-P.webp",
           "url_ml": "https://meli.la/1mLBY3x",
           "url_amazon": "",
           "url_shopee": "",
@@ -442,7 +452,8 @@
             "Sustentação compatível com corrida e sem costuras que raspem",
             "Rede de coque ajustada ao volume do cabelo",
             "Grampos pretos firmes e com pontas protegidas"
-          ]
+          ],
+          "verificar_modelo": true
         }
       ]
     },
@@ -522,7 +533,7 @@
           "qtd_padrao": 1,
           "obs": "Hidratação constante durante TFM e instruções.",
           "busca": "cantil tatico com caneco aluminio preto",
-          "img": "img/enxoval/enx_cantil.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_862603-MLB98396131291_112025-P.webp",
           "url_ml": "https://meli.la/1k5nt9J",
           "url_amazon": "",
           "url_shopee": "",
@@ -544,7 +555,7 @@
           "qtd_padrao": 1,
           "obs": "Ideal para praticar nós e amarrações operacionais.",
           "busca": "corda paracord 550 preto 15 metros",
-          "img": "img/enxoval/enx_paracord.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_742068-CBT114899437519_072026-P.webp",
           "url_ml": "https://meli.la/14yNv6H",
           "url_amazon": "",
           "url_shopee": "",
@@ -566,7 +577,7 @@
           "qtd_padrao": 1,
           "obs": "Proteção das mãos em rapel, salvamento em altura e instruções práticas.",
           "busca": "luva vaqueta raspa couro protecao salvamento",
-          "img": "img/enxoval/enx_luva_vaqueta.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_943447-MLB107716532169_022026-P.webp",
           "url_ml": "https://meli.la/2DeNHza",
           "url_amazon": "",
           "url_shopee": "",
@@ -588,7 +599,7 @@
           "qtd_padrao": 1,
           "obs": "Usado em instruções de APH, corte e salvamento.",
           "busca": "oculos protecao individual incolor epi antirrisco",
-          "img": "img/enxoval/enx_oculos_epi.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_989319-MLA112778103400_062026-P.webp",
           "url_ml": "https://meli.la/1mWQEvK",
           "url_amazon": "",
           "url_shopee": "",
@@ -610,7 +621,7 @@
           "qtd_padrao": 1,
           "obs": "Sinalização em instruções de campo e salvamento aquático.",
           "busca": "apito fox 40 preto com cordao resgate",
-          "img": "img/enxoval/enx_apito.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_886708-MLB117315856208_102026-P.webp",
           "url_ml": "https://meli.la/2abbX2f",
           "url_amazon": "",
           "url_shopee": "",
@@ -634,11 +645,11 @@
       "itens": [
         {
           "id": "enx_coturno",
-          "nome": "Coturno Preto Regulamentar (Couro + Zíper Lateral)",
+          "nome": "Coturno Preto de Couro (Engraxável)",
           "qtd_padrao": 1,
           "obs": "Peça central do curso — compre com folga para usar com meia grossa e amaciar antes.",
           "busca": "coturno preto couro leve ziper lateral",
-          "img": "img/enxoval/enx_coturno.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_850779-MLB92141876653_092025-P.webp",
           "url_ml": "https://meli.la/19Ra7GG",
           "url_amazon": "",
           "url_shopee": "",
@@ -652,7 +663,8 @@
             "Couro liso que aceite graxa e cor preta conforme o padrão",
             "Confira costura e aderência do solado",
             "Considere zíper lateral quando permitido pela Nota de Matrícula"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_engraxe",
@@ -681,7 +693,7 @@
           "qtd_padrao": 6,
           "obs": "Leve sobressalentes para marchas e TFM diário.",
           "busca": "kit meias cano alto reforçadas algodao preta branca",
-          "img": "img/enxoval/enx_meias.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_919609-MLB101183714837_122025-P.webp",
           "url_ml": "https://meli.la/1oKF3vb",
           "url_amazon": "",
           "url_shopee": "",
@@ -695,7 +707,8 @@
             "Meia branca respirável para TFM e preta de cano alto para coturno",
             "Costura plana nos dedos e reforço no calcanhar",
             "Cano da meia preta acima da borda do coturno"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_costura",
@@ -703,7 +716,7 @@
           "qtd_padrao": 1,
           "obs": "Reparos de emergência em botões e costuras.",
           "busca": "kit costura portatil viagem linhas agulhas tesoura",
-          "img": "img/enxoval/enx_costura.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_706066-MLA123993057873_122026-P.webp",
           "url_ml": "https://meli.la/2Q72FiY",
           "url_amazon": "",
           "url_shopee": "",
@@ -725,7 +738,7 @@
           "qtd_padrao": 3,
           "obs": "Padrão de organização de armário e mochila.",
           "busca": "kit organizador mala transparente ziper necessaire",
-          "img": "img/enxoval/enx_organizador.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_728374-MLA104573662915_012026-G.webp",
           "url_ml": "https://meli.la/1FV4CDi",
           "url_amazon": "",
           "url_shopee": "",
@@ -747,7 +760,7 @@
           "qtd_padrao": 10,
           "obs": "Padronização de armário no alojamento.",
           "busca": "kit 10 cabides pretos reforçados plastico",
-          "img": "img/enxoval/enx_cabides.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_743662-MLA110930238700_052026-P.webp",
           "url_ml": "https://meli.la/2cgGPKn",
           "url_amazon": "",
           "url_shopee": "",
@@ -769,7 +782,7 @@
           "qtd_padrao": 2,
           "obs": "Segurança obrigatória para o armário individual do alojamento.",
           "busca": "cadeado latao 35mm com chaves armario",
-          "img": "img/enxoval/enx_cadeado.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_889969-MLA99524060476_122025-P.webp",
           "url_ml": "https://meli.la/2DDDbh2",
           "url_amazon": "",
           "url_shopee": "",
@@ -791,7 +804,7 @@
           "qtd_padrao": 2,
           "obs": "Para marcar nome/número de guerra nas etiquetas internas e evitar extravios.",
           "busca": "caneta marcador permanente para tecido preta",
-          "img": "img/enxoval/enx_marcador.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_632947-MLB108814818269_032026-P.webp",
           "url_ml": "https://meli.la/178gJRp",
           "url_amazon": "",
           "url_shopee": "",
@@ -819,7 +832,7 @@
           "qtd_padrao": 2,
           "obs": "Confirme a especificação final no edital de matrícula.",
           "busca": "jogo lencol branco solteiro colcha piquet branca",
-          "img": "img/enxoval/enx_lencol.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_625684-MLB78038761209_072024-P.webp",
           "url_ml": "https://meli.la/2a7TVXZ",
           "url_amazon": "",
           "url_shopee": "",
@@ -833,7 +846,8 @@
             "Meça largura, comprimento e altura do colchão",
             "Confira se a colcha piquet cobre as laterais na altura exigida",
             "Prefira tecido branco liso que suporte lavagens frequentes"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_travesseiro",
@@ -841,7 +855,7 @@
           "qtd_padrao": 1,
           "obs": "Essencial para o regime de internato/pernoite no alojamento.",
           "busca": "travesseiro solteiro capa protetora impermeavel branca",
-          "img": "img/enxoval/enx_travesseiro.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_913302-MLA118562004759_102026-P.webp",
           "url_ml": "https://meli.la/2KbBehZ",
           "url_amazon": "",
           "url_shopee": "",
@@ -863,7 +877,7 @@
           "qtd_padrao": 2,
           "obs": "Seca rápido entre as instruções de natação e TFM.",
           "busca": "toalha microfibra secagem rapida natacao grande",
-          "img": "img/enxoval/enx_toalha.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_628145-MLB113652985533_062026-P.webp",
           "url_ml": "https://meli.la/1mD7W1K",
           "url_amazon": "",
           "url_shopee": "",
@@ -877,7 +891,8 @@
             "Confira a cor e o tamanho das duas peças na Nota de Matrícula",
             "Prefira tecido absorvente que seque bem pendurado",
             "Veja quanto volume ocupam quando dobradas"
-          ]
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_higiene",
@@ -885,7 +900,7 @@
           "qtd_padrao": 1,
           "obs": "Saboneteira, escova/pasta, desodorante, espuma/aparelho de barbear para padrão diário.",
           "busca": "kit higiene pessoal masculino necessaire barbeador cortador unha",
-          "img": "img/enxoval/enx_higiene.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_957599-MLB110518638192_052026-P.webp",
           "url_ml": "https://meli.la/1eLutdz",
           "url_amazon": "",
           "url_shopee": "",
@@ -907,7 +922,7 @@
           "qtd_padrao": 1,
           "obs": "Indispensável para TFM e instruções sob o sol de Pernambuco.",
           "busca": "protetor solar fps 50 esporte resistente suor repelente",
-          "img": "img/enxoval/enx_protetor_solar.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_791778-MLB116305158108_092026-P.webp",
           "url_ml": "https://meli.la/2E2dDia",
           "url_amazon": "",
           "url_shopee": "",
@@ -929,7 +944,7 @@
           "qtd_padrao": 1,
           "obs": "Esparadrapo, gaze, curativos e cuidado com os pés.",
           "busca": "kit primeiros socorros portatil estojo talco antiseptico",
-          "img": "img/enxoval/enx_psocorros.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_777053-MLB113509741896_072026-P.webp",
           "url_ml": "https://meli.la/2d4zmqy",
           "url_amazon": "",
           "url_shopee": "",
@@ -979,7 +994,7 @@
           "qtd_padrao": 1,
           "obs": "Anotações rápidas no curso e revisões 24h/7d/30d.",
           "busca": "caderneta bolso impermeavel bloco adesivo post it",
-          "img": "img/enxoval/enx_caderneta.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_728374-MLA104573662915_012026-G.webp",
           "url_ml": "https://meli.la/1NZcwoc",
           "url_amazon": "",
           "url_shopee": "",
@@ -1001,7 +1016,7 @@
           "qtd_padrao": 1,
           "obs": "Bloqueia barulho externo durante simulados em casa.",
           "busca": "protetor auricular espuma silicone foco estudo",
-          "img": "img/enxoval/enx_protetor.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_611876-MLA121061357307_112026-P.webp",
           "url_ml": "https://meli.la/2Rs86Ux",
           "url_amazon": "",
           "url_shopee": "",
@@ -1029,7 +1044,7 @@
           "qtd_padrao": 1,
           "obs": "Bizu clássico: permite descansar no alojamento ou campo sem desfazer a cama padrão de revista.",
           "busca": "saco de dormir compacto ultraleve camping",
-          "img": "img/enxoval/bizu_saco_dormir.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_990384-MLB106390895052_022026-P.webp",
           "url_ml": "https://meli.la/33FyEzm",
           "url_amazon": "",
           "url_shopee": "",
@@ -1051,7 +1066,7 @@
           "qtd_padrao": 1,
           "obs": "Pendura no banheiro ou na porta do armário — mantém tudo seco, visível e rápido de pegar.",
           "busca": "necessaire organizadora com cabide gancho dobravel viagem",
-          "img": "img/enxoval/bizu_necessaire_cabide.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_905255-MLB53125550805_012023-P.webp",
           "url_ml": "https://meli.la/1N3nnPN",
           "url_amazon": "",
           "url_shopee": "",
@@ -1073,7 +1088,7 @@
           "qtd_padrao": 1,
           "obs": "Alivia o impacto em marchas longas, ordem unida e previne bolhas e dores nos pés.",
           "busca": "palmilha gel silicone ortopedica coturno bota",
-          "img": "img/enxoval/bizu_palmilha_gel.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_752674-MLB118330925107_092026-P.webp",
           "url_ml": "https://meli.la/1ime9Qe",
           "url_amazon": "",
           "url_shopee": "",
@@ -1095,7 +1110,7 @@
           "qtd_padrao": 1,
           "obs": "Deixa as duas mãos livres em instruções noturnas, nós e organização antes da alvorada.",
           "busca": "lanterna de cabeca led recarregavel tatica",
-          "img": "img/enxoval/bizu_headlamp.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_618612-MLA97109847367_112025-P.webp",
           "url_ml": "https://meli.la/1X6cZRf",
           "url_amazon": "",
           "url_shopee": "",
@@ -1117,7 +1132,7 @@
           "qtd_padrao": 1,
           "obs": "Protege roupas secas, caderneta e eletrônicos em chuva forte ou instruções aquáticas.",
           "busca": "saco estanque impermeavel 20l mochila trilha",
-          "img": "img/enxoval/bizu_saco_estanque.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_621435-MLM112077428402_062026-P.webp",
           "url_ml": "https://meli.la/1zUaiiM",
           "url_amazon": "",
           "url_shopee": "",
@@ -1139,7 +1154,7 @@
           "qtd_padrao": 1,
           "obs": "Salva-vidas em campo para reparos emergenciais em mochila, equipamentos e fardamento.",
           "busca": "fita silver tape preta abracadeira nylon enforca gato",
-          "img": "img/enxoval/bizu_silvertape.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_646129-CBT53048587226_122022-P.webp",
           "url_ml": "https://meli.la/1Tqjm3U",
           "url_amazon": "",
           "url_shopee": "",
@@ -1161,7 +1176,7 @@
           "qtd_padrao": 1,
           "obs": "Garante carga no celular quando há disputa por tomadas no alojamento.",
           "busca": "power bank carregador portatil 10000mah compacto",
-          "img": "img/enxoval/bizu_powerbank.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_831135-MLB124014927119_122026-P.webp",
           "url_ml": "https://meli.la/26yPztT",
           "url_amazon": "",
           "url_shopee": "",
@@ -1183,7 +1198,7 @@
           "qtd_padrao": 1,
           "obs": "Proteção extra contra bolhas e assaduras nas semanas mais intensas de TFM e marchas.",
           "busca": "creme antiassadura corrida fita micropore pes",
-          "img": "img/enxoval/bizu_antifriccao.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_705095-MLB120078519652_112026-P.webp",
           "url_ml": "https://meli.la/2w2FJKE",
           "url_amazon": "",
           "url_shopee": "",
@@ -1205,7 +1220,7 @@
           "qtd_padrao": 2,
           "obs": "Mantém o armário sem odor e separa facilmente o uniforme de TFM suado.",
           "busca": "saco lavanderia roupa suja viagem ziper respiravel",
-          "img": "img/enxoval/bizu_saco_lavanderia.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_897929-MLB112262006314_062026-P.webp",
           "url_ml": "https://meli.la/2cpHQpG",
           "url_amazon": "",
           "url_shopee": "",
@@ -1230,7 +1245,7 @@
           "preco_eco": "~R$ 39",
           "preco_prem": "~R$ 89 (Clamper/Intelbras)",
           "busca_prem": "filtro de linha iclamper energia 5 tomadas",
-          "img": "img/enxoval/bizu_benjamim.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_703046-CBT110725179451_042026-P.webp",
           "url_ml": "https://meli.la/1HR42PQ",
           "url_amazon": "",
           "url_shopee": "",
@@ -1254,7 +1269,7 @@
           "preco_eco": "~R$ 139",
           "preco_prem": "~R$ 420 (Nautika/Quechua)",
           "busca_prem": "barraca camping nautika falcon 2 pessoas impermeavel",
-          "img": "img/enxoval/bizu_barraca.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_900636-MLA100500838173_122025-P.webp",
           "url_ml": "https://meli.la/1eD6qua",
           "url_amazon": "",
           "url_shopee": "",
@@ -1278,7 +1293,7 @@
           "preco_eco": "~R$ 59",
           "preco_prem": "~R$ 149 (Bivolt Timer)",
           "busca_prem": "secador de calcados bota eletrico bivolt com timer",
-          "img": "img/enxoval/bizu_secador_botina.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_911985-CBT95725494389_102025-P.webp",
           "url_ml": "https://meli.la/2T1yF3o",
           "url_amazon": "",
           "url_shopee": "",
@@ -1302,7 +1317,7 @@
           "preco_eco": "~R$ 35",
           "preco_prem": "~R$ 85 (Mor/Secalux)",
           "busca_prem": "varal de porta mor secalux aco reforçado",
-          "img": "img/enxoval/bizu_varal_porta.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_917218-MLB111040511273_042026-P.webp",
           "url_ml": "https://meli.la/2S8LBk4",
           "url_amazon": "",
           "url_shopee": "",
@@ -1326,7 +1341,7 @@
           "preco_eco": "~R$ 32",
           "preco_prem": "~R$ 79 (Daneva/Tramontina)",
           "busca_prem": "extensao eletrica tramontina daneva 5m 10a",
-          "img": "img/enxoval/bizu_extensao.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_907014-MLA117040195219_092026-P.webp",
           "url_ml": "https://meli.la/1H9cyPy",
           "url_amazon": "",
           "url_shopee": "",
@@ -1350,7 +1365,7 @@
           "preco_eco": "~R$ 89",
           "preco_prem": "~R$ 249 (Brother/Dymo)",
           "busca_prem": "rotulador eletronico brother p-touch dymo original",
-          "img": "img/enxoval/bizu_rotulador.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_784553-MLA115537212978_082026-P.webp",
           "url_ml": "https://meli.la/22egGco",
           "url_amazon": "",
           "url_shopee": "",
@@ -1374,7 +1389,7 @@
           "preco_eco": "~R$ 49",
           "preco_prem": "~R$ 139 (Nautika/Azteq)",
           "busca_prem": "isolante termico nautika azteq eva aluminizado",
-          "img": "img/enxoval/bizu_isolante.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_912117-MLA117666130677_092026-P.webp",
           "url_ml": "https://meli.la/1p2yPKd",
           "url_amazon": "",
           "url_shopee": "",
@@ -1401,7 +1416,7 @@
             "160–290"
           ],
           "opcional": true,
-          "img": "img/enxoval/bizu_cronometro_taf.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_691246-MLA114185236427_072026-P.webp",
           "url_ml": "https://meli.la/1iTMS8k",
           "url_ml_prem": "https://meli.la/1cTfVp4",
           "o_que_observar": [
@@ -1422,7 +1437,7 @@
             "150–260"
           ],
           "opcional": true,
-          "img": "img/enxoval/bizu_mochila_estudo.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_915274-CBT122022689133_112026-P.webp",
           "url_ml": "https://meli.la/2Dgi4mo",
           "url_ml_prem": "https://meli.la/1gyVfkg",
           "o_que_observar": [
@@ -1443,7 +1458,7 @@
             "115–220"
           ],
           "opcional": true,
-          "img": "img/enxoval/bizu_garrafa_1l.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_624153-MLA113633863920_072026-P.webp",
           "url_ml": "https://meli.la/1ZfnHb1",
           "url_ml_prem": "https://meli.la/21CaZ4t",
           "o_que_observar": [
@@ -1464,7 +1479,7 @@
             "60–120"
           ],
           "opcional": true,
-          "img": "img/enxoval/bizu_caderno_erros.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_932478-MLB90180064388_082025-P.webp",
           "url_ml": "https://meli.la/1BsCk5t",
           "url_ml_prem": "https://meli.la/1XHFCTG",
           "o_que_observar": [
@@ -1485,7 +1500,7 @@
             "65–125"
           ],
           "opcional": true,
-          "img": "img/enxoval/bizu_meias_corrida.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_892777-MLB119666668484_112026-P.webp",
           "url_ml": "https://meli.la/24ieREe",
           "url_ml_prem": "https://meli.la/1JgMWtf",
           "o_que_observar": [
@@ -1506,7 +1521,7 @@
             "180–350"
           ],
           "opcional": true,
-          "img": "img/enxoval/bizu_fone_estudo.svg",
+          "img": "https://http2.mlstatic.com/D_NQ_NP_825607-MLA120023610392_112026-P.webp",
           "url_ml": "https://meli.la/2jbCvoc",
           "url_ml_prem": "https://meli.la/25aP8e7",
           "o_que_observar": [

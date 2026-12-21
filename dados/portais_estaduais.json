@@ -9,9 +9,27 @@
     "referencia_url": "https://www.cebraspe.org.br/concursos/CBM_AL_26",
     "referencia_label": "Página Oficial Cebraspe — CBM-AL",
     "provas_anteriores": [
-      { "ano": "2026/2027", "titulo": "Edital CBM-AL — Soldado e Oficial (Cebraspe)", "banca": "Cebraspe", "obs": "120 itens (50 Básicos + 70 Específicos) + Discursiva. Prova prevista: 24/01/2027.", "url": "https://www.cebraspe.org.br/concursos/CBM_AL_26" },
-      { "ano": "2021", "titulo": "Prova Anterior CBM-AL — Soldado Combatente", "banca": "Cebraspe", "obs": "Excelente base para calibrar o nível de Física, Química, Biologia e Legislação BM-AL.", "url": "https://www.cebraspe.org.br/concursos/CBM_AL_21" },
-      { "ano": "2021", "titulo": "Prova Anterior CBM-AL — Oficial Combatente (CFO)", "banca": "Cebraspe", "obs": "Foco forte em Direito Administrativo, Constitucional e Discursiva de 30 linhas.", "url": "https://www.cebraspe.org.br/concursos/CBM_AL_21" }
+      {
+        "ano": "2026/2027",
+        "titulo": "Edital CBM-AL — Soldado e Oficial (Cebraspe)",
+        "banca": "Cebraspe",
+        "obs": "120 itens (50 Básicos + 70 Específicos) + Discursiva. Prova prevista: 24/01/2027.",
+        "url": "https://www.cebraspe.org.br/concursos/CBM_AL_26"
+      },
+      {
+        "ano": "2021",
+        "titulo": "Prova Anterior CBM-AL — Soldado Combatente",
+        "banca": "Cebraspe",
+        "obs": "Excelente base para calibrar o nível de Física, Química, Biologia e Legislação BM-AL.",
+        "url": "https://www.cebraspe.org.br/concursos/CBM_AL_21"
+      },
+      {
+        "ano": "2021",
+        "titulo": "Prova Anterior CBM-AL — Oficial Combatente (CFO)",
+        "banca": "Cebraspe",
+        "obs": "Foco forte em Direito Administrativo, Constitucional e Discursiva de 30 linhas.",
+        "url": "https://www.cebraspe.org.br/concursos/CBM_AL_21"
+      }
     ],
     "cargos": {
       "praca": {
@@ -118,11 +136,66 @@
       "resumo": "TAF eliminatório do CBM-AL (Cebraspe) com 5 testes — atenção especial à Natação de 50m em piscina, que mais elimina candidatos despreparados.",
       "observacao_dia": "Leve atestado médico cardiológico atualizado conforme prazo do edital, traje de natação regulamentar e tênis amaciado para os 1.600 metros.",
       "testes": [
-        { "id": "barra", "nome": "Barra Fixa", "unidade_m": "rep", "unidade_f": "seg", "tipo_m": "min", "tipo_f": "min", "meta_m": 5, "meta_f": 15, "desc_m": "Dinâmica (flexão de braços) — mín. 5 repetições", "desc_f": "Isometria (queixo acima da barra) — mín. 15 segundos" },
-        { "id": "flexao", "nome": "Flexão de Braços (Solo)", "unidade_m": "rep", "unidade_f": "rep", "tipo_m": "min", "tipo_f": "min", "meta_m": 22, "meta_f": 14, "desc_m": "4 apoios no solo — mín. 22 repetições", "desc_f": "Apoio feminino conforme edital — mín. 14 repetições" },
-        { "id": "abdominal", "nome": "Abdominal (1 minuto)", "unidade_m": "rep", "unidade_f": "rep", "tipo_m": "min", "tipo_f": "min", "meta_m": 35, "meta_f": 28, "desc_m": "Mínimo de 35 repetições em 60 segundos", "desc_f": "Mínimo de 28 repetições em 60 segundos" },
-        { "id": "corrida", "nome": "Corrida 1.600 metros", "unidade_m": "min", "unidade_f": "min", "tipo_m": "max", "tipo_f": "max", "meta_m": 7.5, "meta_f": 9.0, "desc_m": "Tempo máximo: 7,5 min (7min30s) — digite em minutos decimais (ex: 7.2)", "desc_f": "Tempo máximo: 9,0 min (9min00s) — digite em minutos decimais (ex: 8.5)" },
-        { "id": "natacao", "nome": "Natação 50 metros", "unidade_m": "seg", "unidade_f": "seg", "tipo_m": "max", "tipo_f": "max", "meta_m": 55, "meta_f": 65, "desc_m": "Nado livre em piscina — tempo máximo 55 segundos", "desc_f": "Nado livre em piscina — tempo máximo 65 segundos" }
+        {
+          "id": "barra",
+          "nome": "Barra Fixa",
+          "unidade_m": "rep",
+          "unidade_f": "seg",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 5,
+          "meta_f": 15,
+          "desc_m": "Dinâmica (flexão de braços) — mín. 5 repetições",
+          "desc_f": "Isometria (queixo acima da barra) — mín. 15 segundos"
+        },
+        {
+          "id": "flexao",
+          "nome": "Flexão de Braços (Solo)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 22,
+          "meta_f": 14,
+          "desc_m": "4 apoios no solo — mín. 22 repetições",
+          "desc_f": "Apoio feminino conforme edital — mín. 14 repetições"
+        },
+        {
+          "id": "abdominal",
+          "nome": "Abdominal (1 minuto)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 35,
+          "meta_f": 28,
+          "desc_m": "Mínimo de 35 repetições em 60 segundos",
+          "desc_f": "Mínimo de 28 repetições em 60 segundos"
+        },
+        {
+          "id": "corrida",
+          "nome": "Corrida 1.600 metros",
+          "unidade_m": "min",
+          "unidade_f": "min",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 7.5,
+          "meta_f": 9.0,
+          "desc_m": "Tempo máximo: 7,5 min (7min30s) — digite em minutos decimais (ex: 7.2)",
+          "desc_f": "Tempo máximo: 9,0 min (9min00s) — digite em minutos decimais (ex: 8.5)"
+        },
+        {
+          "id": "natacao",
+          "nome": "Natação 50 metros",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 55,
+          "meta_f": 65,
+          "desc_m": "Nado livre em piscina — tempo máximo 55 segundos",
+          "desc_f": "Nado livre em piscina — tempo máximo 65 segundos"
+        }
       ]
     },
     "redacao": {
@@ -133,25 +206,104 @@
         "Microestrutura: pontuação, concordância, crase e regência (cada erro desconta fração da nota)."
       ],
       "temas": [
-        { "titulo": "Gestão de riscos e Defesa Civil em áreas vulneráveis de Alagoas", "eixo": "Defesa Civil & Meio Ambiente", "dica": "Aborde prevenção em encostas de Maceió, monitoramento das lagoas Mundaú/Manguaba e integração entre CBM-AL e municípios." },
-        { "titulo": "O papel estratégico do Bombeiro Militar no atendimento pré-hospitalar e trânsito seguro", "eixo": "Segurança Pública & APH", "dica": "Relacione o Art. 144 da CF/88, tempo-resposta em rodovias federais/estaduais (BR-101/AL-101) e educação preventiva." },
-        { "titulo": "Ética, hierarquia e respeito aos Direitos Humanos na atuação militar contemporânea", "eixo": "Cidadania & Função Pública", "dica": "Cite a Lei Orgânica Nacional (14.751/2023), legitimidade social da corporação e legalidade estrita." }
+        {
+          "titulo": "Gestão de riscos e Defesa Civil em áreas vulneráveis de Alagoas",
+          "eixo": "Defesa Civil & Meio Ambiente",
+          "dica": "Aborde prevenção em encostas de Maceió, monitoramento das lagoas Mundaú/Manguaba e integração entre CBM-AL e municípios."
+        },
+        {
+          "titulo": "O papel estratégico do Bombeiro Militar no atendimento pré-hospitalar e trânsito seguro",
+          "eixo": "Segurança Pública & APH",
+          "dica": "Relacione o Art. 144 da CF/88, tempo-resposta em rodovias federais/estaduais (BR-101/AL-101) e educação preventiva."
+        },
+        {
+          "titulo": "Ética, hierarquia e respeito aos Direitos Humanos na atuação militar contemporânea",
+          "eixo": "Cidadania & Função Pública",
+          "dica": "Cite a Lei Orgânica Nacional (14.751/2023), legitimidade social da corporação e legalidade estrita."
+        }
       ]
     },
     "mapas_mentais": [
-      { "disciplina": "Estratégia Cebraspe", "icone": "🎯", "cor": "#dc2626", "centro": "1 Errado anula 1 Certo", "o_que_mais_cai": "Chutar no escuro derruba sua nota líquida. Deixe em branco itens sem base segura e garanta 100% nas certezas.", "ramos": ["Nunca chute aleatoriamente", "Atenção a absolutos ('sempre', 'nunca', 'apenas')", "Releia o comando: 'incorreto' vs 'correto'", "Faça primeiro as matérias de maior domínio"] },
-      { "disciplina": "Legislação CBM-AL", "icone": "⚖️", "cor": "#f59e0b", "centro": "Lei 5.346/92 + Lei 14.751/23", "o_que_mais_cai": "Hierarquia e disciplina, agregação/reversão, competências da Lei Orgânica Nacional e transgressões disciplinares.", "ramos": ["Estatuto: Lei Estadual 5.346/1992", "Disciplina: Decreto 37.042/1996", "Promoções: Leis 6.514 e 6.544/2004", "Lei Orgânica Nacional: Lei 14.751/2023"] },
-      { "disciplina": "Mecânica Geral (Soldado)", "icone": "⚙️", "cor": "#38bdf8", "centro": "Ciclos Otto x Diesel", "o_que_mais_cai": "4 tempos (Admissão, Compressão, Explosão/Combustão, Escape), ignição por centelha vs compressão e sistema de arrefecimento.", "ramos": ["Otto: vela de ignição (gasolina/etanol)", "Diesel: alta compressão (sem vela)", "Arrefecimento: radiador, bomba d'água, válvula termostática", "Freios hidráulicos: Princípio de Pascal"] },
-      { "disciplina": "Direito Adm/Const (Oficial)", "icone": "🏛️", "cor": "#22c55e", "centro": "Art. 144 + LIMPE + Atos", "o_que_mais_cai": "Segurança pública, atributos dos atos administrativos (PATI), poderes (Vinculado, Discricionário, Polícia) e responsabilidade objetiva.", "ramos": ["Princípios: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência", "Atributos do Ato: Presunção, Autoexecutoriedade, Tipicidade, Imperatividade", "Responsabilidade Civil: Teoria do Risco Administrativo (Art. 37 §6º)", "CBM é força auxiliar e reserva do Exército"] }
+      {
+        "disciplina": "Estratégia Cebraspe",
+        "icone": "🎯",
+        "cor": "#dc2626",
+        "centro": "1 Errado anula 1 Certo",
+        "o_que_mais_cai": "Chutar no escuro derruba sua nota líquida. Deixe em branco itens sem base segura e garanta 100% nas certezas.",
+        "ramos": [
+          "Nunca chute aleatoriamente",
+          "Atenção a absolutos ('sempre', 'nunca', 'apenas')",
+          "Releia o comando: 'incorreto' vs 'correto'",
+          "Faça primeiro as matérias de maior domínio"
+        ]
+      },
+      {
+        "disciplina": "Legislação CBM-AL",
+        "icone": "⚖️",
+        "cor": "#f59e0b",
+        "centro": "Lei 5.346/92 + Lei 14.751/23",
+        "o_que_mais_cai": "Hierarquia e disciplina, agregação/reversão, competências da Lei Orgânica Nacional e transgressões disciplinares.",
+        "ramos": [
+          "Estatuto: Lei Estadual 5.346/1992",
+          "Disciplina: Decreto 37.042/1996",
+          "Promoções: Leis 6.514 e 6.544/2004",
+          "Lei Orgânica Nacional: Lei 14.751/2023"
+        ]
+      },
+      {
+        "disciplina": "Mecânica Geral (Soldado)",
+        "icone": "⚙️",
+        "cor": "#38bdf8",
+        "centro": "Ciclos Otto x Diesel",
+        "o_que_mais_cai": "4 tempos (Admissão, Compressão, Explosão/Combustão, Escape), ignição por centelha vs compressão e sistema de arrefecimento.",
+        "ramos": [
+          "Otto: vela de ignição (gasolina/etanol)",
+          "Diesel: alta compressão (sem vela)",
+          "Arrefecimento: radiador, bomba d'água, válvula termostática",
+          "Freios hidráulicos: Princípio de Pascal"
+        ]
+      },
+      {
+        "disciplina": "Direito Adm/Const (Oficial)",
+        "icone": "🏛️",
+        "cor": "#22c55e",
+        "centro": "Art. 144 + LIMPE + Atos",
+        "o_que_mais_cai": "Segurança pública, atributos dos atos administrativos (PATI), poderes (Vinculado, Discricionário, Polícia) e responsabilidade objetiva.",
+        "ramos": [
+          "Princípios: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência",
+          "Atributos do Ato: Presunção, Autoexecutoriedade, Tipicidade, Imperatividade",
+          "Responsabilidade Civil: Teoria do Risco Administrativo (Art. 37 §6º)",
+          "CBM é força auxiliar e reserva do Exército"
+        ]
+      }
     ],
     "flashcards": [
-      { "disciplina": "Legislação AL", "pergunta": "Qual lei institui o Estatuto dos Policiais e Bombeiros Militares de Alagoas?", "resposta": "Lei Estadual nº 5.346/1992 (com alterações posteriores).", "dica_memoria": "Lembre de 53-46 (1992) = Estatuto Militar de AL." },
-      { "disciplina": "Mecânica (Praça)", "pergunta": "Qual a diferença principal de ignição entre o motor ciclo Otto e o motor ciclo Diesel?", "resposta": "No ciclo Otto a ignição ocorre por centelha elétrica (vela); no Diesel ocorre por autoignição devido à alta compressão do ar e injeção de combustível.", "dica_memoria": "Otto = faísca (vela); Diesel = pressão pura." },
-      { "disciplina": "Direito Adm (Oficial)", "pergunta": "Quais são os 4 atributos clássicos do ato administrativo (mnemônico PATI)?", "resposta": "Presunção de legitimidade/veracidade, Autoexecutoriedade, Tipicidade e Imperatividade.", "dica_memoria": "PATI — lembrando que nem todo ato tem imperatividade ou autoexecutoriedade." },
-      { "disciplina": "Cebraspe", "pergunta": "No sistema Cebraspe (120 itens), o que acontece ao deixar uma questão em branco?", "resposta": "Pontuação zero (não soma nem desconta), ao contrário do erro, que anula 1 item certo.", "dica_memoria": "Em branco = 0; Errado = -1." }
+      {
+        "disciplina": "Legislação AL",
+        "pergunta": "Qual lei institui o Estatuto dos Policiais e Bombeiros Militares de Alagoas?",
+        "resposta": "Lei Estadual nº 5.346/1992 (com alterações posteriores).",
+        "dica_memoria": "Lembre de 53-46 (1992) = Estatuto Militar de AL."
+      },
+      {
+        "disciplina": "Mecânica (Praça)",
+        "pergunta": "Qual a diferença principal de ignição entre o motor ciclo Otto e o motor ciclo Diesel?",
+        "resposta": "No ciclo Otto a ignição ocorre por centelha elétrica (vela); no Diesel ocorre por autoignição devido à alta compressão do ar e injeção de combustível.",
+        "dica_memoria": "Otto = faísca (vela); Diesel = pressão pura."
+      },
+      {
+        "disciplina": "Direito Adm (Oficial)",
+        "pergunta": "Quais são os 4 atributos clássicos do ato administrativo (mnemônico PATI)?",
+        "resposta": "Presunção de legitimidade/veracidade, Autoexecutoriedade, Tipicidade e Imperatividade.",
+        "dica_memoria": "PATI — lembrando que nem todo ato tem imperatividade ou autoexecutoriedade."
+      },
+      {
+        "disciplina": "Cebraspe",
+        "pergunta": "No sistema Cebraspe (120 itens), o que acontece ao deixar uma questão em branco?",
+        "resposta": "Pontuação zero (não soma nem desconta), ao contrário do erro, que anula 1 item certo.",
+        "dica_memoria": "Em branco = 0; Errado = -1."
+      }
     ]
   },
-
   "PR": {
     "subtitulo_barra": "CBM-PR 2027 • Comissão Formada",
     "badge_hero": "PARANÁ • COMISSÃO FORMADA (PORT. 119/2026) • PRÉ-EDITAL",
@@ -162,8 +314,20 @@
     "referencia_url": "https://www.bombeiros.pr.gov.br/",
     "referencia_label": "Portal Oficial CBM-PR",
     "provas_anteriores": [
-      { "ano": "2025", "titulo": "Edital nº 01/2025 — Soldado CBM-PR (Retificado)", "banca": "IBFC / Comissão PR", "obs": "Referência mais recente de matérias (incl. ECA e Geografia/História do PR) e índices do ECAFI.", "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-09/edital_no_01_-_cbmpr_-_retificado_0.pdf" },
-      { "ano": "2024/2025", "titulo": "Vestibular / Concurso CFO CBM-PR (Cadete)", "banca": "NC/UFPR / Banca Oficial", "obs": "Exigência elevada em Ciências da Natureza, Língua Estrangeira e Redação dissertativa.", "url": "https://www.bombeiros.pr.gov.br/" }
+      {
+        "ano": "2025",
+        "titulo": "Edital nº 01/2025 — Soldado CBM-PR (Retificado)",
+        "banca": "IBFC / Comissão PR",
+        "obs": "Referência mais recente de matérias (incl. ECA e Geografia/História do PR) e índices do ECAFI.",
+        "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-09/edital_no_01_-_cbmpr_-_retificado_0.pdf"
+      },
+      {
+        "ano": "2024/2025",
+        "titulo": "Vestibular / Concurso CFO CBM-PR (Cadete)",
+        "banca": "NC/UFPR / Banca Oficial",
+        "obs": "Exigência elevada em Ciências da Natureza, Língua Estrangeira e Redação dissertativa.",
+        "url": "https://www.bombeiros.pr.gov.br/"
+      }
     ],
     "cargos": {
       "praca": {
@@ -245,12 +409,78 @@
       "resumo": "ECAFI do CBM-PR aplicado em 2 dias (6 testes oficiais verificados) — destaque para o Circuito de Simulação de Resgate (kettlebells 10kg) e Natação de 100 metros.",
       "observacao_dia": "Treine transições de carga (kettlebells de 10 kg em cada mão) e natação contínua de 100m sem tocar o fundo da piscina.",
       "testes": [
-        { "id": "barra", "nome": "Barra Fixa (1º Dia)", "unidade_m": "rep", "unidade_f": "seg", "tipo_m": "min", "tipo_f": "min", "meta_m": 6, "meta_f": 15, "desc_m": "Dinâmica — mínimo 6 repetições", "desc_f": "Isometria (queixo acima da barra) — mínimo 15 segundos" },
-        { "id": "abdominal", "nome": "Abdominal Remador 60s (1º Dia)", "unidade_m": "rep", "unidade_f": "rep", "tipo_m": "min", "tipo_f": "min", "meta_m": 31, "meta_f": 26, "desc_m": "Mínimo 31 repetições em 1 minuto", "desc_f": "Mínimo 26 repetições em 1 minuto" },
-        { "id": "vel300", "nome": "Corrida Velocidade 300m (1º Dia)", "unidade_m": "seg", "unidade_f": "seg", "tipo_m": "max", "tipo_f": "max", "meta_m": 56, "meta_f": 64, "desc_m": "Tempo máximo: 56 segundos", "desc_f": "Tempo máximo: 64 segundos (1min04s)" },
-        { "id": "corrida2400", "nome": "Corrida 2.400m (1º Dia)", "unidade_m": "min", "unidade_f": "min", "tipo_m": "max", "tipo_f": "max", "meta_m": 11.97, "meta_f": 14.12, "desc_m": "Tempo máximo: 11,97 min (11min58s) — digite em min decimais", "desc_f": "Tempo máximo: 14,12 min (14min07s) — digite em min decimais" },
-        { "id": "resgate", "nome": "Simulação de Resgate (1º Dia)", "unidade_m": "min", "unidade_f": "min", "tipo_m": "max", "tipo_f": "max", "meta_m": 3.93, "meta_f": 3.93, "desc_m": "Circuito com kettlebells 10kg — máx. 3,93 min (3min56s)", "desc_f": "Circuito com kettlebells 10kg — máx. 3,93 min (3min56s)" },
-        { "id": "natacao100", "nome": "Natação 100 metros (2º Dia)", "unidade_m": "seg", "unidade_f": "seg", "tipo_m": "max", "tipo_f": "max", "meta_m": 140, "meta_f": 140, "desc_m": "Tempo máximo: 140 segundos (2min20s)", "desc_f": "Tempo máximo: 140 segundos (2min20s)" }
+        {
+          "id": "barra",
+          "nome": "Barra Fixa (1º Dia)",
+          "unidade_m": "rep",
+          "unidade_f": "seg",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 6,
+          "meta_f": 15,
+          "desc_m": "Dinâmica — mínimo 6 repetições",
+          "desc_f": "Isometria (queixo acima da barra) — mínimo 15 segundos"
+        },
+        {
+          "id": "abdominal",
+          "nome": "Abdominal Remador 60s (1º Dia)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 31,
+          "meta_f": 26,
+          "desc_m": "Mínimo 31 repetições em 1 minuto",
+          "desc_f": "Mínimo 26 repetições em 1 minuto"
+        },
+        {
+          "id": "vel300",
+          "nome": "Corrida Velocidade 300m (1º Dia)",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 56,
+          "meta_f": 64,
+          "desc_m": "Tempo máximo: 56 segundos",
+          "desc_f": "Tempo máximo: 64 segundos (1min04s)"
+        },
+        {
+          "id": "corrida2400",
+          "nome": "Corrida 2.400m (1º Dia)",
+          "unidade_m": "min",
+          "unidade_f": "min",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 11.97,
+          "meta_f": 14.12,
+          "desc_m": "Tempo máximo: 11,97 min (11min58s) — digite em min decimais",
+          "desc_f": "Tempo máximo: 14,12 min (14min07s) — digite em min decimais"
+        },
+        {
+          "id": "resgate",
+          "nome": "Simulação de Resgate (1º Dia)",
+          "unidade_m": "min",
+          "unidade_f": "min",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 3.93,
+          "meta_f": 3.93,
+          "desc_m": "Circuito com kettlebells 10kg — máx. 3,93 min (3min56s)",
+          "desc_f": "Circuito com kettlebells 10kg — máx. 3,93 min (3min56s)"
+        },
+        {
+          "id": "natacao100",
+          "nome": "Natação 100 metros (2º Dia)",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 140,
+          "meta_f": 140,
+          "desc_m": "Tempo máximo: 140 segundos (2min20s)",
+          "desc_f": "Tempo máximo: 140 segundos (2min20s)"
+        }
       ]
     },
     "redacao": {
@@ -261,23 +491,85 @@
         "Zero rasuras e respeito rigoroso aos limites mínimo e máximo de linhas."
       ],
       "temas": [
-        { "titulo": "Prevenção de afogamentos e o impacto da Operação Verão no litoral do Paraná", "eixo": "Salvamento Aquático", "dica": "Cite educação preventiva de banhistas, sinalização de correntes de retorno e atuação dos guarda-vidas do CBM-PR." },
-        { "titulo": "Eventos climáticos extremos no Sul do Brasil e a prontidão da Defesa Civil", "eixo": "Defesa Civil", "dica": "Explore temporais, vendavais e enchentes no Paraná, planos de contingência e resposta rápida integrada." },
-        { "titulo": "Segurança contra incêndios em áreas industriais e agronegócio paranaense", "eixo": "Prevenção & Economia", "dica": "Conecte vistorias técnicas, normatização preventiva e preservação de vidas e patrimônio." }
+        {
+          "titulo": "Prevenção de afogamentos e o impacto da Operação Verão no litoral do Paraná",
+          "eixo": "Salvamento Aquático",
+          "dica": "Cite educação preventiva de banhistas, sinalização de correntes de retorno e atuação dos guarda-vidas do CBM-PR."
+        },
+        {
+          "titulo": "Eventos climáticos extremos no Sul do Brasil e a prontidão da Defesa Civil",
+          "eixo": "Defesa Civil",
+          "dica": "Explore temporais, vendavais e enchentes no Paraná, planos de contingência e resposta rápida integrada."
+        },
+        {
+          "titulo": "Segurança contra incêndios em áreas industriais e agronegócio paranaense",
+          "eixo": "Prevenção & Economia",
+          "dica": "Conecte vistorias técnicas, normatização preventiva e preservação de vidas e patrimônio."
+        }
       ]
     },
     "mapas_mentais": [
-      { "disciplina": "Geografia do Paraná", "icone": "🗺️", "cor": "#22c55e", "centro": "3 Planaltos + Bacias", "o_que_mais_cai": "Divisão geomorfológica (Litoral, Serra do Mar, 1º, 2º e 3º Planaltos), Bacia do Paraná/Iguaçu e clima subtropical.", "ramos": ["1º Planalto: Curitiba", "2º Planalto: Ponta Grossa (Campos Gerais)", "3º Planalto: Guarapuava / Oeste / Norte (Terra Roxa)", "Rios principais: Paraná, Iguaçu, Tibagi e Ivaí"] },
-      { "disciplina": "ECA (Lei 8.069/90)", "icone": "🛡️", "cor": "#f59e0b", "centro": "Proteção Integral", "o_que_mais_cai": "Conceito de criança (até 12 incompletos) vs adolescente (12 a 18), dever de proteção e medidas socioeducativas.", "ramos": ["Criança: até 12 anos incompletos", "Adolescente: 12 a 18 anos", "Princípio da Prioridade Absoluta (Art. 4º)", "Ato infracional ≠ crime (medidas socioeducativas)"] },
-      { "disciplina": "ECAFI CBM-PR", "icone": "🏃", "cor": "#dc2626", "centro": "6 Provas em 2 Dias", "o_que_mais_cai": "Barra (6M / 15s F), Remador (31M / 26F), 300m, 2.400m, Circuito Resgate (3min56s) e Natação 100m (2min20s).", "ramos": ["1º Dia: 5 testes terrestres", "2º Dia: 100m natação", "Treine pegada para kettlebells de 10kg", "Não negligencie a corrida de 300m (tiro rápido)"] }
+      {
+        "disciplina": "Geografia do Paraná",
+        "icone": "🗺️",
+        "cor": "#22c55e",
+        "centro": "3 Planaltos + Bacias",
+        "o_que_mais_cai": "Divisão geomorfológica (Litoral, Serra do Mar, 1º, 2º e 3º Planaltos), Bacia do Paraná/Iguaçu e clima subtropical.",
+        "ramos": [
+          "1º Planalto: Curitiba",
+          "2º Planalto: Ponta Grossa (Campos Gerais)",
+          "3º Planalto: Guarapuava / Oeste / Norte (Terra Roxa)",
+          "Rios principais: Paraná, Iguaçu, Tibagi e Ivaí"
+        ]
+      },
+      {
+        "disciplina": "ECA (Lei 8.069/90)",
+        "icone": "🛡️",
+        "cor": "#f59e0b",
+        "centro": "Proteção Integral",
+        "o_que_mais_cai": "Conceito de criança (até 12 incompletos) vs adolescente (12 a 18), dever de proteção e medidas socioeducativas.",
+        "ramos": [
+          "Criança: até 12 anos incompletos",
+          "Adolescente: 12 a 18 anos",
+          "Princípio da Prioridade Absoluta (Art. 4º)",
+          "Ato infracional ≠ crime (medidas socioeducativas)"
+        ]
+      },
+      {
+        "disciplina": "ECAFI CBM-PR",
+        "icone": "🏃",
+        "cor": "#dc2626",
+        "centro": "6 Provas em 2 Dias",
+        "o_que_mais_cai": "Barra (6M / 15s F), Remador (31M / 26F), 300m, 2.400m, Circuito Resgate (3min56s) e Natação 100m (2min20s).",
+        "ramos": [
+          "1º Dia: 5 testes terrestres",
+          "2º Dia: 100m natação",
+          "Treine pegada para kettlebells de 10kg",
+          "Não negligencie a corrida de 300m (tiro rápido)"
+        ]
+      }
     ],
     "flashcards": [
-      { "disciplina": "ECA (PR)", "pergunta": "Segundo o ECA (Lei 8.069/90), qual a faixa etária de criança e de adolescente?", "resposta": "Criança: pessoa até 12 anos de idade incompletos. Adolescente: entre 12 e 18 anos de idade.", "dica_memoria": "12 incompletos = criança; completou 12 = adolescente." },
-      { "disciplina": "Geografia PR", "pergunta": "Qual planalto paranaense concentra a famosa 'Terra Roxa' e grande parte do agronegócio?", "resposta": "Terceiro Planalto Paranaense (Planalto de Guarapuava), formado por derrames basálticos.", "dica_memoria": "3º Planalto = basalto = Terra Roxa." },
-      { "disciplina": "ECAFI PR", "pergunta": "Qual o tempo máximo exigido na Natação de 100m no ECAFI do CBM-PR?", "resposta": "2 minutos e 20 segundos (140 segundos), aplicado no 2º dia de testes.", "dica_memoria": "100m em 2:20 = ritmo de 35s a cada 25m." }
+      {
+        "disciplina": "ECA (PR)",
+        "pergunta": "Segundo o ECA (Lei 8.069/90), qual a faixa etária de criança e de adolescente?",
+        "resposta": "Criança: pessoa até 12 anos de idade incompletos. Adolescente: entre 12 e 18 anos de idade.",
+        "dica_memoria": "12 incompletos = criança; completou 12 = adolescente."
+      },
+      {
+        "disciplina": "Geografia PR",
+        "pergunta": "Qual planalto paranaense concentra a famosa 'Terra Roxa' e grande parte do agronegócio?",
+        "resposta": "Terceiro Planalto Paranaense (Planalto de Guarapuava), formado por derrames basálticos.",
+        "dica_memoria": "3º Planalto = basalto = Terra Roxa."
+      },
+      {
+        "disciplina": "ECAFI PR",
+        "pergunta": "Qual o tempo máximo exigido na Natação de 100m no ECAFI do CBM-PR?",
+        "resposta": "2 minutos e 20 segundos (140 segundos), aplicado no 2º dia de testes.",
+        "dica_memoria": "100m em 2:20 = ritmo de 35s a cada 25m."
+      }
     ]
   },
-
   "BA": {
     "subtitulo_barra": "CBM-BA 2027 • 660 Vagas Autorizadas",
     "badge_hero": "BAHIA • AUTORIZADO • 660 VAGAS (600 SD + 60 CFO)",
@@ -288,8 +580,20 @@
     "referencia_url": "https://www.ba.gov.br/bombeiros/concursos/curso-de-formacao-de-soldado-cfsd-2022",
     "referencia_label": "Portal Oficial CBM-BA",
     "provas_anteriores": [
-      { "ano": "2022/2023", "titulo": "Edital CFSD CBM-BA — Soldado Bombeiro Militar", "banca": "FCC", "obs": "Base principal para Português, RLM, História da Bahia, Igualdade Racial e Direitos.", "url": "https://www.ba.gov.br/bombeiros/concursos/curso-de-formacao-de-soldado-cfsd-2022" },
-      { "ano": "2023/2024", "titulo": "Edital CFO CBM-BA — Oficial Bombeiro Militar", "banca": "UNEB / CPS", "obs": "Referência de Língua Estrangeira, Direitos (Penal Militar/Processual) e Discursiva.", "url": "https://www.ba.gov.br/bombeiros" }
+      {
+        "ano": "2022/2023",
+        "titulo": "Edital CFSD CBM-BA — Soldado Bombeiro Militar",
+        "banca": "FCC",
+        "obs": "Base principal para Português, RLM, História da Bahia, Igualdade Racial e Direitos.",
+        "url": "https://www.ba.gov.br/bombeiros/concursos/curso-de-formacao-de-soldado-cfsd-2022"
+      },
+      {
+        "ano": "2023/2024",
+        "titulo": "Edital CFO CBM-BA — Oficial Bombeiro Militar",
+        "banca": "UNEB / CPS",
+        "obs": "Referência de Língua Estrangeira, Direitos (Penal Militar/Processual) e Discursiva.",
+        "url": "https://www.ba.gov.br/bombeiros"
+      }
     ],
     "cargos": {
       "praca": {
@@ -362,12 +666,78 @@
       "resumo": "TAF + THE do CBM-BA (ref. Portaria nº 040 CG-CBMBA) com 6 avaliações — atenção ao THE (passagem em espaço confinado e pórtico de altura em até 60s).",
       "observacao_dia": "Treine velocidade explosiva para os 50m (8s M / 9s F), resistência para 2.400m e adaptação psicológica para altura e espaço confinado.",
       "testes": [
-        { "id": "flexao", "nome": "Flexão de Braços (Solo)", "unidade_m": "rep", "unidade_f": "rep", "tipo_m": "min", "tipo_f": "min", "meta_m": 24, "meta_f": 14, "desc_m": "Sem apoio de joelhos — mínimo 24 repetições", "desc_f": "Padrão feminino do edital — mínimo 14 repetições" },
-        { "id": "abdominal", "nome": "Abdominal Remador (1 min)", "unidade_m": "rep", "unidade_f": "rep", "tipo_m": "min", "tipo_f": "min", "meta_m": 32, "meta_f": 26, "desc_m": "Mínimo 32 repetições em 60 segundos", "desc_f": "Mínimo 26 repetições em 60 segundos" },
-        { "id": "vel50", "nome": "Corrida Velocidade 50m", "unidade_m": "seg", "unidade_f": "seg", "tipo_m": "max", "tipo_f": "max", "meta_m": 8.0, "meta_f": 9.0, "desc_m": "Tempo máximo: 8,0 segundos", "desc_f": "Tempo máximo: 9,0 segundos" },
-        { "id": "corrida2400", "nome": "Corrida 2.400 metros", "unidade_m": "min", "unidade_f": "min", "tipo_m": "max", "tipo_f": "max", "meta_m": 12.0, "meta_f": 14.0, "desc_m": "Tempo máximo: 12,0 min (referência 12–13 min)", "desc_f": "Tempo máximo: 14,0 min (referência 14–15 min)" },
-        { "id": "natacao100", "nome": "Natação 100 metros", "unidade_m": "seg", "unidade_f": "seg", "tipo_m": "max", "tipo_f": "max", "meta_m": 150, "meta_f": 180, "desc_m": "Estilo livre — tempo máximo 150s (2min30s)", "desc_f": "Estilo livre — tempo máximo 180s (3min00s)" },
-        { "id": "the", "nome": "THE (Espaço Confinado / Altura)", "unidade_m": "seg", "unidade_f": "seg", "tipo_m": "max", "tipo_f": "max", "meta_m": 60, "meta_f": 60, "desc_m": "Conclusão do percurso sem desistência em até 60s", "desc_f": "Conclusão do percurso sem desistência em até 60s" }
+        {
+          "id": "flexao",
+          "nome": "Flexão de Braços (Solo)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 24,
+          "meta_f": 14,
+          "desc_m": "Sem apoio de joelhos — mínimo 24 repetições",
+          "desc_f": "Padrão feminino do edital — mínimo 14 repetições"
+        },
+        {
+          "id": "abdominal",
+          "nome": "Abdominal Remador (1 min)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 32,
+          "meta_f": 26,
+          "desc_m": "Mínimo 32 repetições em 60 segundos",
+          "desc_f": "Mínimo 26 repetições em 60 segundos"
+        },
+        {
+          "id": "vel50",
+          "nome": "Corrida Velocidade 50m",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 8.0,
+          "meta_f": 9.0,
+          "desc_m": "Tempo máximo: 8,0 segundos",
+          "desc_f": "Tempo máximo: 9,0 segundos"
+        },
+        {
+          "id": "corrida2400",
+          "nome": "Corrida 2.400 metros",
+          "unidade_m": "min",
+          "unidade_f": "min",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 12.0,
+          "meta_f": 14.0,
+          "desc_m": "Tempo máximo: 12,0 min (referência 12–13 min)",
+          "desc_f": "Tempo máximo: 14,0 min (referência 14–15 min)"
+        },
+        {
+          "id": "natacao100",
+          "nome": "Natação 100 metros",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 150,
+          "meta_f": 180,
+          "desc_m": "Estilo livre — tempo máximo 150s (2min30s)",
+          "desc_f": "Estilo livre — tempo máximo 180s (3min00s)"
+        },
+        {
+          "id": "the",
+          "nome": "THE (Espaço Confinado / Altura)",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 60,
+          "meta_f": 60,
+          "desc_m": "Conclusão do percurso sem desistência em até 60s",
+          "desc_f": "Conclusão do percurso sem desistência em até 60s"
+        }
       ]
     },
     "redacao": {
@@ -378,23 +748,85 @@
         "Domínio gramatical, pontuação e vocabulário formal."
       ],
       "temas": [
-        { "titulo": "Combate a incêndios florestais na Chapada Diamantina e proteção de biomas baianos", "eixo": "Meio Ambiente & Combate a Incêndio", "dica": "Aborde brigadas integradas, prevenção em período seco e preservação da biodiversidade da Bahia." },
-        { "titulo": "Promoção da igualdade racial e atendimento humanizado na segurança pública", "eixo": "Direitos Humanos & Igualdade", "dica": "Cite o Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014) e o compromisso constitucional do bombeiro." },
-        { "titulo": "Prevenção de desastres urbanos e deslizamentos em áreas de encosta", "eixo": "Defesa Civil", "dica": "Explore o trabalho preventivo de vistorias, alertas comunitários e resposta coordenada em Salvador e interior." }
+        {
+          "titulo": "Combate a incêndios florestais na Chapada Diamantina e proteção de biomas baianos",
+          "eixo": "Meio Ambiente & Combate a Incêndio",
+          "dica": "Aborde brigadas integradas, prevenção em período seco e preservação da biodiversidade da Bahia."
+        },
+        {
+          "titulo": "Promoção da igualdade racial e atendimento humanizado na segurança pública",
+          "eixo": "Direitos Humanos & Igualdade",
+          "dica": "Cite o Estatuto da Igualdade Racial da Bahia (Lei 13.182/2014) e o compromisso constitucional do bombeiro."
+        },
+        {
+          "titulo": "Prevenção de desastres urbanos e deslizamentos em áreas de encosta",
+          "eixo": "Defesa Civil",
+          "dica": "Explore o trabalho preventivo de vistorias, alertas comunitários e resposta coordenada em Salvador e interior."
+        }
       ]
     },
     "mapas_mentais": [
-      { "disciplina": "Igualdade Racial (BA)", "icone": "⚖️", "cor": "#f59e0b", "centro": "Leis 12.288 + 13.182/BA", "o_que_mais_cai": "Diferença entre racismo (Lei 7.716/89, imprescritível/inafiançável) e políticas afirmativas do Estatuto Baiano.", "ramos": ["Lei 12.288/2010: Estatuto Nacional", "Lei 13.182/2014: Estatuto da Bahia + Intolerância Religiosa", "Lei 11.340/2006: Maria da Penha (5 tipos de violência)", "Lei 7.716/1989: Crimes resultantes de preconceito"] },
-      { "disciplina": "História da Bahia", "icone": "🏛️", "cor": "#dc2626", "centro": "Marcos Históricos BA", "o_que_mais_cai": "2 de Julho de 1823 (Independência na Bahia), Conjuração Baiana (1798), Revolta dos Malês (1835) e Guerra de Canudos.", "ramos": ["1798: Conjuração Baiana (Revolta dos Alfaiates)", "1823: 2 de Julho — Consolidação da Independência", "1835: Revolta dos Malês (escravizados muçulmanos)", "1896–1897: Guerra de Canudos (Antônio Conselheiro)"] },
-      { "disciplina": "TAF + THE CBM-BA", "icone": "🔥", "cor": "#38bdf8", "centro": "Físico + Psicológico", "o_que_mais_cai": "Flexão solo (24M/14F), Remador (32M/26F), 50m velocidade, 2.400m, Natação e THE (Altura/Confinado).", "ramos": ["Treine saída baixa para os 50 metros", "Não subestime o THE (altura e confinado)", "Portaria 040 CG-CBMBA como referência", "Atestado médico dentro do prazo do edital"] }
+      {
+        "disciplina": "Igualdade Racial (BA)",
+        "icone": "⚖️",
+        "cor": "#f59e0b",
+        "centro": "Leis 12.288 + 13.182/BA",
+        "o_que_mais_cai": "Diferença entre racismo (Lei 7.716/89, imprescritível/inafiançável) e políticas afirmativas do Estatuto Baiano.",
+        "ramos": [
+          "Lei 12.288/2010: Estatuto Nacional",
+          "Lei 13.182/2014: Estatuto da Bahia + Intolerância Religiosa",
+          "Lei 11.340/2006: Maria da Penha (5 tipos de violência)",
+          "Lei 7.716/1989: Crimes resultantes de preconceito"
+        ]
+      },
+      {
+        "disciplina": "História da Bahia",
+        "icone": "🏛️",
+        "cor": "#dc2626",
+        "centro": "Marcos Históricos BA",
+        "o_que_mais_cai": "2 de Julho de 1823 (Independência na Bahia), Conjuração Baiana (1798), Revolta dos Malês (1835) e Guerra de Canudos.",
+        "ramos": [
+          "1798: Conjuração Baiana (Revolta dos Alfaiates)",
+          "1823: 2 de Julho — Consolidação da Independência",
+          "1835: Revolta dos Malês (escravizados muçulmanos)",
+          "1896–1897: Guerra de Canudos (Antônio Conselheiro)"
+        ]
+      },
+      {
+        "disciplina": "TAF + THE CBM-BA",
+        "icone": "🔥",
+        "cor": "#38bdf8",
+        "centro": "Físico + Psicológico",
+        "o_que_mais_cai": "Flexão solo (24M/14F), Remador (32M/26F), 50m velocidade, 2.400m, Natação e THE (Altura/Confinado).",
+        "ramos": [
+          "Treine saída baixa para os 50 metros",
+          "Não subestime o THE (altura e confinado)",
+          "Portaria 040 CG-CBMBA como referência",
+          "Atestado médico dentro do prazo do edital"
+        ]
+      }
     ],
     "flashcards": [
-      { "disciplina": "Igualdade Racial BA", "pergunta": "Qual lei estadual instituiu o Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa da Bahia?", "resposta": "Lei Estadual nº 13.182/2014.", "dica_memoria": "13.182/2014 = Estatuto da Igualdade Racial da Bahia." },
-      { "disciplina": "História da BA", "pergunta": "O que se comemora no feriado de 2 de Julho na Bahia?", "resposta": "A Independência da Bahia (2 de julho de 1823), marco da expulsão definitiva das tropas portuguesas de Salvador.", "dica_memoria": "7 de setembro de 1822 no Brasil → 2 de julho de 1823 consolidado na Bahia." },
-      { "disciplina": "TAF/THE BA", "pergunta": "O que avalia o THE (Teste de Habilidade Específica) no concurso do CBM-BA?", "resposta": "Avalia aptidão operacional em altura (pórtico) e ausência de claustrofobia em ambiente confinado, geralmente com limite de 60 segundos.", "dica_memoria": "THE = Altura + Espaço Confinado." }
+      {
+        "disciplina": "Igualdade Racial BA",
+        "pergunta": "Qual lei estadual instituiu o Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa da Bahia?",
+        "resposta": "Lei Estadual nº 13.182/2014.",
+        "dica_memoria": "13.182/2014 = Estatuto da Igualdade Racial da Bahia."
+      },
+      {
+        "disciplina": "História da BA",
+        "pergunta": "O que se comemora no feriado de 2 de Julho na Bahia?",
+        "resposta": "A Independência da Bahia (2 de julho de 1823), marco da expulsão definitiva das tropas portuguesas de Salvador.",
+        "dica_memoria": "7 de setembro de 1822 no Brasil → 2 de julho de 1823 consolidado na Bahia."
+      },
+      {
+        "disciplina": "TAF/THE BA",
+        "pergunta": "O que avalia o THE (Teste de Habilidade Específica) no concurso do CBM-BA?",
+        "resposta": "Avalia aptidão operacional em altura (pórtico) e ausência de claustrofobia em ambiente confinado, geralmente com limite de 60 segundos.",
+        "dica_memoria": "THE = Altura + Espaço Confinado."
+      }
     ]
   },
-
   "ES": {
     "subtitulo_barra": "CBM-ES 2027 • 100 Vagas Autorizadas",
     "badge_hero": "ESPÍRITO SANTO • AUTORIZADO • 100 VAGAS SOLDADO (+ REF. CFO)",
@@ -405,8 +837,20 @@
     "referencia_url": "https://cb.es.gov.br/cfsd2023",
     "referencia_label": "Portal Oficial CBM-ES",
     "provas_anteriores": [
-      { "ano": "2022/2023", "titulo": "Edital CFSd CBM-ES — Soldado Combatente", "banca": "IDECAN", "obs": "Referência principal de matérias, redação e TAF (incl. natação no mar).", "url": "https://cb.es.gov.br/cfsd2023" },
-      { "ano": "2022/2024", "titulo": "Edital CFO CBM-ES — Oficial Combatente", "banca": "IDECAN", "obs": "80 questões de múltipla escolha (5 alternativas), sem zerar nenhuma disciplina e mínimo 50%.", "url": "https://cb.es.gov.br/" }
+      {
+        "ano": "2022/2023",
+        "titulo": "Edital CFSd CBM-ES — Soldado Combatente",
+        "banca": "IDECAN",
+        "obs": "Referência principal de matérias, redação e TAF (incl. natação no mar).",
+        "url": "https://cb.es.gov.br/cfsd2023"
+      },
+      {
+        "ano": "2022/2024",
+        "titulo": "Edital CFO CBM-ES — Oficial Combatente",
+        "banca": "IDECAN",
+        "obs": "80 questões de múltipla escolha (5 alternativas), sem zerar nenhuma disciplina e mínimo 50%.",
+        "url": "https://cb.es.gov.br/"
+      }
     ],
     "cargos": {
       "praca": {
@@ -483,11 +927,66 @@
       "resumo": "TAF do CBM-ES em 2 dias (5 testes) — atenção total ao 2º Dia: Natação no Mar (200m em águas abertas), diferencial clássico do concurso capixaba.",
       "observacao_dia": "Não treine natação apenas em piscina: pratique respiração bilateral, orientação em águas abertas e resistência contínua para 200 metros no mar.",
       "testes": [
-        { "id": "barra", "nome": "Barra Fixa (1º Dia)", "unidade_m": "rep", "unidade_f": "seg", "tipo_m": "min", "tipo_f": "min", "meta_m": 5, "meta_f": 15, "desc_m": "Dinâmica — mínimo 5 repetições", "desc_f": "Isometria — mínimo 15 segundos" },
-        { "id": "abdominal", "nome": "Abdominal Remador 1 min (1º Dia)", "unidade_m": "rep", "unidade_f": "rep", "tipo_m": "min", "tipo_f": "min", "meta_m": 35, "meta_f": 28, "desc_m": "Mínimo 35 repetições em 60 segundos", "desc_f": "Mínimo 28 repetições em 60 segundos" },
-        { "id": "flexao", "nome": "Flexão de Braços Solo (1º Dia)", "unidade_m": "rep", "unidade_f": "rep", "tipo_m": "min", "tipo_f": "min", "meta_m": 25, "meta_f": 16, "desc_m": "Mínimo 25 repetições", "desc_f": "Mínimo 16 repetições" },
-        { "id": "corrida2400", "nome": "Corrida 2.400m (1º Dia)", "unidade_m": "min", "unidade_f": "min", "tipo_m": "max", "tipo_f": "max", "meta_m": 12.0, "meta_f": 14.0, "desc_m": "Tempo máximo: 12,0 min (digite em min decimais)", "desc_f": "Tempo máximo: 14,0 min (digite em min decimais)" },
-        { "id": "natacao_mar", "nome": "Natação no Mar 200m (2º Dia)", "unidade_m": "min", "unidade_f": "min", "tipo_m": "max", "tipo_f": "max", "meta_m": 5.0, "meta_f": 6.0, "desc_m": "Águas abertas (mar) — referência máx. 5,0 min", "desc_f": "Águas abertas (mar) — referência máx. 6,0 min" }
+        {
+          "id": "barra",
+          "nome": "Barra Fixa (1º Dia)",
+          "unidade_m": "rep",
+          "unidade_f": "seg",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 5,
+          "meta_f": 15,
+          "desc_m": "Dinâmica — mínimo 5 repetições",
+          "desc_f": "Isometria — mínimo 15 segundos"
+        },
+        {
+          "id": "abdominal",
+          "nome": "Abdominal Remador 1 min (1º Dia)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 35,
+          "meta_f": 28,
+          "desc_m": "Mínimo 35 repetições em 60 segundos",
+          "desc_f": "Mínimo 28 repetições em 60 segundos"
+        },
+        {
+          "id": "flexao",
+          "nome": "Flexão de Braços Solo (1º Dia)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 25,
+          "meta_f": 16,
+          "desc_m": "Mínimo 25 repetições",
+          "desc_f": "Mínimo 16 repetições"
+        },
+        {
+          "id": "corrida2400",
+          "nome": "Corrida 2.400m (1º Dia)",
+          "unidade_m": "min",
+          "unidade_f": "min",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 12.0,
+          "meta_f": 14.0,
+          "desc_m": "Tempo máximo: 12,0 min (digite em min decimais)",
+          "desc_f": "Tempo máximo: 14,0 min (digite em min decimais)"
+        },
+        {
+          "id": "natacao_mar",
+          "nome": "Natação no Mar 200m (2º Dia)",
+          "unidade_m": "min",
+          "unidade_f": "min",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 5.0,
+          "meta_f": 6.0,
+          "desc_m": "Águas abertas (mar) — referência máx. 5,0 min",
+          "desc_f": "Águas abertas (mar) — referência máx. 6,0 min"
+        }
       ]
     },
     "redacao": {
@@ -498,20 +997,1095 @@
         "Atenção máxima à pontuação e regência (pontos favoritos da banca IDECAN)."
       ],
       "temas": [
-        { "titulo": "Prevenção de deslizamentos e resposta a chuvas extremas na Região Serrana e Sul do ES", "eixo": "Defesa Civil", "dica": "Cite monitoramento hidrológico, evacuação preventiva e integração Defesa Civil + CBM-ES." },
-        { "titulo": "Segurança aquática e salvamento marítimo no litoral capixaba", "eixo": "Salvamento no Mar", "dica": "Relacione o turismo nas praias do ES, prevenção de afogamentos e preparo técnico dos bombeiros." },
-        { "titulo": "Prevenção contra incêndios em complexos portuários, logísticos e industriais", "eixo": "Segurança Contra Incêndio", "dica": "Explore a vocação portuária do Espírito Santo e a importância das normas técnicas e vistorias." }
+        {
+          "titulo": "Prevenção de deslizamentos e resposta a chuvas extremas na Região Serrana e Sul do ES",
+          "eixo": "Defesa Civil",
+          "dica": "Cite monitoramento hidrológico, evacuação preventiva e integração Defesa Civil + CBM-ES."
+        },
+        {
+          "titulo": "Segurança aquática e salvamento marítimo no litoral capixaba",
+          "eixo": "Salvamento no Mar",
+          "dica": "Relacione o turismo nas praias do ES, prevenção de afogamentos e preparo técnico dos bombeiros."
+        },
+        {
+          "titulo": "Prevenção contra incêndios em complexos portuários, logísticos e industriais",
+          "eixo": "Segurança Contra Incêndio",
+          "dica": "Explore a vocação portuária do Espírito Santo e a importância das normas técnicas e vistorias."
+        }
       ]
     },
     "mapas_mentais": [
-      { "disciplina": "Perfil Banca IDECAN", "icone": "🎯", "cor": "#dc2626", "centro": "Técnica + Gramática Pura", "o_que_mais_cai": "Questões literais em Português (morfossintaxe e pontuação) e enunciados longos em Ciências da Natureza.", "ramos": ["Não zerar nenhuma disciplina", "Mínimo global de 50% (ref. CFO)", "Treine questões de sintaxe da IDECAN", "Gerencie bem o tempo nas 80 questões"] },
-      { "disciplina": "Legislação CBM-ES", "icone": "⚖️", "cor": "#f59e0b", "centro": "Lei 3.196/78 + CF/88", "o_que_mais_cai": "Estatuto dos Militares do ES, deveres, hierarquia/disciplina, Art. 37 e 144 da CF e Lei Orgânica Nacional.", "ramos": ["Lei Estadual nº 3.196/1978 (Estatuto ES)", "Lei Federal nº 14.751/2023 (Orgânica Nacional)", "Art. 144 §5º: atribuições dos CBMs", "CEIB: Centro de Ensino e Instrução"] },
-      { "disciplina": "TAF CBM-ES (Mar)", "icone": "🌊", "cor": "#38bdf8", "centro": "Solo + 200m no Mar", "o_que_mais_cai": "1º dia terrestre (barra, remador, flexão, 2.400m) + 2º dia Natação em águas abertas (mar).", "ramos": ["Treine respiração bilateral no mar", "Faça navegação/visada a cada 6–8 braçadas", "Controle ansiedade com ondas e correnteza", "Use óculos de natação com vedação firme"] }
+      {
+        "disciplina": "Perfil Banca IDECAN",
+        "icone": "🎯",
+        "cor": "#dc2626",
+        "centro": "Técnica + Gramática Pura",
+        "o_que_mais_cai": "Questões literais em Português (morfossintaxe e pontuação) e enunciados longos em Ciências da Natureza.",
+        "ramos": [
+          "Não zerar nenhuma disciplina",
+          "Mínimo global de 50% (ref. CFO)",
+          "Treine questões de sintaxe da IDECAN",
+          "Gerencie bem o tempo nas 80 questões"
+        ]
+      },
+      {
+        "disciplina": "Legislação CBM-ES",
+        "icone": "⚖️",
+        "cor": "#f59e0b",
+        "centro": "Lei 3.196/78 + CF/88",
+        "o_que_mais_cai": "Estatuto dos Militares do ES, deveres, hierarquia/disciplina, Art. 37 e 144 da CF e Lei Orgânica Nacional.",
+        "ramos": [
+          "Lei Estadual nº 3.196/1978 (Estatuto ES)",
+          "Lei Federal nº 14.751/2023 (Orgânica Nacional)",
+          "Art. 144 §5º: atribuições dos CBMs",
+          "CEIB: Centro de Ensino e Instrução"
+        ]
+      },
+      {
+        "disciplina": "TAF CBM-ES (Mar)",
+        "icone": "🌊",
+        "cor": "#38bdf8",
+        "centro": "Solo + 200m no Mar",
+        "o_que_mais_cai": "1º dia terrestre (barra, remador, flexão, 2.400m) + 2º dia Natação em águas abertas (mar).",
+        "ramos": [
+          "Treine respiração bilateral no mar",
+          "Faça navegação/visada a cada 6–8 braçadas",
+          "Controle ansiedade com ondas e correnteza",
+          "Use óculos de natação com vedação firme"
+        ]
+      }
     ],
     "flashcards": [
-      { "disciplina": "Legislação ES", "pergunta": "Qual lei estadual dispõe sobre o Estatuto dos Militares Estaduais do Espírito Santo?", "resposta": "Lei Estadual nº 3.196/1978 (com atualizações posteriores).", "dica_memoria": "3.196/78 = Estatuto Militar do ES." },
-      { "disciplina": "TAF ES", "pergunta": "Qual é a prova mais característica do 2º dia do TAF do CBM-ES?", "resposta": "A natação aplicada no mar (águas abertas — referência de 200 metros), exigindo adaptação a ondas e orientação.", "dica_memoria": "CBM-ES = 2º dia no MAR." },
-      { "disciplina": "Física (ES)", "pergunta": "Segundo o Princípio de Arquimedes, a que corresponde a força de empuxo em um corpo submerso?", "resposta": "Corresponde ao peso do volume de fluido deslocado pelo corpo (E = d · V · g).", "dica_memoria": "Empuxo = d · V · g (tema clássico em provas de bombeiros!)." }
+      {
+        "disciplina": "Legislação ES",
+        "pergunta": "Qual lei estadual dispõe sobre o Estatuto dos Militares Estaduais do Espírito Santo?",
+        "resposta": "Lei Estadual nº 3.196/1978 (com atualizações posteriores).",
+        "dica_memoria": "3.196/78 = Estatuto Militar do ES."
+      },
+      {
+        "disciplina": "TAF ES",
+        "pergunta": "Qual é a prova mais característica do 2º dia do TAF do CBM-ES?",
+        "resposta": "A natação aplicada no mar (águas abertas — referência de 200 metros), exigindo adaptação a ondas e orientação.",
+        "dica_memoria": "CBM-ES = 2º dia no MAR."
+      },
+      {
+        "disciplina": "Física (ES)",
+        "pergunta": "Segundo o Princípio de Arquimedes, a que corresponde a força de empuxo em um corpo submerso?",
+        "resposta": "Corresponde ao peso do volume de fluido deslocado pelo corpo (E = d · V · g).",
+        "dica_memoria": "Empuxo = d · V · g (tema clássico em provas de bombeiros!)."
+      }
+    ]
+  },
+  "MG": {
+    "subtitulo_barra": "CBMMG • Minas Gerais (Praça & Oficial)",
+    "badge_hero": "MINAS GERAIS • CBMMG • TRILHA SOLDADO & OFICIAL (ABM)",
+    "headline": "Conquiste sua farda no CBMMG. Domine o conteúdo e prepare-se para o TAF com Natação 50m e Shuttle-Run.",
+    "descricao_hero": "Portal personalizado para o CBMMG (ref. IDECAN / CSE-CBMMG): separação real Soldado (CFSd) x Oficial (CFO), edital verticalizado 24h/7d/30d, simulador do TAF com 5 testes oficiais e enxoval da Academia de Bombeiros Militar (ABM).",
+    "regra_eliminatoria": "TAF 5 Provas",
+    "regra_eliminatoria_sub": "inclui Natação 50m + Shuttle-Run",
+    "referencia_url": "https://www.bombeiros.mg.gov.br/",
+    "referencia_label": "Portal Oficial CBMMG",
+    "provas_anteriores": [
+      {
+        "ano": "2024/2025",
+        "titulo": "Edital CFSd CBMMG — Soldado Bombeiro Militar",
+        "banca": "IDECAN",
+        "obs": "Referência mais recente de matérias, redação e índices do TAF em Minas Gerais.",
+        "url": "https://www.bombeiros.mg.gov.br/"
+      },
+      {
+        "ano": "2024/2025",
+        "titulo": "Edital CFO CBMMG — Oficial Bombeiro Militar",
+        "banca": "IDECAN",
+        "obs": "Referência para o Curso de Formação de Oficiais na ABM/MG.",
+        "url": "https://www.bombeiros.mg.gov.br/"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça (Soldado — CFSd CBMMG)",
+        "escolaridade": "Nível Médio / Superior conforme edital vigente",
+        "remuneracao": "R$ 5.000+ (após formação)",
+        "estrutura_prova": "Prova Objetiva + Redação + TAF (5 provas pontuadas) + Saúde/Psico",
+        "diferencial": "O TAF do CBMMG é eliminatório e classificatório (vale pontos!) — destaque para a Natação 50m sem apoio e o teste de agilidade Shuttle-Run.",
+        "enxoval_nota_cargo": "No CFSd/ABM-MG, atenção a camisetas brancas lisas, shorts pretos/azuis para TFM, tênis esportivo discreto, kit alojamento com cadeados de senha e coturno preto engraxável (*verificar modelo específico do edital).",
+        "disciplinas": {
+          "Língua Portuguesa": {
+            "texto": "Interpretação de textos, coesão, coerência e semântica",
+            "gramatica": "Pontuação, concordância, regência, crase e sintaxe"
+          },
+          "Raciocínio Lógico e Matemática": {
+            "logica": "Proposições, equivalências, porcentagem, regra de três e probabilidade"
+          },
+          "Ciências Humanas (História e Geografia de MG/Brasil)": {
+            "mg": "Formação histórica de Minas Gerais, ciclo do ouro, relevo e bacias hidrográficas"
+          },
+          "Ciências da Natureza (Física, Química e Biologia)": {
+            "ciencias": "Mecânica, hidrostática, reações químicas, fisiologia humana e ecologia"
+          },
+          "Direitos Humanos e Legislação CBMMG": {
+            "leis_mg": "Direitos Humanos, Estatuto dos Militares de MG (Lei 5.301/69) e Lei 14.751/23"
+          }
+        }
+      },
+      "oficial": {
+        "nome": "Oficial (Cadete — CFO CBMMG)",
+        "escolaridade": "Nível Médio / Superior conforme edital CFO",
+        "remuneracao": "Cadete R$ 7.100+ | 2º Tenente R$ 11.000+",
+        "estrutura_prova": "Objetiva de alta complexidade + Redação Discursiva + TAF + Exames",
+        "diferencial": "Maior peso em Língua Portuguesa, Língua Estrangeira, Direitos (Constitucional, Administrativo e Direitos Humanos), Física/Química e Redação.",
+        "enxoval_nota_cargo": "Na Academia de Bombeiros Militar (ABM — Pampulha/BH), além do enxoval TFM e natação, prepare kit completo de internato (roupa de cama padrão, cabides, organizadores) e material de expediente (*verificar modelo específico do edital).",
+        "disciplinas": {
+          "Língua Portuguesa e Redação (CFO)": {
+            "norma": "Interpretação crítica, sintaxe avançada e dissertação argumentativa"
+          },
+          "Língua Inglesa (CFO)": {
+            "leitura": "Compreensão de textos e vocabulário técnico/contextual"
+          },
+          "Matemática e Raciocínio Lógico (CFO)": {
+            "exatas": "Funções, geometria, trigonometria, matrizes, lógica e probabilidade"
+          },
+          "Física, Química e Biologia (CFO)": {
+            "natureza": "Mecânica, termodinâmica, eletromagnetismo, físico-química e fisiologia"
+          },
+          "Direito Constitucional, Administrativo e Legislação MG": {
+            "juridico": "CF/88 (Arts. 5º, 37, 42, 144), Atos/Poderes Adm, Constituição MG e Lei 5.301/69"
+          }
+        }
+      }
+    },
+    "taf": {
+      "resumo": "TAF do CBMMG composto por 5 provas (eliminatório e classificatório): Corrida 2.400m, Abdominal 60s, Barra Fixa (pronação), Shuttle-Run e Natação 50m.",
+      "observacao_dia": "Na Barra Fixa masculina do CBMMG a pegada é em pronação (palmas para frente). Na Natação 50m é proibido tocar o fundo ou apoiar-se nas bordas.",
+      "testes": [
+        {
+          "id": "barra",
+          "nome": "Barra Fixa (Pronação)",
+          "unidade_m": "rep",
+          "unidade_f": "seg",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 5,
+          "meta_f": 15,
+          "desc_m": "Dinâmica em pronação — referência mín. 5 rep.",
+          "desc_f": "Isometria (queixo acima) — referência mín. 15s"
+        },
+        {
+          "id": "abdominal",
+          "nome": "Abdominal (60 segundos)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 32,
+          "meta_f": 26,
+          "desc_m": "Referência mín. 32 repetições em 1 min",
+          "desc_f": "Referência mín. 26 repetições em 1 min"
+        },
+        {
+          "id": "shuttle",
+          "nome": "Agilidade (Shuttle-Run)",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 11.5,
+          "meta_f": 12.8,
+          "desc_m": "Ida e volta com blocos — referência máx. 11,5s",
+          "desc_f": "Ida e volta com blocos — referência máx. 12,8s"
+        },
+        {
+          "id": "corrida",
+          "nome": "Corrida 2.400 metros",
+          "unidade_m": "min",
+          "unidade_f": "min",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 12.0,
+          "meta_f": 14.0,
+          "desc_m": "Tempo máximo referência: 12,0 min",
+          "desc_f": "Tempo máximo referência: 14,0 min"
+        },
+        {
+          "id": "natacao",
+          "nome": "Natação 50 metros",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 55,
+          "meta_f": 65,
+          "desc_m": "50m nado livre sem apoio — ref. máx. 55s",
+          "desc_f": "50m nado livre sem apoio — ref. máx. 65s"
+        }
+      ]
+    },
+    "redacao": {
+      "formato": "Texto dissertativo-argumentativo (20 a 30 linhas) com forte peso classificatório no CBMMG.",
+      "criterios": [
+        "Fidelidade ao tema e repertório técnico-social.",
+        "Coesão, progressão e proposta de intervenção coerente.",
+        "Domínio rigoroso da gramática e ortografia."
+      ],
+      "temas": [
+        {
+          "titulo": "Gestão de barragens, prevenção de desastres e o protagonismo do CBMMG",
+          "eixo": "Defesa Civil & MG",
+          "dica": "Explore planos de emergência, evacuação preventiva e lições aprendidas em Minas Gerais."
+        },
+        {
+          "titulo": "Combate a incêndios florestais no Cerrado e Mata Atlântica mineira",
+          "eixo": "Meio Ambiente",
+          "dica": "Conecte estiagem, brigadas integradas e proteção de unidades de conservação em MG."
+        },
+        {
+          "titulo": "Atendimento pré-hospitalar e salvamento veicular em rodovias mineiras",
+          "eixo": "APH & Resgate",
+          "dica": "Aborde a extensão da malha rodoviária de MG (BR-381, BR-040) e tempo-resposta."
+        }
+      ]
+    },
+    "mapas_mentais": [
+      {
+        "disciplina": "Legislação CBMMG",
+        "icone": "⚖️",
+        "cor": "#dc2626",
+        "centro": "EMEMG (Lei 5.301/69)",
+        "o_que_mais_cai": "Estatuto dos Militares de Minas Gerais, hierarquia, disciplina, deveres e Lei Orgânica Nacional (14.751/23).",
+        "ramos": [
+          "Lei Estadual nº 5.301/1969 (EMEMG)",
+          "ABM: Academia de Bombeiros Militar",
+          "Art. 144 §5º CF/88: Defesa Civil",
+          "Lei Federal nº 14.751/2023"
+        ]
+      },
+      {
+        "disciplina": "TAF CBMMG",
+        "icone": "🏃",
+        "cor": "#f59e0b",
+        "centro": "5 Provas + Pontuação",
+        "o_que_mais_cai": "Shuttle-Run e Natação 50m derrubam muitos candidatos. Treine transição rápida de direção e virada/saída na piscina.",
+        "ramos": [
+          "Barra Fixa: pegada pronada",
+          "Shuttle-Run: não jogue o bloco!",
+          "Natação 50m: proibido tocar o fundo",
+          "Corrida 2.400m + Abdominal 60s"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "disciplina": "Legislação MG",
+        "pergunta": "Qual lei instituiu o Estatuto dos Militares do Estado de Minas Gerais (EMEMG)?",
+        "resposta": "Lei Estadual nº 5.301/1969 (e suas alterações posteriores).",
+        "dica_memoria": "5.301/69 = Estatuto Militar de MG."
+      },
+      {
+        "disciplina": "TAF MG",
+        "pergunta": "Qual é o erro técnico mais comum que elimina candidatos no Shuttle-Run do CBMMG?",
+        "resposta": "Arremessar/jogar o bloco de madeira em vez de colocá-lo no chão atrás da linha demarcada.",
+        "dica_memoria": "Shuttle-Run: encoste o bloco no chão, nunca jogue!"
+      }
+    ]
+  },
+  "RJ": {
+    "subtitulo_barra": "CBMERJ • Rio de Janeiro (Praça & CFO UERJ)",
+    "badge_hero": "RIO DE JANEIRO • CBMERJ • SMTV PUBLICADO + CFO 50 VAGAS",
+    "headline": "Entre para o CBMERJ. Treine para a prova e para a temida Natação de 100m em tentativa única.",
+    "descricao_hero": "Portal personalizado para o CBMERJ: trilha separada Soldado/SMTV (Instituto AOCP) x Oficial CFO (UERJ), edital verticalizado, simulador do TAF com Natação 100m (tentativa única) e enxoval da ABMDP II / CFAP.",
+    "regra_eliminatoria": "100m Natação",
+    "regra_eliminatoria_sub": "apenas 1 tentativa no TAF CBMERJ",
+    "referencia_url": "https://www.cbmerj.rj.gov.br/",
+    "referencia_label": "Portal Oficial CBMERJ",
+    "provas_anteriores": [
+      {
+        "ano": "2025/2026",
+        "titulo": "Edital SMTV / Soldado CBMERJ — Instituto AOCP",
+        "banca": "Instituto AOCP",
+        "obs": "Referência direta para vagas de praças/temporários e combate a incêndio.",
+        "url": "https://www.cbmerj.rj.gov.br/"
+      },
+      {
+        "ano": "2025/2026",
+        "titulo": "Vestibular CFO CBMERJ — DSEA / UERJ",
+        "banca": "UERJ",
+        "obs": "Provas acadêmicas UERJ + etapas específicas do CBMERJ (TAF e Saúde).",
+        "url": "https://www.vestibular.uerj.br/"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça (Soldado / SMTV — Instituto AOCP)",
+        "escolaridade": "Nível Médio",
+        "remuneracao": "Conforme graduação CBMERJ",
+        "estrutura_prova": "Prova Objetiva (Português, RLM/Mat, Noções Técnicas) + TAF (4 provas)",
+        "diferencial": "Foco objetivo em Língua Portuguesa, Raciocínio Lógico, Matemática e preparo aquático intenso (Natação 100m).",
+        "enxoval_nota_cargo": "No CFAP/CBMERJ: shorts preto de tactel, camiseta vermelha lisa de algodão ou tecido misto (evite tecido sintético pelo risco térmico) e rede preta para coque (*verificar modelo específico do edital).",
+        "disciplinas": {
+          "Língua Portuguesa": {
+            "texto": "Interpretação, coesão, coerência e tipologia textual (AOCP)",
+            "gramatica": "Pontuação, concordância, regência, crase e classes de palavras"
+          },
+          "Matemática e Raciocínio Lógico": {
+            "basica": "Porcentagem, regra de três, equações, geometria e proposições lógicas"
+          },
+          "Conhecimentos Específicos / Bombeiro": {
+            "prevencao": "Noções de prevenção/combate a incêndio, APH básico e salvamento",
+            "legislacao": "Estatuto dos Bombeiros Militares do RJ (Lei 880/1985) e Lei 14.751/23"
+          }
+        }
+      },
+      "oficial": {
+        "nome": "Oficial (Cadete — CFO CBMERJ / UERJ)",
+        "escolaridade": "Nível Médio (Vestibular UERJ)",
+        "remuneracao": "Cadete R$ 4.200+ | 2º Tenente R$ 9.000+",
+        "estrutura_prova": "Exame de Qualificação / Prova UERJ (Linguagens, Exatas, Natureza, Humanas) + Redação + TAF",
+        "diferencial": "Padrão acadêmico da UERJ com questões interdisciplinares, leitura de obras literárias, redação exigente e formação na ABMDP II.",
+        "enxoval_nota_cargo": "Na Academia de Bombeiro Militar Dom Pedro II (ABMDP II): shorts preto tactel, camiseta vermelha algodão/misto, enxoval completo de internato, traje civil sóbrio e kit de apresentação (*verificar modelo específico do edital).",
+        "disciplinas": {
+          "Linguagens, Português e Redação (UERJ)": {
+            "uerj": "Leitura crítica, intertextualidade, língua estrangeira e redação dissertativa UERJ"
+          },
+          "Matemática (UERJ)": {
+            "mat": "Funções, geometria plana/espacial, probabilidade, combinatória e trigonometria"
+          },
+          "Física, Química e Biologia (UERJ)": {
+            "nat": "Mecânica, termologia, eletricidade, estequiometria, química orgânica e fisiologia"
+          },
+          "História e Geografia (UERJ)": {
+            "hum": "Brasil Contemporâneo, História do RJ, geopolítica e urbanização fluminense"
+          }
+        }
+      }
+    },
+    "taf": {
+      "resumo": "TAF do CBMERJ com 4 modalidades eliminatórias — atenção máxima à Natação 100m, que tradicionalmente concede apenas UMA tentativa!",
+      "observacao_dia": "Na Barra Fixa (pronação), o queixo deve ultrapassar a barra sem impulso de pernas. Chegue nadando 100m confortavelmente abaixo de 2 minutos.",
+      "testes": [
+        {
+          "id": "natacao100",
+          "nome": "Natação 100m (Tentativa Única)",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 140,
+          "meta_f": 150,
+          "desc_m": "100m livre — ref. máx. 140s (2min20s), 1 tentativa",
+          "desc_f": "100m livre — ref. máx. 150s (2min30s), 1 tentativa"
+        },
+        {
+          "id": "barra",
+          "nome": "Barra Fixa (Pronação)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 3,
+          "meta_f": 3,
+          "desc_m": "Mínimo 3 repetições completas em pronação",
+          "desc_f": "Confira variação do edital (3 rep. ou isometria)"
+        },
+        {
+          "id": "corrida",
+          "nome": "Corrida 2.400 metros",
+          "unidade_m": "min",
+          "unidade_f": "min",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 12.0,
+          "meta_f": 13.5,
+          "desc_m": "Tempo máximo: 12,0 minutos",
+          "desc_f": "Tempo máximo referência: 13,5 minutos"
+        },
+        {
+          "id": "abdominal",
+          "nome": "Abdominal (1 minuto)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 35,
+          "meta_f": 30,
+          "desc_m": "Referência 35 a 42 repetições em 60s",
+          "desc_f": "Referência 30 a 35 repetições em 60s"
+        }
+      ]
+    },
+    "redacao": {
+      "formato": "Redação dissertativo-argumentativa (padrão UERJ para CFO, exigindo tese autoral e repertório crítico).",
+      "criterios": [
+        "Autonomia argumentativa sem clichês prontos.",
+        "Articulação clara de ideias e coesão textual.",
+        "Domínio da norma culta."
+      ],
+      "temas": [
+        {
+          "titulo": "Desastres climáticos na Região Serrana e Baixada Fluminense: prevenção e resiliência",
+          "eixo": "Defesa Civil RJ",
+          "dica": "Aborde sistemas de alerta, ocupação ordenada e ação integrada do CBMERJ."
+        },
+        {
+          "titulo": "Salvamento marítimo no litoral do Rio de Janeiro e educação preventiva",
+          "eixo": "Salvamento Aquático",
+          "dica": "Relacione o trabalho dos guarda-vidas do GMar/CBMERJ e a cultura de prevenção."
+        },
+        {
+          "titulo": "O papel social do Bombeiro Militar em grandes centros urbanos",
+          "eixo": "Sociedade & APH",
+          "dica": "Explore APH, combate a incêndios urbanos e confiança institucional."
+        }
+      ]
+    },
+    "mapas_mentais": [
+      {
+        "disciplina": "CBMERJ & Legislação",
+        "icone": "🚒",
+        "cor": "#dc2626",
+        "centro": "Lei 880/85 + ABMDP II",
+        "o_que_mais_cai": "Estatuto dos Bombeiros Militares do RJ (Lei Estadual nº 880/1985), hierarquia e atribuições constitucionais.",
+        "ramos": [
+          "ABMDP II: Academia de Oficiais (Guadalupe)",
+          "GMar: Grupamento Marítimo",
+          "TAF Natação 100m: tentativa única!",
+          "Evite camisetas sintéticas no enxoval (risco térmico)"
+        ]
+      },
+      {
+        "disciplina": "Padrão UERJ (CFO)",
+        "icone": "🎓",
+        "cor": "#38bdf8",
+        "centro": "Interpretação + Exatas",
+        "o_que_mais_cai": "Questões contextualizadas, gráficos em Física/Química e redação com posicionamento crítico.",
+        "ramos": [
+          "Resolva provas anteriores da UERJ",
+          "Domine leitura de gráficos e escalas",
+          "Redação sem modelos engessados",
+          "Gestão de tempo nas questões discursivas"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "disciplina": "TAF RJ",
+        "pergunta": "Qual é a regra crítica da prova de Natação de 100m no TAF do CBMERJ?",
+        "resposta": "Em regra, o candidato tem apenas UMA tentativa para concluir os 100 metros dentro do tempo limite.",
+        "dica_memoria": "Natação CBMERJ = 100m, 1 chance só!"
+      },
+      {
+        "disciplina": "Enxoval RJ",
+        "pergunta": "Por que a camiseta de TFM no CBMERJ prioriza algodão ou tecido misto em vez de 100% sintético?",
+        "resposta": "Pelo risco térmico em instruções com calor/fogo, onde tecidos sintéticos podem derreter em contato com a pele.",
+        "dica_memoria": "Bombeiro + calor = algodão, nunca 100% poliéster no fogo."
+      }
+    ]
+  },
+  "SP": {
+    "subtitulo_barra": "CBPMESP / PMESP • São Paulo (VUNESP)",
+    "badge_hero": "SÃO PAULO • CBPMESP / PMESP • BANCA VUNESP (SD & BARRO BRANCO)",
+    "headline": "Rumo ao Corpo de Bombeiros de São Paulo (CBPMESP). Domine a VUNESP e o TAF.",
+    "descricao_hero": "Portal personalizado para ingresso nos Bombeiros de SP via PMESP (VUNESP): trilha separada Soldado 2ª Classe (ESSd/ESB) x Oficial Barro Branco (APMBB), edital verticalizado, TAF com Cooper 12 min e enxoval oficial SP.",
+    "regra_eliminatoria": "VUNESP + TAF",
+    "regra_eliminatoria_sub": "Flexão, Abdominal, 50m e Cooper 12 min",
+    "referencia_url": "https://www.vunesp.com.br/",
+    "referencia_label": "Portal Oficial VUNESP (PMESP/CBPMESP)",
+    "provas_anteriores": [
+      {
+        "ano": "2024/2025",
+        "titulo": "Prova Soldado PM 2ª Classe — PMESP / VUNESP",
+        "banca": "VUNESP",
+        "obs": "60 questões objetivas + Redação. Porta de entrada para a Escola Superior de Bombeiros (ESB).",
+        "url": "https://www.vunesp.com.br/"
+      },
+      {
+        "ano": "2024/2025",
+        "titulo": "Prova Aluno-Oficial CFO — Barro Branco (APMBB) / VUNESP",
+        "banca": "VUNESP",
+        "obs": "80 questões objetivas (Humanas, Linguagens, Exatas/Natureza, Adm Pública) + Redação 0–20 pts.",
+        "url": "https://www.vunesp.com.br/"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça (Soldado PM 2ª Classe → ESB Bombeiros)",
+        "escolaridade": "Nível Médio (17 a 30 anos, altura mín. 1,55m F / 1,60m M)",
+        "remuneracao": "R$ 4.850+ inicial",
+        "estrutura_prova": "60 questões objetivas (VUNESP) + Redação + TAF",
+        "diferencial": "Português (20q) e Matemática (15q) somam mais da metade da prova objetiva de Soldado na VUNESP.",
+        "enxoval_nota_cargo": "Na ESSd/ESB (SP): calça jeans azul-marinho, camiseta branca gola careca, sunga azul-royal (M) / maiô + touca preta (F), tênis/meias/sandália pretos e protetor auditivo com CA (*verificar modelo específico do edital).",
+        "disciplinas": {
+          "Língua Portuguesa (20 questões VUNESP)": {
+            "leitura": "Interpretação de textos, sentidos próprios/figurados e charge",
+            "gramatica": "Concordância, regência, crase, pontuação, pronomes e tempos verbais"
+          },
+          "Matemática (15 questões VUNESP)": {
+            "aritmetica": "Razão, proporção, porcentagem, regra de três, MDC/MMC e equações",
+            "geometria": "Perímetro, área, volume, Teorema de Pitágoras e tabelas/gráficos"
+          },
+          "Conhecimentos Gerais (História, Geografia e Atualidades)": {
+            "gerais": "História Geral/Brasil, Geografia Geral/Brasil e Atualidades"
+          },
+          "Noções Básicas de Informática": {
+            "office": "Windows, Word, Excel, PowerPoint, correio eletrônico e internet"
+          },
+          "Noções de Administração Pública": {
+            "adm": "Constituição Federal (Arts. 5º, 37, 42, 144), Constituição SP e Lei de Acesso à Informação"
+          }
+        }
+      },
+      "oficial": {
+        "nome": "Oficial (Barro Branco — APMBB / CFO)",
+        "escolaridade": "Nível Médio (17 a 30 anos)",
+        "remuneracao": "Aluno-Oficial R$ 4.800+ | 2º Tenente R$ 9.500+",
+        "estrutura_prova": "80 questões VUNESP (24 Linguagens, 30 Mat/Natureza, 20 Humanas, 6 Específicas) + Redação",
+        "diferencial": "Inclui Filosofia, Sociologia, Língua Estrangeira (Inglês/Espanhol) e Física/Química/Biologia em nível vestibular.",
+        "enxoval_nota_cargo": "Na Academia do Barro Branco (APMBB): kit completo de internato, jeans azul-marinho, camisetas brancas gola careca, kit natação (sunga azul-royal / maiô + touca preta), cadeados com segredo e protetor auditivo CA (*verificar modelo específico do edital).",
+        "disciplinas": {
+          "Linguagens e Códigos (24q — Port + Inglês/Espanhol)": {
+            "ling": "18 questões de Português + 6 questões de Língua Estrangeira (VUNESP)"
+          },
+          "Matemática e Ciências da Natureza (30q)": {
+            "mat_nat": "Matemática (12q), Física (6q), Química (6q) e Biologia (6q)"
+          },
+          "Ciências Humanas (20q)": {
+            "hum": "História (6q), Geografia (6q), Filosofia (4q) e Sociologia (4q)"
+          },
+          "Conhecimentos Específicos (6q)": {
+            "esp": "Informática (4q) e Noções de Administração Pública (2q)"
+          }
+        }
+      }
+    },
+    "taf": {
+      "resumo": "TAF PMESP/CBPMESP com 4 testes pontuados (escala 0 a 100 por teste — necessário atingir o mínimo em cada teste e média global) + testes aquáticos para ingresso no Corpo de Bombeiros.",
+      "observacao_dia": "Na PMESP o Cooper é por distância percorrida em 12 minutos (em metros). Atenção à execução exata da flexão/apoio e do abdominal remador.",
+      "testes": [
+        {
+          "id": "flexao",
+          "nome": "Apoio / Flexão de Braços",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 18,
+          "meta_f": 14,
+          "desc_m": "Flexão no solo — ref. mín. 18 repetições (escala PMESP)",
+          "desc_f": "Apoio no banco/solo conforme edital — ref. mín. 14 rep."
+        },
+        {
+          "id": "abdominal",
+          "nome": "Abdominal Remador (1 min)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 32,
+          "meta_f": 26,
+          "desc_m": "Referência mín. 32 repetições em 60 segundos",
+          "desc_f": "Referência mín. 26 repetições em 60 segundos"
+        },
+        {
+          "id": "vel50",
+          "nome": "Corrida Velocidade 50m",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 8.25,
+          "meta_f": 9.25,
+          "desc_m": "Referência máx. 8,25 segundos",
+          "desc_f": "Referência máx. 9,25 segundos"
+        },
+        {
+          "id": "cooper",
+          "nome": "Corrida 12 minutos (metros)",
+          "unidade_m": "m",
+          "unidade_f": "m",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 2200,
+          "meta_f": 1800,
+          "desc_m": "Distância mínima em 12 min — ref. 2.200 metros",
+          "desc_f": "Distância mínima em 12 min — ref. 1.800 metros"
+        }
+      ]
+    },
+    "redacao": {
+      "formato": "Dissertação argumentativa padrão VUNESP (0 a 20 pontos no CFO / 0 a 40 em Soldado) a partir de coletânea de textos motivadores.",
+      "criterios": [
+        "Respeito rigoroso ao tema sem copiar trechos da coletânea.",
+        "Estrutura dissertativa clara (tese + 2 argumentos + conclusão).",
+        "Norma padrão VUNESP (atenção a crase, vírgula e regência)."
+      ],
+      "temas": [
+        {
+          "titulo": "Desafios da prevenção contra incêndios em grandes metrópoles e edificações antigas",
+          "eixo": "Segurança Urbana SP",
+          "dica": "Aborde vistorias do AVCB/CBPMESP, responsabilidade civil e educação preventiva."
+        },
+        {
+          "titulo": "Enchentes urbanas e a atuação integrada entre Defesa Civil e Bombeiros",
+          "eixo": "Clima & Resgate",
+          "dica": "Conecte impermeabilização do solo em grandes cidades paulistas e resposta rápida."
+        },
+        {
+          "titulo": "Tecnologia e valorização humana no atendimento de emergências",
+          "eixo": "Inovação & Sociedade",
+          "dica": "Equilibre uso de drones/drones térmicos e a importância insubstituível do bombeiro."
+        }
+      ]
+    },
+    "mapas_mentais": [
+      {
+        "disciplina": "Perfil VUNESP (SP)",
+        "icone": "🎯",
+        "cor": "#dc2626",
+        "centro": "Português + Matemática",
+        "o_que_mais_cai": "VUNESP adora questões diretas de interpretação, sinonímia, regência/crase, regra de três, porcentagem e geometria plana.",
+        "ramos": [
+          "Em Soldado: Port (20q) + Mat (15q) = 58% da prova!",
+          "No Barro Branco: 80q nível vestibular",
+          "Treine provas anteriores VUNESP (padrão muito repetitivo)",
+          "Não copie a coletânea na Redação"
+        ]
+      },
+      {
+        "disciplina": "Enxoval ESSd / Barro Branco",
+        "icone": "🎒",
+        "cor": "#f59e0b",
+        "centro": "Padrão SP (ESB/APMBB)",
+        "o_que_mais_cai": "Itens clássicos cobrados na entrada: jeans azul-marinho, camiseta branca gola careca, sunga azul-royal e protetor auditivo com CA.",
+        "ramos": [
+          "Sunga azul-royal (M) / touca preta",
+          "Protetor auditivo com CA e NRR adequado",
+          "Cadeados com segredo para armários",
+          "Sempre confira o manual da sua turma"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "disciplina": "VUNESP (SP)",
+        "pergunta": "Qual a banca tradicional dos concursos de Soldado e Oficial (Barro Branco) da PMESP/CBPMESP?",
+        "resposta": "Fundação VUNESP, conhecida por enunciados claros e forte recorrência de questões de Português e Matemática básica.",
+        "dica_memoria": "SP = VUNESP (foco total em provas antigas da banca)."
+      },
+      {
+        "disciplina": "Barro Branco",
+        "pergunta": "Quantas questões tem a prova objetiva de Aluno-Oficial (CFO Barro Branco) na VUNESP?",
+        "resposta": "80 questões objetivas (24 Linguagens, 30 Matemática/Natureza, 20 Humanas e 6 Específicas) + Redação.",
+        "dica_memoria": "Soldado = 60q | Barro Branco = 80q."
+      }
+    ]
+  },
+  "SC": {
+    "subtitulo_barra": "CBMSC • Santa Catarina (CFP & CFO CEBM)",
+    "badge_hero": "SANTA CATARINA • CBMSC • CEBM (SOLDADO & OFICIAL)",
+    "headline": "Conquiste sua vaga no CBMSC. Prepare-se para Primeiros Socorros, SCI e o TAF completo com Meio-Sugado.",
+    "descricao_hero": "Portal personalizado para o CBMSC: separação real Soldado (CFP) x Oficial (CFO — CEBM), edital verticalizado com Primeiros Socorros e Proteção Contra Incêndio, simulador do TAF (6 provas incl. Apoio 4 Tempos e Cooper 12 min) e guia do CEBM.",
+    "regra_eliminatoria": "TAF 6 Provas",
+    "regra_eliminatoria_sub": "inclui Meio-Sugado + Cooper + Natação",
+    "referencia_url": "https://www.cbm.sc.gov.br/",
+    "referencia_label": "Portal Oficial CBMSC",
+    "provas_anteriores": [
+      {
+        "ano": "2023/2024",
+        "titulo": "Edital CFP CBMSC — Soldado Bombeiro Militar",
+        "banca": "Banca Estadual / CBMSC",
+        "obs": "Referência oficial com Primeiros Socorros, Proteção Contra Incêndio e TAF de 6 provas.",
+        "url": "https://www.cbm.sc.gov.br/"
+      },
+      {
+        "ano": "2023/2024",
+        "titulo": "Edital CFO CBMSC — Oficial Bombeiro Militar (CEBM)",
+        "banca": "Banca Estadual / CBMSC",
+        "obs": "Referência com Inglês, RLM, Direito Administrativo, Constitucional e Administração Pública.",
+        "url": "https://www.cbm.sc.gov.br/"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça (Soldado — CFP CBMSC)",
+        "escolaridade": "Nível Superior (requisito estadual SC)",
+        "remuneracao": "R$ 6.000+ inicial",
+        "estrutura_prova": "Prova Objetiva + Redação + TAF (6 provas) + Saúde/Psico/Toxicológico",
+        "diferencial": "Diferente de muitos estados, o CBMSC cobra Noções de Primeiros Socorros (APH) e Segurança e Proteção Contra Incêndios já na prova objetiva!",
+        "enxoval_nota_cargo": "No CEBM (Florianópolis/SC — Dia Zero), as instruções de turma definem padrões exatos de camiseta, calção, tênis, toalha e identificação com Nome de Guerra e tipo sanguíneo (*verificar modelo específico do edital).",
+        "disciplinas": {
+          "Língua Portuguesa": {
+            "norma": "Interpretação, coesão, pontuação, concordância, regência e crase"
+          },
+          "Matemática, Física e Química": {
+            "exatas": "Aritmética, geometria, mecânica, calor/combustão, hidrostática e reações químicas"
+          },
+          "Noções de Primeiros Socorros (Diferencial SC)": {
+            "aph": "Avaliação primária (XABCDE), RCP/DEA, controle de hemorragias e imobilização"
+          },
+          "Segurança e Proteção Contra Incêndios (Diferencial SC)": {
+            "sci": "Teoria do fogo, classes de incêndio, agentes extintores e normas preventivas"
+          },
+          "História e Geografia (Brasil e Santa Catarina)": {
+            "sc": "Formação catarinense, Guerra do Contestado, relevo, clima e economia de SC"
+          },
+          "Informática e Legislação Institucional": {
+            "legis": "Informática básica, Estatuto dos Militares de SC (Lei 6.218/83) e Lei 14.751/23"
+          }
+        }
+      },
+      "oficial": {
+        "nome": "Oficial (Cadete — CFO CBMSC / CEBM)",
+        "escolaridade": "Nível Superior (Direito ou área prevista no edital)",
+        "remuneracao": "Cadete R$ 6.000+ | 2º Tenente R$ 16.000+",
+        "estrutura_prova": "Objetiva de alto nível (incl. Inglês, RLM, Direitos e Adm Pública) + Redação + TAF",
+        "diferencial": "Um dos melhores planos de carreira do país; exige domínio de Direito Administrativo, Constitucional, Administração Pública, Inglês e Raciocínio Lógico-Analítico.",
+        "enxoval_nota_cargo": "No CFO do CEBM (Trindade — Florianópolis/SC), prepare enxoval completo de internato, kit de natação/corrida, material acadêmico e aguarde a Nota de Matrícula para padronização de bordados/tarjetas (*verificar modelo específico do edital).",
+        "disciplinas": {
+          "Língua Portuguesa e Língua Inglesa (CFO)": {
+            "ling": "Interpretação densa, reescrita, gramática avançada e inglês técnico/leitura"
+          },
+          "Matemática, Física, Química e Raciocínio Lógico": {
+            "exatas": "Cálculo lógico/analítico, funções, probabilidade, mecânica, fluidos e química"
+          },
+          "Direito Constitucional e Administrativo (CFO)": {
+            "dir": "Direitos fundamentais, organização do Estado, atos, poderes, licitações e controle"
+          },
+          "Administração Pública e Informática": {
+            "adm": "Gestão pública, orçamento, planejamento estratégico e sistemas de informação"
+          }
+        }
+      }
+    },
+    "taf": {
+      "resumo": "TAF eliminatório do CBMSC com 6 provas clássicas: Barra Fixa, Meio-Sugado (Apoio 4 tempos), Abdominal Remador, Corrida 50m, Cooper 12 min e Natação 50m.",
+      "observacao_dia": "Treine especificamente o Apoio de 4 tempos (meio-sugado) por 60 segundos — é um exercício técnico que gera alto desgaste cardiorrespiratório antes da corrida.",
+      "testes": [
+        {
+          "id": "barra",
+          "nome": "Barra Fixa",
+          "unidade_m": "rep",
+          "unidade_f": "seg",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 3,
+          "meta_f": 10,
+          "desc_m": "Dinâmica — referência mín. 3 repetições",
+          "desc_f": "Estática (sustentação) — referência mín. 10 segundos"
+        },
+        {
+          "id": "sugado",
+          "nome": "Apoio 4 Tempos / Meio-Sugado (60s)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 20,
+          "meta_f": 15,
+          "desc_m": "Referência mín. 20 repetições em 60s",
+          "desc_f": "Referência mín. 15 repetições em 60s"
+        },
+        {
+          "id": "abdominal",
+          "nome": "Abdominal Remador (60s)",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 30,
+          "meta_f": 25,
+          "desc_m": "Referência mín. 30 repetições em 60s",
+          "desc_f": "Referência mín. 25 repetições em 60s"
+        },
+        {
+          "id": "vel50",
+          "nome": "Corrida Velocidade 50m",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 8.5,
+          "meta_f": 9.5,
+          "desc_m": "Referência máx. 8,5 segundos",
+          "desc_f": "Referência máx. 9,5 segundos"
+        },
+        {
+          "id": "cooper",
+          "nome": "Corrida 12 minutos (metros)",
+          "unidade_m": "m",
+          "unidade_f": "m",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 2400,
+          "meta_f": 2000,
+          "desc_m": "Distância mínima em 12 min: 2.400 metros",
+          "desc_f": "Distância mínima em 12 min: 2.000 metros"
+        },
+        {
+          "id": "natacao",
+          "nome": "Natação 50 metros",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 70,
+          "meta_f": 80,
+          "desc_m": "50m estilo livre — ref. máx. 70s (1min10s)",
+          "desc_f": "50m estilo livre — ref. máx. 80s (1min20s)"
+        }
+      ]
+    },
+    "redacao": {
+      "formato": "Texto dissertativo-argumentativo (20 a 30 linhas) avaliando clareza, fundamentação técnica e norma padrão.",
+      "criterios": [
+        "Pertinência temática e conhecimento da realidade catarinense.",
+        "Coerência argumentativa e proposta factível.",
+        "Correção gramatical e coesão."
+      ],
+      "temas": [
+        {
+          "titulo": "Enchentes no Vale do Itajaí e a atuação estratégica do CBMSC em desastres",
+          "eixo": "Defesa Civil SC",
+          "dica": "Relacione monitoramento meteorológico, resgate técnico em inundações e prevenção comunitária."
+        },
+        {
+          "titulo": "Segurança aquática no litoral catarinense e formação de guarda-vidas civis",
+          "eixo": "Salvamento Aquático",
+          "dica": "Cite o modelo de referência de Santa Catarina na Operação Estação Verão."
+        },
+        {
+          "titulo": "Prevenção contra incêndios e normatização técnica no crescimento urbano de SC",
+          "eixo": "SCI & Prevenção",
+          "dica": "Explore o poder de polícia administrativa, vistorias e preservação de vidas."
+        }
+      ]
+    },
+    "mapas_mentais": [
+      {
+        "disciplina": "APH & SCI (Diferencial CBMSC)",
+        "icone": "🚑",
+        "cor": "#dc2626",
+        "centro": "XABCDE + Classes de Fogo",
+        "o_que_mais_cai": "Controle de hemorragia exsanguinante (X), RCP, classes de incêndio (A, B, C, D, K) e métodos de extinção.",
+        "ramos": [
+          "X: Hemorragia exsanguinante (torniquete)",
+          "Classe A: sólidos (resfriamento / água)",
+          "Classe B: líquidos inflamáveis (abafamento / espuma)",
+          "Classe C: elétricos energizados (CO2 / PQS)"
+        ]
+      },
+      {
+        "disciplina": "TAF CBMSC",
+        "icone": "🏃",
+        "cor": "#22c55e",
+        "centro": "6 Provas + Cooper",
+        "o_que_mais_cai": "Cooper 12 min (2.400m M / 2.000m F), Apoio 4 tempos (meio-sugado), Barra, Remador, 50m e Natação 50m.",
+        "ramos": [
+          "Apoio 4 tempos exige ritmo e fôlego",
+          "Cooper 2.400m em 12 min = pace 5:00/km",
+          "Natação 50m em 1:10 (M) / 1:20 (F)",
+          "CEBM: Centro de Ensino Bombeiro Militar"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "disciplina": "APH (CBMSC)",
+        "pergunta": "No protocolo XABCDE do atendimento pré-hospitalar (PHTLS), o que significa a letra 'X'?",
+        "resposta": "Controle de hemorragias exsanguinantes (grandes sangramentos externos que matam antes da obstrução de via aérea).",
+        "dica_memoria": "X vem antes do A: primeiro estanca o sangramento grave!"
+      },
+      {
+        "disciplina": "SCI (CBMSC)",
+        "pergunta": "Por que NÃO se deve usar jato pleno de água em incêndio Classe C?",
+        "resposta": "Porque incêndios Classe C envolvem equipamentos elétricos energizados e a água conduz eletricidade, gerando risco de choque elétrico.",
+        "dica_memoria": "Classe C = Corrente elétrica → use CO2 ou PQS!"
+      }
+    ]
+  },
+  "DF": {
+    "subtitulo_barra": "CBMDF • Distrito Federal (IDECAN · ABMil)",
+    "badge_hero": "DISTRITO FEDERAL • CBMDF • BANCA IDECAN (CFPBM & CFOBM)",
+    "headline": "Uma das melhores remunerações do Brasil. Treine para o IDECAN e para o TAF em dia único do CBMDF.",
+    "descricao_hero": "Portal personalizado para o CBMDF (ref. IDECAN): trilha separada Soldado (CFPBM) x Oficial (CFOBM — ABMil), edital verticalizado com RIDE/DF e Legislação CBMDF, simulador do TAF em dia único (Natação 100m em 2:07 M / 2:27 F) e enxoval ABMil.",
+    "regra_eliminatoria": "TAF Dia Único",
+    "regra_eliminatoria_sub": "1 tentativa por teste (100m em 2:07 M)",
+    "referencia_url": "https://www.cbm.df.gov.br/",
+    "referencia_label": "Portal Oficial CBMDF",
+    "provas_anteriores": [
+      {
+        "ano": "2024/2025",
+        "titulo": "Edital CFPBM CBMDF — Soldado Operacional (IDECAN)",
+        "banca": "IDECAN",
+        "obs": "Nível superior + CNH B. Referência completa de matérias, discursiva e TAF em dia único.",
+        "url": "https://www.cbm.df.gov.br/"
+      },
+      {
+        "ano": "2024/2025",
+        "titulo": "Edital CFOBM CBMDF — Oficial Combatente (IDECAN)",
+        "banca": "IDECAN",
+        "obs": "Nível superior. Formação na ABMil visando o posto de 2º Tenente.",
+        "url": "https://www.cbm.df.gov.br/"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça (Soldado Operacional — CFPBM)",
+        "escolaridade": "Nível Superior + CNH B",
+        "remuneracao": "R$ 7.500+ inicial",
+        "estrutura_prova": "Prova Objetiva (IDECAN) + Discursiva + TAF em dia único (1 tentativa)",
+        "diferencial": "Alta concorrência e ótima remuneração; cobra RIDE/História e Geografia do DF, Legislação específica do CBMDF e Ciências/Emergências.",
+        "enxoval_nota_cargo": "No CEFAP/ABMil (CBMDF): camiseta vermelha de malha com identificação, calça jeans azul-escuro sem elastano, cinto nylon vermelho fivela dourada, tênis branco e meias brancas lisas (*verificar modelo específico do edital).",
+        "disciplinas": {
+          "Língua Portuguesa (IDECAN)": {
+            "norma": "Interpretação, sintaxe, pontuação, concordância, regência e crase"
+          },
+          "Raciocínio Lógico e Matemático": {
+            "rlm": "Proposições, equivalências, porcentagem, combinatória e probabilidade"
+          },
+          "História, Geografia e RIDE-DF": {
+            "df": "Construção de Brasília, Regiões Administrativas e RIDE (Região Integrada de Desenvolvimento)"
+          },
+          "Legislação Aplicada ao CBMDF": {
+            "leis_df": "Estatuto dos Bombeiros Militares do DF (Lei 7.479/86), Lei de Organização Básica e Lei 14.751/23"
+          },
+          "Física, Química, Biologia e Emergências Pré-Hospitalares": {
+            "ciencias": "Física/Química do fogo, fisiologia humana e noções de atendimento pré-hospitalar"
+          }
+        }
+      },
+      "oficial": {
+        "nome": "Oficial Combatente (Cadete — CFOBM / ABMil)",
+        "escolaridade": "Nível Superior + CNH B",
+        "remuneracao": "Cadete R$ 7.500+ | 2º Tenente R$ 14.000+",
+        "estrutura_prova": "Objetiva (Conhecimentos Gerais + Específicos/Direitos) + Discursiva + TAF em dia único",
+        "diferencial": "Cobra bloco robusto de Direito Constitucional, Administrativo, Penal/Penal Militar e Legislação do CBMDF além da base geral.",
+        "enxoval_nota_cargo": "Na Academia de Bombeiros Militar (ABMil — DF): camiseta vermelha padronizada, calça jeans azul-escuro sem elastano, cinto nylon vermelho, tênis branco e meias brancas + kit completo de internato (*verificar modelo específico do edital).",
+        "disciplinas": {
+          "Língua Portuguesa e Redação (IDECAN)": {
+            "texto": "Interpretação avançada, gramática rigorosa IDECAN e prova discursiva"
+          },
+          "Raciocínio Lógico, Informática e RIDE-DF": {
+            "base": "RLM, segurança da informação/Office e conhecimentos sobre o DF e RIDE"
+          },
+          "Direito Constitucional e Administrativo (CFO)": {
+            "publico": "CF/88, organização do DF, atos, poderes, licitações (14.133/21) e agentes públicos"
+          },
+          "Direito Penal, Penal Militar e Legislação CBMDF": {
+            "militar": "CPM, Lei 7.479/1986 (Estatuto CBMDF) e Lei Orgânica Nacional (14.751/23)"
+          },
+          "Ciências da Natureza e Fundamentos de Bombeiro": {
+            "tec": "Física, Química, Biologia e noções de proteção contra incêndio e defesa civil"
+          }
+        }
+      }
+    },
+    "taf": {
+      "resumo": "TAF do CBMDF realizado em UM ÚNICO DIA, filmado e com apenas UMA tentativa por exercício — exige índices fortes na Barra, 2.400m e Natação 100m!",
+      "observacao_dia": "Natação 100m em 2min07s (M) e 2min27s (F) + Corrida 2.400m em 12min00s (M) e 13min05s (F) no mesmo dia exigem condicionamento de alto nível.",
+      "testes": [
+        {
+          "id": "barra",
+          "nome": "Barra Fixa Dinâmica",
+          "unidade_m": "rep",
+          "unidade_f": "rep",
+          "tipo_m": "min",
+          "tipo_f": "min",
+          "meta_m": 6,
+          "meta_f": 1,
+          "desc_m": "Mínimo 6 repetições dinâmicas (1 tentativa)",
+          "desc_f": "Dinâmica mín. 1 rep. (ou isometria conforme edital)"
+        },
+        {
+          "id": "corrida",
+          "nome": "Corrida 2.400 metros",
+          "unidade_m": "min",
+          "unidade_f": "min",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 12.0,
+          "meta_f": 13.08,
+          "desc_m": "Tempo máximo: 12,0 min (12min00s)",
+          "desc_f": "Tempo máximo: 13,08 min (13min05s)"
+        },
+        {
+          "id": "natacao100",
+          "nome": "Natação 100 metros (Livre)",
+          "unidade_m": "seg",
+          "unidade_f": "seg",
+          "tipo_m": "max",
+          "tipo_f": "max",
+          "meta_m": 127,
+          "meta_f": 147,
+          "desc_m": "Tempo máximo: 127 segundos (2min07s)",
+          "desc_f": "Tempo máximo: 147 segundos (2min27s)"
+        }
+      ]
+    },
+    "redacao": {
+      "formato": "Prova discursiva (padrão IDECAN, 20 a 30 linhas) de caráter eliminatório e classificatório.",
+      "criterios": [
+        "Abordagem objetiva de todos os tópicos solicitados.",
+        "Argumentação técnica e coesão clara.",
+        "Atenção redobrada à pontuação e sintaxe IDECAN."
+      ],
+      "temas": [
+        {
+          "titulo": "Combate a incêndios florestais no Cerrado do Distrito Federal durante a estiagem",
+          "eixo": "Meio Ambiente DF",
+          "dica": "Cite a Operação Verde Vivo do CBMDF, baixa umidade relativa do ar em Brasília e prevenção."
+        },
+        {
+          "titulo": "A integração do CBMDF na Região Integrada de Desenvolvimento (RIDE-DF)",
+          "eixo": "Gestão & RIDE",
+          "dica": "Explore cooperação interfederativa entre DF, Goiás e Minas Gerais em grandes emergências."
+        },
+        {
+          "titulo": "Inovação tecnológica e atendimento pré-hospitalar na capital federal",
+          "eixo": "APH & Tecnologia",
+          "dica": "Relacione despacho integrado, tempo-resposta e salvamento urbano."
+        }
+      ]
+    },
+    "mapas_mentais": [
+      {
+        "disciplina": "Legislação CBMDF",
+        "icone": "⚖️",
+        "cor": "#dc2626",
+        "centro": "Lei 7.479/86 + RIDE-DF",
+        "o_que_mais_cai": "Estatuto dos Bombeiros Militares do DF (Lei Federal nº 7.479/1986), organização básica e competência da União para manter o CBMDF (Art. 21, XIV CF).",
+        "ramos": [
+          "CBMDF é mantido e organizado pela União (Art. 21 XIV)",
+          "Subordinado ao Governador do DF (Art. 144 §6º)",
+          "Lei nº 7.479/1986: Estatuto do CBMDF",
+          "ABMil: Academia de Bombeiros Militar do DF"
+        ]
+      },
+      {
+        "disciplina": "TAF CBMDF (Dia Único)",
+        "icone": "🏊",
+        "cor": "#38bdf8",
+        "centro": "1 Dia • 1 Tentativa",
+        "o_que_mais_cai": "Barra (6M), Corrida 2.400m (12:00 M / 13:05 F) e Natação 100m (2:07 M / 2:27 F) — tudo no mesmo dia!",
+        "ramos": [
+          "Treine simular os 3 testes na mesma manhã",
+          "Natação 100m em 2:07 exige ritmo forte (31s/25m)",
+          "Exame 100% filmado pela banca",
+          "Nível superior + CNH B exigidos na matrícula"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "disciplina": "Constitucional DF",
+        "pergunta": "Quem organiza e mantém o CBMDF e a quem ele é subordinado operacionalmente?",
+        "resposta": "É organizado e mantido pela UNIÃO (Art. 21, XIV, CF/88) e subordinado ao GOVERNADOR do Distrito Federal (Art. 144, § 6º).",
+        "dica_memoria": "União paga e organiza; Governador do DF comanda!"
+      },
+      {
+        "disciplina": "TAF DF",
+        "pergunta": "Quais os tempos máximos na Natação 100m do TAF do CBMDF?",
+        "resposta": "2 minutos e 07 segundos (127s) para homens e 2 minutos e 27 segundos (147s) para mulheres.",
+        "dica_memoria": "CBMDF 100m = 2:07 (M) / 2:27 (F)."
+      }
     ]
   }
 }

@@ -229,5 +229,240 @@
       "correta": 1,
       "comentario": "A negação da condicional (P → Q) segue a regra 'MANÉ' (Mantém a primeira E Nega a segunda): P ∧ ~Q ('passa na objetiva E não faz o TAF no mar')."
     }
+  ],
+  "MG": [
+    {
+      "id": "mg_01",
+      "cargo": "ambos",
+      "disciplina": "Legislação CBMMG",
+      "enunciado": "(Estilo CBMMG) O Estatuto dos Militares do Estado de Minas Gerais (EMEMG) é instituído pela:",
+      "alternativas": [
+        "Lei Estadual nº 5.301/1969.",
+        "Lei Estadual nº 5.346/1992.",
+        "Lei Federal nº 7.479/1986.",
+        "Lei Estadual nº 13.182/2014.",
+        "Lei Estadual nº 880/1985."
+      ],
+      "correta": 0,
+      "comentario": "A Lei Estadual nº 5.301/1969 instituiu o Estatuto dos Militares do Estado de Minas Gerais (EMEMG)."
+    },
+    {
+      "id": "mg_02",
+      "cargo": "ambos",
+      "disciplina": "Física",
+      "enunciado": "(Estilo IDECAN / CBMMG) Em uma operação de resgate vertical, um sistema de polias com vantagem mecânica ideal de 4:1 permite içar uma carga de 800 N aplicando uma força teórica de:",
+      "alternativas": [
+        "100 N",
+        "200 N",
+        "400 N",
+        "800 N",
+        "3.200 N"
+      ],
+      "correta": 1,
+      "comentario": "Em um sistema ideal 4:1, a força necessária é dividida por 4: F = 800 / 4 = 200 N."
+    },
+    {
+      "id": "mg_03",
+      "cargo": "oficial",
+      "disciplina": "Direito Administrativo (CFO)",
+      "enunciado": "(Estilo CFO CBMMG) A faculdade que a Administração Pública possui de restringir o uso de bens e atividades privadas em prol da segurança coletiva (como interdição de imóvel sem alvará de incêndio) decorre do:",
+      "alternativas": [
+        "Poder Hierárquico.",
+        "Poder Disciplinar.",
+        "Poder de Polícia.",
+        "Poder Legislativo.",
+        "Poder Jurisdicional."
+      ],
+      "correta": 2,
+      "comentario": "Vistorias e interdições de segurança contra incêndio são manifestações clássicas do Poder de Polícia Administrativa."
+    }
+  ],
+  "RJ": [
+    {
+      "id": "rj_01",
+      "cargo": "ambos",
+      "disciplina": "Legislação CBMERJ",
+      "enunciado": "(Estilo CBMERJ) O Estatuto dos Bombeiros Militares do Estado do Rio de Janeiro é regido pela:",
+      "alternativas": [
+        "Lei Estadual nº 880/1985.",
+        "Lei Estadual nº 5.301/1969.",
+        "Lei Federal nº 8.069/1990.",
+        "Lei Estadual nº 3.196/1978.",
+        "Lei Estadual nº 6.218/1983."
+      ],
+      "correta": 0,
+      "comentario": "A Lei Estadual nº 880/1985 dispõe sobre o Estatuto dos Bombeiros Militares do Estado do Rio de Janeiro."
+    },
+    {
+      "id": "rj_02",
+      "cargo": "oficial",
+      "disciplina": "Física (UERJ)",
+      "enunciado": "(Estilo UERJ / CFO CBMERJ) Um mergulhador de resgate desce até 10 metros de profundidade em água (d ≈ 1.000 kg/m³, g = 10 m/s², Patm = 1 atm = 10⁵ Pa). A pressão absoluta aproximada a essa profundidade é:",
+      "alternativas": [
+        "1 atm",
+        "1,5 atm",
+        "2 atm",
+        "3 atm",
+        "10 atm"
+      ],
+      "correta": 2,
+      "comentario": "A cada 10 m de coluna de água, a pressão hidrostática aumenta cerca de 1 atm (P = d·g·h = 10⁵ Pa). Somada à pressão atmosférica (1 atm), temos 2 atm absolutas."
+    },
+    {
+      "id": "rj_03",
+      "cargo": "praca",
+      "disciplina": "Língua Portuguesa (AOCP)",
+      "enunciado": "(Estilo AOCP / CBMERJ) Na frase 'Caso o alarme dispare, a equipe sairá imediatamente', a conjunção 'caso' introduz uma ideia de:",
+      "alternativas": [
+        "Consequência.",
+        "Condição.",
+        "Concessão.",
+        "Proporção.",
+        "Finalidade."
+      ],
+      "correta": 1,
+      "comentario": "'Caso' é conjunção subordinativa condicional (equivale a 'se')."
+    }
+  ],
+  "SP": [
+    {
+      "id": "sp_01",
+      "cargo": "ambos",
+      "disciplina": "Matemática (VUNESP)",
+      "enunciado": "(Estilo VUNESP / PMESP) Uma viatura de bombeiros consome 18 litros de diesel para percorrer 126 km. Mantendo o mesmo consumo médio, quantos litros serão necessários para percorrer 210 km?",
+      "alternativas": [
+        "24 litros.",
+        "28 litros.",
+        "30 litros.",
+        "32 litros.",
+        "36 litros."
+      ],
+      "correta": 2,
+      "comentario": "Consumo: 126 / 18 = 7 km/L. Para 210 km: 210 / 7 = 30 litros."
+    },
+    {
+      "id": "sp_02",
+      "cargo": "ambos",
+      "disciplina": "Língua Portuguesa (VUNESP)",
+      "enunciado": "(Estilo VUNESP / PMESP) Assinale a alternativa em que a regência verbal e o uso da crase estão corretos:",
+      "alternativas": [
+        "O candidato assistiu o treino na piscina.",
+        "Ele obedeceu à todas as ordens do instrutor.",
+        "O bombeiro visou ao salvamento da vítima.",
+        "Ela preferiu nadar do que correr no TAF.",
+        "Chegamos na academia antes das 6h."
+      ],
+      "correta": 2,
+      "comentario": "Correta a C ('visar' no sentido de almejar/objetivar é transitivo indireto com preposição 'a'). Em A: assistiu ao treino; B: a todas (sem crase); D: preferiu nadar a correr; E: chegamos à academia."
+    },
+    {
+      "id": "sp_03",
+      "cargo": "oficial",
+      "disciplina": "Administração Pública (Barro Branco)",
+      "enunciado": "(Estilo VUNESP / Barro Branco) Segundo o art. 37 da Constituição Federal, NÃO faz parte dos cinco princípios expressos da Administração Pública (LIMPE):",
+      "alternativas": [
+        "Legalidade.",
+        "Impessoalidade.",
+        "Moralidade.",
+        "Pessoalidade.",
+        "Eficiência."
+      ],
+      "correta": 3,
+      "comentario": "Os princípios expressos são Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (LIMPE) — nunca 'pessoalidade'."
+    }
+  ],
+  "SC": [
+    {
+      "id": "sc_01",
+      "cargo": "praca",
+      "disciplina": "Primeiros Socorros (CBMSC)",
+      "enunciado": "(Estilo CBMSC) Na avaliação primária de trauma (protocolo XABCDE — PHTLS), a primeira prioridade absoluta ao abordar uma vítima com sangramento arterial ativo em membro inferior é:",
+      "alternativas": [
+        "Avaliar pupilas (letra D).",
+        "Conter a hemorragia exsanguinante (letra X).",
+        "Medir a temperatura corporal.",
+        "Perguntar o histórico médico completo.",
+        "Realizar imobilização de tornozelo."
+      ],
+      "correta": 1,
+      "comentario": "No protocolo XABCDE, o 'X' (controle de hemorragias exsanguinantes) precede inclusive a abertura das vias aéreas (A), pois o choque hemorrágico grave pode levar a óbito em minutos."
+    },
+    {
+      "id": "sc_02",
+      "cargo": "praca",
+      "disciplina": "Proteção Contra Incêndio (CBMSC)",
+      "enunciado": "(Estilo CBMSC) Incêndios em equipamentos elétricos energizados (como quadros de força) são classificados como Classe:",
+      "alternativas": [
+        "Classe A.",
+        "Classe B.",
+        "Classe C.",
+        "Classe D.",
+        "Classe K."
+      ],
+      "correta": 2,
+      "comentario": "Classe C abrange materiais/equipamentos elétricos energizados, exigindo agentes extintores não condutores (CO2 ou Pó Químico Seco)."
+    },
+    {
+      "id": "sc_03",
+      "cargo": "oficial",
+      "disciplina": "Direito Administrativo (CFO CBMSC)",
+      "enunciado": "(Estilo CFO CBMSC) A responsabilidade civil do Estado por danos causados por seus agentes nessa qualidade a terceiros (Art. 37, § 6º, CF/88) é, em regra:",
+      "alternativas": [
+        "Subjetiva, exigindo prova de dolo.",
+        "Objetiva, na modalidade risco administrativo, assegurado o direito de regresso nos casos de dolo ou culpa.",
+        "Inexistente para atividades de segurança pública.",
+        "Objetiva na modalidade risco integral em todos os casos.",
+        "Exclusiva do agente público."
+      ],
+      "correta": 1,
+      "comentario": "Art. 37, § 6º da CF/88 adota a responsabilidade civil objetiva (Teoria do Risco Administrativo), com ação regressiva contra o responsável nos casos de dolo ou culpa."
+    }
+  ],
+  "DF": [
+    {
+      "id": "df_01",
+      "cargo": "ambos",
+      "disciplina": "Constitucional / CBMDF",
+      "enunciado": "(Estilo IDECAN / CBMDF) Nos termos da Constituição Federal (arts. 21, XIV e 144, § 6º), o Corpo de Bombeiros Militar do Distrito Federal é:",
+      "alternativas": [
+        "Organizado, mantido e subordinado exclusivamente ao Distrito Federal.",
+        "Organizado e mantido pela União, e subordinado ao Governador do Distrito Federal.",
+        "Organizado e mantido pelo DF, e subordinado ao Presidente da República.",
+        "Vinculado ao Poder Judiciário do DF.",
+        "Autarquia municipal da RIDE."
+      ],
+      "correta": 1,
+      "comentario": "Clássico absoluto de provas do DF: a União organiza e mantém o CBMDF (Art. 21, XIV), mas a subordinação operacional é ao Governador do DF (Art. 144, § 6º)."
+    },
+    {
+      "id": "df_02",
+      "cargo": "ambos",
+      "disciplina": "Legislação CBMDF",
+      "enunciado": "(Estilo IDECAN / CBMDF) O Estatuto dos Bombeiros Militares do Corpo de Bombeiros do Distrito Federal foi aprovado pela:",
+      "alternativas": [
+        "Lei Federal nº 7.479/1986.",
+        "Lei Estadual nº 5.346/1992.",
+        "Lei Federal nº 8.069/1990.",
+        "Lei Estadual nº 880/1985.",
+        "Lei Estadual nº 3.196/1978."
+      ],
+      "correta": 0,
+      "comentario": "A Lei Federal nº 7.479/1986 aprova o Estatuto dos Bombeiros Militares do CBMDF."
+    },
+    {
+      "id": "df_03",
+      "cargo": "oficial",
+      "disciplina": "Direito Administrativo (CFO CBMDF)",
+      "enunciado": "(Estilo IDECAN / CFOBM) A anulação de um ato administrativo ilegal e a revogação de um ato válido por conveniência e oportunidade produzem, respectivamente, efeitos:",
+      "alternativas": [
+        "Ex nunc e ex tunc.",
+        "Ex tunc (retroativos) e ex nunc (não retroativos).",
+        "Apenas ex nunc em ambos os casos.",
+        "Apenas ex tunc em ambos os casos.",
+        "Nulos somente após decisão judicial."
+      ],
+      "correta": 1,
+      "comentario": "Anulação (ilegalidade) retroage à origem (ex tunc); revogação (mérito: conveniência/oportunidade) produz efeitos daqui para frente (ex nunc), respeitando direitos adquiridos."
+    }
   ]
 }
