@@ -9,7 +9,7 @@
   <link rel="icon" type="image/jpeg" href="../img/logo_norteialab.jpg" />
   <link rel="apple-touch-icon" href="../img/logo_norteialab.jpg" />
   <link rel="preload" as="image" href="../img/hero_militar_tatico.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="./portal.css?v=20261221h" />
+  <link rel="stylesheet" href="./portal.css?v=20261221i" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
   <script src="./simulado.js" defer></script>
@@ -67,6 +67,7 @@
 
   <!-- MAIN CONTENT -->
   <main class="main">
+    <nav class="uf-bar no-print" id="ufBar" aria-label="Estados próximos"></nav>
 
     <!-- 1. INÍCIO & PAINEL -->
     <section class="view active" id="view-inicio">
@@ -250,6 +251,7 @@
         </div>
       </div>
       <div id="simLista"></div>
+      <div id="vitrineSimulado"></div>
     </section>
 
     <!-- 6. EDITAIS & PROVAS ANTERIORES INTERATIVAS -->
@@ -308,6 +310,7 @@
         </div>
       </div>
       <div id="redTemasGrid" style="display:grid;gap:16px;"></div>
+      <div id="vitrineRedacao"></div>
     </section>
 
     <!-- 8. SIMULADOR TAF -->
@@ -339,6 +342,7 @@
       </div>
 
       <div class="grid-2" id="tafGrid"></div>
+      <div id="vitrineTaf"></div>
     </section>
 
     <!-- 9. ENXOVAL TÁTICO -->
@@ -1733,6 +1737,102 @@
       form.reset();
     });
 
+    const UF_COORDS = {
+      AC:[-9.97,-67.81], AL:[-9.66,-35.73], AP:[0.03,-51.07], AM:[-3.11,-60.02], BA:[-12.97,-38.50],
+      CE:[-3.73,-38.52], DF:[-15.79,-47.88], ES:[-20.31,-40.31], GO:[-16.68,-49.26], MA:[-2.53,-44.30],
+      MT:[-15.60,-56.09], MS:[-20.44,-54.64], MG:[-19.91,-43.93], PA:[-1.45,-48.49], PB:[-7.11,-34.86],
+      PR:[-25.42,-49.27], PE:[-8.05,-34.88], PI:[-5.09,-42.80], RJ:[-22.90,-43.17], RN:[-5.79,-35.20],
+      RS:[-30.03,-51.22], RO:[-8.76,-63.90], RR:[2.82,-60.67], SC:[-27.59,-48.54], SP:[-23.55,-46.63],
+      SE:[-10.94,-37.07], TO:[-10.18,-48.33]
+    };
+
+    function renderNearbyUfBar(allStates) {
+      const bar = document.getElementById('ufBar');
+      if (!bar || !currentState) return;
+      const [lat0, lon0] = UF_COORDS[currentState.uf] || [-15.79, -47.88];
+      const fullSet = new Set(['PE', 'AL', 'PR', 'BA', 'ES', 'MG', 'RJ', 'SP', 'SC', 'DF']);
+      const sorted = [...allStates].sort((a, b) => {
+        if (a.uf === currentState.uf) return -1;
+        if (b.uf === currentState.uf) return 1;
+        const [la, loa] = UF_COORDS[a.uf] || [0, 0];
+        const [lb, lob] = UF_COORDS[b.uf] || [0, 0];
+        const da = (la - lat0) ** 2 + (loa - lon0) ** 2;
+        const db = (lb - lat0) ** 2 + (lob - lon0) ** 2;
+        return da - db;
+      });
+      bar.replaceChildren(el('span', 'uf-bar-lbl', '📍 Próximos:'));
+      sorted.forEach(s => {
+        const a = el('a', `uf-chip${s.uf === currentState.uf ? ' current' : fullSet.has(s.uf) ? ' full' : ''}`, s.sigla);
+        a.href = s.url_externa || `./?uf=${s.uf}`;
+        a.title = `${s.sigla} — ${s.estado}`;
+        bar.append(a);
+      });
+    }
+
+    function renderContextualVitrines() {
+      if (!catalogData) return;
+      const cats = catalogData.categorias || [];
+      const tafItems = (cats[0]?.itens || []).slice(0, 4);
+      const estudoItems = (cats[5]?.itens || []).concat((cats[0]?.itens || []).slice(0, 1)).slice(0, 4);
+
+      const mountBox = (targetId, titulo, sub, items, extraCta) => {
+        const host = document.getElementById(targetId);
+        if (!host || !items.length) return;
+        const wrap = el('div', 'ctx-vitrine');
+        const head = el('div');
+        head.style.cssText = 'display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;';
+        const left = el('div');
+        left.append(el('h3', '', titulo), el('p', '', sub));
+        left.firstChild.style.fontSize = '0.96rem';
+        left.lastChild.style.cssText = 'font-size:0.8rem;color:var(--muted);margin-top:2px;';
+        const btnAll = el('button', 'btn btn-outline btn-sm', 'Ver Enxoval Completo →');
+        btnAll.type = 'button';
+        btnAll.onclick = () => goView('enxoval');
+        head.append(left, btnAll);
+        wrap.append(head);
+
+        if (extraCta) wrap.append(extraCta);
+
+        const grid = el('div', 'ctx-grid');
+        items.forEach(it => {
+          const d = el('div', 'deal-item');
+          d.style.marginBottom = '0';
+          const img = el('img', 'prod-thumb');
+          img.src = /^(?:\.\/)?img\//.test(it.img) ? '../' + it.img.replace(/^\.\//, '') : it.img;
+          img.alt = it.nome; img.loading = 'lazy';
+          const info = el('div');
+          const t = el('div', '', it.nome);
+          t.style.cssText = 'font-size:0.78rem;font-weight:700;line-height:1.25;color:#fff;';
+          info.append(t);
+          if (it.faixas?.[0]) {
+            const p = el('div', '', `Faixa: R$ ${it.faixas[0]}`);
+            p.style.cssText = 'font-size:0.72rem;color:#fcd34d;margin-top:2px;';
+            info.append(p);
+          }
+          info.append(affiliateButtons(it, 'contextual'));
+          d.append(img, info);
+          grid.append(d);
+        });
+        wrap.append(grid);
+        host.replaceChildren(wrap);
+      };
+
+      mountBox('vitrineTaf', '🏋️ Equipamentos Recomendados para Bater o Índice do TAF',
+        'Itens mais buscados por aprovados para corrida, barra fixa e natação (links oficiais de afiliado).', tafItems);
+      mountBox('vitrineRedacao', '✍️ Kit de Mesa & Dia da Prova (Reta Final)',
+        'Canetas transparentes, marca-texto e itens essenciais para treinar redação e levar no dia do exame.', estudoItems);
+
+      let simCta = null;
+      const mat = kiwifyData?.[currentState.uf];
+      if (mat) {
+        simCta = el('div');
+        simCta.style.cssText = 'margin:10px 0 4px;padding:10px 12px;border-radius:10px;background:var(--gold-soft);border:1px solid rgba(245,158,11,0.45);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;';
+        simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 3 Simulados Completos no padrão da banca + Redações Nota 10?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="noopener noreferrer">Garantir Kit PDF ↗</a>`;
+      }
+      mountBox('vitrineSimulado', '🎯 Próximo Passo & Itens do Dia da Prova',
+        'Combine o treino de simulados com os materiais permitidos pela banca no dia da prova.', estudoItems.slice(0, 3), simCta);
+    }
+
     async function init() {
       const [states, portais, editais, kiwify, catalog, qEstaduais, mapasJson, fcJson, bancoJson, cmJson] = await Promise.all([
         fetch('../dados/cbms_brasil.json').then(r => r.json()),
@@ -1806,12 +1906,14 @@
       document.getElementById('cronNivel').onchange = () => renderCronograma(getCargoConfig().disciplinas);
       document.getElementById('tafSexo').onchange = renderTaf;
 
+      renderNearbyUfBar(states);
       renderCargoView();
       renderMapas();
       renderProvas();
       renderRedacao();
       renderTaf();
       renderEnxoval();
+      renderContextualVitrines();
       renderFlashcards();
       renderCharlieMike();
       renderKit();
