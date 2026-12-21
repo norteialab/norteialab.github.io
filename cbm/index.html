@@ -9,7 +9,7 @@
   <link rel="icon" type="image/jpeg" href="../img/logo_norteialab.jpg" />
   <link rel="apple-touch-icon" href="../img/logo_norteialab.jpg" />
   <link rel="preload" as="image" href="../img/hero_militar_tatico.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="./portal.css?v=20261221g" />
+  <link rel="stylesheet" href="./portal.css?v=20261221h" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
   <script src="./simulado.js" defer></script>
@@ -887,7 +887,15 @@
             body.append(rGrid);
             if (m.mnemonico) body.append(el('div', 'mapa-bizu', `🤡 Mnemônico / Bizu: ${m.mnemonico}`));
             if (m.pegadinha) body.append(el('div', 'mapa-trap', `⚠️ Pegadinha da Banca: ${m.pegadinha}`));
-            card.append(head, body);
+            card.append(head);
+            if (m.img) {
+              const artImg = el('img', 'mapa-art');
+              artImg.src = '../' + m.img;
+              artImg.alt = `${disc} — ${m.titulo}`;
+              artImg.loading = 'lazy';
+              card.append(artImg);
+            }
+            card.append(body);
             grid.append(card);
           }
         }

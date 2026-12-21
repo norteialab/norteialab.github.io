@@ -40,7 +40,8 @@
             "Volto DE = Crase PRA QUÊ? (Vou a Curitiba, volto de Curitiba)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_portugues.jpg"
     },
     {
       "titulo": "Conjunções — O GPS da Interpretação",
@@ -79,7 +80,8 @@
             "Explicação justifica ordem/afirmação (pois antes do verbo)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_portugues.jpg"
     },
     {
       "titulo": "Concordância Verbal — Os Verbos Pegadinha",
@@ -117,7 +119,8 @@
             "Verbo auxiliar herda a impessoalidade: 'Deve haver vagas' ✅ ('Devem haver' ❌)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_portugues.jpg"
     },
     {
       "titulo": "Colocação Pronominal — Imãs da Próclise",
@@ -157,7 +160,8 @@
             "Nunca ênclise após particípio ('Tinha feito-se' ❌)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_portugues.jpg"
     },
     {
       "titulo": "Pontuação & Vírgula — Onde NÃO Errar",
@@ -196,7 +200,8 @@
             "Separa itens de listas ou orações já com vírgulas internas"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_portugues.jpg"
     }
   ],
   "Matemática e RLM": [
@@ -233,7 +238,8 @@
             "V quando iguais (V↔V ou F↔F)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_matematica.jpg"
     },
     {
       "titulo": "Negações & Equivalências (Cai em 95% das Provas!)",
@@ -271,7 +277,8 @@
             "Nenhum A é B ↔ Algum A é B"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_matematica.jpg"
     },
     {
       "titulo": "Porcentagem, Aumentos & Descontos Sucessivos",
@@ -309,7 +316,8 @@
             "Direta: mantém fração | Inversa: inverte (ex.: mais bombeiros = menos tempo)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_matematica.jpg"
     },
     {
       "titulo": "Análise Combinatória & Probabilidade",
@@ -345,7 +353,8 @@
             "P = Casos Favoráveis / Casos Possíveis (sempre entre 0 e 1)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_matematica.jpg"
     },
     {
       "titulo": "Geometria Plana & Espacial (Áreas e Volumes)",
@@ -382,7 +391,8 @@
             "E = d (mapa) / D (real) — 1 km = 100.000 cm"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_matematica.jpg"
     }
   ],
   "Informática": [
@@ -422,7 +432,8 @@
             "Keylogger (teclas digitadas) | Screenlogger (prints de tela)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_informatica.jpg"
     },
     {
       "titulo": "Segurança da Informação — Pilares CID+A",
@@ -457,7 +468,8 @@
             "Simétrica: 1 chave única | Assimétrica: Par Pública + Privada"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_informatica.jpg"
     },
     {
       "titulo": "Excel & Calc — Fórmulas Que Sempre Caem",
@@ -494,7 +506,8 @@
             "PROCV (vertical) | PROCH (horizontal)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_informatica.jpg"
     },
     {
       "titulo": "Redes, Protocolos & Navegação",
@@ -530,7 +543,8 @@
             "Intranet: rede privada interna | Extranet: acesso externo autorizado"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_informatica.jpg"
     },
     {
       "titulo": "Windows, Linux & Backup",
@@ -568,7 +582,8 @@
             "IaaS (infraestrutura), PaaS (plataforma), SaaS (software pronto)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_informatica.jpg"
     }
   ],
   "Física": [
@@ -606,7 +621,8 @@
             "g ≈ 10 m/s² — no vácuo, corpos caem juntos independente da massa"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_fisica.jpg"
     },
     {
       "titulo": "Leis de Newton & Trabalho/Energia",
@@ -641,7 +657,8 @@
             "Sem atrito: Em_inicial = Em_final"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_fisica.jpg"
     },
     {
       "titulo": "Hidrostática — A Física do Bombeiro!",
@@ -676,7 +693,8 @@
             "d_corpo < d_liq → flutua | d_corpo > d_liq → afunda"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_fisica.jpg"
     },
     {
       "titulo": "Termologia & Calorimetria (Combate a Incêndio!)",
@@ -712,7 +730,8 @@
             "Água tem alto calor específico → excelente no resfriamento!"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_fisica.jpg"
     },
     {
       "titulo": "Eletricidade & Circuitos Básicos",
@@ -747,7 +766,8 @@
             "Disjuntor/fusível sempre em SÉRIE para cortar a corrente em sobrecarga"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_fisica.jpg"
     }
   ],
   "Química": [
@@ -784,7 +804,8 @@
             "Iônica (alto PF, conduz fundido/aquoso) | Covalente (moléculas)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_quimica.jpg"
     },
     {
       "titulo": "Funções Inorgânicas & Escala de pH",
@@ -819,7 +840,8 @@
             "Óxidos de enxofre (SO2/SO3) e nitrogênio (NOx) + água"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_quimica.jpg"
     },
     {
       "titulo": "Combustão, Estequiometria & Gases",
@@ -854,7 +876,8 @@
             "P·V = n·R·T ('Por Você Nunca Rezei Tanto')"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_quimica.jpg"
     },
     {
       "titulo": "Soluções & Concentração",
@@ -889,7 +912,8 @@
             "C₁·V₁ = C₂·V₂ (sempre usar mesmas unidades de volume)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_quimica.jpg"
     },
     {
       "titulo": "Química Orgânica & Polímeros/Combustíveis",
@@ -924,7 +948,8 @@
             "1 Met, 2 Et, 3 Prop, 4 But, 5 Pent, 6 Hex"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_quimica.jpg"
     }
   ],
   "Biologia": [
@@ -963,7 +988,8 @@
             "Meiose: 4 células haploides (gametas — variabilidade)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_biologia.jpg"
     },
     {
       "titulo": "Fisiologia Humana — Circulação & Respiração (APH!)",
@@ -998,7 +1024,8 @@
             "Simpático (luta/fuga — adrenalina) vs Parassimpático (repouso)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_biologia.jpg"
     },
     {
       "titulo": "Imunologia, Vacinas & Soros (Cai Demais!)",
@@ -1035,7 +1062,8 @@
             "Aedes aegypti: Dengue, Zika, Chikungunya, Febre Amarela urbana"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_biologia.jpg"
     },
     {
       "titulo": "Ecologia — Cadeias, Ciclos & Biomas",
@@ -1070,7 +1098,8 @@
             "Amazônia, Cerrado (fogo natural/savana), Caatinga, Mata Atlântica, Pampa, Pantanal"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_biologia.jpg"
     },
     {
       "titulo": "Genética Básica & Sistema ABO",
@@ -1105,7 +1134,8 @@
             "DNA: fita dupla, A-T / C-G | RNA: fita simples, Uracila (U) no lugar de T"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_biologia.jpg"
     }
   ],
   "Direito Constitucional": [
@@ -1143,7 +1173,8 @@
             "Organizado e mantido pela UNIÃO (Art. 21, XIV), subordinado ao Governador do DF"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_constitucional.jpg"
     },
     {
       "titulo": "Art. 5º — Direitos Fundamentais & Remédios",
@@ -1180,7 +1211,8 @@
             "Independe de autorização! Vedada a de caráter paramilitar"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_constitucional.jpg"
     },
     {
       "titulo": "Art. 37 — Administração Pública (LIMPE)",
@@ -1216,7 +1248,8 @@
             "Objetiva do Estado (Risco Administrativo) | Regresso subjetivo (dolo/culpa)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_constitucional.jpg"
     },
     {
       "titulo": "Art. 42 & 142 — Militares dos Estados",
@@ -1252,7 +1285,8 @@
             "Permite acumulação nos moldes do art. 37, XVI (saúde/magistério)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_constitucional.jpg"
     },
     {
       "titulo": "Nacionalidade & Direitos Políticos (Art. 12–14)",
@@ -1288,7 +1322,8 @@
             "< 10 anos de serviço: afasta-se | > 10 anos: agregado e passa à inatividade se eleito"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_constitucional.jpg"
     }
   ],
   "Direito Administrativo": [
@@ -1327,7 +1362,8 @@
             "Sana vícios sanáveis: Competência (não exclusiva) e Forma (não essencial)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_administrativo.jpg"
     },
     {
       "titulo": "Poderes da Administração Pública",
@@ -1362,7 +1398,8 @@
             "Limita direitos individuais pelo interesse público (PPCI, vistorias, interdição)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_administrativo.jpg"
     },
     {
       "titulo": "Organização Administrativa — Direta vs Indireta",
@@ -1399,7 +1436,8 @@
             "Sem personalidade jurídica própria (Teoria do Órgão — imputação volitiva)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_administrativo.jpg"
     },
     {
       "titulo": "Responsabilidade Civil do Estado",
@@ -1434,7 +1472,8 @@
             "Em regra subjetiva (culpa anônima / falta do serviço), salvo custódia (presos)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_administrativo.jpg"
     },
     {
       "titulo": "Nova Lei de Licitações (Lei nº 14.133/2021)",
@@ -1469,7 +1508,8 @@
             "Regra atual: Julgamento ANTES da Habilitação!"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_administrativo.jpg"
     }
   ],
   "Legislação, APH e Bombeiros": [
@@ -1506,7 +1546,8 @@
             "Concurso público de provas ou provas e títulos; autonomia estadual complementar"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_bombeiros.jpg"
     },
     {
       "titulo": "Teoria do Fogo & Classes de Incêndio",
@@ -1542,7 +1583,8 @@
             "D: metais pirofóricos (pó especial) | K: óleos/gorduras de cozinha"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_bombeiros.jpg"
     },
     {
       "titulo": "APH — Avaliação Primária XABCDE (PHTLS)",
@@ -1577,7 +1619,8 @@
             "Escala de Coma de Glasgow (3 a 15) + pupilas | Prevenir hipotermia"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_bombeiros.jpg"
     },
     {
       "titulo": "RCP de Alta Qualidade & Uso do DEA",
@@ -1612,7 +1655,8 @@
             "Reconhecimento rápido → RCP imediata → DEA → Suporte Avançado"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_bombeiros.jpg"
     },
     {
       "titulo": "Direito Penal Militar — Conceitos Essenciais",
@@ -1647,7 +1691,8 @@
             "Inquérito Policial Militar: apuração sumária (prazo 20d preso / 40d+20 solto)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_bombeiros.jpg"
     }
   ],
   "Específicas Estaduais (AL, PR, BA, ES, MG, RJ, SP, SC, DF)": [
@@ -1684,7 +1729,8 @@
             "Reduz atrito (óleo) e evita superaquecimento (fluido refrigerante)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_estaduais.jpg"
     },
     {
       "titulo": "ECA — Lei nº 8.069/1990 (Forte no CBM-PR)",
@@ -1719,7 +1765,8 @@
             "Órgão permanente, autônomo e NÃO jurisdicional"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_estaduais.jpg"
     },
     {
       "titulo": "Igualdade Racial e de Gênero (Obrigatória CBM-BA)",
@@ -1754,7 +1801,8 @@
             "Art. 3º IV (promover o bem de todos sem preconceito) e Art. 5º XLII"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_estaduais.jpg"
     },
     {
       "titulo": "História & Geografia Regionais (AL, PR, BA, ES, DF)",
@@ -1789,7 +1837,8 @@
             "ES: vocação portuária e Região Serrana | DF: RIDE e Brasília (1960)"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_estaduais.jpg"
     },
     {
       "titulo": "Estratégia das Bancas (Cebraspe, VUNESP, IDECAN, FCC, AOCP)",
@@ -1824,7 +1873,8 @@
             "Foco em texto, concordância, reescrita e legislação literal"
           ]
         }
-      ]
+      ],
+      "img": "img/mapas/mapa_estaduais.jpg"
     }
   ]
 }
