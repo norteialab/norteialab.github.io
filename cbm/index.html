@@ -397,6 +397,25 @@
       ]
     };
 
+    const TAF_VIDEOS = {
+      barra_M: { id: 'a4oaWp5aHLo', titulo: 'Execução correta: Barra Fixa Masculina (Pronação)' },
+      barra_F: { id: 'eMhBoc40IDA', titulo: 'Execução correta: Isometria Feminina na Barra' },
+      flexao: { id: 'w6oFIbFKKFo', titulo: 'Execução correta: Flexão de Braços TAF' },
+      abdominal: { id: '1VnmNj1qmjU', titulo: 'Execução correta: Abdominal Remador TAF' },
+      corrida: { id: '2XyH50syHFQ', titulo: 'Estratégia: Corrida 12 min / 2.400m TAF' },
+      corrida2400: { id: '2XyH50syHFQ', titulo: 'Estratégia: Corrida 2.400m TAF' },
+      cooper: { id: '2XyH50syHFQ', titulo: 'Estratégia: Teste de Cooper (12 min)' },
+      vel50: { id: 'VsmG1woY1RE', titulo: 'Execução correta: Corrida de Velocidade (50m)' },
+      vel300: { id: 'VsmG1woY1RE', titulo: 'Técnica: Corrida de Velocidade (TAF)' },
+      shuttle: { id: 'bqRJQcniysw', titulo: 'Guia Completo: Shuttle-Run (Blocos) TAF' },
+      sugado: { id: 'W_84-FdbH00', titulo: 'Execução correta: Meio-Sugado / Apoio 4 Tempos' },
+      natacao: { id: 'GU_RIR-HV9k', titulo: 'Demonstração: Natação TAF Bombeiros' },
+      natacao100: { id: 'GU_RIR-HV9k', titulo: 'Demonstração: Natação 100m TAF Bombeiros' },
+      natacao_mar: { id: 'hDB5X2AbV0w', titulo: 'Técnica: Natação no Mar / Águas Abertas' },
+      resgate: { id: 'mzrPT7B4xA8', titulo: 'Simulação de Resgate TAF — CBM-PR' },
+      the: { id: 'zpMiBc6s5T0', titulo: 'THE: Transposição de Ambiente Confinado (CBM)' }
+    };
+
     const CHARLIE_MIKE = [
       { t: 'Constância vence intensidade', p: 'Estudar 2 horas todo dia por 90 dias supera estudar 10 horas em um domingo e parar na terça-feira.' },
       { t: 'Caderno de Erros é ouro', p: 'Cada questão errada hoje no simulado gratuito é uma questão a menos que vai te eliminar no dia da prova.' },
@@ -863,6 +882,40 @@
         pDesc.style.cssText = 'font-size:0.81rem;color:var(--muted);';
 
         card.append(top, pDesc, inp);
+
+        const vid = TAF_VIDEOS[`${t.id}_${sexo}`] || TAF_VIDEOS[t.id];
+        if (vid) {
+          const vidWrap = el('div');
+          vidWrap.style.marginTop = '9px';
+          const btnRow = el('div');
+          btnRow.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;align-items:center;';
+          const toggleBtn = el('button', 'btn btn-outline btn-sm', `▶️ Ver execução correta`);
+          toggleBtn.type = 'button';
+          const ytLink = el('a', '', 'Abrir no YouTube ↗');
+          ytLink.href = `https://www.youtube.com/watch?v=${vid.id}`;
+          ytLink.target = '_blank'; ytLink.rel = 'noopener noreferrer';
+          ytLink.style.cssText = 'font-size:0.75rem;color:#fcd34d;text-decoration:none;font-weight:700;';
+          const playerBox = el('div');
+          playerBox.style.cssText = 'display:none;margin-top:8px;border-radius:10px;overflow:hidden;border:1px solid var(--border);aspect-ratio:16/9;background:#000;';
+          toggleBtn.onclick = () => {
+            const open = playerBox.style.display === 'none';
+            if (open && !playerBox.firstChild) {
+              const ifr = document.createElement('iframe');
+              ifr.src = `https://www.youtube-nocookie.com/embed/${vid.id}`;
+              ifr.title = vid.titulo;
+              ifr.style.cssText = 'width:100%;height:100%;border:0;';
+              ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+              ifr.allowFullscreen = true;
+              playerBox.append(ifr);
+            }
+            playerBox.style.display = open ? 'block' : 'none';
+            toggleBtn.textContent = open ? '✕ Fechar vídeo' : '▶️ Ver execução correta';
+          };
+          btnRow.append(toggleBtn, ytLink);
+          vidWrap.append(btnRow, playerBox);
+          card.append(vidWrap);
+        }
+
         applyCardState();
         grid.append(card);
       });
