@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://norteialab.github.io/sitemap.xml
+Sitemap: https://norteialab.github.io/sitemap_hub.xml
