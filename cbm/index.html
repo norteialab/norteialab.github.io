@@ -1,496 +1,1190 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Guia estadual de concursos dos Bombeiros Militares, enxoval, TAF e simulado de base nacional.">
-  <meta name="theme-color" content="#0b0d0c">
-  <title>NorteiaLab — Guia Estadual</title>
-  <link rel="icon" type="image/jpeg" href="../img/logo_norteialab.jpg">
-  <link rel="apple-touch-icon" href="../img/logo_norteialab.jpg">
-  <link rel="preload" as="image" href="../img/hero_militar_tatico.jpg" fetchpriority="high">
-  <link rel="stylesheet" href="../estilo.css?v=20261221d">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NorteiaLab — Portal Preparatório Estadual CBM</title>
+  <meta name="description" content="Portal preparatório completo no padrão NorteiaLab: Praça e Oficial, Edital Verticalizado 24h/7d/30d, Simulado, Mapas Mentais, Redação, TAF e Enxoval Tático." />
+  <meta name="theme-color" content="#0c0e13" />
+  <link rel="icon" type="image/jpeg" href="../img/logo_norteialab.jpg" />
+  <link rel="apple-touch-icon" href="../img/logo_norteialab.jpg" />
+  <link rel="preload" as="image" href="../img/hero_militar_tatico.jpg" fetchpriority="high" />
+  <link rel="stylesheet" href="./portal.css?v=20261221e" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
   <script src="./simulado.js" defer></script>
   <script src="./simulado_cebraspe.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap header-content">
-      <a class="brand" href="../" data-event="navegacao" data-uf="BR" data-destination="radar" style="display:inline-flex;align-items:center;gap:10px"><img src="../img/logo_norteialab.jpg" alt="NorteiaLab" width="32" height="32" style="border-radius:50%;object-fit:cover">Norteia<span>Lab</span></a>
-      <a class="header-link" href="../#busca" data-event="navegacao" data-uf="BR" data-destination="busca">Todos os estados</a>
-    </div>
-  </header>
-  <section class="hero sub-hero" aria-labelledby="titulo">
-    <div class="wrap hero-content">
-      <p class="edition" id="edicao">Panorama de dezembro de 2026</p>
-      <h1 id="titulo">Guia estadual</h1>
-      <p class="hero-detail" id="subtitulo">Enxoval, simulado e guia do TAF</p>
-    </div>
-  </section>
-  <main class="wrap">
-    <p id="carregamento" role="status">Carregando guia estadual…</p>
-    <noscript><p>Ative o JavaScript para abrir o guia estadual.</p></noscript>
-    <div id="portal" hidden>
-      <div id="seletor-cargo" class="panel-box cargo-panel">
-        <div class="cargo-controls" role="group" aria-label="Cargo em foco">
-          <button class="chip" type="button" data-cargo="praca" aria-pressed="false">Praça (Soldado)</button>
-          <button class="chip" type="button" data-cargo="oficial" aria-pressed="false">Oficial (CFO)</button>
-        </div>
-        <p id="cargo-resumo" class="muted" role="status"></p>
+  <!-- MOBILE TOPBAR -->
+  <div class="mobile-bar">
+    <button class="menu-btn" id="btnMenuMobile" type="button">☰ Menu</button>
+    <strong id="mobileTitle" style="font-size:0.9rem;">NorteiaLab • CBM</strong>
+    <button class="btn btn-gold btn-sm" type="button" onclick="goView('kit')">Kit PDF</button>
+  </div>
+  <div class="overlay" id="overlay"></div>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="../" data-event="navegacao" data-destination="radar">
+      <img class="brand-logo" src="../img/logo_norteialab.jpg" alt="NorteiaLab" width="38" height="38" />
+      <div>
+        <div class="brand-title" id="brandTitle">CBM 2027</div>
+        <div class="brand-sub" id="brandSub">Portal NorteiaLab</div>
       </div>
-      <section class="daily" aria-labelledby="daily-title" hidden>
-        <h2 id="daily-title">Itens do Dia</h2>
-        <div class="daily-scroll"></div>
-      </section>
-      <p class="notice">Confirme o edital e a Nota de Matrícula oficiais antes de treinar para os índices exigidos ou comprar itens. O portal pode receber comissão por compras feitas pelos links de afiliados.</p>
-      <section id="materiais" class="panel-box materiais" aria-labelledby="materiais-titulo" hidden>
-        <h2 id="materiais-titulo">Material Completo em PDF (Kit + Redação)</h2>
-        <div id="materiais-links" class="materiais-links"></div>
-      </section>
-      <div class="tabs" role="tablist" aria-label="Seções do guia estadual">
-        <button class="tab" type="button" id="tab-enxoval" role="tab" aria-controls="enxoval" aria-selected="false" tabindex="-1">Enxoval Específico do Estado</button>
-        <button class="tab" type="button" id="tab-edital" role="tab" aria-controls="edital" aria-selected="false" tabindex="-1">Edital Verticalizado</button>
-        <button class="tab" type="button" id="tab-simulado" role="tab" aria-controls="simulado" aria-selected="false" tabindex="-1">Simulado Base Nacional (10 questões)</button>
-        <button class="tab" type="button" id="tab-guia" role="tab" aria-controls="guia" aria-selected="false" tabindex="-1">Guia TAF &amp; Status do Concurso</button>
-      </div>
-      <section class="tab-panel" id="enxoval" role="tabpanel" aria-labelledby="tab-enxoval" tabindex="0" hidden>
-        <div class="panel-box official-standard">
-          <h2 id="padrao-titulo">Quadro de Padrão Oficial</h2>
-          <p class="muted">Referências do levantamento editorial. Confirme o padrão e as quantidades na Nota de Matrícula oficial do seu curso.</p>
-          <dl class="facts" id="padrao"></dl>
-          <ul id="particularidades" hidden></ul>
-        </div>
-        <p id="enxoval-storage" role="status" hidden></p>
-        <p id="catalogo-status" role="status">Carregando catálogo…</p>
-        <p class="muted" id="catalogo-info" hidden>Compare Econômico e Pro. As faixas de preço são estimativas do catálogo. Quando falta uma oferta Pro, a seleção usa links de busca.</p>
-        <div id="catalogo"></div>
-      </section>
-      <section class="tab-panel" id="edital" role="tabpanel" aria-labelledby="tab-edital" tabindex="0" hidden>
-        <h2 id="edital-titulo">Edital Verticalizado</h2>
-        <p id="edital-contexto" class="muted" role="status">Carregando roteiro de estudos…</p>
-        <p class="notice">As marcações indicam prioridades de estudo. Confira o conteúdo do seu cargo no edital oficial e nas retificações da banca.</p>
-        <a id="edital-referencia" class="action" hidden>Consultar referência oficial</a>
-        <div id="edital-cronograma" class="panel-box official-standard" hidden></div>
-        <div id="edital-progresso" class="panel-box" hidden>
-          <p id="edital-contagem" role="status"></p>
-          <progress id="edital-barra" aria-label="Progresso do edital" value="0"></progress>
-          <p id="edital-storage" class="notice" role="status" hidden></p>
-        </div>
-        <div id="edital-disciplinas"></div>
-      </section>
-      <section class="tab-panel quiz" id="simulado" role="tabpanel" aria-labelledby="tab-simulado" tabindex="0" hidden>
-        <h2 id="simulado-titulo">Simulado Base Nacional</h2>
-        <p id="simulado-banca" class="badge" hidden></p>
-        <p id="simulado-intro" class="muted">Questões autorais de Português, RLM, Matemática, Física e Direito Constitucional. Consulte o conteúdo programático do edital oficial.</p>
-        <div id="simulado-cronograma" class="panel-box official-standard" hidden></div>
-        <p id="placar" class="notice" role="status"></p>
-        <div id="questoes"></div>
-        <button id="refazer" class="action" type="button">Refazer simulado</button>
-      </section>
-      <section class="tab-panel" id="guia" role="tabpanel" aria-labelledby="tab-guia" tabindex="0" hidden>
-        <article class="panel-box">
-          <h2>Status do concurso</h2>
-          <p id="resumo"></p>
-          <dl class="facts" id="dados-estado"></dl>
-          <a class="action primary" id="portal-pe" href="/simulado-cbm-pe-2027/" data-event="navegacao" data-destination="portal_pe" hidden>Abrir Portal Completo do CBM-PE</a>
-        </article>
-        <h2>Checklist de preparação para o TAF</h2>
-        <p class="muted">Use os lembretes para revisar o protocolo. Confirme no edital quais testes, distâncias, índices e formas de execução se aplicam ao cargo.</p>
-        <p id="taf-storage" role="status" hidden></p>
-        <div class="taf-grid">
-          <div class="panel-box"><label><input type="checkbox" value="corrida">Corrida de 2.400 m</label><p class="muted">Confira tempo, percurso, forma de largada e regras de aferição.</p></div>
-          <div class="panel-box"><label><input type="checkbox" value="barra">Barra fixa</label><p class="muted">Confira pegada, posição inicial e critérios para validar a execução.</p></div>
-          <div class="panel-box"><label><input type="checkbox" value="natacao">Natação</label><p class="muted">Confira distância, estilo permitido, saída e regras de virada.</p></div>
-          <div class="panel-box"><label><input type="checkbox" value="abdominal">Abdominal</label><p class="muted">Confira posição, tempo e critérios para validar as repetições.</p></div>
-        </div>
-      </section>
+    </a>
+
+    <a class="back-radar" href="../">← Radar dos 27 CBMs</a>
+
+    <div class="nav-group-label" style="padding-top:2px;">Seu Cargo (Muda Edital &amp; Enxoval)</div>
+    <div class="cargo-box" role="group" aria-label="Selecionar cargo">
+      <button type="button" class="cargo-btn active" id="btnCargoPraca" data-cargo="praca">Praça (Sd)</button>
+      <button type="button" class="cargo-btn" id="btnCargoOficial" data-cargo="oficial">Oficial (CFO)</button>
     </div>
+
+    <div class="nav-group-label">Orientação</div>
+    <button class="nav-item active" data-view="inicio" type="button"><span>🏠 Início &amp; Painel</span></button>
+    <button class="nav-item" data-view="edital" type="button"><span>✅ Edital &amp; Revisões</span><span class="nav-badge" id="badgeEdital">0%</span></button>
+    <button class="nav-item" data-view="cronograma" type="button"><span>📅 Cronograma</span></button>
+    <button class="nav-item" data-view="mapas" type="button"><span>🧠 Mapas Mentais</span><span class="nav-badge" id="badgeMapas">0</span></button>
+
+    <div class="nav-group-label">Prática de Prova</div>
+    <button class="nav-item" data-view="simulado" type="button"><span>🎯 Simulado &amp; Questões</span><span class="nav-badge" id="badgeQ">0</span></button>
+    <button class="nav-item" data-view="provas" type="button"><span>📄 Editais &amp; Provas</span></button>
+    <button class="nav-item" data-view="redacao" type="button"><span>✍️ Redação</span></button>
+    <button class="nav-item" data-view="taf" type="button"><span>🏃 Simulador TAF</span><span class="nav-badge" id="badgeTaf">0</span></button>
+    <button class="nav-item" data-view="enxoval" type="button"><span>🎒 Enxoval Tático</span><span class="nav-badge" id="badgeEnxoval">68</span></button>
+    <button class="nav-item" data-view="flashcards" type="button"><span>⚡ Flashcards</span></button>
+    <button class="nav-item" data-view="charliemike" type="button"><span>🔥 Charlie Mike</span></button>
+
+    <button class="nav-item cta-nav" data-view="kit" id="navCtaKit" type="button">📘 Kit Completo + Redação</button>
+
+    <div class="sidebar-footer">
+      Suporte oficial:<br />
+      <strong style="color:#d1d5db;">contato.norteialab@gmail.com</strong>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <!-- 1. INÍCIO & PAINEL -->
+    <section class="view active" id="view-inicio">
+      <div class="hero-banner">
+        <span class="hero-badge" id="heroBadge">NORTEIALAB • CARREGANDO...</span>
+        <h1 id="heroHeadline">Portal Preparatório Estadual</h1>
+        <p id="heroDesc">Carregando dados oficiais do concurso...</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+          <button class="btn btn-primary" type="button" onclick="goView('edital')">✅ Abrir Edital 24h/7d/30d</button>
+          <button class="btn btn-gold" type="button" onclick="goView('simulado')">🎯 Fazer Simulado Grátis</button>
+          <button class="btn btn-outline" type="button" onclick="goView('taf')">🏃 Simular TAF</button>
+        </div>
+      </div>
+
+      <!-- RESUMO DO CARGO ATIVO -->
+      <div class="card" id="cardCargoInfo" style="border-left:4px solid var(--gold);">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:6px;">
+          <span class="pill pill-gold" id="cargoPill">CARGO SELECIONADO</span>
+          <span style="font-size:0.8rem;color:var(--muted);" id="cargoMeta"></span>
+        </div>
+        <h3 id="cargoTitulo" style="margin-bottom:5px;">Praça (Soldado)</h3>
+        <p id="cargoDiferencial" style="font-size:0.88rem;color:#d1d5db;"></p>
+      </div>
+
+      <!-- 4 KPI CARDS -->
+      <div class="grid-4" style="margin-bottom:18px;">
+        <div class="stat-card">
+          <div class="stat-lbl" id="kpi1Lbl">Status / Prova</div>
+          <div class="stat-val" style="color:var(--gold)" id="kpi1Val">--</div>
+          <div class="stat-sub" id="kpi1Sub">panorama 2026/2027</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-lbl">Edital Estudado</div>
+          <div class="stat-val" style="color:var(--green)" id="kpiEditalVal">0%</div>
+          <div class="stat-sub" id="kpiEditalSub">tópicos marcados (salvo)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-lbl">Seus Acertos</div>
+          <div class="stat-val" style="color:var(--blue)" id="kpiAcertosVal">0 / 0</div>
+          <div class="stat-sub">questões comentadas</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-lbl">Ponto Crítico</div>
+          <div class="stat-val" style="color:#fca5a5;font-size:1.15rem;" id="kpi4Val">TAF</div>
+          <div class="stat-sub" id="kpi4Sub">caráter eliminatório</div>
+        </div>
+      </div>
+
+      <!-- MOTIVAÇÃO DIÁRIA -->
+      <div class="card" style="background:linear-gradient(135deg, rgba(220,38,38,0.16), rgba(22,25,34,0.95));border-color:rgba(245,158,11,0.4);">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:6px;">
+          <span class="pill pill-gold">🔥 MOTIVAÇÃO DO DIA</span>
+          <span style="font-size:0.76rem;color:var(--muted);">Disciplina gera aprovação</span>
+        </div>
+        <h2 id="motivTitulo" style="font-size:1.15rem;margin-bottom:5px;color:#fff;"></h2>
+        <p id="motivTexto" style="font-size:0.88rem;color:#e5e7eb;"></p>
+      </div>
+
+      <!-- MAPA RÁPIDO DAS DISCIPLINAS -->
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+          <div>
+            <h3 id="inicioDiscTitulo">Disciplinas do Cargo Selecionado</h3>
+            <p style="color:var(--muted);font-size:0.85rem;">Alternar entre Praça e Oficial na barra lateral atualiza automaticamente a matriz de matérias.</p>
+          </div>
+          <button class="btn btn-outline btn-sm" type="button" onclick="goView('edital')">Abrir Edital Completo →</button>
+        </div>
+        <div class="grid-3" id="gridInicioDisciplinas"></div>
+      </div>
+    </section>
+
+    <!-- 2. EDITAL VERTICALIZADO & REVISÕES 24H/7D/30D -->
+    <section class="view" id="view-edital">
+      <div class="page-head">
+        <div>
+          <h1 id="editalTitulo">Edital Verticalizado &amp; Revisões 24h / 7d / 30d</h1>
+          <p id="editalSub">Marque os tópicos estudados e controle suas revisões espaçadas. Tudo fica salvo automaticamente no seu navegador.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-outline btn-sm" type="button" id="btnEditalReset">Limpar marcações</button>
+        </div>
+      </div>
+      <div id="editalLista"></div>
+    </section>
+
+    <!-- 3. CRONOGRAMA DE ESTUDO -->
+    <section class="view" id="view-cronograma">
+      <div class="page-head">
+        <div>
+          <h1>Cronograma Semanal Adaptativo</h1>
+          <p>Gerado automaticamente com as matérias reais do cargo escolhido (<strong id="cronCargoLbl">Praça</strong>) + blocos de TAF e Revisão.</p>
+        </div>
+        <div>
+          <label style="font-size:0.82rem;color:var(--muted);margin-right:6px;">Horas/dia:</label>
+          <select id="cronHoras">
+            <option value="2">2h / dia (Quem trabalha)</option>
+            <option value="4" selected>4h / dia (Padrão competitivo)</option>
+            <option value="6">6h / dia (Reta Final intensiva)</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid-2" id="cronogramaGrid"></div>
+    </section>
+
+    <!-- 4. MAPAS MENTAIS -->
+    <section class="view" id="view-mapas">
+      <div class="page-head">
+        <div>
+          <h1>Mapas Mentais &amp; Bizus da Banca</h1>
+          <p>Síntese visual direta ao ponto do que mais cai neste concurso.</p>
+        </div>
+      </div>
+      <div class="grid-2" id="mapasGrid"></div>
+    </section>
+
+    <!-- 5. SIMULADO & QUESTÕES -->
+    <section class="view" id="view-simulado">
+      <div class="page-head">
+        <div>
+          <h1 id="simTitulo">Simulado Comentado</h1>
+          <p id="simSub">Treine com correção imediata e comentário fundamentado. Cada acerto soma +15 pts no Ranking!</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <span class="pill pill-gold" id="simTimer">⏱️ 00:00</span>
+          <span class="pill pill-green" id="simPlacar">Acertos: 0 / 0</span>
+          <button class="btn btn-outline btn-sm" type="button" id="btnRefazerSim">Refazer Simulado</button>
+        </div>
+      </div>
+      <div id="simAviso" class="card" style="border-left:4px solid var(--red);display:none;"></div>
+      <div id="simLista"></div>
+    </section>
+
+    <!-- 6. EDITAIS & PROVAS ANTERIORES -->
+    <section class="view" id="view-provas">
+      <div class="page-head">
+        <div>
+          <h1>Editais Oficiais &amp; Provas de Referência</h1>
+          <p>Links oficiais das bancas e corporações para conferência de datas, anexos e provas passadas.</p>
+        </div>
+      </div>
+      <div class="grid-2" id="provasGrid"></div>
+    </section>
+
+    <!-- 7. REDAÇÃO / DISCURSIVA -->
+    <section class="view" id="view-redacao">
+      <div class="page-head">
+        <div>
+          <h1>Guia de Redação &amp; Temas Exclusivos</h1>
+          <p id="redFormato">Estrutura e temas inéditos direcionados à realidade operacional do estado.</p>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:8px;">Critérios decisivos da banca</h3>
+        <ul id="redCriterios" style="padding-left:18px;font-size:0.89rem;color:#d1d5db;display:grid;gap:6px;"></ul>
+      </div>
+      <div class="grid-3" id="redTemasGrid"></div>
+    </section>
+
+    <!-- 8. SIMULADOR TAF -->
+    <section class="view" id="view-taf">
+      <div class="page-head">
+        <div>
+          <h1 id="tafTitulo">Simulador Oficial do TAF</h1>
+          <p id="tafResumo">Insira suas marcas atuais e descubra imediatamente onde você já está APTO e onde precisa evoluir.</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <label style="font-size:0.84rem;color:var(--muted);font-weight:700;">Modalidade:</label>
+          <select id="tafSexo">
+            <option value="M">Masculino</option>
+            <option value="F">Feminino</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <div>
+          <span class="pill pill-gold" style="margin-bottom:5px;">Diagnóstico Físico (Salvo no Navegador)</span>
+          <h3 id="tafStatusGeral">Preencha suas marcas abaixo para calcular seu resultado</h3>
+          <p id="tafObsDia" style="color:var(--muted);font-size:0.85rem;margin-top:4px;"></p>
+        </div>
+        <button class="btn btn-outline btn-sm" type="button" id="btnLimparTaf">Limpar Marcas</button>
+      </div>
+
+      <div class="grid-2" id="tafGrid"></div>
+    </section>
+
+    <!-- 9. ENXOVAL TÁTICO -->
+    <section class="view" id="view-enxoval">
+      <div class="page-head">
+        <div>
+          <h1 id="enxTitulo">Enxoval Tático &amp; Nota de Matrícula</h1>
+          <p>Quadro oficial do estado + lista completa com 68 itens, imagens reais, guia <em>"O que observar ao comprar"</em> e comparação Mercado Livre / Amazon / Shopee.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <select id="filtroEnxStatus">
+            <option value="">Todos os itens</option>
+            <option value="comprar">Só o que falta comprar</option>
+            <option value="tenho">Só o que já separei</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card" style="border-left:4px solid var(--gold);">
+        <h3 id="padraoTitulo" style="margin-bottom:8px;">Quadro de Padrão Oficial do Estado</h3>
+        <div class="grid-3" id="padraoGrid" style="margin-bottom:10px;"></div>
+        <p id="enxNotaCargo" style="font-size:0.86rem;color:#fcd34d;background:var(--gold-soft);padding:10px 12px;border-radius:9px;"></p>
+      </div>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;" id="enxCatFiltros"></div>
+      <div class="grid-3" id="enxGrid"></div>
+    </section>
+
+    <!-- 10. FLASHCARDS -->
+    <section class="view" id="view-flashcards">
+      <div class="page-head">
+        <div>
+          <h1>Flashcards de Memorização Ativa</h1>
+          <p>Clique no cartão para revelar a resposta e a dica de memória (+5 pts no Ranking por revisão).</p>
+        </div>
+      </div>
+      <div class="grid-2" id="flashGrid"></div>
+    </section>
+
+    <!-- 11. CHARLIE MIKE -->
+    <section class="view" id="view-charliemike">
+      <div class="page-head">
+        <div>
+          <h1>🔥 Charlie Mike — Continue na Missão</h1>
+          <p>Princípios práticos de disciplina para quem estuda e treina para o TAF todos os dias.</p>
+        </div>
+      </div>
+      <div class="grid-2" id="cmGrid"></div>
+    </section>
+
+    <!-- 12. KIT COMPLETO + REDAÇÃO (KIWIFY) -->
+    <section class="view" id="view-kit">
+      <div class="page-head">
+        <div>
+          <h1 id="kitTitulo">Material Completo em PDF</h1>
+          <p>Organize sua reta final com cadernos prontos para impressão e envio imediato via Kiwify.</p>
+        </div>
+      </div>
+      <div class="grid-2" id="kitGrid"></div>
+    </section>
+
+    <footer class="portal-footer">
+      NorteiaLab · Portal editorial independente (não vinculado oficialmente às corporações). Confira sempre datas e requisitos no edital oficial.<br />
+      Como Associado da Amazon e parceiro afiliado, o NorteiaLab recebe comissão por compras qualificadas.
+    </footer>
   </main>
-  <footer class="site-footer"><div class="wrap">NorteiaLab · Guia editorial de concursos · Como Associado da Amazon e parceiro afiliado, o NorteiaLab recebe comissão por compras qualificadas.</div></footer>
+
+  <!-- RIGHT RAIL (RANKING + OFERTAS DO DIA + OPT-IN SELF-ATTRIBUTION) -->
+  <aside class="right-rail">
+    <!-- RANKING -->
+    <div class="rail-card">
+      <div class="rail-title">
+        <span>🏆 Pelotão de Constância</span>
+        <span class="pill pill-gold" id="meusPontos">0 pts</span>
+      </div>
+      <div id="rankingLista"></div>
+      <div class="pts-legend">
+        +10 pts por tópico do Edital • +15 pts por acerto no Simulado • +5 pts por Flashcard revisado.
+      </div>
+    </div>
+
+    <!-- CAPTURA OPT-IN + SELF-ATTRIBUTION -->
+    <div class="rail-card" style="border-color:rgba(245,158,11,0.4);">
+      <div class="rail-title">
+        <span>📩 Avisos do Edital</span>
+        <span class="pill pill-green">Grátis</span>
+      </div>
+      <p style="font-size:0.78rem;color:var(--muted);margin-bottom:9px;">
+        Receba atualizações de banca, datas de prova e simulados novos deste CBM.
+      </p>
+      <form class="optin-form" id="formOptin" action="https://formsubmit.co/contato.norteialab@gmail.com" method="POST">
+        <input type="hidden" name="_subject" id="optinSubject" value="Novo inscrito NorteiaLab" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="uf_cargo" id="optinUfCargo" value="" />
+        <input type="email" name="email" id="optinEmail" placeholder="Seu melhor e-mail" required />
+        <select name="origem" id="optinOrigem" required aria-label="Onde você nos conheceu?">
+          <option value="">Onde você nos conheceu?</option>
+          <option value="youtube">YouTube (@norteiabombeiros)</option>
+          <option value="tiktok">TikTok</option>
+          <option value="instagram">Instagram</option>
+          <option value="kwai">Kwai</option>
+          <option value="google">Busca no Google</option>
+          <option value="grupo_telegram_whats">Grupo Telegram / WhatsApp</option>
+          <option value="facebook_reddit">Facebook / Reddit</option>
+          <option value="indicacao">Indicação de amigo</option>
+        </select>
+        <button type="submit" class="btn btn-gold btn-sm" style="width:100%;">Quero receber alertas</button>
+        <p id="optinMsg" style="font-size:0.75rem;color:#86efac;display:none;"></p>
+      </form>
+    </div>
+
+    <!-- ITENS DO DIA (AFILIADOS) -->
+    <div class="rail-card">
+      <div class="rail-title">
+        <span>🛒 Destaques TAF &amp; Enxoval</span>
+        <button class="btn btn-outline btn-sm" type="button" style="padding:3px 7px;font-size:0.7rem;" onclick="goView('enxoval')">Ver 68</button>
+      </div>
+      <div id="railOfertas"></div>
+    </div>
+  </aside>
 
   <script>
-    const tabs = [...document.querySelectorAll('[role=tab]')];
     const params = new URLSearchParams(location.search);
-    const requested = params.get('uf')?.trim().toUpperCase();
-    const status = document.querySelector('#carregamento');
-    const select = (id) => document.getElementById(id);
+    const requestedUf = (params.get('uf') || 'AL').toUpperCase();
+    let currentState = null;
+    let portalData = null;
+    let fallbackEdital = null;
+    let kiwifyData = null;
+    let catalogData = null;
+    let stateQuestions = [];
+    let currentCargo = localStorage.getItem(`norteia_cargo_${requestedUf}`) || 'praca';
+    let currentEnxCat = 'destaques';
+    let simTimerInterval = null;
+    let simSeconds = 0;
 
-    function element(tag, className = '', text) {
-      const node = document.createElement(tag);
-      if (className) node.className = className;
-      if (text != null) node.textContent = text;
-      return node;
+    const DEFAULT_TAF = {
+      resumo: 'Referência nacional de índices físicos para concursos de Bombeiro Militar (confira sempre as regras do edital oficial vigente do estado).',
+      observacao_dia: 'Providencie atestado médico cardiológico atualizado dentro do prazo do edital e treine todos os movimentos no padrão técnico filmado.',
+      testes: [
+        { id: 'barra', nome: 'Barra Fixa', unidade_m: 'rep', unidade_f: 'seg', tipo_m: 'min', tipo_f: 'min', meta_m: 5, meta_f: 15, desc_m: 'Dinâmica — referência 5 repetições', desc_f: 'Isometria — referência 15 segundos' },
+        { id: 'abdominal', nome: 'Abdominal Remador (1 min)', unidade_m: 'rep', unidade_f: 'rep', tipo_m: 'min', tipo_f: 'min', meta_m: 32, meta_f: 26, desc_m: 'Referência 32 repetições em 60s', desc_f: 'Referência 26 repetições em 60s' },
+        { id: 'corrida', nome: 'Corrida 2.400m', unidade_m: 'min', unidade_f: 'min', tipo_m: 'max', tipo_f: 'max', meta_m: 12.0, meta_f: 14.0, desc_m: 'Referência máx. 12,0 min (em min decimais)', desc_f: 'Referência máx. 14,0 min (em min decimais)' },
+        { id: 'natacao', nome: 'Natação 50m / 100m', unidade_m: 'seg', unidade_f: 'seg', tipo_m: 'max', tipo_f: 'max', meta_m: 60, meta_f: 75, desc_m: 'Referência 50m em até 60s', desc_f: 'Referência 50m em até 75s' }
+      ]
+    };
+
+    const CHARLIE_MIKE = [
+      { t: 'Constância vence intensidade', p: 'Estudar 2 horas todo dia por 90 dias supera estudar 10 horas em um domingo e parar na terça-feira.' },
+      { t: 'Caderno de Erros é ouro', p: 'Cada questão errada hoje no simulado gratuito é uma questão a menos que vai te eliminar no dia da prova.' },
+      { t: 'O TAF reprova quem só lê PDF', p: 'Comece barra, corrida e natação hoje. Ninguém ganha resistência em 15 dias após o resultado da objetiva.' },
+      { t: 'Revisão 24h / 7d / 30d', p: 'Sem revisão espaçada, o cérebro descarta até 70% do conteúdo em uma semana. Use os botões do Edital Verticalizado.' },
+      { t: 'Padrão de caserna começa antes', p: 'Organização de horários, sono regulado e disciplina silenciosa já moldam o futuro Bombeiro Militar.' },
+      { t: 'Foco na banca do seu Estado', p: 'Cebraspe, IDECAN, FCC e AOCP cobram o mesmo assunto de formas bem diferentes. Treine no estilo da sua banca.' }
+    ];
+
+    const MOTIVACOES = [
+      { t: 'Enquanto muitos esperam o edital sair, você já está na frente.', p: 'Cada tópico marcado no edital e cada treino físico de hoje constrói sua margem de segurança na classificação.' },
+      { t: 'A farda não escolhe o mais inteligente — escolhe o mais constante.', p: 'Faça o bloco de questões de hoje, revise 3 flashcards e cumpra seu treino de TAF sem negociar com a preguiça.' },
+      { t: 'Disciplina é fazer o que precisa ser feito mesmo sem vontade.', p: 'Feche o ciclo de revisão 24h/7d/30d e mantenha seu nome subindo no Pelotão de Constância.' }
+    ];
+
+    function el(tag, cls, text) {
+      const n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (text !== undefined) n.textContent = text;
+      return n;
     }
 
-    function activate(tab, track = false) {
-      for (const button of tabs) {
-        const active = button === tab;
-        button.setAttribute('aria-selected', String(active));
-        button.tabIndex = active ? 0 : -1;
-        select(button.getAttribute('aria-controls')).hidden = !active;
-      }
-      if (track) gtag('event', 'navegacao', { uf: tab.dataset.uf, destino: tab.getAttribute('aria-controls') });
+    function goView(name) {
+      document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === `view-${name}`));
+      document.querySelectorAll('.nav-item[data-view]').forEach(b => b.classList.toggle('active', b.dataset.view === name));
+      document.getElementById('sidebar').classList.remove('open');
+      document.getElementById('overlay').classList.remove('open');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (typeof gtag === 'function') gtag('event', 'ver_aba_portal', { uf: currentState?.uf, aba: name, cargo: currentCargo });
     }
 
-    tabs.forEach((tab, index) => {
-      tab.addEventListener('click', () => activate(tab, true));
-      tab.addEventListener('keydown', (event) => {
-        const next = { ArrowLeft: index - 1, ArrowUp: index - 1, ArrowRight: index + 1,
-          ArrowDown: index + 1, Home: 0, End: tabs.length - 1 }[event.key];
-        if (next === undefined) return;
-        event.preventDefault();
-        const target = tabs[(next + tabs.length) % tabs.length];
-        target.focus();
-        activate(target, true);
-      });
+    document.querySelectorAll('.nav-item[data-view]').forEach(b => b.addEventListener('click', () => goView(b.dataset.view)));
+    document.getElementById('btnMenuMobile').addEventListener('click', () => {
+      document.getElementById('sidebar').classList.toggle('open');
+      document.getElementById('overlay').classList.toggle('open');
+    });
+    document.getElementById('overlay').addEventListener('click', () => {
+      document.getElementById('sidebar').classList.remove('open');
+      document.getElementById('overlay').classList.remove('open');
     });
 
-    function facts(target, entries) {
-      for (const [name, value] of Object.entries(entries)) {
-        const fact = element('div', 'fact');
-        fact.append(element('dt', '', name), element('dd', '', value ?? 'A confirmar'));
-        target.append(fact);
-      }
+    function getPoints() {
+      return Number(localStorage.getItem(`norteia_pts_${currentState.uf}`) || 0);
+    }
+    function addPoints(delta) {
+      const next = Math.max(0, getPoints() + delta);
+      localStorage.setItem(`norteia_pts_${currentState.uf}`, String(next));
+      renderRanking();
     }
 
-    function storedChecklist(key) {
-      try {
-        const values = JSON.parse(localStorage.getItem(key));
-        return new Set(Array.isArray(values) ? values : []);
-      } catch {
-        return new Set();
-      }
-    }
-
-    function updateChecklist(key, values, input, id) {
-      input.checked = values.has(id);
-      input.addEventListener('change', () => {
-        if (input.checked) values.add(id);
-        else values.delete(id);
-        try {
-          localStorage.setItem(key, JSON.stringify([...values]));
-        } catch {
-          const message = select(`${key.split('_')[1]}-storage`);
-          message.hidden = false;
-          message.textContent = 'O navegador bloqueou o armazenamento. As marcações valem até fechar ou recarregar a página.';
-        }
+    function renderRanking() {
+      const pts = getPoints();
+      document.getElementById('meusPontos').textContent = `${pts} pts`;
+      const pelotao = [
+        { nome: 'Sd. Guerreiro (Meta)', pts: 420 },
+        { nome: 'Al. Alfa (Foco TAF)', pts: 290 },
+        { nome: 'Cad. Bravo (Revisão)', pts: 180 },
+        { nome: 'Você (NorteiaLab)', pts, me: true },
+        { nome: 'Al. Charlie (Início)', pts: 60 }
+      ].sort((a, b) => b.pts - a.pts);
+      const box = document.getElementById('rankingLista');
+      box.replaceChildren();
+      pelotao.forEach((p, i) => {
+        const row = el('div', `rank-row${p.me ? ' me' : ''}`);
+        row.append(el('span', '', `${i + 1}º ${p.nome}`), el('strong', '', `${p.pts} pts`));
+        box.append(row);
       });
     }
 
-    function displayDate(date) {
-      return date.split('-').reverse().join('/');
+    function getCargoConfig() {
+      if (portalData?.cargos?.[currentCargo]) return portalData.cargos[currentCargo];
+      const baseDisciplinas = fallbackEdital?.disciplinas || {};
+      return {
+        nome: currentCargo === 'oficial' ? 'Oficial (CFO)' : 'Praça (Soldado)',
+        escolaridade: currentState.escolaridade || 'Conforme edital estadual',
+        remuneracao: currentState.remuneracao || 'Conforme tabela estadual',
+        estrutura_prova: currentState.banca ? `Banca ${currentState.banca}` : 'A confirmar no edital oficial',
+        diferencial: currentCargo === 'oficial'
+          ? 'Trilha de Oficial (CFO): priorize Direitos (Constitucional, Administrativo e Militar), Redação Discursiva e gestão operacional.'
+          : 'Trilha de Praça (Soldado): priorize Português, Matemática/RLM, Ciências da Natureza, Legislação Estadual e preparo físico para o TAF.',
+        enxoval_nota_cargo: currentCargo === 'oficial'
+          ? 'No Curso de Formação de Oficiais (CFO), além dos itens de TFM, inclua prancheta, caderneta de campo, organizadores de armário e traje civil sóbrio.'
+          : 'No Curso de Formação de Praças (CFP), priorize tênis amaciado para o TAF, meias anti-bolha, kit de manutenção de coturno e vestuário padrão de TFM.',
+        disciplinas: baseDisciplinas
+      };
     }
 
-    function mountRole(state) {
-      const controls = [...select('seletor-cargo').querySelectorAll('button[data-cargo]')];
-      const key = 'norteia_cargo';
-      const valid = (value) => controls.some((button) => button.dataset.cargo === value);
-      const requestedRole = params.get('cargo')?.trim().toLowerCase();
-      let savedRole;
-      try {
-        savedRole = localStorage.getItem(key);
-      } catch {
-        // A seleção continua disponível durante a visita.
-      }
+    function renderCargoView() {
+      const cfg = getCargoConfig();
+      document.getElementById('btnCargoPraca').classList.toggle('active', currentCargo === 'praca');
+      document.getElementById('btnCargoOficial').classList.toggle('active', currentCargo === 'oficial');
+      document.getElementById('cargoPill').textContent = currentCargo === 'oficial' ? '⭐ TRILHA OFICIAL (CFO)' : '🚒 TRILHA PRAÇA (SOLDADO)';
+      document.getElementById('cargoTitulo').textContent = cfg.nome;
+      document.getElementById('cargoMeta').textContent = `${cfg.escolaridade} · ${cfg.remuneracao}`;
+      document.getElementById('cargoDiferencial').textContent = `${cfg.estrutura_prova} — ${cfg.diferencial}`;
+      document.getElementById('cronCargoLbl').textContent = cfg.nome;
+      document.getElementById('enxNotaCargo').textContent = `📌 Atenção (${cfg.nome}): ${cfg.enxoval_nota_cargo}`;
+      document.getElementById('optinUfCargo').value = `${currentState.sigla} - ${cfg.nome}`;
 
-      const summaries = {
-        praca: `${state.escolaridade ?? 'Ensino médio é um requisito comum, com variações por estado'}. Priorize Português, RLM/Matemática e Ciências. No TAF, treine agilidade, ritmo e execução conforme as provas e os índices do edital.`,
-        oficial: 'A escolaridade do CFO varia conforme o estado. O ingresso pode exigir ensino médio ou graduação. Priorize Direito Constitucional, Administrativo e Penal Militar quando previstos e pratique redação discursiva com argumentação mais aprofundada.'
-      };
-      const choose = (role, save) => {
-        for (const button of controls) {
-          button.setAttribute('aria-pressed', String(button.dataset.cargo === role));
-        }
-        select('cargo-resumo').textContent = summaries[role];
-        select('edital-disciplinas').dataset.cargo = role;
-        if (save) {
-          try {
-            localStorage.setItem(key, role);
-          } catch {
-            // A URL também conserva a seleção ao recarregar a página.
+      renderInicioDisciplinas(cfg.disciplinas);
+      renderEdital(cfg.disciplinas);
+      renderCronograma(cfg.disciplinas);
+      renderSimulado();
+    }
+
+    function renderInicioDisciplinas(disciplinas) {
+      const grid = document.getElementById('gridInicioDisciplinas');
+      grid.replaceChildren();
+      const entries = Object.entries(disciplinas);
+      document.getElementById('inicioDiscTitulo').textContent = `Mapa das ${entries.length} Disciplinas (${getCargoConfig().nome})`;
+      for (const [nome, topicos] of entries) {
+        const card = el('div', 'stat-card');
+        card.style.cursor = 'pointer';
+        card.onclick = () => goView('edital');
+        card.append(
+          el('div', 'stat-lbl', `${Object.keys(topicos).length} tópicos`),
+          el('div', '', nome)
+        );
+        card.lastChild.style.cssText = 'font-weight:800;font-size:0.93rem;margin-top:4px;color:#fff;';
+        grid.append(card);
+      }
+    }
+
+    function renderEdital(disciplinas) {
+      const storeKey = `norteia_edital_${currentState.uf}_${currentCargo}`;
+      const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
+      const box = document.getElementById('editalLista');
+      box.replaceChildren();
+      let total = 0, doneCount = 0;
+
+      const updateMetrics = () => {
+        let t = 0, d = 0;
+        for (const [disc, tops] of Object.entries(disciplinas)) {
+          for (const k of Object.keys(tops)) {
+            t++;
+            if (saved[`${disc}::${k}`]?.ok) d++;
           }
         }
-      };
-      choose(valid(requestedRole) ? requestedRole : valid(savedRole) ? savedRole : 'praca', valid(requestedRole));
-      for (const button of controls) {
-        button.addEventListener('click', () => {
-          const role = button.dataset.cargo;
-          choose(role, true);
-          const url = new URL(location.href);
-          url.searchParams.set('cargo', role);
-          history.replaceState(history.state, '', url);
-        });
-      }
-    }
-
-    function mountMaterials(materials, uf) {
-      const products = materials?.[uf];
-      const checkout = (value) => {
-        if (!value) return null;
-        try {
-          const url = new URL(value);
-          return url.protocol === 'https:' ? url.href : null;
-        } catch {
-          return null;
-        }
-      };
-      const kitUrl = checkout(products?.url_kit);
-      if (!kitUrl) return;
-
-      for (const [product, url] of [['kit', kitUrl], ['redacao', checkout(products.url_redacao)]]) {
-        if (!url) continue;
-        const link = element('a', 'action primary', `${products[`titulo_${product}`]} · ${products[`preco_${product}`]}`);
-        link.href = url;
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-        Object.assign(link.dataset, { event: 'click_kiwify', uf, destination: product });
-        select('materiais-links').append(link);
-      }
-      select('materiais').hidden = false;
-    }
-
-    function mountEdict(data, uf) {
-      const edict = data[uf] ?? data.BASE;
-      select('edital-titulo').textContent = edict.titulo;
-      select('edital-contexto').textContent = edict.contexto;
-      if (edict.referencia) {
-        const link = select('edital-referencia');
-        link.href = edict.referencia;
-        link.hidden = false;
-      }
-      if (edict.cronograma) {
-        for (const id of ['edital-cronograma', 'simulado-cronograma']) {
-          const box = select(id);
-          const dates = element('dl', 'facts');
-          facts(dates, Object.fromEntries(edict.cronograma.map(({ marco, data, detalhe }) =>
-            [marco, `${displayDate(data)} · ${detalhe}`])));
-          box.append(element('h3', '', id === 'simulado-cronograma' ? 'Reta final · Cronograma previsto' : 'Cronograma previsto'), dates);
-          box.hidden = false;
-        }
-      }
-
-      const key = `norteia_edital_${uf}`;
-      const values = storedChecklist(key);
-      const stages = [['teoria', 'Teoria'], ['24h', 'Revisão 24h'], ['7d', 'Revisão 7d'], ['30d', 'Revisão 30d']];
-      const bar = select('edital-barra');
-      const inputs = [];
-      const updateProgress = () => {
-        const checked = inputs.filter((input) => input.checked).length;
-        bar.value = checked;
-        select('edital-contagem').textContent =
-          `${Math.round(checked / bar.max * 100)}% concluído · ${checked} de ${bar.max} etapas marcadas`;
+        const pct = t ? Math.round((d / t) * 100) : 0;
+        document.getElementById('badgeEdital').textContent = `${pct}%`;
+        document.getElementById('kpiEditalVal').textContent = `${pct}%`;
+        document.getElementById('kpiEditalSub').textContent = `${d} de ${t} tópicos marcados`;
       };
 
-      for (const [discipline, topics] of Object.entries(edict.disciplinas)) {
-        const group = element('details', 'catalog-group');
-        const focus = Object.keys(edict.foco_cargos ?? {}).find((role) => edict.foco_cargos[role].includes(discipline));
-        group.open = inputs.length === 0;
-        const summary = element('summary', '', discipline);
-        if (focus) {
-          group.dataset.foco = focus;
-          summary.append(element('span', 'badge cargo-badge', focus === 'oficial' ? 'Foco Oficial' : 'Foco Praça'));
-        }
-        group.append(summary);
-        for (const [topic, title] of Object.entries(topics)) {
-          const row = element('fieldset', 'edital-topico');
-          row.append(element('legend', '', title));
-          for (const [stage, name] of stages) {
-            const label = element('label');
-            const input = element('input');
-            input.type = 'checkbox';
-            updateChecklist(key, values, input, `${discipline}/${topic}/${stage}`);
-            input.addEventListener('change', updateProgress);
-            inputs.push(input);
-            label.append(input, name);
-            row.append(label);
+      Object.entries(disciplinas).forEach(([disc, tops], idx) => {
+        const det = el('details', 'disc-group');
+        det.open = idx < 2;
+        const sum = el('summary');
+        sum.append(el('span', '', disc), el('span', 'pill pill-blue', `${Object.keys(tops).length} tópicos`));
+        det.append(sum);
+
+        for (const [k, label] of Object.entries(tops)) {
+          total++;
+          const id = `${disc}::${k}`;
+          const st = saved[id] || { ok: false, r24: false, r7: false, r30: false };
+          if (st.ok) doneCount++;
+
+          const row = el('div', 'topic-row');
+          const left = el('label', 'topic-left');
+          const cb = el('input');
+          cb.type = 'checkbox';
+          cb.checked = !!st.ok;
+          cb.addEventListener('change', () => {
+            const was = !!saved[id]?.ok;
+            saved[id] = { ...(saved[id] || {}), ok: cb.checked };
+            localStorage.setItem(storeKey, JSON.stringify(saved));
+            if (cb.checked && !was) addPoints(10);
+            updateMetrics();
+          });
+          left.append(cb, el('span', '', label));
+
+          const revs = el('div', 'rev-btns');
+          for (const [rk, rlbl] of [['r24', '24h'], ['r7', '7d'], ['r30', '30d']]) {
+            const btn = el('button', `rev-chip${st[rk] ? ' done' : ''}`, rlbl);
+            btn.type = 'button';
+            btn.addEventListener('click', () => {
+              const cur = !saved[id]?.[rk];
+              saved[id] = { ...(saved[id] || {}), [rk]: cur };
+              localStorage.setItem(storeKey, JSON.stringify(saved));
+              btn.classList.toggle('done', cur);
+              if (cur) addPoints(5);
+            });
+            revs.append(btn);
           }
-          group.append(row);
+          row.append(left, revs);
+          det.append(row);
         }
-        select('edital-disciplinas').append(group);
-      }
-      bar.max = inputs.length;
-      updateProgress();
-      select('edital-progresso').hidden = false;
+        box.append(det);
+      });
+
+      updateMetrics();
+      document.getElementById('btnEditalReset').onclick = () => {
+        if (!confirm('Limpar as marcações do edital deste cargo?')) return;
+        localStorage.removeItem(storeKey);
+        renderEdital(disciplinas);
+      };
     }
 
-    function imageFor(item) {
-      const image = element('img');
-      image.alt = item.nome;
-      image.loading = 'lazy';
-      image.decoding = 'async';
-      image.src = /^(?:\.\/)?img\//.test(item.img) ? '../' + item.img.replace(/^\.\//, '') : item.img;
-      image.addEventListener('error', () => {
-        const fallback = element('p', 'muted', 'Imagem indisponível');
-        image.replaceWith(fallback);
-      }, { once: true });
-      return image;
+    function renderCronograma(disciplinas) {
+      const horas = Number(document.getElementById('cronHoras').value || 4);
+      const mats = Object.keys(disciplinas);
+      const dias = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo'];
+      const grid = document.getElementById('cronogramaGrid');
+      grid.replaceChildren();
+      dias.forEach((dia, i) => {
+        const card = el('div', 'card');
+        card.style.marginBottom = '0';
+        const m1 = mats[i % mats.length] || 'Português';
+        const m2 = mats[(i + 2) % mats.length] || 'Matemática / RLM';
+        const extra = dia === 'Domingo'
+          ? 'Simulado cronometrado + Redação + Revisão de Erros'
+          : (i % 2 === 0 ? 'Treino TAF (Corrida + Barra/Flexão)' : 'Treino TAF (Natação + Abdominal) + Revisão 24h/7d');
+        card.append(
+          el('span', 'pill pill-gold', `${dia} · ${horas}h`),
+          el('h3', '', dia === 'Domingo' ? 'Dia de Simulado & Revisão' : `${m1}`),
+          el('p', '', `Bloco 1 (${Math.ceil(horas * 0.45)}h): Teoria + Questões de ${m1}.`),
+          el('p', '', `Bloco 2 (${Math.floor(horas * 0.35)}h): Prática focada em ${m2}.`),
+          el('p', '', `Bloco 3: ${extra}.`)
+        );
+        card.querySelector('h3').style.margin = '8px 0 6px';
+        card.querySelectorAll('p').forEach(p => { p.style.cssText = 'font-size:0.84rem;color:#d1d5db;margin-bottom:4px;'; });
+        grid.append(card);
+      });
     }
 
-    function appendBuyingGuide(card, item) {
-      if (!item.o_que_observar?.length) return;
-      const details = element('details', 'buy-guide');
-      const list = element('ul');
-      list.append(...item.o_que_observar.map((point) => element('li', '', point)));
-      details.append(element('summary', '', 'O que observar ao comprar?'), list);
-      card.append(details);
-    }
-
-    function merchants(item, uf, tier) {
-      const premium = tier === 'pro';
-      const search = (premium ? item.busca_prem : item.busca_eco) ?? (premium ? item.busca + ' premium' : item.busca);
-      const linkSet = [
-        ['Amazon', premium ? null : item.url_amazon, 'https://www.amazon.com.br/s', 'k', 'tag', 'tudoprolarofi-20'],
-        ['Mercado Livre', premium ? item.url_ml_prem : item.url_ml_eco || item.url_ml,
-          'https://lista.mercadolivre.com.br/' + encodeURIComponent(search)],
-        ['Shopee', premium ? null : item.url_shopee, 'https://shopee.com.br/search', 'keyword', 'affiliate_id', '18395760890']
+    function renderMapas() {
+      const mapas = portalData?.mapas_mentais || [
+        { disciplina: 'Português (Base Nacional)', icone: '📚', cor: '#dc2626', centro: 'Interpretação + Sintaxe', o_que_mais_cai: 'Crase, pontuação, concordância, regência e conectivos.', ramos: ['Nunca há crase antes de verbo ou masculino', 'Concessão: embora, ainda que, conquanto', 'Haver (existir) = impessoal no singular'] },
+        { disciplina: 'Constitucional (Art. 144)', icone: '⚖️', cor: '#f59e0b', centro: 'Segurança Pública', o_que_mais_cai: 'Atribuições dos CBMs, Defesa Civil e hierarquia/disciplina.', ramos: ['Art. 144 §5º: execução de atividades de defesa civil', 'Forças auxiliares e reserva do Exército', 'Lei Orgânica Nacional: Lei nº 14.751/2023'] }
       ];
-      const container = element('div', 'merchants');
-      for (const [name, direct, base, searchParam, tag, id] of linkSet) {
-        const url = new URL(direct || base);
-        if (!direct && searchParam) url.searchParams.set(searchParam, search);
-        if (tag) url.searchParams.set(tag, id);
-        const label = !direct && name === 'Mercado Livre' ? 'Buscar no Mercado Livre' : name;
-        const link = element('a', 'merchant', label);
-        link.href = url;
-        link.target = '_blank';
-        link.rel = 'sponsored noopener noreferrer';
-        Object.assign(link.dataset, { event: 'clique_afiliado', uf, destination: name, item: item.id, tier });
-        link.setAttribute('aria-label', `${label} — ${item.nome}, ${tier === 'pro' ? 'Pro' : tier === 'economico' ? 'Econômico' : 'Itens do Dia'}`);
-        container.append(link);
+      document.getElementById('badgeMapas').textContent = mapas.length;
+      const grid = document.getElementById('mapasGrid');
+      grid.replaceChildren();
+      for (const m of mapas) {
+        const card = el('div', 'mapa-card');
+        card.style.borderTopColor = m.cor || '#dc2626';
+        card.append(
+          el('span', 'pill pill-gold', `${m.icone || '🧠'} ${m.disciplina}`),
+          el('h3', '', m.centro),
+          el('p', '', m.o_que_mais_cai)
+        );
+        card.querySelector('h3').style.margin = '8px 0 6px';
+        card.querySelector('p').style.cssText = 'font-size:0.85rem;color:var(--muted);margin-bottom:8px;';
+        for (const r of m.ramos) card.append(el('div', 'mapa-ramo', r));
+        grid.append(card);
       }
-      return container;
     }
 
-    function mountCatalog(catalog, state) {
-      const key = `norteia_enxoval_${state.uf}`;
-      const values = storedChecklist(key);
-      const highlights = catalog.destaques_lateral;
-      const groups = [...catalog.categorias, { nome: 'Itens do Dia', itens: highlights }];
-      const count = groups.reduce((sum, group) => sum + group.itens.length, 0);
-      const progress = () => {
-        const checked = groups.reduce((sum, group) => sum + group.itens.filter(({ id }) => values.has(id)).length, 0);
-        select('catalogo-status').textContent = `${checked} de ${count} itens marcados`;
-      };
-      for (const item of highlights) {
-        const card = element('article', 'daily-card');
-        const header = element('header');
-        header.append(imageFor(item), element('h3', '', item.nome));
-        card.append(header, merchants(item, state.uf, 'dia'));
-        appendBuyingGuide(card, item);
-        document.querySelector('.daily-scroll').append(card);
+    function renderSimulado() {
+      const isCebraspe = currentState.uf === 'AL' && typeof cebraspeQuestions !== 'undefined';
+      const box = document.getElementById('simLista');
+      const aviso = document.getElementById('simAviso');
+      box.replaceChildren();
+
+      let list = [];
+      if (isCebraspe) {
+        document.getElementById('simTitulo').textContent = 'Simulado Cebraspe — Certo ou Errado (CBM-AL)';
+        document.getElementById('simSub').textContent = '15 itens no padrão Cebraspe: 1 item errado anula 1 certo. Treine o controle emocional para deixar em branco quando não souber!';
+        aviso.style.display = 'block';
+        aviso.innerHTML = '<strong>Regra Cebraspe ativa:</strong> Cada acerto vale <strong>+1 ponto</strong>, cada erro desconta <strong>-1 ponto</strong> e deixar em branco vale <strong>0</strong>.';
+        list = cebraspeQuestions.map((q, i) => ({
+          id: `ceb_${i}`, disciplina: q.subject, enunciado: q.prompt,
+          alternativas: ['Certo', 'Errado', 'Deixar em branco (0 pts)'], correta: q.correct, comentario: q.reason, cebraspe: true
+        }));
+      } else {
+        aviso.style.display = 'none';
+        const custom = (stateQuestions || []).filter(q => q.cargo === 'ambos' || q.cargo === currentCargo);
+        const base = (typeof questions !== 'undefined' ? questions : []).map((q, i) => ({
+          id: `base_${i}`, disciplina: q.subject, enunciado: q.prompt,
+          alternativas: q.choices, correta: q.correct, comentario: q.reason, cebraspe: false
+        }));
+        list = [...custom, ...base];
+        document.getElementById('simTitulo').textContent = `Simulado ${currentState.sigla} (${getCargoConfig().nome})`;
+        document.getElementById('simSub').textContent = `${custom.length} questões exclusivas do estado + ${base.length} questões da Base Nacional, todas comentadas.`;
       }
-      document.querySelector('.daily').hidden = highlights.length === 0;
-      for (const [index, group] of groups.entries()) {
-        const details = element('details', 'catalog-group');
-        details.open = index === 0;
-        const grid = element('div', 'product-grid');
-        for (const item of group.itens) {
-          const card = element('article', 'product panel-box');
-          card.append(imageFor(item), element('h3', '', item.nome));
-          if (item.qtd_padrao != null) card.append(element('p', 'muted', `Quantidade de referência: ${item.qtd_padrao}`));
-          if (item.obs) card.append(element('p', 'muted', item.obs));
-          const note = state.enxoval_especifico.overrides[item.id]?.obs_extra;
-          if (note) card.append(element('p', 'notice', note));
-          const label = element('label');
-          const input = element('input');
-          input.type = 'checkbox';
-          updateChecklist(key, values, input, item.id);
-          input.addEventListener('change', progress);
-          label.append(input, 'Marcar como separado');
-          input.setAttribute('aria-label', `Marcar como separado: ${item.nome}`);
-          const variants = element('div', 'variants');
-          for (const [i, tier] of ['economico', 'pro'].entries()) {
-            const box = element('div', 'variant');
-            box.append(element('h4', '', i === 0 ? 'Econômico' : 'Pro'));
-            box.append(element('p', '', item.faixas?.[i] ? `Faixa estimada: R$ ${item.faixas[i]}` : 'Consulte os preços nas lojas'));
-            box.append(merchants(item, state.uf, tier));
-            variants.append(box);
+
+      document.getElementById('badgeQ').textContent = list.length;
+      let acertos = 0, erros = 0, respondidas = 0;
+
+      const updatePlacar = () => {
+        const liq = isCebraspe ? (acertos - erros) : acertos;
+        document.getElementById('simPlacar').textContent = isCebraspe
+          ? `Líquida: ${liq} (${acertos}C / ${erros}E)`
+          : `Acertos: ${acertos} / ${respondidas}`;
+        document.getElementById('kpiAcertosVal').textContent = `${acertos} / ${respondidas}`;
+      };
+      updatePlacar();
+
+      if (simTimerInterval) clearInterval(simTimerInterval);
+      simSeconds = 0;
+      simTimerInterval = setInterval(() => {
+        simSeconds++;
+        const m = String(Math.floor(simSeconds / 60)).padStart(2, '0');
+        const s = String(simSeconds % 60).padStart(2, '0');
+        document.getElementById('simTimer').textContent = `⏱️ ${m}:${s}`;
+      }, 1000);
+
+      list.forEach((q, idx) => {
+        const card = el('div', 'q-card');
+        card.append(el('span', 'pill pill-blue', q.disciplina));
+        const h = el('h3', '', `${idx + 1}. ${q.enunciado}`);
+        h.style.cssText = 'font-size:0.95rem;margin:8px 0 6px;color:#fff;';
+        card.append(h);
+
+        const fb = el('div', 'q-feedback');
+        fb.style.display = 'none';
+        const btns = [];
+
+        q.alternativas.forEach((alt, optIdx) => {
+          const prefix = q.cebraspe ? '' : `${String.fromCharCode(65 + optIdx)}) `;
+          const b = el('button', 'q-opt', `${prefix}${alt}`);
+          b.type = 'button';
+          b.addEventListener('click', () => {
+            btns.forEach(x => x.disabled = true);
+            respondidas++;
+            if (q.cebraspe && optIdx === 2) {
+              fb.textContent = `Em branco (0 pts). Gabarito: ${q.alternativas[q.correta]}. ${q.comentario}`;
+              btns[q.correta].classList.add('correct');
+            } else if (optIdx === q.correta) {
+              acertos++;
+              b.classList.add('correct');
+              fb.textContent = `✅ Correto! ${q.comentario}`;
+              addPoints(15);
+            } else {
+              erros++;
+              b.classList.add('wrong');
+              btns[q.correta].classList.add('correct');
+              fb.textContent = `❌ Incorreto. Gabarito: ${q.cebraspe ? q.alternativas[q.correta] : String.fromCharCode(65 + q.correta)}. ${q.comentario}`;
+            }
+            fb.style.display = 'block';
+            updatePlacar();
+          });
+          btns.push(b);
+          card.append(b);
+        });
+        card.append(fb);
+        box.append(card);
+      });
+
+      document.getElementById('btnRefazerSim').onclick = renderSimulado;
+    }
+
+    function renderProvas() {
+      const grid = document.getElementById('provasGrid');
+      grid.replaceChildren();
+      const provas = portalData?.provas_anteriores || [
+        { ano: 'Referência', titulo: `Acompanhamento Oficial — ${currentState.sigla}`, banca: currentState.banca || 'A confirmar', obs: currentState.resumo || 'Consulte o portal oficial da corporação.', url: fallbackEdital?.referencia || 'https://www.google.com/search?q=concurso+' + encodeURIComponent(currentState.sigla) }
+      ];
+      for (const p of provas) {
+        const card = el('div', 'card');
+        card.style.marginBottom = '0';
+        card.append(
+          el('span', 'pill pill-gold', `${p.ano} · ${p.banca}`),
+          el('h3', '', p.titulo),
+          el('p', '', p.obs)
+        );
+        card.querySelector('h3').style.margin = '8px 0 6px';
+        card.querySelector('p').style.cssText = 'font-size:0.86rem;color:var(--muted);margin-bottom:12px;';
+        const a = el('a', 'btn btn-outline btn-sm', 'Abrir Fonte Oficial ↗');
+        a.href = p.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        card.append(a);
+        grid.append(card);
+      }
+    }
+
+    function renderRedacao() {
+      const red = portalData?.redacao || {
+        formato: 'Texto dissertativo-argumentativo (20 a 30 linhas) focado em segurança pública, defesa civil e cidadania.',
+        criterios: ['Atendimento integral ao tema proposto.', 'Coesão, coerência e argumentação fundamentada.', 'Domínio rigoroso da norma culta (pontuação, concordância e crase).'],
+        temas: [
+          { titulo: `O papel estratégico do ${currentState.sigla} na Defesa Civil preventiva`, eixo: 'Defesa Civil', dica: 'Relacione o Art. 144 da CF/88, prevenção a desastres climáticos e integração com a comunidade.' },
+          { titulo: 'Atendimento pré-hospitalar e educação no trânsito para redução de mortes', eixo: 'APH & Sociedade', dica: 'Explore tempo-resposta, primeiros socorros e campanhas preventivas.' },
+          { titulo: 'Ética, hierarquia e Direitos Humanos na carreira militar', eixo: 'Cidadania', dica: 'Cite a Lei Orgânica Nacional (Lei nº 14.751/2023) e legitimidade social.' }
+        ]
+      };
+      document.getElementById('redFormato').textContent = red.formato;
+      const ul = document.getElementById('redCriterios');
+      ul.replaceChildren(...red.criterios.map(c => el('li', '', c)));
+      const grid = document.getElementById('redTemasGrid');
+      grid.replaceChildren();
+      red.temas.forEach((t, i) => {
+        const card = el('div', 'card');
+        card.style.marginBottom = '0';
+        card.append(
+          el('span', 'pill pill-red', `Tema ${i + 1} · ${t.eixo}`),
+          el('h3', '', t.titulo),
+          el('p', '', `💡 Direcionamento: ${t.dica}`)
+        );
+        card.querySelector('h3').style.cssText = 'font-size:0.95rem;margin:8px 0 6px;color:#fff;';
+        card.querySelector('p').style.cssText = 'font-size:0.84rem;color:#d1d5db;';
+        grid.append(card);
+      });
+    }
+
+    function renderTaf() {
+      const taf = portalData?.taf || DEFAULT_TAF;
+      const sexo = document.getElementById('tafSexo').value;
+      const storeKey = `norteia_taf_${currentState.uf}_${sexo}`;
+      const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
+      document.getElementById('tafTitulo').textContent = `Simulador TAF — ${currentState.sigla}`;
+      document.getElementById('tafResumo').textContent = taf.resumo;
+      document.getElementById('tafObsDia').textContent = taf.observacao_dia;
+      document.getElementById('badgeTaf').textContent = taf.testes.length;
+
+      const grid = document.getElementById('tafGrid');
+      grid.replaceChildren();
+
+      const calcStatus = () => {
+        let filled = 0, aptos = 0;
+        taf.testes.forEach(t => {
+          const val = saved[t.id];
+          if (val !== undefined && val !== '') {
+            filled++;
+            const num = Number(val);
+            const meta = sexo === 'M' ? t.meta_m : t.meta_f;
+            const tipo = sexo === 'M' ? t.tipo_m : t.tipo_f;
+            if ((tipo === 'min' && num >= meta) || (tipo === 'max' && num <= meta)) aptos++;
           }
-          card.append(label, variants);
-          appendBuyingGuide(card, item);
+        });
+        const h = document.getElementById('tafStatusGeral');
+        if (filled === 0) h.textContent = 'Preencha suas marcas abaixo para calcular seu resultado';
+        else if (aptos === taf.testes.length) h.textContent = `✅ APTO EM TODOS OS ${taf.testes.length} TESTES! Mantenha o ritmo.`;
+        else h.textContent = `⚠️ Apto em ${aptos} de ${taf.testes.length} testes — foque nos itens em vermelho.`;
+      };
+
+      taf.testes.forEach(t => {
+        const meta = sexo === 'M' ? t.meta_m : t.meta_f;
+        const tipo = sexo === 'M' ? t.tipo_m : t.tipo_f;
+        const un = sexo === 'M' ? t.unidade_m : t.unidade_f;
+        const desc = sexo === 'M' ? t.desc_m : t.desc_f;
+
+        const card = el('div', 'taf-card');
+        const badge = el('span', 'pill pill-blue', 'Aguardando marca');
+        const inp = el('input');
+        inp.type = 'number'; inp.step = 'any';
+        inp.placeholder = `Sua marca (${un})`;
+        inp.value = saved[t.id] ?? '';
+        inp.style.width = '100%'; inp.style.marginTop = '8px';
+
+        const applyCardState = () => {
+          card.classList.remove('apto', 'treinar');
+          if (inp.value === '') {
+            badge.className = 'pill pill-blue'; badge.textContent = 'Aguardando marca';
+          } else {
+            const num = Number(inp.value);
+            const ok = (tipo === 'min' && num >= meta) || (tipo === 'max' && num <= meta);
+            card.classList.add(ok ? 'apto' : 'treinar');
+            badge.className = `pill ${ok ? 'pill-green' : 'pill-red'}`;
+            badge.textContent = ok ? '✅ APTO' : '⚠️ TREINAR';
+          }
+        };
+
+        inp.addEventListener('input', () => {
+          saved[t.id] = inp.value;
+          localStorage.setItem(storeKey, JSON.stringify(saved));
+          applyCardState();
+          calcStatus();
+        });
+
+        const top = el('div');
+        top.style.cssText = 'display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;';
+        top.append(el('strong', '', t.nome), badge);
+        const pDesc = el('p', '', desc);
+        pDesc.style.cssText = 'font-size:0.81rem;color:var(--muted);';
+
+        card.append(top, pDesc, inp);
+        applyCardState();
+        grid.append(card);
+      });
+      calcStatus();
+
+      document.getElementById('btnLimparTaf').onclick = () => {
+        localStorage.removeItem(storeKey);
+        renderTaf();
+      };
+    }
+
+    function affiliateButtons(item, tier) {
+      const search = (tier === 'pro' ? item.busca_prem : item.busca_eco) ?? item.busca ?? item.nome;
+      const mlUrl = tier === 'pro' ? (item.url_ml_prem || item.url_ml) : (item.url_ml_eco || item.url_ml);
+      const wrap = el('div', 'aff-btns');
+      const links = [
+        ['Mercado Livre', mlUrl || ('https://lista.mercadolivre.com.br/' + encodeURIComponent(search)), 'aff-ml'],
+        ['Amazon', `https://www.amazon.com.br/s?k=${encodeURIComponent(search)}&tag=tudoprolarofi-20`, 'aff-amz'],
+        ['Shopee', `https://shopee.com.br/search?keyword=${encodeURIComponent(search)}&affiliate_id=18395760890`, 'aff-shp']
+      ];
+      for (const [label, href, cls] of links) {
+        const a = el('a', `aff-btn ${cls}`, label);
+        a.href = href; a.target = '_blank'; a.rel = 'sponsored noopener noreferrer';
+        Object.assign(a.dataset, { event: 'clique_afiliado', uf: currentState.uf, destination: label, item: item.id, tier });
+        wrap.append(a);
+      }
+      return wrap;
+    }
+
+    function renderEnxoval() {
+      if (!catalogData) return;
+      const std = currentState.enxoval_especifico || {};
+      document.getElementById('padraoTitulo').textContent = `Quadro de Padrão Oficial — ${currentState.sigla}`;
+      const pGrid = document.getElementById('padraoGrid');
+      pGrid.replaceChildren();
+      const specs = [
+        ['Centro de Formação', std.centro_formacao || 'Confirmar na Nota de Matrícula'],
+        ['Calção TFM', std.calcao_tfm || 'Confirmar na Nota de Matrícula'],
+        ['Camiseta TFM', std.camiseta_tfm || 'Confirmar na Nota de Matrícula'],
+        ['Tênis', std.tenis || 'Discreto / conforme edital'],
+        ['Toalha', std.toalha || 'Cor padrão do alojamento'],
+        ['Particularidades', (std.particularidades || []).join(' ') || 'Consulte a Nota de Matrícula antes da compra']
+      ];
+      for (const [k, v] of specs) {
+        const box = el('div', 'stat-card');
+        box.append(el('div', 'stat-lbl', k), el('div', '', v));
+        box.lastChild.style.cssText = 'font-size:0.84rem;color:#e5e7eb;margin-top:3px;';
+        pGrid.append(box);
+      }
+
+      // Rail ofertas (5 destaques)
+      const rail = document.getElementById('railOfertas');
+      rail.replaceChildren();
+      (catalogData.destaques_lateral || []).forEach(it => {
+        const d = el('div', 'deal-item');
+        const img = el('img', 'prod-thumb');
+        img.src = /^(?:\.\/)?img\//.test(it.img) ? '../' + it.img.replace(/^\.\//, '') : it.img;
+        img.alt = it.nome; img.loading = 'lazy';
+        const info = el('div');
+        const t = el('div', '', it.nome);
+        t.style.cssText = 'font-size:0.78rem;font-weight:700;line-height:1.25;color:#fff;';
+        info.append(t, affiliateButtons(it, 'dia'));
+        d.append(img, info);
+        rail.append(d);
+      });
+
+      const groups = [
+        { id: 'destaques', label: 'Destaques', itens: catalogData.destaques_lateral || [] },
+        ...(catalogData.categorias || []).map((c, i) => ({
+          id: `cat_${i}`, label: c.nome.replace(/^\d+\.\s*/, '').split('(')[0].trim(), itens: c.itens || []
+        }))
+      ];
+      const totalItems = groups.reduce((s, g) => s + g.itens.length, 0);
+      document.getElementById('badgeEnxoval').textContent = totalItems;
+
+      const storeKey = `norteia_enxoval_${currentState.uf}`;
+      const checkedSet = new Set(JSON.parse(localStorage.getItem(storeKey) || '[]'));
+
+      const filtros = document.getElementById('enxCatFiltros');
+      const grid = document.getElementById('enxGrid');
+
+      const drawGrid = () => {
+        const statusFilter = document.getElementById('filtroEnxStatus').value;
+        filtros.replaceChildren();
+        for (const g of groups) {
+          const b = el('button', `btn btn-sm ${g.id === currentEnxCat ? 'btn-primary' : 'btn-outline'}`, `${g.label} (${g.itens.length})`);
+          b.type = 'button';
+          b.onclick = () => { currentEnxCat = g.id; drawGrid(); };
+          filtros.append(b);
+        }
+        const activeGroup = groups.find(g => g.id === currentEnxCat) || groups[0];
+        grid.replaceChildren();
+        for (const it of activeGroup.itens) {
+          const has = checkedSet.has(it.id);
+          if (statusFilter === 'tenho' && !has) continue;
+          if (statusFilter === 'comprar' && has) continue;
+
+          const card = el('article', 'card');
+          card.style.marginBottom = '0';
+          const img = el('img', 'prod-thumb-lg');
+          img.src = /^(?:\.\/)?img\//.test(it.img) ? '../' + it.img.replace(/^\.\//, '') : it.img;
+          img.alt = it.nome; img.loading = 'lazy';
+          card.append(img);
+
+          const h = el('h3', '', it.nome);
+          h.style.cssText = 'font-size:0.93rem;margin-bottom:5px;color:#fff;';
+          card.append(h);
+
+          if (it.faixas?.[0]) {
+            const p = el('p', '', `Econômico: R$ ${it.faixas[0]}${it.faixas[1] ? ` · Pro: R$ ${it.faixas[1]}` : ''}`);
+            p.style.cssText = 'font-size:0.78rem;color:#fcd34d;margin-bottom:6px;font-weight:700;';
+            card.append(p);
+          }
+          const override = std.overrides?.[it.id]?.obs_extra;
+          if (override) {
+            const po = el('p', '', `📌 ${currentState.sigla}: ${override}`);
+            po.style.cssText = 'font-size:0.79rem;color:#86efac;margin-bottom:6px;';
+            card.append(po);
+          }
+
+          const lbl = el('label');
+          lbl.style.cssText = 'display:flex;align-items:center;gap:7px;font-size:0.8rem;color:var(--muted);margin:6px 0;cursor:pointer;';
+          const cb = el('input'); cb.type = 'checkbox'; cb.checked = has; cb.style.accentColor = '#22c55e';
+          cb.onchange = () => {
+            if (cb.checked) checkedSet.add(it.id); else checkedSet.delete(it.id);
+            localStorage.setItem(storeKey, JSON.stringify([...checkedSet]));
+            if (statusFilter) drawGrid();
+          };
+          lbl.append(cb, 'Já tenho / separado');
+          card.append(lbl, affiliateButtons(it, 'economico'));
+
+          if (it.o_que_observar?.length) {
+            const det = el('details');
+            det.style.cssText = 'margin-top:9px;font-size:0.78rem;color:var(--muted);';
+            det.append(el('summary', '', 'O que observar ao comprar?'));
+            const ul = el('ul'); ul.style.cssText = 'padding-left:16px;margin-top:5px;';
+            it.o_que_observar.forEach(o => ul.append(el('li', '', o)));
+            det.append(ul);
+            card.append(det);
+          }
           grid.append(card);
         }
-        details.append(element('summary', '', `${group.nome} (${group.itens.length})`), grid);
-        select('catalogo').append(details);
-      }
-      select('catalogo-info').hidden = false;
-      progress();
+      };
+
+      document.getElementById('filtroEnxStatus').onchange = drawGrid;
+      drawGrid();
     }
 
-    async function readJson(url) {
-      const response = await fetch(url);
-      if (!response.ok) throw new Error('Dados indisponíveis');
-      return response.json();
+    function renderFlashcards() {
+      const list = portalData?.flashcards || [
+        { disciplina: 'Constitucional', pergunta: 'Qual artigo da CF/88 trata da Segurança Pública e dos Corpos de Bombeiros Militares?', resposta: 'Artigo 144, § 5º da Constituição Federal de 1988.', dica_memoria: '144 = Segurança Pública.' },
+        { disciplina: 'Português', pergunta: 'Quando o verbo HAVER é impessoal (fica sempre no singular)?', resposta: 'Quando significa "existir", "ocorrer" ou indica tempo decorrido.', dica_memoria: 'Troque por existir: se couber, haver fica no singular!' }
+      ];
+      const grid = document.getElementById('flashGrid');
+      grid.replaceChildren();
+      list.forEach(fc => {
+        const card = el('div', 'flash-card');
+        const ans = el('div', 'flash-ans');
+        ans.style.display = 'none';
+        ans.innerHTML = `<strong>Resposta:</strong> ${fc.resposta}<br/><span style="color:#fcd34d;font-size:0.8rem;">💡 ${fc.dica_memoria}</span>`;
+        card.append(
+          el('span', 'pill pill-gold', fc.disciplina),
+          el('h3', '', fc.pergunta),
+          el('span', '', '👆 Clique para revelar a resposta'),
+          ans
+        );
+        card.querySelector('h3').style.cssText = 'font-size:0.98rem;margin:10px 0;color:#fff;';
+        card.children[2].style.cssText = 'font-size:0.76rem;color:var(--muted);';
+        let revealed = false;
+        card.onclick = () => {
+          const show = ans.style.display === 'none';
+          ans.style.display = show ? 'block' : 'none';
+          if (show && !revealed) { revealed = true; addPoints(5); }
+        };
+        grid.append(card);
+      });
     }
 
-    async function loadPortal() {
-      const catalog = readJson('../enxoval_afiliados.json').catch(() => null);
-      const edicts = readJson('../dados/editais_prioritarios.json').catch(() => null);
-      const materials = readJson('../dados/kiwify_links.json').catch(() => null);
-      const states = await readJson('../dados/cbms_brasil.json');
-      const state = states.find(({ uf }) => uf === requested) ?? states.find(({ uf }) => uf === 'AL');
-      document.title = `${state.sigla} — ${state.estado} | NorteiaLab`;
-      select('titulo').textContent = `${state.sigla} — ${state.estado}`;
-      select('subtitulo').textContent = `${state.regiao} · ${state.status_curto}`;
-      mountRole(state);
-      document.querySelectorAll('.site-header [data-uf], .tab').forEach((control) => { control.dataset.uf = state.uf; });
-      select('padrao-titulo').textContent = `Quadro de Padrão Oficial do ${state.sigla}`;
-      const standard = state.enxoval_especifico;
-      facts(select('padrao'), {
-        'Centro de formação': standard.centro_formacao, 'Calção de TFM': standard.calcao_tfm,
-        'Camiseta de TFM': standard.camiseta_tfm, 'Tênis': standard.tenis, 'Toalha': standard.toalha
+    function renderCharlieMike() {
+      const grid = document.getElementById('cmGrid');
+      grid.replaceChildren();
+      CHARLIE_MIKE.forEach((c, i) => {
+        const card = el('div', 'card');
+        card.style.marginBottom = '0';
+        card.append(el('span', 'pill pill-red', `Missão #${i + 1}`), el('h3', '', c.t), el('p', '', c.p));
+        card.querySelector('h3').style.margin = '8px 0 5px';
+        card.querySelector('p').style.cssText = 'font-size:0.86rem;color:#d1d5db;';
+        grid.append(card);
       });
-      const particularities = select('particularidades');
-      particularities.append(...standard.particularidades.map((note) => element('li', '', note)));
-      particularities.hidden = !standard.particularidades.length;
-      select('resumo').textContent = state.resumo;
-      facts(select('dados-estado'), {
-        Etapa: state.status_curto, Vagas: state.vagas, Banca: state.banca, Escolaridade: state.escolaridade,
-        Remuneração: state.remuneracao, 'Data da prova': state.data_prova ? displayDate(state.data_prova) : null
-      });
-      const pe = select('portal-pe');
-      pe.hidden = !state.url_externa;
-      pe.dataset.uf = state.uf;
-      const tafKey = `norteia_taf_${state.uf}`;
-      const taf = storedChecklist(tafKey);
-      document.querySelectorAll('.taf-grid input').forEach((input) => updateChecklist(tafKey, taf, input, input.value));
-      const cebraspe = state.uf === 'AL';
-      if (cebraspe) {
-        select('tab-simulado').textContent = 'Simulado Cebraspe (15 itens)';
-        select('simulado-titulo').textContent = 'Simulado Cebraspe';
-        const badge = select('simulado-banca');
-        badge.textContent = `Banca Cebraspe • Prova ${displayDate(state.data_prova)}`;
-        badge.hidden = false;
-        select('simulado-intro').textContent = 'Julgue os 15 itens autorais como Certo ou Errado. No treino, cada acerto vale +1, cada erro vale −1 e itens em branco valem 0. Um chute aleatório tem ganho esperado zero: se você estiver sem evidência a favor de uma opção, deixe em branco para evitar perder um ponto. Confira no edital da banca o conteúdo do seu cargo e a fórmula oficial de pontuação.';
-      }
-      mountQuiz(cebraspe);
-      const initialTab = state.grupo === 'prova_feita_taf' ? 'tab-enxoval' : 'tab-guia';
-      activate(select(initialTab));
-      select('portal').hidden = false;
-      status.hidden = true;
+    }
 
-      await Promise.all([
-        materials.then((data) => mountMaterials(data, state.uf)),
-        catalog.then((data) => {
-          if (data) mountCatalog(data, state);
-          else select('catalogo-status').textContent = 'Catálogo indisponível. Recarregue a página para tentar novamente.';
-        }),
-        edicts.then((data) => {
-          if (!data) throw new Error('Roteiro indisponível');
-          mountEdict(data, state.uf);
-        }).catch(() => {
-          select('edital-contexto').textContent = 'Roteiro indisponível. Recarregue a página para tentar novamente.';
-        })
+    function renderKit() {
+      const mat = kiwifyData?.[currentState.uf];
+      const grid = document.getElementById('kitGrid');
+      const navCta = document.getElementById('navCtaKit');
+      grid.replaceChildren();
+      if (!mat) {
+        navCta.style.display = 'none';
+        grid.innerHTML = `<div class="card"><h3>Material em preparação para ${currentState.sigla}</h3><p style="color:var(--muted);margin-top:6px;">Cadastre seu e-mail na barra lateral para ser avisado assim que o Kit PDF completo deste estado for liberado.</p></div>`;
+        return;
+      }
+      document.getElementById('kitTitulo').textContent = `Kit Completo & Redação — ${currentState.sigla}`;
+      navCta.textContent = `📘 Kit ${currentState.sigla} (${mat.preco_kit})`;
+
+      const c1 = el('div', 'card');
+      c1.style.borderColor = 'rgba(245,158,11,0.6)';
+      c1.innerHTML = `
+        <span class="pill pill-gold">MAIS ESCOLHIDO · ENTREGA IMEDIATA</span>
+        <h2 style="margin:10px 0 6px;color:#fff;">${mat.titulo_kit}</h2>
+        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">Material completo em PDF focado no concurso ${currentState.sigla}: questões comentadas no perfil da banca, resumo estratégico e plano de revisão (com opção de adicionar o Caderno de Redação no checkout).</p>
+        <div style="font-size:1.7rem;font-weight:900;color:var(--gold);margin-bottom:14px;">${mat.preco_kit}</div>
+        <a class="btn btn-gold" style="width:100%;" href="${mat.url_kit}" target="_blank" rel="noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}">Garantir Kit Completo via Kiwify ↗</a>
+      `;
+
+      const c2 = el('div', 'card');
+      c2.innerHTML = `
+        <span class="pill pill-blue">DISCURSIVA FOCADA NO ESTADO</span>
+        <h2 style="margin:10px 0 6px;color:#fff;">${mat.titulo_redacao}</h2>
+        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">Caderno de Redação com temas exclusivos da realidade do ${currentState.estado}, estrutura nota máxima e checklist de correção.</p>
+        <div style="font-size:1.7rem;font-weight:900;color:#fff;margin-bottom:14px;">${mat.preco_redacao}</div>
+        <a class="btn btn-primary" style="width:100%;" href="${mat.url_redacao}" target="_blank" rel="noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}">Garantir Caderno de Redação ↗</a>
+      `;
+      grid.append(c1, c2);
+    }
+
+    // Opt-in form handling (GA4 self-attribution + FormSubmit)
+    document.getElementById('formOptin').addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const form = ev.target;
+      const email = document.getElementById('optinEmail').value.trim();
+      const origem = document.getElementById('optinOrigem').value;
+      const msg = document.getElementById('optinMsg');
+      if (typeof gtag === 'function') {
+        gtag('event', 'lead_optin', { uf: currentState?.uf || requestedUf, cargo: currentCargo, origem_self_attribution: origem });
+      }
+      try {
+        await fetch(form.action, {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form)
+        });
+      } catch (_) {}
+      localStorage.setItem('norteia_optin_ok', JSON.stringify({ email, origem, uf: currentState?.uf }));
+      msg.textContent = '✅ Cadastro salvo! Você receberá alertas de edital e simulados.';
+      msg.style.display = 'block';
+      form.reset();
+    });
+
+    async function init() {
+      const [states, portais, editais, kiwify, catalog, qEstaduais] = await Promise.all([
+        fetch('../dados/cbms_brasil.json').then(r => r.json()),
+        fetch('../dados/portais_estaduais.json').then(r => r.json()).catch(() => ({})),
+        fetch('../dados/editais_prioritarios.json').then(r => r.json()).catch(() => ({})),
+        fetch('../dados/kiwify_links.json').then(r => r.json()).catch(() => ({})),
+        fetch('../enxoval_afiliados.json').then(r => r.json()).catch(() => null),
+        fetch('../dados/questoes_estaduais.json').then(r => r.json()).catch(() => ({}))
       ]);
+
+      currentState = states.find(s => s.uf === requestedUf) || states.find(s => s.uf === 'AL');
+      portalData = portais[currentState.uf] || null;
+      fallbackEdital = editais[currentState.uf] || editais.BASE;
+      kiwifyData = kiwify;
+      catalogData = catalog;
+      stateQuestions = qEstaduais[currentState.uf] || [];
+
+      document.title = `${currentState.sigla} 2027 — Portal Preparatório | NorteiaLab`;
+      document.getElementById('brandTitle').textContent = `${currentState.sigla} 2027`;
+      document.getElementById('brandSub').textContent = portalData?.subtitulo_barra || `${currentState.estado} · NorteiaLab`;
+      document.getElementById('mobileTitle').textContent = `${currentState.sigla} • NorteiaLab`;
+      document.getElementById('heroBadge').textContent = portalData?.badge_hero || `${currentState.estado.toUpperCase()} • ${currentState.status_curto.toUpperCase()}`;
+      document.getElementById('heroHeadline').textContent = portalData?.headline || `A próxima farda do ${currentState.sigla} pode ser a sua. Comece hoje.`;
+      document.getElementById('heroDesc').textContent = portalData?.descricao_hero || currentState.resumo;
+      document.getElementById('optinSubject').value = `Lead NorteiaLab — ${currentState.sigla}`;
+
+      // KPI 1 (Countdown or Status)
+      if (currentState.data_prova) {
+        const diffDays = Math.max(0, Math.ceil((Date.parse(currentState.data_prova + 'T00:00:00-03:00') - Date.now()) / 86400000));
+        document.getElementById('kpi1Lbl').textContent = 'Prova Prevista';
+        document.getElementById('kpi1Val').textContent = `${diffDays} dias`;
+        document.getElementById('kpi1Sub').textContent = `data: ${currentState.data_prova.split('-').reverse().join('/')}`;
+      } else {
+        document.getElementById('kpi1Lbl').textContent = 'Situação Atual';
+        document.getElementById('kpi1Val').textContent = currentState.status_curto;
+        document.getElementById('kpi1Val').style.fontSize = '1.05rem';
+        document.getElementById('kpi1Sub').textContent = currentState.vagas || 'Acompanhamento ativo';
+      }
+
+      document.getElementById('kpi4Val').textContent = portalData?.regra_eliminatoria || 'TAF Eliminatório';
+      document.getElementById('kpi4Sub').textContent = portalData?.regra_eliminatoria_sub || 'exige preparo prévio';
+
+      const motiv = MOTIVACOES[new Date().getDate() % MOTIVACOES.length];
+      document.getElementById('motivTitulo').textContent = motiv.t;
+      document.getElementById('motivTexto').textContent = motiv.p;
+
+      document.getElementById('btnCargoPraca').onclick = () => {
+        currentCargo = 'praca';
+        localStorage.setItem(`norteia_cargo_${currentState.uf}`, 'praca');
+        renderCargoView();
+      };
+      document.getElementById('btnCargoOficial').onclick = () => {
+        currentCargo = 'oficial';
+        localStorage.setItem(`norteia_cargo_${currentState.uf}`, 'oficial');
+        renderCargoView();
+      };
+      document.getElementById('cronHoras').onchange = () => renderCronograma(getCargoConfig().disciplinas);
+      document.getElementById('tafSexo').onchange = renderTaf;
+
+      renderCargoView();
+      renderMapas();
+      renderProvas();
+      renderRedacao();
+      renderTaf();
+      renderEnxoval();
+      renderFlashcards();
+      renderCharlieMike();
+      renderKit();
+      renderRanking();
     }
 
-    document.addEventListener('DOMContentLoaded', () => {
-      loadPortal().catch(() => {
-        const target = status.hidden ? select('catalogo-status') : status;
-        target.textContent = 'Parte do guia está indisponível. Recarregue a página para tentar novamente.';
-      });
+    init().catch(err => {
+      document.getElementById('heroHeadline').textContent = 'Erro ao carregar portal estadual';
+      document.getElementById('heroDesc').textContent = String(err);
     });
   </script>
 </body>

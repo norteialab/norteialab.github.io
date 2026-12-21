@@ -1,0 +1,233 @@
+{
+  "PR": [
+    {
+      "id": "pr_01",
+      "cargo": "ambos",
+      "disciplina": "Legislação e ECA",
+      "enunciado": "(Estilo CBM-PR) De acordo com a Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente), considera-se criança a pessoa até:",
+      "alternativas": [
+        "10 anos de idade completos.",
+        "12 anos de idade incompletos.",
+        "12 anos de idade completos.",
+        "14 anos de idade incompletos.",
+        "16 anos de idade incompletos."
+      ],
+      "correta": 1,
+      "comentario": "Art. 2º do ECA: considera-se criança, para os efeitos desta Lei, a pessoa até doze anos de idade incompletos, e adolescente aquela entre doze e dezoito anos de idade."
+    },
+    {
+      "id": "pr_02",
+      "cargo": "ambos",
+      "disciplina": "Geografia e História do Paraná",
+      "enunciado": "(Estilo CBM-PR) O chamado Terceiro Planalto Paranaense (Planalto de Guarapuava), que ocupa a maior porção do estado, caracteriza-se geologicamente por:",
+      "alternativas": [
+        "Formação exclusivamente litorânea de manguezais e restingas.",
+        "Rochas cristalinas pré-cambrianas típicas da Serra do Mar.",
+        "Derrames basálticos mesozoicos que originaram solos férteis como a terra roxa.",
+        "Ausência de grandes bacias hidrográficas.",
+        "Concentrar a capital Curitiba em sua porção leste."
+      ],
+      "correta": 2,
+      "comentario": "O 3º Planalto Paranaense é formado por derrames basálticos da Bacia do Paraná, responsáveis pela fertilidade da terra roxa no Norte e Oeste do estado. Curitiba fica no 1º Planalto."
+    },
+    {
+      "id": "pr_03",
+      "cargo": "ambos",
+      "disciplina": "Física",
+      "enunciado": "(Estilo CBM-PR) Em uma operação de combate a incêndio, uma mangueira pressurizada transmite pressão igualmente por todo o líquido confinado em repouso. Esse comportamento é descrito pelo:",
+      "alternativas": [
+        "Princípio de Pascal.",
+        "Princípio da Inércia.",
+        "Efeito Doppler.",
+        "Lei de Ohm.",
+        "Lei de Snell-Descartes."
+      ],
+      "correta": 0,
+      "comentario": "O Princípio de Pascal estabelece que o acréscimo de pressão exercido em um ponto de um fluido incompressível em equilíbrio transmite-se integralmente a todos os pontos do fluido."
+    },
+    {
+      "id": "pr_04",
+      "cargo": "oficial",
+      "disciplina": "Direito Constitucional (CFO)",
+      "enunciado": "(Estilo CFO CBM-PR) Nos termos do art. 144, § 5º, da Constituição Federal, aos Corpos de Bombeiros Militares, além das atribuições definidas em lei, incumbe a execução de atividades de:",
+      "alternativas": [
+        "Polícia judiciária estadual.",
+        "Defesa civil.",
+        "Policiamento ostensivo de fronteiras federais.",
+        "Investigação de infrações penais contra a União.",
+        "Controle migratório em portos e aeroportos."
+      ],
+      "correta": 1,
+      "comentario": "Art. 144, § 5º da CF/88: aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil."
+    },
+    {
+      "id": "pr_05",
+      "cargo": "praca",
+      "disciplina": "Língua Portuguesa",
+      "enunciado": "(Estilo CBM-PR) Assinale a alternativa em que o emprego do sinal indicativo de crase está CORRETO:",
+      "alternativas": [
+        "O candidato chegou à tempo para o ECAFI.",
+        "A guarnição deslocou-se à uma ocorrência urgente.",
+        "O protocolo aplica-se à todos os aprovados.",
+        "O edital refere-se às normas do Curso de Formação.",
+        "O aluno começou à treinar natação em janeiro."
+      ],
+      "correta": 3,
+      "comentario": "Correta a D ('refere-se' exige preposição 'a' + artigo 'as' antes do substantivo feminino plural 'normas'). Não ocorre crase antes de masculino ('tempo', 'todos'), artigo indefinido ('uma') ou verbo ('treinar')."
+    }
+  ],
+  "BA": [
+    {
+      "id": "ba_01",
+      "cargo": "ambos",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "enunciado": "(Estilo FCC / CBM-BA) No Estado da Bahia, o Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa foi instituído pela:",
+      "alternativas": [
+        "Lei Estadual nº 13.182/2014.",
+        "Lei Federal nº 11.340/2006.",
+        "Lei Federal nº 8.069/1990.",
+        "Lei Federal nº 14.751/2023.",
+        "Lei Estadual nº 5.346/1992."
+      ],
+      "correta": 0,
+      "comentario": "A Lei Estadual nº 13.182/2014 instituiu o Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia — item recorrente nas provas do CBM-BA e PM-BA."
+    },
+    {
+      "id": "ba_02",
+      "cargo": "ambos",
+      "disciplina": "História da Bahia",
+      "enunciado": "(Estilo FCC / CBM-BA) O movimento ocorrido em Salvador em 1798, também conhecido como Revolta dos Alfaiates, teve como uma de suas características marcantes:",
+      "alternativas": [
+        "A defesa da manutenção integral do sistema escravista.",
+        "A participação exclusiva da elite açucareira do Recôncavo.",
+        "A forte participação popular (artesãos, soldados e libertos) defendendo república e abolição.",
+        "O apoio militar direto da Coroa Portuguesa.",
+        "A liderança de Antônio Conselheiro no sertão baiano."
+      ],
+      "correta": 2,
+      "comentario": "A Conjuração Baiana (1798) destacou-se pelo caráter popular e radical, defendendo a proclamação da República, fim da escravidão e igualdade social."
+    },
+    {
+      "id": "ba_03",
+      "cargo": "ambos",
+      "disciplina": "Igualdade Racial e de Gênero",
+      "enunciado": "(Estilo CBM-BA) Segundo a Constituição Federal (art. 5º, XLII), a prática do racismo constitui crime:",
+      "alternativas": [
+        "Afiançável e prescritível, sujeito à pena de detenção.",
+        "Inafiançável e imprescritível, sujeito à pena de reclusão.",
+        "Inafiançável, porém prescritível em 20 anos.",
+        "Sujeito apenas à multa administrativa.",
+        "De competência exclusiva da Justiça Militar."
+      ],
+      "correta": 1,
+      "comentario": "Art. 5º, XLII, CF/88: a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei."
+    },
+    {
+      "id": "ba_04",
+      "cargo": "oficial",
+      "disciplina": "Direito Penal Militar (CFO)",
+      "enunciado": "(Estilo CFO CBM-BA) Em relação à aplicação da lei penal militar, o Código Penal Militar adota, quanto ao tempo do crime, a teoria da:",
+      "alternativas": [
+        "Ubiquidade.",
+        "Resultado.",
+        "Atividade (momento da ação ou omissão, ainda que outro seja o do resultado).",
+        "Territorialidade mitigada.",
+        "Causalidade adequada."
+      ],
+      "correta": 2,
+      "comentario": "Art. 5º do CPM: considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o do resultado (Teoria da Atividade)."
+    },
+    {
+      "id": "ba_05",
+      "cargo": "praca",
+      "disciplina": "Língua Portuguesa",
+      "enunciado": "(Estilo FCC / CBM-BA) Assinale a frase em que a concordância verbal está em total conformidade com a norma-padrão:",
+      "alternativas": [
+        "Houveram muitas inscrições para o concurso do CBM-BA.",
+        "Fazem dois anos que ele treina para o TAF.",
+        "Aluga-se equipamentos para natação perto do CFAP.",
+        "Existe várias vagas previstas no edital autorizado.",
+        "Devem haver sido divulgadas as notas, mas houve apenas um comunicado."
+      ],
+      "correta": 4,
+      "comentario": "Na alternativa E, 'haver' em 'devem haver sido divulgadas' é auxiliar (flexiona-se o auxiliar 'devem' com o sujeito 'as notas'), e no segundo trecho 'houve' no sentido de existir é impessoal (singular). Nas demais: 'Houve', 'Faz', 'Alugam-se', 'Existem'."
+    }
+  ],
+  "ES": [
+    {
+      "id": "es_01",
+      "cargo": "ambos",
+      "disciplina": "Legislação CBM-ES",
+      "enunciado": "(Estilo IDECAN / CBM-ES) Segundo a Lei Orgânica Nacional das Polícias Militares e Corpos de Bombeiros Militares (Lei nº 14.751/2023), os Corpos de Bombeiros Militares são instituições permanentes organizadas com base na:",
+      "alternativas": [
+        "Autonomia sindical e livre associação partidária.",
+        "Hierarquia e disciplina.",
+        "Rotatividade eletiva de comandantes.",
+        "Vinculação exclusiva ao Poder Judiciário.",
+        "Descentralização municipal obrigatória."
+      ],
+      "correta": 1,
+      "comentario": "Tanto o art. 42 da CF/88 quanto a Lei nº 14.751/2023 consagram a hierarquia e a disciplina como pilares institucionais das polícias militares e corpos de bombeiros militares."
+    },
+    {
+      "id": "es_02",
+      "cargo": "ambos",
+      "disciplina": "Física",
+      "enunciado": "(Estilo IDECAN / CBM-ES) Um bombeiro em salvamento marítimo observa um objeto de volume 0,05 m³ totalmente submerso em água do mar (densidade ≈ 1.030 kg/m³; g = 10 m/s²). O módulo da força de empuxo sobre o objeto é:",
+      "alternativas": [
+        "51,5 N",
+        "103 N",
+        "515 N",
+        "1.030 N",
+        "5.150 N"
+      ],
+      "correta": 2,
+      "comentario": "Pelo Princípio de Arquimedes: E = d · V · g = 1.030 × 0,05 × 10 = 515 N."
+    },
+    {
+      "id": "es_03",
+      "cargo": "ambos",
+      "disciplina": "Química",
+      "enunciado": "(Estilo IDECAN / CBM-ES) No triângulo/tetraedro do fogo, a remoção do calor por meio do resfriamento com água atua interrompendo a combustão porque:",
+      "alternativas": [
+        "Aumenta a concentração de oxigênio (comburente).",
+        "Reduz a temperatura do combustível abaixo do seu ponto de combustão.",
+        "Elimina quimicamente o combustível sólido por sublimação.",
+        "Atua exclusivamente como catalisador exotérmico.",
+        "Impede a evaporação do líquido."
+      ],
+      "correta": 1,
+      "comentario": "O resfriamento retira energia térmica (calor) do sistema, fazendo a temperatura cair abaixo do ponto de combustão e extinguindo o fogo."
+    },
+    {
+      "id": "es_04",
+      "cargo": "oficial",
+      "disciplina": "Língua Portuguesa (IDECAN)",
+      "enunciado": "(Estilo IDECAN / CFO CBM-ES) Em 'Os candidatos que treinaram natação no mar obtiveram êxito', a oração destacada 'que treinaram natação no mar' classifica-se como:",
+      "alternativas": [
+        "Oração subordinada substantiva subjetiva.",
+        "Oração subordinada adjetiva restritiva.",
+        "Oração subordinada adjetiva explicativa.",
+        "Oração coordenada sindética conclusiva.",
+        "Oração subordinada adverbial causal."
+      ],
+      "correta": 1,
+      "comentario": "Introduzida pelo pronome relativo 'que' e SEM vírgulas, restringe o conjunto de candidatos apenas aos que treinaram no mar: oração subordinada adjetiva restritiva."
+    },
+    {
+      "id": "es_05",
+      "cargo": "praca",
+      "disciplina": "Raciocínio Lógico",
+      "enunciado": "(Estilo IDECAN / CBM-ES) A negação lógica da proposição 'Se o candidato passa na objetiva, então ele faz o TAF no mar' é:",
+      "alternativas": [
+        "Se o candidato não passa na objetiva, então não faz o TAF no mar.",
+        "O candidato passa na objetiva e não faz o TAF no mar.",
+        "O candidato não passa na objetiva ou faz o TAF no mar.",
+        "O candidato não passa na objetiva e não faz o TAF no mar.",
+        "Se faz o TAF no mar, então passou na objetiva."
+      ],
+      "correta": 1,
+      "comentario": "A negação da condicional (P → Q) segue a regra 'MANÉ' (Mantém a primeira E Nega a segunda): P ∧ ~Q ('passa na objetiva E não faz o TAF no mar')."
+    }
+  ]
+}
