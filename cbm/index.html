@@ -486,8 +486,8 @@
       <p style="font-size:0.78rem;color:var(--muted);margin-bottom:9px;">
         Receba atualizações de banca, datas de prova e simulados novos deste CBM.
       </p>
-      <form class="optin-form" id="formOptin" action="https://formsubmit.co/contato.norteialab@gmail.com" method="POST">
-        <input type="hidden" name="_subject" id="optinSubject" value="Novo inscrito NorteiaLab" />
+      <form class="optin-form" id="formOptin" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital" />
         <input type="hidden" name="_captcha" value="false" />
         <input type="hidden" name="uf_cargo" id="optinUfCargo" value="" />
         <input type="email" name="email" id="optinEmail" placeholder="Seu melhor e-mail" required />
@@ -503,7 +503,7 @@
           <option value="indicacao">Indicação de amigo</option>
         </select>
         <button type="submit" class="btn btn-gold btn-sm" style="width:100%;">Quero receber alertas</button>
-        <p id="optinMsg" style="font-size:0.75rem;color:#86efac;display:none;"></p>
+        <p id="optinMsg" role="status" style="font-size:0.75rem;"></p>
       </form>
     </div>
 
@@ -517,6 +517,7 @@
     </div>
   </aside>
 
+  <script src="../avisos-edital.js"></script>
   <script>
     const params = new URLSearchParams(location.search);
     const requestedUf = (params.get('uf') || 'AL').toUpperCase();
@@ -1862,27 +1863,12 @@
       grid.append(c1, c2);
     }
 
-    // Opt-in form handling (GA4 self-attribution + FormSubmit)
-    document.getElementById('formOptin').addEventListener('submit', async (ev) => {
-      ev.preventDefault();
-      const form = ev.target;
-      const email = document.getElementById('optinEmail').value.trim();
-      const origem = document.getElementById('optinOrigem').value;
-      const msg = document.getElementById('optinMsg');
+    configurarAvisosEdital('formOptin', 'optinMsg', ({ email, origem }) => {
+      const uf = currentState?.uf || requestedUf;
       if (typeof gtag === 'function') {
-        gtag('event', 'lead_optin', { uf: currentState?.uf || requestedUf, cargo: currentCargo, origem_self_attribution: origem });
+        gtag('event', 'lead_optin', { uf, cargo: currentCargo, origem_self_attribution: origem });
       }
-      try {
-        await fetch(form.action, {
-          method: 'POST',
-          headers: { Accept: 'application/json' },
-          body: new FormData(form)
-        });
-      } catch (_) {}
-      localStorage.setItem('norteia_optin_ok', JSON.stringify({ email, origem, uf: currentState?.uf }));
-      msg.textContent = '✅ Cadastro salvo! Você receberá alertas de edital e simulados.';
-      msg.style.display = 'block';
-      form.reset();
+      localStorage.setItem('norteia_optin_ok', JSON.stringify({ email, origem, uf }));
     });
 
     const UF_COORDS = {
@@ -2036,7 +2022,6 @@
       document.getElementById('heroBadge').textContent = portalData?.badge_hero || `${currentState.estado.toUpperCase()} • ${currentState.status_curto.toUpperCase()}`;
       document.getElementById('heroHeadline').textContent = portalData?.headline || `A próxima farda do ${currentState.sigla} pode ser a sua. Comece hoje.`;
       document.getElementById('heroDesc').textContent = portalData?.descricao_hero || currentState.resumo;
-      document.getElementById('optinSubject').value = `Lead NorteiaLab — ${currentState.sigla}`;
 
       // KPI 1 (Countdown or Status)
       if (currentState.data_prova) {

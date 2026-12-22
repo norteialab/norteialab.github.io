@@ -1,0 +1,56 @@
+function configurarAvisosEdital(formId, msgId, aoConfirmar) {
+  const form = document.getElementById(formId);
+  const msg = document.getElementById(msgId);
+  const button = form.querySelector('button[type="submit"]');
+  const buttonLabel = button.textContent;
+
+  function exibirMensagem(texto, erro = false) {
+    msg.style.color = erro ? '#fca5a5' : '#86efac';
+    msg.textContent = texto;
+  }
+
+  form.elements.origem.addEventListener('invalid', () => {
+    exibirMensagem('Selecione onde você nos conheceu para receber os avisos.', true);
+  });
+  form.elements.origem.addEventListener('change', () => exibirMensagem(''));
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (button.disabled) return;
+
+    const dados = Object.fromEntries(new FormData(form));
+    dados.email = dados.email.trim();
+    dados.uf_cargo = dados.uf_cargo.trim();
+    if (!dados.uf_cargo) {
+      exibirMensagem('Aguarde o carregamento dos dados do CBM ou informe qual CBM você acompanha.', true);
+      return;
+    }
+
+    button.disabled = true;
+    button.textContent = 'Enviando...';
+    exibirMensagem('');
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+        body: JSON.stringify(dados),
+        signal: AbortSignal.timeout(15000)
+      });
+      if (!response.ok) throw new Error('Falha no envio');
+      const result = await response.json();
+      if (result.success !== true && result.success !== 'true') {
+        throw new Error('Cadastro não confirmado');
+      }
+    } catch {
+      exibirMensagem('Não foi possível confirmar o cadastro. Tente novamente.', true);
+      return;
+    } finally {
+      button.disabled = false;
+      button.textContent = buttonLabel;
+    }
+
+    form.reset();
+    exibirMensagem('Cadastro confirmado! Você receberá os avisos deste CBM por e-mail.');
+    aoConfirmar(dados);
+  });
+}

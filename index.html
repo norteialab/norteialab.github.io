@@ -98,8 +98,8 @@
       <div class="panel-box" style="max-width:760px;margin:0 auto;padding:24px;border:1px solid rgba(245,158,11,0.4);">
         <h2 id="alertas-titulo" style="margin-top:0">Receba Alertas de Edital e Novos Simulados (Grátis)</h2>
         <p class="muted" style="margin:6px 0 16px">Avisamos somente quando sair banca, edital, retificação ou simulado inédito do seu estado. Zero spam.</p>
-        <form id="hubOptinForm" action="https://formsubmit.co/contato.norteialab@gmail.com" method="POST" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;align-items:end">
-          <input type="hidden" name="_subject" value="Novo inscrito Radar Nacional — NorteiaLab" />
+        <form id="hubOptinForm" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;align-items:end">
+          <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital" />
           <input type="hidden" name="_captcha" value="false" />
           <div>
             <label for="hubOptinEmail" style="display:block;font-size:0.82rem;margin-bottom:4px">Seu melhor e-mail</label>
@@ -107,7 +107,7 @@
           </div>
           <div>
             <label for="hubOptinUf" style="display:block;font-size:0.82rem;margin-bottom:4px">Qual CBM você acompanha?</label>
-            <input id="hubOptinUf" name="estado_interesse" type="text" required placeholder="Ex.: CBM-AL, CBM-PR, CBM-BA..." style="width:100%;padding:10px;border-radius:8px;border:1px solid #2e3330;background:#101312;color:#f3f4f6" />
+            <input id="hubOptinUf" name="uf_cargo" type="text" required placeholder="Ex.: CBM-AL, CBM-PR, CBM-BA..." style="width:100%;padding:10px;border-radius:8px;border:1px solid #2e3330;background:#101312;color:#f3f4f6" />
           </div>
           <div>
             <label for="hubOptinOrigem" style="display:block;font-size:0.82rem;margin-bottom:4px">Onde você nos conheceu?</label>
@@ -125,7 +125,7 @@
           </div>
           <button type="submit" class="action primary" style="cursor:pointer;border:none;padding:11px 16px;text-align:center">Quero receber alertas</button>
         </form>
-        <p id="hubOptinMsg" style="display:none;margin:12px 0 0;color:#86efac;font-weight:700"></p>
+        <p id="hubOptinMsg" role="status" style="margin:12px 0 0;font-weight:700"></p>
       </div>
     </section>
   </main>
@@ -152,6 +152,7 @@
     </article>
   </template>
 
+  <script src="./avisos-edital.js"></script>
   <script>
     const search = document.querySelector('#busca');
     const results = document.querySelector('#resultado');
@@ -339,21 +340,10 @@
 
     loadVitrine().catch(() => {});
 
-    document.getElementById('hubOptinForm')?.addEventListener('submit', async (ev) => {
-      ev.preventDefault();
-      const form = ev.target;
-      const origem = document.getElementById('hubOptinOrigem').value;
-      const uf = document.getElementById('hubOptinUf').value.trim();
+    configurarAvisosEdital('hubOptinForm', 'hubOptinMsg', ({ uf_cargo, origem }) => {
       if (typeof gtag === 'function') {
-        gtag('event', 'lead_optin', { uf: uf || 'BR', origem_self_attribution: origem, local: 'home_radar' });
+        gtag('event', 'lead_optin', { uf: uf_cargo, origem_self_attribution: origem, local: 'home_radar' });
       }
-      try {
-        await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
-      } catch (_) {}
-      const msg = document.getElementById('hubOptinMsg');
-      msg.textContent = '✅ Inscrição confirmada! Você receberá alertas do concurso escolhido.';
-      msg.style.display = 'block';
-      form.reset();
     });
   </script>
 </body>
