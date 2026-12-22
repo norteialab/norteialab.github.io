@@ -12,8 +12,6 @@
   <link rel="stylesheet" href="./portal.css?v=20261221i" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
-  <script src="./simulado.js" defer></script>
-  <script src="./simulado_cebraspe.js" defer></script>
 </head>
 <body>
   <!-- MOBILE TOPBAR -->
@@ -56,6 +54,7 @@
     <button class="nav-item" data-view="enxoval" type="button"><span>🎒 Enxoval Tático</span><span class="nav-badge" id="badgeEnxoval">68</span></button>
     <button class="nav-item" data-view="flashcards" type="button"><span>⚡ Flashcards</span></button>
     <button class="nav-item" data-view="charliemike" type="button"><span>🔥 Charlie Mike</span></button>
+    <a class="nav-item" href="../guias/" style="text-decoration:none;color:inherit;"><span>📚 Blog &amp; Guias</span><span class="nav-badge">22</span></a>
 
     <button class="nav-item cta-nav" data-view="kit" id="navCtaKit" type="button">📘 Kit Completo + Redação</button>
 
@@ -159,7 +158,7 @@
       <div class="page-head">
         <div>
           <h1>📅 Cronograma Científico Personalizado</h1>
-          <p><strong>Pareto 80/20 + Interleaving + Revisão Espaçada (24h/7d) + TAF + Redação semanal.</strong> Adaptado ao cargo <strong id="cronCargoLbl">Praça</strong> e montado na hora conforme sua rotina!</p>
+          <p><strong>Ciclo de estudos, revisão espaçada (24h/7d), TAF e redação semanal.</strong> Adaptado ao cargo <strong id="cronCargoLbl">Praça</strong> e montado na hora conforme sua rotina!</p>
         </div>
       </div>
       <div class="card no-print">
@@ -198,6 +197,16 @@
               <option value="avancado">🔴 Avançado (15% Lei/Rev. • 70% Questões • 15% Redação)</option>
             </select>
           </div>
+          <div>
+            <label for="cronPrazo" style="font-size:0.8rem;color:var(--muted);display:block;margin-bottom:4px;">Prazo de estudo</label>
+            <select id="cronPrazo" style="width:100%;">
+              <option value="auto" selected>Automático (até a prova ou até cobrir o conteúdo)</option>
+              <option value="12">12 semanas</option>
+              <option value="16">16 semanas</option>
+              <option value="24">24 semanas</option>
+              <option value="completo">Até cobrir todo o conteúdo</option>
+            </select>
+          </div>
         </div>
         <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
           <button class="btn btn-primary btn-sm" id="btnGerarCron" type="button">⚡ Gerar Cronograma Agora</button>
@@ -207,6 +216,8 @@
         </div>
         <p id="cronResumoTxt" style="font-size:0.81rem;color:#fcd34d;margin-top:10px;font-weight:700;"></p>
       </div>
+      <p id="cronCompartilhamento" class="no-print" role="status"></p>
+      <p id="cronAviso" role="status" hidden style="padding:14px;border:2px solid #f59e0b;border-radius:10px;background:#422006;color:#fef3c7;font-weight:700;margin-bottom:12px;"></p>
       <div id="cronogramaGrid" style="display:grid;gap:10px;"></div>
     </section>
 
@@ -775,99 +786,212 @@
       };
     }
 
+    function buildStudyCycle(disciplinas, capacity) {
+      const normalizeSubject = value => value.replace(/\s*\([^)]*\)/g, '')
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+      const examQuestions = stateQuestions.filter(q => q.cargo === 'ambos' || q.cargo === currentCargo);
+      const subjects = Object.entries(disciplinas).map(([name, topics]) => {
+        const normalized = normalizeSubject(name);
+        const frequency = examQuestions.filter(q => {
+          const subject = normalizeSubject(q.disciplina);
+          return subject && (normalized.includes(subject) || subject.includes(normalized)
+            || (normalized.includes('protecao contra incendio') && subject.includes('protecao contra incendio')));
+        }).length;
+        return { name, topics: Object.values(topics).flatMap(splitStudyTopics), frequency, scheduled: 0 };
+      }).filter(subject => subject.topics.length);
+      const total = subjects.reduce((sum, subject) => sum + subject.topics.length, 0);
+      const limited = capacity < total;
+      if (limited) subjects.sort((a, b) => b.frequency - a.frequency);
+
+      if (limited) {
+        // Reserve one topic per subject when possible, then allocate remaining
+        // blocks in proportion to their representation in the state question bank.
+        let remaining = capacity;
+        for (const subject of subjects) {
+          if (!remaining) break;
+          subject.scheduled++;
+          remaining--;
+        }
+        while (remaining > 0) {
+          const next = subjects.reduce((best, subject) => {
+            if (subject.scheduled >= subject.topics.length) return best;
+            if (!best || subject.scheduled / (1 + subject.frequency) < best.scheduled / (1 + best.frequency)) return subject;
+            return best;
+          }, null);
+          next.scheduled++;
+          remaining--;
+        }
+      } else {
+        subjects.forEach(subject => { subject.scheduled = subject.topics.length; });
+      }
+
+      const cycle = [];
+      const rounds = Math.max(0, ...subjects.map(subject => subject.scheduled));
+      for (let round = 0; round < rounds; round++) {
+        for (const subject of subjects) {
+          if (round < subject.scheduled) cycle.push({ disc: subject.name, topic: subject.topics[round] });
+        }
+      }
+
+      const frequencies = new Set(subjects.map(subject => subject.frequency));
+      const ranked = frequencies.size > 1
+        ? subjects.filter(subject => subject.frequency > 0 && subject.scheduled > 0).map(subject => subject.name)
+        : [];
+      return { cycle, total, ranked, disciplines: subjects.length };
+    }
+
     function renderCronograma(disciplinas) {
       const inicioInput = document.getElementById('cronInicio');
-      if (!inicioInput.value) {
-        inicioInput.value = new Date().toISOString().slice(0, 10);
-      }
+      const today = new Date();
+      today.setHours(12, 0, 0, 0);
+      if (!inicioInput.value) inicioInput.value = new Date(today - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
       const startDate = new Date(inicioInput.value + 'T12:00:00');
       const horas = Number(document.getElementById('cronHoras').value || 4);
       const diasSem = Number(document.getElementById('cronDiasSem').value || 6);
       const nivel = document.getElementById('cronNivel').value || 'intermediario';
+      const horizon = document.getElementById('cronPrazo').value;
+      const split = {
+        iniciante: '60% Teoria · 25% Questões · 15% Revisão',
+        intermediario: '35% Teoria · 50% Questões · 15% Revisão',
+        avancado: '15% Lei Seca/Mapas · 70% Questões da Banca · 15% Redação/Erros'
+      }[nivel];
 
-      const split = nivel === 'iniciante'
-        ? { t: '60% Teoria', q: '25% Questões', r: '15% Revisão' }
-        : nivel === 'avancado'
-          ? { t: '15% Lei Seca/Mapas', q: '70% Questões da Banca', r: '15% Redação/Erros' }
-          : { t: '35% Teoria', q: '50% Questões', r: '15% Revisão 24h/7d' };
+      const examDate = new Date(`${currentState.data_prova}T12:00:00`);
+      const weeks = Number(horizon);
+      let deadline = null;
+      let deadlineLabel = 'Até cobrir o conteúdo disponível';
+      if (weeks > 0) {
+        deadline = new Date(startDate);
+        deadline.setDate(deadline.getDate() + weeks * 7);
+        deadlineLabel = `${weeks} semanas`;
+      } else if (horizon === 'auto' && examDate >= today) {
+        deadline = examDate;
+        deadlineLabel = `Até a véspera da prova (${examDate.toLocaleDateString('pt-BR')})`;
+      }
 
-      const mats = Object.keys(disciplinas);
-      const allTopics = [];
-      Object.entries(disciplinas).forEach(([d, tops]) => {
-        Object.values(tops).forEach(t => allTopics.push({ disc: d, topico: t }));
-      });
-
-      const targetDate = currentState.data_prova ? new Date(currentState.data_prova + 'T12:00:00') : new Date(startDate.getTime() + 42 * 86400000);
-      const totalCalDays = Math.min(60, Math.max(14, Math.ceil((targetDate - startDate) / 86400000)));
       const weekNames = ['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado'];
-      const activeDayIndexes = diasSem === 3 ? [1, 3, 5] : diasSem === 4 ? [1, 2, 4, 5] : diasSem === 5 ? [1, 2, 3, 4, 5] : diasSem === 6 ? [1, 2, 3, 4, 5, 6] : [0, 1, 2, 3, 4, 5, 6];
+      const activeDays = {
+        3: [1, 3, 5], 4: [1, 2, 4, 5], 5: [1, 2, 3, 4, 5], 6: [1, 2, 3, 4, 5, 6], 7: [0, 1, 2, 3, 4, 5, 6]
+      }[diasSem];
+      const dates = [];
+      let capacity = 0;
+      if (deadline) {
+        for (const date = new Date(startDate); date < deadline; date.setDate(date.getDate() + 1)) {
+          if (!activeDays.includes(date.getDay())) continue;
+          dates.push(new Date(date));
+        }
+        capacity = dates.length * horas - Math.floor(dates.length / diasSem);
+      }
+
+      const { cycle, total, ranked, disciplines } = buildStudyCycle(disciplinas, deadline ? capacity : Infinity);
+      const coverage = `${cycle.length} de ${total} tópicos (${disciplines} disciplinas no conteúdo de referência)`;
+      const reference = portalData?.cargos?.[currentCargo]
+        ? 'Fonte do conteúdo: edital verticalizado do portal.'
+        : `Fonte do conteúdo: ${fallbackEdital?.titulo || 'trilha de referência'}. Confira o edital oficial do cargo.`;
+      const warning = !total
+        ? 'O portal ainda não tem tópicos cadastrados para este cargo.'
+        : cycle.length < total
+          ? `Atenção: possivelmente você não conseguirá esgotar o edital no prazo e na carga horária escolhidos. Cabem ${cycle.length} de ${total} tópicos. ${ranked.length
+            ? `O cronograma priorizou automaticamente as matérias com maior incidência no banco de questões de referência do concurso: ${ranked.join(', ')}. A incidência é estimada pela amostra disponível.`
+            : cycle.length
+              ? 'O banco disponível não permite estimar a incidência por banca para este cargo. O cronograma distribuiu as vagas pelo ciclo de disciplinas.'
+              : 'Nenhum bloco para tópicos novos cabe nas datas e nos dias de estudo escolhidos.'}`
+          : '';
+      const banner = document.getElementById('cronAviso');
+      banner.textContent = warning;
+      banner.hidden = !warning;
 
       const grid = document.getElementById('cronogramaGrid');
       grid.replaceChildren();
       const exportLines = [
-        `CRONOGRAMA CIENTIFICO NORTEIALAB — ${currentState.sigla} (${getCargoConfig().nome})`,
-        `Inicio: ${inicioInput.value.split('-').reverse().join('/')} | Ritmo: ${horas}h/dia · ${diasSem} dias/sem | Nivel: ${nivel.toUpperCase()} (${split.t} / ${split.q} / ${split.r})`,
-        '=================================================================='
+        `CRONOGRAMA CIENTÍFICO NORTEIALAB — ${currentState.sigla} (${getCargoConfig().nome})`,
+        `Início: ${startDate.toLocaleDateString('pt-BR')} | Prazo: ${deadlineLabel} | Ritmo: ${horas}h/dia · ${diasSem} dias/semana`,
+        `Nível: ${nivel} (${split})`,
+        `Cobertura planejada: ${coverage}.`,
+        reference,
+        ...(warning ? [warning] : [])
       ];
 
-      let studyDayCount = 0;
-      let topicCursor = 0;
-      for (let d = 0; d < totalCalDays; d++) {
-        const dt = new Date(startDate.getTime() + d * 86400000);
-        const dow = dt.getDay();
-        if (!activeDayIndexes.includes(dow)) continue;
-        studyDayCount++;
-        const dtStr = dt.toLocaleDateString('pt-BR');
-        const semNum = Math.ceil(studyDayCount / diasSem);
-        const isSimDay = (studyDayCount % diasSem === 0);
+      let cursor = 0;
+      let day = 0;
+      const date = new Date(startDate);
+      while (cursor < cycle.length) {
+        if (!deadline) {
+          while (!activeDays.includes(date.getDay())) date.setDate(date.getDate() + 1);
+        }
+        const studyDate = deadline ? dates[day] : new Date(date);
+        date.setDate(date.getDate() + 1);
+        day++;
+        const weeklyPractice = day % diasSem === 0;
+        const dow = studyDate.getDay();
+        const week = Math.ceil(day / diasSem);
+        const heading = `Dia ${day} · ${weekNames[dow]} (${studyDate.toLocaleDateString('pt-BR')})`;
+        const blocks = [];
+        const topics = cycle.slice(cursor, cursor + horas - Number(weeklyPractice));
+        cursor += topics.length;
+        topics.forEach(({ disc, topic }) => blocks.push(`📘 1h · ${disc} → ${topic} (estudo, questões e revisão de 24h conforme o nível)`));
+        if (weeklyPractice) blocks.push('🎯 1h · Simulado cronometrado, caderno de erros, redação e revisão de 7 dias');
+        const reviewHours = horas - blocks.length;
+        if (reviewHours) blocks.push(`🔁 ${reviewHours}h · Revisão e questões dos tópicos já estudados`);
+        blocks.push('🏃 TAF · Sessão física complementar fora da carga de estudo');
 
         const card = el('div', 'cron-day');
         const head = el('div', 'cron-day-head');
-        head.append(
-          el('strong', '', `Dia ${studyDayCount} · ${weekNames[dow]} (${dtStr})`),
-          el('span', 'pill pill-gold', `Semana ${semNum} · ${horas}h`)
-        );
+        const detail = `Semana ${week} · ${horas}h`;
+        head.append(el('strong', '', heading), el('span', 'pill pill-gold', detail));
         card.append(head);
-
-        const blocks = [];
-        if (isSimDay) {
-          blocks.push(`🎯 Simulado Cronometrado (${Math.max(1, Math.round(horas * 0.5))}h) + Caderno de Erros`);
-          blocks.push(`✍️ Oficina de Redação (1 texto no padrão da banca) + Revisão Espaçada 7d`);
-          blocks.push(`🏃 Simulado TAF (corrida + barra/flexão + natação)`);
-        } else {
-          const t1 = allTopics[topicCursor % allTopics.length] || { disc: mats[0] || 'Português', topico: 'Revisão geral' };
-          const t2 = allTopics[(topicCursor + 3) % allTopics.length] || { disc: mats[1] || 'RLM', topico: 'Questões' };
-          topicCursor++;
-          const h1 = (horas * 0.45).toFixed(1).replace('.0', '');
-          const h2 = (horas * 0.35).toFixed(1).replace('.0', '');
-          blocks.push(`🔥 Bloco 1 (${h1}h — Pareto): ${t1.disc} → ${t1.topico} [${split.t} + ${split.q}]`);
-          blocks.push(`⚡ Bloco 2 (${h2}h — Interleaving): ${t2.disc} → ${t2.topico} [Questões comentadas]`);
-          blocks.push(`🔁 Revisão 24h (${Math.max(20, Math.round(horas * 10))} min — Flashcards/Mapas) + ${studyDayCount % 2 === 0 ? 'Treino TAF (Natação / Abdominal)' : 'Treino TAF (Corrida / Barra)'}`);
+        exportLines.push(`\n${heading} [${detail}]`);
+        for (const block of blocks) {
+          card.append(el('div', 'cron-block', block));
+          exportLines.push(`  - ${block}`);
         }
-
-        exportLines.push(`\nDia ${studyDayCount} - ${weekNames[dow]} (${dtStr}) [Semana ${semNum} - ${horas}h]`);
-        blocks.forEach(b => {
-          card.append(el('div', 'cron-block', b));
-          exportLines.push(`  - ${b}`);
-        });
         grid.append(card);
       }
 
       currentCronText = exportLines.join('\n');
-      document.getElementById('cronResumoTxt').textContent = `✅ ${studyDayCount} dias de estudo gerados (${studyDayCount * horas}h totais) · ${split.t} • ${split.q} • ${split.r}`;
+      document.getElementById('cronResumoTxt').textContent =
+        `${day} dias de estudo · ${day * horas}h · ${coverage}. ${reference}`;
+      document.getElementById('cronCompartilhamento').textContent = '';
 
+      const filename = `Cronograma_${currentState.sigla}_${currentCargo}.txt`;
+      const download = () => {
+        const blob = new Blob([currentCronText], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      };
       document.getElementById('btnGerarCron').onclick = () => renderCronograma(disciplinas);
       document.getElementById('btnPrintCron').onclick = () => window.print();
-      document.getElementById('btnExportCronTxt').onclick = () => {
-        const blob = new Blob([currentCronText], { type: 'text/plain;charset=utf-8' });
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(blob);
-        a.download = `Cronograma_${currentState.sigla}_${currentCargo}.txt`;
-        a.click();
-      };
-      document.getElementById('btnShareCronWa').onclick = () => {
-        const preview = currentCronText.split('\n').slice(0, 18).join('\n') + `\n\nMonte o seu grátis em: https://norteialab.github.io/cbm/?uf=${currentState.uf}`;
-        window.open('https://wa.me/?text=' + encodeURIComponent(preview), '_blank', 'noopener');
+      document.getElementById('btnExportCronTxt').onclick = download;
+      document.getElementById('btnShareCronWa').onclick = async () => {
+        if (encodeURIComponent(currentCronText).length <= 1800) {
+          shareWhatsApp(currentCronText);
+          return;
+        }
+        const file = new File([currentCronText], filename, { type: 'text/plain' });
+        const files = [file];
+        if (navigator.canShare?.({ files })) {
+          try {
+            await navigator.share({ files, title: 'Cronograma Científico NorteiaLab' });
+            return;
+          } catch (error) {
+            if (error.name === 'AbortError') return;
+          }
+        }
+        download();
+        const instructions = `Anexe ao WhatsApp o arquivo baixado (${filename}) para enviar o cronograma completo.`;
+        const status = document.getElementById('cronCompartilhamento');
+        status.replaceChildren(instructions + ' ');
+        const link = el('a', '', 'Abrir WhatsApp');
+        link.href = 'https://wa.me/?text=' + encodeURIComponent(
+          `Cronograma NorteiaLab — ${currentState.sigla} (${getCargoConfig().nome}). ${coverage}.`
+        );
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        status.append(link);
       };
     }
 
@@ -1402,13 +1526,16 @@
     function affiliateButtons(item, tier) {
       const search = (tier === 'pro' ? item.busca_prem : item.busca_eco) ?? item.busca ?? item.nome;
       const mlUrl = tier === 'pro' ? (item.url_ml_prem || item.url_ml) : (item.url_ml_eco || item.url_ml);
+      const amazonSearch = `https://www.amazon.com.br/s?k=${encodeURIComponent(search)}&tag=tudoprolarofi-20`;
+      const amazon = tier === 'pro' && item.busca_prem ? amazonSearch : (item.url_amazon || amazonSearch);
       const wrap = el('div', 'aff-btns');
       const links = [
-        ['Mercado Livre', mlUrl || ('https://lista.mercadolivre.com.br/' + encodeURIComponent(search)), 'aff-ml'],
-        ['Amazon', `https://www.amazon.com.br/s?k=${encodeURIComponent(search)}&tag=tudoprolarofi-20`, 'aff-amz'],
-        ['Shopee', `https://shopee.com.br/search?keyword=${encodeURIComponent(search)}&affiliate_id=18395760890`, 'aff-shp']
+        ['Mercado Livre', mlUrl, 'aff-ml', /^https:\/\/meli\.la\/[^/]+$/],
+        ['Amazon', amazon, 'aff-amz'],
+        ['Shopee', item.url_shopee, 'aff-shp', /^https:\/\/(?:shope\.ee|s\.shopee\.com\.br)\/[^/]+$/]
       ];
-      for (const [label, href, cls] of links) {
+      for (const [label, href, cls, affiliatePattern] of links) {
+        if (!href || (affiliatePattern && !affiliatePattern.test(href))) continue;
         const a = el('a', `aff-btn ${cls}`, label);
         a.href = href; a.target = '_blank'; a.rel = 'sponsored noopener noreferrer';
         Object.assign(a.dataset, { event: 'clique_afiliado', uf: currentState.uf, destination: label, item: item.id, tier });
@@ -1837,7 +1964,13 @@
             tiers.append(row);
           });
 
-          card.append(top, tiers);
+          const img = el('img');
+          img.src = it.img;
+          img.alt = it.nome;
+          img.loading = 'lazy';
+          img.decoding = 'async';
+          img.style.cssText = 'width:100%;height:144px;object-fit:contain;background:#fff;border-radius:8px;';
+          card.append(img, top, tiers);
           grid.append(card);
         });
         wrap.append(grid);
@@ -1926,10 +2059,9 @@
         localStorage.setItem(`norteia_cargo_${currentState.uf}`, 'oficial');
         renderCargoView();
       };
-      document.getElementById('cronInicio').onchange = () => renderCronograma(getCargoConfig().disciplinas);
-      document.getElementById('cronHoras').onchange = () => renderCronograma(getCargoConfig().disciplinas);
-      document.getElementById('cronDiasSem').onchange = () => renderCronograma(getCargoConfig().disciplinas);
-      document.getElementById('cronNivel').onchange = () => renderCronograma(getCargoConfig().disciplinas);
+      for (const id of ['cronInicio', 'cronHoras', 'cronDiasSem', 'cronNivel', 'cronPrazo']) {
+        document.getElementById(id).onchange = () => renderCronograma(getCargoConfig().disciplinas);
+      }
       document.getElementById('tafSexo').onchange = renderTaf;
 
       renderNearbyUfBar(states);

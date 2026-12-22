@@ -30,6 +30,7 @@
     <div class="wrap header-content">
       <a class="brand" href="./" data-event="navegacao" data-uf="BR" data-destination="radar" style="display:inline-flex;align-items:center;gap:10px"><img src="./img/logo_norteialab.jpg" alt="NorteiaLab" width="32" height="32" style="border-radius:50%;object-fit:cover">Norteia<span>Lab</span></a>
       <div style="display:flex;gap:16px;align-items:center">
+        <a class="header-link" href="./guias/" data-event="navegacao" data-uf="BR" data-destination="blog">📚 Blog &amp; Guias</a>
         <a class="header-link" href="#vitrine" data-event="navegacao" data-uf="BR" data-destination="vitrine">Vitrine Enxoval</a>
         <a class="header-link" href="#busca" data-event="navegacao" data-uf="BR" data-destination="busca">Buscar concurso</a>
       </div>
@@ -248,16 +249,16 @@
 
     function vitrineMerchants(item) {
       const search = item.busca_eco ?? item.busca ?? item.nome;
+      const amazonSearch = `https://www.amazon.com.br/s?k=${encodeURIComponent(search)}&tag=tudoprolarofi-20`;
+      const amazon = (item.url_amazon || amazonSearch);
       const linkSet = [
-        ['Mercado Livre', item.url_ml_eco || item.url_ml, 'https://lista.mercadolivre.com.br/' + encodeURIComponent(search)],
-        ['Amazon', item.url_amazon, 'https://www.amazon.com.br/s', 'k', 'tag', 'tudoprolarofi-20'],
-        ['Shopee', item.url_shopee, 'https://shopee.com.br/search', 'keyword', 'affiliate_id', '18395760890']
+        ['Mercado Livre', item.url_ml_eco || item.url_ml, /^https:\/\/meli\.la\/[^/]+$/],
+        ['Amazon', amazon],
+        ['Shopee', item.url_shopee, /^https:\/\/(?:shope\.ee|s\.shopee\.com\.br)\/[^/]+$/]
       ];
       const container = createEl('div', 'merchants');
-      for (const [name, direct, base, searchParam, tag, id] of linkSet) {
-        const url = new URL(direct || base);
-        if (!direct && searchParam) url.searchParams.set(searchParam, search);
-        if (tag) url.searchParams.set(tag, id);
+      for (const [name, url, affiliatePattern] of linkSet) {
+        if (!url || (affiliatePattern && !affiliatePattern.test(url))) continue;
         const link = createEl('a', 'merchant', name);
         link.href = url;
         link.target = '_blank';
