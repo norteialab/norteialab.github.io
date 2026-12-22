@@ -179,6 +179,11 @@ a { color: inherit; }
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 18px; margin-bottom: 16px;
 }
+.parceiros-card .parceiros-badge {
+  background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
+}
+.parceiros-card h2 { margin-top: 6px; font-size: 1.05rem; }
+.parceiros-card p { margin-top: 4px; max-width: 68ch; color: var(--muted); font-size: 0.88rem; }
 .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
