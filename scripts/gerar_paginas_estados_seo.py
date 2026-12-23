@@ -112,6 +112,20 @@ def renderizar_pagina(uf, estado, portal, kit):
     }}
     .estado-taf thead, .estado-taf tbody tr:nth-child(even) {{ background: var(--panel); }}
     .estado-taf th:first-child {{ width: 30%; }}
+    .estado-alertas form {{ display: flex; flex-wrap: wrap; gap: .5rem; }}
+    .estado-alertas input[type=email] {{
+      flex: 1 1 16rem;
+      min-width: 0;
+      min-height: 44px;
+      padding: .5rem .75rem;
+      font: inherit;
+      color: var(--text);
+      background: var(--bg);
+      border: 1px solid #545e51;
+      border-radius: 2px;
+    }}
+    .estado-alertas [role=status] {{ font-size: .875rem; font-weight: 700; }}
+    .estado-alertas [role=status]:empty {{ margin: 0; }}
     .estado-rodape {{ display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }}
     @media (min-width: 48rem) {{
       .estado-cargos {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
@@ -141,6 +155,19 @@ def renderizar_pagina(uf, estado, portal, kit):
       </div>
     </section>
     <div class="wrap" style="padding-block: 1.55rem 3.5rem">
+      <section class="estado-secao panel-box estado-alertas" aria-labelledby="alertas-titulo">
+        <h2 id="alertas-titulo">Receba Alertas Grátis do {sigla}</h2>
+        <p id="alertas-descricao" class="muted">Receba por e-mail novidades sobre banca, edital, retificações e simulados.</p>
+        <form id="estadoOptinForm" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST" aria-describedby="alertas-descricao">
+          <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="uf_cargo" value="{sigla}">
+          <input type="hidden" name="origem" value="Pagina SEO {sigla}">
+          <input name="email" type="email" autocomplete="email" required aria-label="Seu e-mail" placeholder="Seu e-mail">
+          <button type="submit" class="action primary">Quero avisos grátis</button>
+        </form>
+        <p id="estadoOptinMsg" role="status"></p>
+      </section>
       <section class="estado-secao" aria-labelledby="editais">
         <h2 id="editais">Editais e provas de referência</h2>
         <p><a href="{escape(portal['referencia_url'])}">{escape(portal['referencia_label'])}</a></p>
@@ -187,6 +214,10 @@ def renderizar_pagina(uf, estado, portal, kit):
       <a href="mailto:contato.norteialab@gmail.com">Contato</a>
     </nav>
   </footer>
+  <script src="../avisos-edital.js"></script>
+  <script>
+    configurarAvisosEdital('estadoOptinForm', 'estadoOptinMsg');
+  </script>
 </body>
 </html>
 """

@@ -54,6 +54,6 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
 
     form.reset();
     exibirMensagem('Cadastro confirmado! Você receberá os avisos deste CBM por e-mail.');
-    aoConfirmar(dados);
+    aoConfirmar?.(dados);
   });
 }

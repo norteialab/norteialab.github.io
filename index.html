@@ -28,6 +28,8 @@
   <link rel="preload" as="image" href="./img/hero_militar_tatico.jpg" fetchpriority="high">
   <link rel="stylesheet" href="./estilo.css?v=20261223-2">
   <style>
+    .kits-grid ul { margin-block: 0 .25rem; padding-inline-start: 1.25rem; font-size: .9rem; }
+    .kits-grid li + li { margin-top: .2rem; }
     .alertas-topo { background: var(--surface); border-bottom: 1px solid var(--line); padding-block: 1rem; }
     .alertas-topo form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; margin-top: .5rem; }
     .alertas-topo :is(input[type=email], select) {
@@ -155,32 +157,68 @@
       <div class="product-grid kits-grid">
         <article class="product panel-box">
           <h3>Kit completo CBM-AL</h3>
-          <p class="muted">Alagoas (AL)</p>
+          <ul>
+            <li>3 simulados Cebraspe de 120 itens cada (360 itens)</li>
+            <li>Gabarito comentado</li>
+            <li>Edital verticalizado e mapas mentais ilustrados</li>
+            <li>Temas e modelos de redação</li>
+            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
+          </ul>
           <a class="action" href="https://pay.kiwify.com.br/rMceUGe" data-event="clique_kiwify" data-uf="AL" data-destination="kiwify">Comprar kit CBM-AL · R$ 47</a>
         </article>
         <article class="product panel-box">
           <h3>Kit completo CBM-PR</h3>
-          <p class="muted">Paraná (PR)</p>
+          <ul>
+            <li>3 simulados no padrão IBFC/AOCP de 60 questões cada (180 questões)</li>
+            <li>Gabarito comentado</li>
+            <li>Edital verticalizado e mapas mentais ilustrados</li>
+            <li>Temas e modelos de redação</li>
+            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
+          </ul>
           <a class="action" href="https://pay.kiwify.com.br/P9gcIxP" data-event="clique_kiwify" data-uf="PR" data-destination="kiwify">Comprar kit CBM-PR · R$ 47</a>
         </article>
         <article class="product panel-box">
           <h3>Kit completo CBM-BA</h3>
-          <p class="muted">Bahia (BA)</p>
+          <ul>
+            <li>3 simulados no padrão FCC/UNEB de 60 questões cada (180 questões)</li>
+            <li>Gabarito comentado</li>
+            <li>Edital verticalizado e mapas mentais ilustrados</li>
+            <li>Temas e modelos de redação</li>
+            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
+          </ul>
           <a class="action" href="https://pay.kiwify.com.br/sMCjaav" data-event="clique_kiwify" data-uf="BA" data-destination="kiwify">Comprar kit CBM-BA · R$ 47</a>
         </article>
         <article class="product panel-box">
           <h3>Kit completo CBM-ES</h3>
-          <p class="muted">Espírito Santo (ES)</p>
+          <ul>
+            <li>3 simulados IDECAN de 80 questões cada (240 questões)</li>
+            <li>Gabarito comentado</li>
+            <li>Edital verticalizado e mapas mentais ilustrados</li>
+            <li>Temas e modelos de redação</li>
+            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
+          </ul>
           <a class="action" href="https://pay.kiwify.com.br/MUQLHpE" data-event="clique_kiwify" data-uf="ES" data-destination="kiwify">Comprar kit CBM-ES · R$ 47</a>
         </article>
         <article class="product panel-box">
-          <h3>Kit completo CBM-PE</h3>
-          <p class="muted">Pernambuco (PE)</p>
+          <h3>Kit completo CBM-PE 2027</h3>
+          <ul>
+            <li>3 simulados completos no padrão da banca</li>
+            <li>Gabarito comentado</li>
+            <li>Edital verticalizado e mapas mentais ilustrados</li>
+            <li>Temas e modelos de redação</li>
+            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
+          </ul>
           <a class="action" href="https://pay.kiwify.com.br/QK5oruR" data-event="clique_kiwify" data-uf="PE" data-destination="kiwify">Comprar kit CBM-PE · R$ 47</a>
         </article>
         <article class="product panel-box">
-          <h3>Protocolo TAF Nacional de 12 Semanas</h3>
-          <p class="muted">Para todos os CBMs</p>
+          <h3>Protocolo TAF Nacional</h3>
+          <ul>
+            <li>Periodização de treino em 12 semanas</li>
+            <li>Índices masculinos e femininos por CBM</li>
+            <li>Treinos de barra, corrida, natação e abdominal</li>
+            <li>Prevenção de lesões e planilha imprimível</li>
+            <li>Garantia de 7 dias via Kiwify</li>
+          </ul>
           <a class="action" href="https://pay.kiwify.com.br/ytpZkHP" data-event="clique_kiwify_taf" data-uf="BR" data-destination="kiwify">Comprar protocolo TAF · R$ 19,90</a>
         </article>
       </div>
@@ -207,40 +245,6 @@
       <div class="product-grid" id="vitrine-grid"></div>
     </section>
 
-    <section id="alertas" class="group" aria-labelledby="alertas-titulo">
-      <div class="panel-box" style="max-width:760px;margin:0 auto;padding:24px;border:1px solid rgba(245,158,11,0.4);">
-        <h2 id="alertas-titulo" style="margin-top:0">Receba Alertas de Edital e Novos Simulados (Grátis)</h2>
-        <p class="muted" style="margin:6px 0 16px">Avisamos só quando sair banca, edital, retificação ou simulado do seu estado. Sem spam.</p>
-        <form id="hubOptinForm" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;align-items:end">
-          <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital" />
-          <input type="hidden" name="_captcha" value="false" />
-          <div>
-            <label for="hubOptinEmail" style="display:block;font-size:0.82rem;margin-bottom:4px">Seu melhor e-mail</label>
-            <input id="hubOptinEmail" name="email" type="email" required placeholder="voce@email.com" style="width:100%;padding:10px;border-radius:8px;border:1px solid #2e3330;background:#101312;color:#f3f4f6" />
-          </div>
-          <div>
-            <label for="hubOptinUf" style="display:block;font-size:0.82rem;margin-bottom:4px">Qual CBM você acompanha?</label>
-            <input id="hubOptinUf" name="uf_cargo" type="text" required placeholder="Ex.: CBM-AL, CBM-PR, CBM-BA..." style="width:100%;padding:10px;border-radius:8px;border:1px solid #2e3330;background:#101312;color:#f3f4f6" />
-          </div>
-          <div>
-            <label for="hubOptinOrigem" style="display:block;font-size:0.82rem;margin-bottom:4px">Onde você nos conheceu? (opcional)</label>
-            <select id="hubOptinOrigem" name="origem" style="width:100%;padding:10px;border-radius:8px;border:1px solid #2e3330;background:#101312;color:#f3f4f6">
-              <option value="">Selecione...</option>
-              <option value="youtube">YouTube (@norteiabombeiros)</option>
-              <option value="tiktok">TikTok</option>
-              <option value="instagram">Instagram</option>
-              <option value="kwai">Kwai</option>
-              <option value="google">Busca no Google</option>
-              <option value="grupo_telegram_whats">Grupo Telegram / WhatsApp</option>
-              <option value="facebook_reddit">Facebook / Reddit</option>
-              <option value="indicacao">Indicação de amigo</option>
-            </select>
-          </div>
-          <button type="submit" class="action primary" style="cursor:pointer;border:none;padding:11px 16px;text-align:center">Quero receber alertas</button>
-        </form>
-        <p id="hubOptinMsg" role="status" style="margin:12px 0 0;font-weight:700"></p>
-      </div>
-    </section>
   </main>
   <footer class="site-footer">
     <div class="wrap">
@@ -460,7 +464,6 @@
     }
 
     configurarAvisosEdital('topOptinForm', 'topOptinMsg', registrarOptinHome);
-    configurarAvisosEdital('hubOptinForm', 'hubOptinMsg', registrarOptinHome);
   </script>
 </body>
 </html>
