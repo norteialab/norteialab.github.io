@@ -1,0 +1,34 @@
+@media (max-width: 36rem) {
+  .nav-wrap {
+    gap: 4px;
+  }
+
+  .nav-wrap nav {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    width: 100%;
+    gap: 0 8px;
+  }
+
+  .nav-wrap nav a {
+    display: grid;
+    grid-column: span 2;
+    align-items: center;
+    min-height: 44px;
+    overflow-wrap: anywhere;
+  }
+
+  .nav-wrap nav a:nth-child(-n+2) {
+    grid-column: span 3;
+  }
+}
+
+.tabela-rolavel {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.tabela-rolavel:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: 2px;
+}

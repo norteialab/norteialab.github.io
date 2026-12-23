@@ -27,7 +27,7 @@ button { cursor: pointer; }
 button:disabled { cursor: default; }
 :focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
 h1, h2, h3, p { margin: 0; overflow-wrap: anywhere; }
-h1, h2, .edition, .hero-motto, .metric, .header-link, .sigla, .badge, .chip, .action, .tab, .merchant, .catalog-group > summary, .variant h4 {
+h1, h2, .edition, .hero-slogan, .hero-motto, .metric, .header-link, .sigla, .badge, .chip, .action, .tab, .merchant, .catalog-group > summary, .variant h4 {
   font-family: var(--display);
   font-weight: 700;
   letter-spacing: .06em;
@@ -52,8 +52,17 @@ h2 { font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.1; }
   border-bottom: 1px solid var(--olive);
 }
 .hero-content { padding-block: clamp(2.4rem, 5.4vw, 5.1rem) clamp(1.25rem, 3vw, 2.15rem); }
-.hero h1 { font-size: clamp(2.45rem, 6vw, 6rem); line-height: .93; letter-spacing: .012em; font-weight: 800; }
-.radar-hero h1 { max-width: 12ch; }
+.hero h1, .hero-slogan { font-size: clamp(2.45rem, 6vw, 6rem); line-height: .93; letter-spacing: .012em; font-weight: 800; }
+.hero-slogan { max-width: 12ch; }
+.radar-hero h1 {
+  max-width: 38ch;
+  margin-top: 1.15rem;
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  line-height: 1.15;
+  text-transform: none;
+  text-wrap: balance;
+}
+.radar-hero .hero-detail { margin-top: .5rem; }
 .hero-detail { color: var(--text); margin-top: 1.15rem; max-width: 49ch; font-size: clamp(.92rem, 1.5vw, 1.06rem); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1rem; }
 .hero-actions .action { text-align: center; }

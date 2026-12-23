@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NorteiaLab — Portal Preparatório Estadual CBM</title>
   <meta name="description" content="Portal preparatório completo no padrão NorteiaLab: Praça e Oficial, Edital Verticalizado 24h/7d/30d, Simulado, Mapas Mentais, Redação, TAF e Enxoval Tático." />
+  <link rel="canonical" href="https://norteialab.github.io/cbm/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NorteiaLab — Portal Preparatório Estadual CBM">
+  <meta property="og:description" content="Portal preparatório completo no padrão NorteiaLab: Praça e Oficial, Edital Verticalizado 24h/7d/30d, Simulado, Mapas Mentais, Redação, TAF e Enxoval Tático.">
+  <meta property="og:url" content="https://norteialab.github.io/cbm/">
+  <meta property="og:image" content="https://norteialab.github.io/img/hero_militar_tatico.jpg">
   <meta name="theme-color" content="#0c0e13" />
   <link rel="icon" type="image/jpeg" href="../img/logo_norteialab.jpg" />
   <link rel="apple-touch-icon" href="../img/logo_norteialab.jpg" />
@@ -1999,6 +2005,15 @@
       vitrinesCtx = vitCtxJson;
 
       document.title = `${currentState.sigla} 2027 — Portal Preparatório | NorteiaLab`;
+      // A URL sem parâmetros já representa o portal padrão de Alagoas.
+      if (currentState.uf !== 'AL') {
+        const canonical = document.querySelector('link[rel="canonical"]');
+        const stateUrl = new URL(canonical.href);
+        stateUrl.searchParams.set('uf', currentState.uf);
+        canonical.href = stateUrl.href;
+        document.querySelector('meta[property="og:url"]').content = stateUrl.href;
+        document.querySelector('meta[property="og:title"]').content = document.title;
+      }
       document.getElementById('brandTitle').textContent = `${currentState.sigla} 2027`;
       document.getElementById('brandSub').textContent = portalData?.subtitulo_barra || `${currentState.estado} · NorteiaLab`;
       document.getElementById('mobileTitle').textContent = `${currentState.sigla} • NorteiaLab`;
