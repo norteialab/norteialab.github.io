@@ -92,7 +92,11 @@ def renderizar_pagina(uf, estado, portal, kit):
         for prova in portal["provas_anteriores"]
     )
     descricao_alertas = "Receba por e-mail novidades sobre banca, edital, retificações e simulados."
+    produto, preco, destino, uf_oferta = "Protocolo TAF", "R$ 19,90", "../protocolo-taf/", "BR"
     if uf in SIMULADOS_KIT:
+        produto, preco, destino, uf_oferta = (
+            f"Kit CBM-{uf}", kit["preco_kit"], f"../kit-cbm-{uf.lower()}/", uf
+        )
         botao_estadual = (
             f'<a class="action" href="../kit-cbm-{uf.lower()}/" data-event="clique_card_kit" '
             f'data-uf="{uf}" data-destination="pagina_venda">'
@@ -131,6 +135,10 @@ def renderizar_pagina(uf, estado, portal, kit):
         ),
         botao_taf,
     )
+    link_oferta = (
+        f'<a class="oferta-link" href="{destino}" data-event="clique_card_kit" '
+        f'data-uf="{uf_oferta}" data-destination="pagina_venda">'
+    )
 
     return f"""<!doctype html>
 <!-- Gerado por scripts/gerar_paginas_estados_seo.py -->
@@ -150,6 +158,7 @@ def renderizar_pagina(uf, estado, portal, kit):
   <meta property="og:image" content="{SITE}/img/hero_militar_tatico.jpg">
   <link rel="icon" type="image/jpeg" href="../img/logo_norteialab.jpg">
   <link rel="stylesheet" href="../estilo.css">
+  <link rel="stylesheet" href="../monetizacao.css">
   <style>
     .estado-hero h1 {{ max-width: 27ch; }}
     .estado-hero .hero-detail {{ max-width: 60ch; }}
@@ -199,7 +208,7 @@ def renderizar_pagina(uf, estado, portal, kit):
   <meta name="google-adsense-account" content="ca-pub-6024278761320561">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6024278761320561" crossorigin="anonymous"></script>
 </head>
-<body>
+<body class="estado-com-oferta">
   <header class="site-header">
     <div class="wrap header-content">
       <a class="brand" href="../">Norteia<span>Lab</span></a>
@@ -218,7 +227,10 @@ def renderizar_pagina(uf, estado, portal, kit):
         </div>
       </div>
     </section>
-    <div class="wrap" style="padding-block: 1.55rem 3.5rem">
+    <div class="wrap estado-conteudo oferta-area" style="padding-block: 1.55rem 3.5rem">
+      <aside class="oferta-lateral" aria-label="Material de preparação">
+        {link_oferta}{produto} <span>{escape(preco)}</span></a>
+      </aside>
       <section class="estado-secao panel-box estado-alertas" aria-labelledby="alertas-titulo">
         <h2 id="alertas-titulo">Receba Alertas Grátis do {sigla}</h2>
         <p id="alertas-descricao" class="muted">{descricao_alertas}</p>
@@ -273,6 +285,7 @@ def renderizar_pagina(uf, estado, portal, kit):
         {botao_estadual}
         {botao_taf}
       </nav>
+      <div class="ad-slot" data-ad-slot="estado-{uf.lower()}-fim" aria-hidden="true"><!-- ADSENSE: colar bloco manual aqui --></div>
     </div>
   </main>
   <footer class="site-footer">
@@ -283,6 +296,9 @@ def renderizar_pagina(uf, estado, portal, kit):
       <a href="mailto:contato.norteialab@gmail.com">Contato</a>
     </nav>
   </footer>
+  <aside class="oferta-mobile" aria-label="Material de preparação">
+    {link_oferta}{produto} <span>• {escape(preco)}</span></a>
+  </aside>
   <script src="../avisos-edital.js"></script>
   <script>
     configurarAvisosEdital('estadoOptinForm', 'estadoOptinMsg');

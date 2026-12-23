@@ -172,9 +172,11 @@
 
     <section id="kits" class="group" aria-labelledby="kits-titulo">
       <h2 id="kits-titulo">Kits de Reta Final &amp; Protocolo TAF (PDFs Prontos)</h2>
+      <p class="kits-criterio">Selo editorial definido pelo calendário de provas.</p>
       <div class="product-grid kits-grid">
         <article class="product panel-box">
           <h3>Kit completo CBM-AL</h3>
+          <span class="kit-destaque">MAIS PROCURADO</span>
           <ul>
             <li>3 simulados Cebraspe de 120 itens cada (360 itens)</li>
             <li>Gabarito comentado</li>
@@ -351,10 +353,29 @@
       return { card, state, terms: [state.estado, state.uf, state.sigla, state.banca].map(normalize) };
     }
 
+    function destacarKit(states) {
+      const selo = document.querySelector('.kit-destaque');
+      const links = [...document.querySelectorAll('#kits a[data-event="clique_card_kit"]')];
+      const kits = new Map(links.filter((link) => link.dataset.uf !== 'BR')
+        .map((link) => [link.dataset.uf, link.closest('.product')]));
+      const hoje = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo' }).format(new Date());
+      let escolhido = 'AL';
+      let dataMaisProxima = '';
+      for (const { uf, data_prova: data } of states) {
+        if (kits.has(uf) && /^\d{4}-\d{2}-\d{2}$/.test(data) && data > hoje &&
+            (!dataMaisProxima || data < dataMaisProxima)) {
+          escolhido = uf;
+          dataMaisProxima = data;
+        }
+      }
+      kits.get(escolhido).querySelector('h3').after(selo);
+    }
+
     async function loadRadar() {
       const response = await fetch('./dados/cbms_brasil.json');
       if (!response.ok) throw new Error('Falha ao carregar o radar');
       const states = await response.json();
+      destacarKit(states);
       for (const section of sections) {
         const group = section.dataset.group;
         const entries = states.filter((state) => state.grupo === group);
