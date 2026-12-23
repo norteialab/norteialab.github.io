@@ -30,6 +30,19 @@
   <style>
     .kits-grid ul { margin-block: 0 .25rem; padding-inline-start: 1.25rem; font-size: .9rem; }
     .kits-grid li + li { margin-top: .2rem; }
+    .vitrine-disclosure {
+      margin: .5rem 0 1rem;
+      padding: .65rem .85rem;
+      border-inline-start: 3px solid var(--green);
+      background: var(--surface);
+      font-size: .9rem;
+    }
+    #vitrine-grid .product img, .vitrine-image-fallback { height: 12rem; }
+    .vitrine-image-fallback { display: grid; place-items: center; background: var(--surface); }
+    #vitrine-grid .merchants { margin-top: auto; }
+    #vitrine-grid .merchant { flex-direction: column; gap: .15rem; }
+    #vitrine-grid .merchant small { font: .75rem Inter, system-ui, sans-serif; color: var(--muted); }
+    #vitrine-grid .merchant[aria-disabled=true] { color: var(--muted); border-color: var(--line); }
     .alertas-topo { background: var(--surface); border-bottom: 1px solid var(--line); padding-block: 1rem; }
     .alertas-topo form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; margin-top: .5rem; }
     .alertas-topo :is(input[type=email], select) {
@@ -202,8 +215,7 @@
         <article class="product panel-box">
           <h3>Kit completo CBM-PE 2027</h3>
           <ul>
-            <li>3 simulados completos no padrão da banca</li>
-            <li>Gabarito comentado</li>
+            <li>3 simulados completos de 60 questões (180 questões comentadas no padrão da banca)</li>
             <li>Edital verticalizado e mapas mentais ilustrados</li>
             <li>Temas e modelos de redação</li>
             <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
@@ -217,7 +229,7 @@
             <li>Índices masculinos e femininos por CBM</li>
             <li>Treinos de barra, corrida, natação e abdominal</li>
             <li>Prevenção de lesões e planilha imprimível</li>
-            <li>Garantia de 7 dias via Kiwify</li>
+            <li>Entrega imediata + garantia de 7 dias via Kiwify</li>
           </ul>
           <a class="action" href="https://pay.kiwify.com.br/ytpZkHP" data-event="clique_kiwify_taf" data-uf="BR" data-destination="kiwify">Comprar protocolo TAF · R$ 19,90</a>
         </article>
@@ -240,7 +252,8 @@
 
     <section id="vitrine" class="group" aria-labelledby="vitrine-titulo" hidden>
       <h2 id="vitrine-titulo">Vitrine Tática — Enxoval &amp; TAF (Todos os Estados)</h2>
-      <p class="muted" style="margin:0 0 14px">Equipamentos essenciais para TAF, curso de formação e instrução de campo. Compare preços na Amazon, Mercado Livre e Shopee.</p>
+      <p class="muted">Equipamentos para TAF, curso de formação e instrução de campo.</p>
+      <p class="vitrine-disclosure">Como Associado da Amazon e parceiro afiliado, o NorteiaLab recebe comissão por compras qualificadas feitas pelos links da vitrine.</p>
       <div class="regions" id="vitrine-filtros" role="group" aria-label="Filtrar categoria da vitrine" style="margin-bottom:16px"></div>
       <div class="product-grid" id="vitrine-grid"></div>
     </section>
@@ -368,24 +381,42 @@
       return node;
     }
 
-    function vitrineMerchants(item) {
-      const search = item.busca_eco ?? item.busca ?? item.nome;
-      const amazonSearch = `https://www.amazon.com.br/s?k=${encodeURIComponent(search)}&tag=tudoprolarofi-20`;
-      const amazon = (item.url_amazon || amazonSearch);
+    function vitrineMerchants(item, affiliateConfig) {
+      const query = encodeURIComponent(item.busca_eco ?? item.busca ?? item.nome);
+      const amazonTag = affiliateConfig.amazon_tag;
+      const amazonSearch = `https://www.amazon.com.br/s?k=${query}${amazonTag ? `&tag=${encodeURIComponent(amazonTag)}` : ''}`;
+      const shopeeSearch = `https://shopee.com.br/search?keyword=${query}`;
+      const shopeeId = affiliateConfig.shopee_aff_id;
+      const shopee = shopeeId
+        ? `https://shope.ee/an_redir?origin_link=${encodeURIComponent(shopeeSearch)}&affiliate_id=${encodeURIComponent(shopeeId)}&sub_id=norteialab`
+        : shopeeSearch;
       const linkSet = [
-        ['Mercado Livre', item.url_ml_eco || item.url_ml, /^https:\/\/meli\.la\/[^/]+$/],
-        ['Amazon', amazon],
-        ['Shopee', item.url_shopee, /^https:\/\/(?:shope\.ee|s\.shopee\.com\.br)\/[^/]+$/]
+        ['Mercado Livre', item.url_ml_eco || item.url_ml],
+        ['Amazon', item.url_amazon || amazonSearch],
+        ['Shopee', item.url_shopee || shopee]
       ];
       const container = createEl('div', 'merchants');
-      for (const [name, url, affiliatePattern] of linkSet) {
-        if (!url || (affiliatePattern && !affiliatePattern.test(url))) continue;
+      for (const [name, url] of linkSet) {
+        const destination = URL.canParse(url) ? new URL(url) : null;
+        if (destination?.protocol !== 'https:') {
+          const unavailable = createEl('span', 'merchant', name);
+          unavailable.setAttribute('aria-disabled', 'true');
+          unavailable.append(createEl('small', '', 'Sem link'));
+          container.append(unavailable);
+          continue;
+        }
         const link = createEl('a', 'merchant', name);
+        const isSearch = destination.hostname.startsWith('lista.mercadolivre.')
+          || (destination.pathname === '/s' && destination.searchParams.has('k'))
+          || destination.pathname === '/search'
+          || destination.searchParams.get('origin_link')?.startsWith('https://shopee.com.br/search?');
+        const linkType = destination.pathname.startsWith('/social/') ? 'Perfil' : isSearch ? 'Busca' : '';
+        if (linkType) link.append(createEl('small', '', linkType));
         link.href = url;
         link.target = '_blank';
         link.rel = 'sponsored noopener noreferrer';
         Object.assign(link.dataset, { event: 'clique_afiliado', uf: 'BR', destination: name, item: item.id, tier: 'vitrine' });
-        link.setAttribute('aria-label', `${name} — ${item.nome}`);
+        link.setAttribute('aria-label', `${name}${linkType ? ` (${linkType.toLowerCase()})` : ''} — ${item.nome}`);
         container.append(link);
       }
       return container;
@@ -421,17 +452,17 @@
           img.alt = item.nome;
           img.loading = 'lazy';
           img.decoding = 'async';
+          img.addEventListener('error', () => {
+            img.replaceWith(createEl('p', 'vitrine-image-fallback muted', 'Imagem indisponível'));
+          }, { once: true });
           img.src = item.img;
-          img.addEventListener('error', () => img.replaceWith(createEl('p', 'muted', 'Imagem indisponível')), { once: true });
-          card.append(img, createEl('h3', '', item.nome));
+          card.append(img, createEl('h3', '', item.nome), createEl('p', 'muted', item.motivo_vitrine ?? item.obs));
           if (item.verificar_modelo) {
             const note = createEl('p', '', '*verificar modelo específico do edital');
             note.style.cssText = 'font-size:0.78rem;color:#fcd34d;font-style:italic;margin:2px 0 6px';
             card.append(note);
           }
-          if (item.faixas?.[0]) card.append(createEl('p', 'muted', `Faixa estimada: R$ ${item.faixas[0]}`));
-          else if (item.obs) card.append(createEl('p', 'muted', item.obs));
-          card.append(vitrineMerchants(item));
+          card.append(vitrineMerchants(item, catalog.afiliados_config ?? {}));
           if (item.o_que_observar?.length) {
             const details = createEl('details', 'buy-guide');
             const list = createEl('ul');

@@ -7,6 +7,7 @@
     {
       "id": "dest_relogio",
       "nome": "Relógio Esportivo à Prova d'Água LED Alarme",
+      "motivo_vitrine": "O cronômetro ajuda a medir o tempo e as parciais nos treinos para o TAF.",
       "tag": "TAF & Curso • ~R$ 89",
       "busca": "relogio digital tatico preto a prova dagua cronometro",
       "img": "https://http2.mlstatic.com/D_Q_NP_2X_897197-MLB118967034136_112026-E--relogio-masculino-esportivo-c-shock-a-prova-dagua-led-alarme.webp",
@@ -22,6 +23,7 @@
     {
       "id": "dest_oculos",
       "nome": "Kit Natação 5 Peças (Óculos + Touca Silicone)",
+      "motivo_vitrine": "Óculos e touca compõem o kit para treinar natação para o TAF.",
       "tag": "Natação TAF • ~R$ 88",
       "busca": "kit oculos natacao antiembaçante touca silicone preto",
       "img": "https://http2.mlstatic.com/D_Q_NP_2X_769816-MLA123517943945_122026-E.webp",
@@ -37,6 +39,7 @@
     {
       "id": "dest_lanterna",
       "nome": "Lanterna Tática LED Compacta Recarregável",
+      "motivo_vitrine": "Ilumina tarefas no alojamento e instruções noturnas de campo.",
       "tag": "Enxoval Campo • ~R$ 79",
       "busca": "lanterna tatica led compacta recarregavel preta",
       "img": "https://http2.mlstatic.com/D_Q_NP_2X_924183-MLA109106577905_032026-E.webp",
@@ -52,6 +55,7 @@
     {
       "id": "dest_estudo",
       "nome": "Kit Canetas BIC + Marca-Texto para Revisão",
+      "motivo_vitrine": "As canetas e o marca-texto ajudam a revisar o conteúdo e organizar as anotações antes da formação.",
       "tag": "Prova AOCP • ~R$ 37",
       "busca": "kit caneta esferografica preta transparente marca texto",
       "img": "https://http2.mlstatic.com/D_Q_NP_2X_760249-MLB89484835340_082025-E--2-kit-3-canetas-bic-azul-preta-vermelha-1-pincel-marca-texto.webp",
@@ -67,6 +71,7 @@
     {
       "id": "dest_gshock",
       "nome": "Casio G-Shock DW-5600 Digital 200m (Premium)",
+      "motivo_vitrine": "O cronômetro ajuda a acompanhar os tempos de treino para o TAF.",
       "tag": "Relógio esportivo resistente",
       "busca": "relogio casio g-shock dw-5600 preto original",
       "img": "https://http2.mlstatic.com/D_Q_NP_2X_706172-MLA99515765974_112025-E.webp",
@@ -88,6 +93,7 @@
         {
           "id": "enx_tenis",
           "nome": "Tênis de Corrida Leve Olympikus Proof 3 (2.400m TAF)",
+          "motivo_vitrine": "Tênis leve para treinar a corrida de 2.400 m do TAF.",
           "qtd_padrao": 1,
           "obs": "Amacie antes do TAF para evitar bolhas.",
           "busca": "tenis corrida olympikus proof 3 preto",
@@ -110,6 +116,7 @@
         {
           "id": "enx_oculos",
           "nome": "Kit Natação 5 Peças: Óculos Antiembaçante + Touca Silicone",
+          "motivo_vitrine": "Óculos e touca são úteis no treino de natação para o TAF e nas instruções aquáticas.",
           "qtd_padrao": 1,
           "obs": "Essencial para os 100m do TAF e salvamento aquático.",
           "busca": "kit oculos natacao antiembaçante touca silicone preto",
@@ -132,6 +139,7 @@
         {
           "id": "enx_relogio",
           "nome": "Relógio Digital Esportivo Preto à Prova d'Água (Custo-Benefício)",
+          "motivo_vitrine": "O cronômetro ajuda a controlar o tempo e as parciais nos treinos para o TAF.",
           "qtd_padrao": 1,
           "obs": "Modelo discreto com cronômetro e LED.",
           "busca": "relogio digital esportivo preto a prova dagua cronometro",
@@ -154,6 +162,7 @@
         {
           "id": "enx_gshock",
           "nome": "Relógio Casio G-Shock DW-5600 200m (Opção Durabilidade Máxima)",
+          "motivo_vitrine": "A resistência à água e a impactos é útil nos treinos e na rotina do curso.",
           "qtd_padrao": 1,
           "obs": "Resistente à água e a impactos no uso diário.",
           "busca": "relogio casio g-shock dw-5600 preto",
@@ -199,6 +208,7 @@
         {
           "id": "enx_sunga_maio",
           "nome": "Sunga Preta (Masc.) ou Maiô/Macaquinho de Natação Preto (Fem.)",
+          "motivo_vitrine": "Peça para os treinos de natação do TAF e as instruções aquáticas do curso.",
           "qtd_padrao": 2,
           "obs": "Obrigatório no TAF (100m natação) e nas instruções aquáticas do curso.",
           "busca": "sunga natacao preta maio natacao preto liso",
@@ -273,10 +283,11 @@
         {
           "id": "enx_camiseta_branca",
           "nome": "Camiseta Branca Gola Careca Lisa (100% Algodão / Dry Fit)",
+          "motivo_vitrine": "Peça lisa para a semana de adaptação e para usar sob a gandola.",
           "qtd_padrao": 5,
           "obs": "Sem estampas; usada na adaptação e sob a gandola.",
           "busca": "kit camiseta branca lisa gola careca algodao",
-          "img": "https://img.lojasrenner.com.br/item/927687127/original/12.jpg",
+          "img": "https://images.tcdn.com.br/img/img_prod/1347471/camiseta_branca_813_1_b565488f49890ba4368f931e839e8126.jpeg",
           "url_ml": "https://meli.la/2uteYA9",
           "url_amazon": "",
           "url_shopee": "",
@@ -342,6 +353,7 @@
         {
           "id": "enx_moletom",
           "nome": "Moletom / Conjunto de Agasalho Liso (Vermelho ou Preto)",
+          "motivo_vitrine": "Agasalho para noites frias e deslocamentos durante o curso de formação.",
           "qtd_padrao": 1,
           "obs": "Item específico para noites frias, formaturas e deslocamentos (link genérico para referência).",
           "busca": "moletom liso preto agasalho esportivo sem estampa",
@@ -411,6 +423,7 @@
         {
           "id": "enx_chinelo",
           "nome": "Chinelo de Borracha Preto Liso (Alojamento & Banho)",
+          "motivo_vitrine": "Chinelo para o banho e a circulação no alojamento do curso de formação.",
           "qtd_padrao": 1,
           "obs": "Uso obrigatório no banho e circulação interna no alojamento.",
           "busca": "chinelo borracha preto liso tradicional",
@@ -668,6 +681,7 @@
         {
           "id": "enx_engraxe",
           "nome": "Kit Manutenção e Limpeza de Coturno (Graxa + Escova + Flanela)",
+          "motivo_vitrine": "Ajuda a manter o coturno limpo e engraxado para a revista.",
           "qtd_padrao": 1,
           "obs": "Obrigatório para manter o coturno no padrão de revista.",
           "busca": "kit engraxe coturno graxa preta escova flanela",
@@ -778,6 +792,7 @@
         {
           "id": "enx_cadeado",
           "nome": "Cadeado de Latão 30mm/35mm com Chaves Reservas (Armário)",
+          "motivo_vitrine": "Ajuda a proteger os pertences guardados no armário do alojamento.",
           "qtd_padrao": 2,
           "obs": "Segurança obrigatória para o armário individual do alojamento.",
           "busca": "cadeado latao 35mm com chaves armario",
@@ -828,6 +843,7 @@
         {
           "id": "enx_lencol",
           "nome": "Jogo de Lençol Branco Solteiro + Fronha + Colcha Branca Piquet",
+          "motivo_vitrine": "Compõe o enxoval de cama para o pernoite no alojamento.",
           "qtd_padrao": 2,
           "obs": "Confirme a especificação final no edital de matrícula.",
           "busca": "jogo lencol branco solteiro colcha piquet branca",
@@ -968,6 +984,7 @@
         {
           "id": "enx_canetas",
           "nome": "Kit Canetas BIC Transparentes + Marca-Texto para Prova & Revisão",
+          "motivo_vitrine": "As canetas transparentes servem para praticar a redação e o marca-texto ajuda na revisão antes da formação.",
           "qtd_padrao": 1,
           "obs": "Caneta esferográfica transparente exigida pela banca AOCP.",
           "busca": "kit caneta bic transparente marca texto",
@@ -1012,6 +1029,7 @@
         {
           "id": "enx_protetor",
           "nome": "Protetor Auricular de Silicone / Espuma para Foco",
+          "motivo_vitrine": "Reduz o ruído externo durante os simulados e as sessões de estudo antes da formação.",
           "qtd_padrao": 1,
           "obs": "Bloqueia barulho externo durante simulados em casa.",
           "busca": "protetor auricular espuma silicone foco estudo",
@@ -1084,6 +1102,7 @@
         {
           "id": "bizu_palmilha_gel",
           "nome": "Palmilha Ortopédica de Gel / Silicone para Coturno (Opcional)",
+          "motivo_vitrine": "Oferece amortecimento adicional no coturno durante as marchas do curso.",
           "qtd_padrao": 1,
           "obs": "Alivia o impacto em marchas longas, ordem unida e previne bolhas e dores nos pés.",
           "busca": "palmilha gel silicone ortopedica coturno bota",
@@ -1262,6 +1281,7 @@
         {
           "id": "bizu_barraca",
           "nome": "Barraca de Camping Compacta 2 Pessoas Impermeável (Opcional)",
+          "motivo_vitrine": "Serve de abrigo nos pernoites previstos em instruções de campo.",
           "qtd_padrao": 1,
           "obs": "Para atividades ao ar livre, acampamentos e viagens.",
           "busca": "barraca camping 2 pessoas impermeavel compacta",
@@ -1427,6 +1447,7 @@
         {
           "id": "bizu_mochila_estudo",
           "nome": "Mochila resistente para o dia a dia",
+          "motivo_vitrine": "Ajuda a transportar o material de estudo e treino para a rotina de preparação.",
           "qtd_padrao": 1,
           "obs": "Procure alças acolchoadas e espaço para material de estudo e treino.",
           "busca": "mochila nylon 25 litros alcas acolchoadas",
@@ -1448,6 +1469,7 @@
         {
           "id": "bizu_garrafa_1l",
           "nome": "Garrafa térmica de 1 litro",
+          "motivo_vitrine": "Facilita levar água na mochila para os treinos do TAF e as instruções do curso.",
           "qtd_padrao": 1,
           "obs": "Confira a vedação da tampa antes de levar na mochila.",
           "busca": "garrafa termica 1 litro tampa rosca",
@@ -1469,6 +1491,7 @@
         {
           "id": "bizu_caderno_erros",
           "nome": "Kit caderno de erros + marca-textos",
+          "motivo_vitrine": "Ajuda a organizar a revisão pelos erros dos simulados durante a preparação para o curso.",
           "qtd_padrao": 1,
           "obs": "Separe a questão, o motivo do erro e o que revisar.",
           "busca": "kit caderno espiral com marca texto pastel",
@@ -1490,6 +1513,7 @@
         {
           "id": "bizu_meias_corrida",
           "nome": "Meias de compressão para corrida",
+          "motivo_vitrine": "Opção de meia para testar o ajuste durante os treinos de corrida para o TAF.",
           "qtd_padrao": 1,
           "obs": "Confira a tabela de tamanhos e teste o ajuste no treino.",
           "busca": "meia compressao corrida cano medio par",
@@ -1511,6 +1535,7 @@
         {
           "id": "bizu_fone_estudo",
           "nome": "Fone intra-auricular para estudo",
+          "motivo_vitrine": "Ajuda a acompanhar videoaulas e revisões durante a preparação para o curso.",
           "qtd_padrao": 1,
           "obs": "Escolha ponteiras que vedem bem e fiquem confortáveis.",
           "busca": "fone intra auricular com fio ponteiras silicone",
