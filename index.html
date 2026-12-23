@@ -28,6 +28,10 @@
   <link rel="preload" as="image" href="./img/hero_militar_tatico.jpg" fetchpriority="high">
   <link rel="stylesheet" href="./estilo.css?v=20261223-2">
   <style>
+    .header-content { flex-wrap: wrap; gap: 0 1rem; }
+    .home-header-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; }
+    .kits-grid .product { position: relative; }
+    .kits-grid .action::after { content: ""; position: absolute; inset: 0; }
     .kits-grid ul { margin-block: 0 .25rem; padding-inline-start: 1.25rem; font-size: .9rem; }
     .kits-grid li + li { margin-top: .2rem; }
     .vitrine-disclosure {
@@ -43,6 +47,7 @@
     #vitrine-grid .merchant { flex-direction: column; gap: .15rem; }
     #vitrine-grid .merchant small { font: .75rem Inter, system-ui, sans-serif; color: var(--muted); }
     #vitrine-grid .merchant[aria-disabled=true] { color: var(--muted); border-color: var(--line); }
+    .vitrine-mais { display: flex; justify-content: center; margin-top: 1rem; }
     .alertas-topo { background: var(--surface); border-bottom: 1px solid var(--line); padding-block: 1rem; }
     .alertas-topo form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; margin-top: .5rem; }
     .alertas-topo :is(input[type=email], select) {
@@ -73,7 +78,7 @@
   <header class="site-header">
     <div class="wrap header-content">
       <a class="brand" href="./" data-event="navegacao" data-uf="BR" data-destination="radar" style="display:inline-flex;align-items:center;gap:10px"><img src="./img/logo_norteialab.jpg" alt="NorteiaLab" width="32" height="32" style="border-radius:50%;object-fit:cover">Norteia<span>Lab</span></a>
-      <div style="display:flex;gap:16px;align-items:center">
+      <div class="home-header-links">
         <a class="header-link" href="./guias/" data-event="navegacao" data-uf="BR" data-destination="blog">📚 Blog &amp; Guias</a>
         <a class="header-link" href="#vitrine" data-event="navegacao" data-uf="BR" data-destination="vitrine">Vitrine Enxoval</a>
         <a class="header-link" href="#busca" data-event="navegacao" data-uf="BR" data-destination="busca">Buscar concurso</a>
@@ -256,6 +261,9 @@
       <p class="vitrine-disclosure">Como Associado da Amazon e parceiro afiliado, o NorteiaLab recebe comissão por compras qualificadas feitas pelos links da vitrine.</p>
       <div class="regions" id="vitrine-filtros" role="group" aria-label="Filtrar categoria da vitrine" style="margin-bottom:16px"></div>
       <div class="product-grid" id="vitrine-grid"></div>
+      <div class="vitrine-mais">
+        <button class="chip" id="vitrine-ver-todos" type="button" aria-controls="vitrine-grid" hidden></button>
+      </div>
     </section>
 
   </main>
@@ -429,6 +437,7 @@
       const vitrine = document.querySelector('#vitrine');
       const filtros = document.querySelector('#vitrine-filtros');
       const grid = document.querySelector('#vitrine-grid');
+      const verTodos = document.querySelector('#vitrine-ver-todos');
       const groups = [
         { id: 'destaques', label: 'Destaques', itens: catalog.destaques_lateral ?? [] },
         ...(catalog.categorias ?? []).map((cat, idx) => ({
@@ -438,13 +447,25 @@
         }))
       ].filter((g) => g.itens.length > 0);
 
-      let activeId = groups[0]?.id;
+      const orderedItems = groups.flatMap((group) => group.itens);
+      const byId = new Map(orderedItems.map((item) => [item.id, item]));
+      const featuredIds = [
+        'enx_tenis', 'enx_oculos', 'enx_relogio', 'enx_barra',
+        'enx_coturno', 'enx_mochila', 'enx_lanterna', 'enx_cadeado'
+      ];
+      const allItems = [...new Set([...featuredIds, ...byId.keys()])]
+        .map((id) => byId.get(id)).filter(Boolean);
+      const preview = { id: 'inicio', label: 'Seleção inicial', itens: allItems.slice(0, 8) };
+      groups.unshift(preview);
+      groups.push({ id: 'todos', itens: allItems });
+      verTodos.textContent = `Ver todos os ${allItems.length} itens do Enxoval`;
+
       function renderGroup(id) {
-        activeId = id;
         for (const btn of filtros.querySelectorAll('button')) {
           btn.setAttribute('aria-pressed', String(btn.dataset.cat === id));
         }
-        const group = groups.find((g) => g.id === id) ?? groups[0];
+        const group = groups.find((g) => g.id === id);
+        verTodos.hidden = group.itens.length === allItems.length;
         grid.replaceChildren();
         for (const item of group.itens) {
           const card = createEl('article', 'product panel-box');
@@ -474,15 +495,21 @@
         }
       }
 
-      for (const group of groups) {
+      for (const group of groups.filter((group) => group.id !== 'todos')) {
         const btn = createEl('button', 'chip', `${group.label} (${group.itens.length})`);
         btn.type = 'button';
         btn.dataset.cat = group.id;
-        btn.setAttribute('aria-pressed', String(group.id === activeId));
         btn.addEventListener('click', () => renderGroup(group.id));
         filtros.append(btn);
       }
-      renderGroup(activeId);
+      verTodos.addEventListener('click', () => {
+        const fromPreview = filtros.querySelector('[aria-pressed="true"]')?.dataset.cat === preview.id;
+        renderGroup('todos');
+        const card = grid.children[fromPreview ? preview.itens.length : 0];
+        card.tabIndex = -1;
+        card.focus();
+      });
+      renderGroup(preview.id);
       vitrine.hidden = false;
     }
 

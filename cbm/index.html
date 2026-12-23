@@ -88,7 +88,7 @@
         <p id="heroDesc">Carregando dados oficiais do concurso...</p>
         <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
           <button class="btn btn-primary" type="button" onclick="goView('edital')">✅ Abrir Edital 24h/7d/30d</button>
-          <button class="btn btn-gold" type="button" onclick="goView('simulado')">🎯 Fazer Simulado Grátis</button>
+          <button class="btn btn-gold" id="btnSimuladoGratis" type="button" onclick="goView('simulado')" data-event="clique_simulado_gratis" data-destination="simulado">🎯 Fazer Simulado Grátis</button>
           <button class="btn btn-outline" type="button" onclick="goView('taf')">🏃 Simular TAF</button>
         </div>
       </div>
@@ -2063,6 +2063,7 @@
       ]);
 
       currentState = states.find(s => s.uf === requestedUf) || states.find(s => s.uf === 'AL');
+      document.getElementById('btnSimuladoGratis').dataset.uf = currentState.uf;
       portalData = portais[currentState.uf] || null;
       fallbackEdital = editais[currentState.uf] || editais.BASE;
       kiwifyData = kiwify;
@@ -2141,6 +2142,7 @@
       renderCharlieMike();
       renderKit();
       renderLocalProgress();
+      if (params.get('view') === 'simulado') goView('simulado');
     }
 
     init().catch(err => {

@@ -212,6 +212,7 @@ def renderizar_pagina(uf, estado, portal, kit):
         <p class="hero-detail">{escape(estado['resumo'])}</p>
         <div class="hero-actions">
           <a class="action primary" href="../cbm/?uf={uf}" data-event="navegacao" data-uf="{uf}" data-destination="portal">Abrir o Portal Interativo Completo</a>
+          <a class="action" href="../cbm/?uf={uf}&amp;view=simulado" data-event="clique_simulado_gratis" data-uf="{uf}" data-destination="simulado">Fazer simulado grátis</a>
         </div>
       </div>
     </section>

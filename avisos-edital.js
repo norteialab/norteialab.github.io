@@ -55,6 +55,7 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
     form.reset();
     exibirMensagem('Cadastro confirmado! Você receberá os avisos deste CBM por e-mail.');
     const uf = dados.uf_cargo.toUpperCase().match(/^(?:CBM-)?([A-Z]{2})(?:\s|$)/)?.[1];
+    if (uf && typeof gtag === 'function') gtag('event', 'envio_alerta_uf', { uf });
     const link = document.createElement('a');
     link.href = uf ? `/obrigado/?uf=${uf}` : '/obrigado/';
     link.textContent = 'Acessar meu simulado grátis';

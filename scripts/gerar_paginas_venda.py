@@ -258,7 +258,7 @@ def obrigado():
     if (estados.includes(uf)) {{
       document.getElementById('confirmacao').textContent = `Você receberá por e-mail os próximos avisos do CBM-${{uf}}.`;
       const simulado = document.getElementById('simulado');
-      simulado.href = uf === 'PE' ? '../simulado-cbm-pe-2027/' : `../cbm/?uf=${{uf}}`;
+      simulado.href = `../cbm/?uf=${{uf}}&view=simulado`;
       simulado.textContent = `Fazer simulado grátis do CBM-${{uf}}`;
       simulado.dataset.uf = uf;
 

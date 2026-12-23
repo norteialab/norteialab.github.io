@@ -16,13 +16,17 @@
   gtag('config', 'G-L41RQBC4YR');
 
   document.addEventListener('click', (event) => {
-    const link = event.target.closest('[data-event][data-uf]');
-    if (!link) return;
-    gtag('event', link.dataset.event, {
-      uf: link.dataset.uf,
-      destino: link.dataset.destination,
-      item_id: link.dataset.item,
-      faixa: link.dataset.tier
-    });
+    const control = event.target.closest('[data-event][data-uf], a[href]');
+    if (!control) return;
+    const { event: name, uf, destination, item, tier } = control.dataset;
+    const checkout = control instanceof HTMLAnchorElement
+      && control.hostname === 'pay.kiwify.com.br';
+    const params = { uf: uf || 'BR', destino: destination, item_id: item, faixa: tier };
+
+    if (name === 'clique_afiliado') params.loja = destination;
+    if (name && (uf || checkout) && name !== 'clique_checkout_kiwify') {
+      gtag('event', name, params);
+    }
+    if (checkout) gtag('event', 'clique_checkout_kiwify', { ...params, destino: 'kiwify' });
   });
 })();
