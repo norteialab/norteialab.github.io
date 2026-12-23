@@ -9,10 +9,13 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
     msg.textContent = texto;
   }
 
-  form.elements.origem.addEventListener('invalid', () => {
-    exibirMensagem('Selecione onde você nos conheceu para receber os avisos.', true);
-  });
-  form.elements.origem.addEventListener('change', () => exibirMensagem(''));
+  const origem = form.elements.origem;
+  if (origem?.required) {
+    origem.addEventListener('invalid', () => {
+      exibirMensagem('Selecione onde você nos conheceu para receber os avisos.', true);
+    });
+    origem.addEventListener('change', () => exibirMensagem(''));
+  }
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
