@@ -55,6 +55,8 @@ h2 { font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.1; }
 .hero h1 { font-size: clamp(2.45rem, 6vw, 6rem); line-height: .93; letter-spacing: .012em; font-weight: 800; }
 .radar-hero h1 { max-width: 12ch; }
 .hero-detail { color: var(--text); margin-top: 1.15rem; max-width: 49ch; font-size: clamp(.92rem, 1.5vw, 1.06rem); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1rem; }
+.hero-actions .action { text-align: center; }
 .edition { color: var(--green-text); font-size: .93rem; letter-spacing: .12em; margin-bottom: .9rem; }
 .hero-motto { color: var(--green-text); font-size: .91rem; letter-spacing: .095em; margin-top: 1rem; border-left: 2px solid var(--green); padding-left: .75rem; }
 .metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: clamp(1.5rem, 4.2vw, 3.25rem) 0 0; gap: .5rem; }
@@ -82,6 +84,8 @@ main.wrap { padding-block: 1.55rem 3.5rem; }
 .notice { border: 1px solid var(--line); border-left: 3px solid var(--amber); padding: .8rem 1rem; background: var(--surface); color: var(--text); font-size: .87rem; }
 .filters { display: grid; gap: .85rem 1.5rem; margin-top: 1.35rem; padding: clamp(.8rem, 2vw, 1.25rem); background: var(--surface); border: 1px solid var(--line); }
 .filters label { font-size: .88rem; font-weight: 700; display: block; margin-bottom: .4rem; }
+#busca { scroll-margin-top: 2.5rem; }
+#alertas { scroll-margin-top: 1rem; }
 input[type=search] { display: block; width: 100%; min-height: 44px; background: var(--bg); border: 1px solid #545e51; color: var(--text); padding: .5rem .75rem; font-size: .92rem; }
 input[type=search]::placeholder { color: var(--muted); }
 .regions { display: flex; flex-wrap: wrap; gap: .4rem; align-self: end; }
@@ -161,6 +165,11 @@ input[type=search]::placeholder { color: var(--muted); }
 .product { display: flex; flex-direction: column; padding: .85rem; gap: .55rem; border-top-color: var(--green); }
 .product > * { margin-top: 0; }
 .product h3 { font-size: 1rem; line-height: 1.3; }
+.kits-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.kits-grid .product { border-top-color: var(--green); }
+.kits-grid .product > * + * { margin-top: 0; }
+.kits-grid .product .action { align-self: flex-start; margin-top: auto; text-align: center; }
+.kits-alert-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: .5rem; font-size: .9rem; text-underline-offset: .2em; }
 .product img { width: 100%; height: 9rem; }
 .product label, .taf-grid label { display: flex; align-items: center; gap: .5rem; min-height: 44px; cursor: pointer; }
 input[type=checkbox] { width: 1.2rem; height: 1.2rem; accent-color: var(--green); flex: none; }
