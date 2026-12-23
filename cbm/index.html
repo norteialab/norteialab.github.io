@@ -176,7 +176,7 @@
       <div class="page-head">
         <div>
           <h1>📅 Cronograma Científico Personalizado</h1>
-          <p><strong>Ciclo de estudos, revisão espaçada (24h/7d), TAF e redação semanal.</strong> Adaptado ao cargo <strong id="cronCargoLbl">Praça</strong> e montado na hora conforme sua rotina!</p>
+          <p><strong>Ciclo de estudos, revisão espaçada (24h/7d/30d) e prática semanal de simulado, redação e TAF.</strong> Adaptado ao cargo <strong id="cronCargoLbl">Praça</strong> e montado na hora conforme sua rotina!</p>
         </div>
       </div>
       <div class="card no-print">
@@ -194,6 +194,7 @@
               <option value="4" selected>4 horas / dia (Competitivo)</option>
               <option value="5">5 horas / dia</option>
               <option value="6">6 horas / dia (Intensivo)</option>
+              <option value="7">7 horas / dia</option>
               <option value="8">8 horas / dia (Imersão)</option>
             </select>
           </div>
@@ -210,9 +211,9 @@
           <div>
             <label style="font-size:0.8rem;color:var(--muted);display:block;margin-bottom:4px;">Nível de experiência:</label>
             <select id="cronNivel" style="width:100%;">
-              <option value="iniciante">🟢 Iniciante (60% Teoria • 25% Questões • 15% Revisão)</option>
-              <option value="intermediario" selected>🟡 Intermediário (35% Teoria • 50% Questões • 15% Revisão)</option>
-              <option value="avancado">🔴 Avançado (15% Lei/Rev. • 70% Questões • 15% Redação)</option>
+              <option value="iniciante">🟢 Iniciante (60% Teoria • 40% Questões)</option>
+              <option value="intermediario" selected>🟡 Intermediário (40% Teoria • 60% Questões)</option>
+              <option value="avancado">🔴 Avançado (20% Teoria/Lei seca • 80% Questões)</option>
             </select>
           </div>
           <div>
@@ -232,6 +233,7 @@
           <button class="btn btn-outline btn-sm" id="btnPrintCron" type="button">🖨️ Imprimir / Salvar PDF</button>
           <button class="btn btn-green btn-sm" id="btnShareCronWa" type="button">📤 Compartilhar no WhatsApp</button>
         </div>
+        <p style="font-size:0.81rem;color:var(--muted);margin-top:10px;">As proporções do nível valem para os blocos de conteúdo. Revisões, práticas e pausas entram na carga diária.</p>
         <p id="cronResumoTxt" style="font-size:0.81rem;color:#fcd34d;margin-top:10px;font-weight:700;"></p>
       </div>
       <p id="cronCompartilhamento" class="no-print" role="status"></p>
@@ -791,7 +793,8 @@
     function buildStudyCycle(disciplinas, capacity) {
       const normalizeSubject = value => value.replace(/\s*\([^)]*\)/g, '')
         .normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-      const examQuestions = stateQuestions.filter(q => q.cargo === 'ambos' || q.cargo === currentCargo);
+      const questionBank = currentState.uf === 'AL' ? bancoNacional.cebraspe_120 || [] : stateQuestions;
+      const examQuestions = questionBank.filter(q => q.cargo === 'ambos' || q.cargo === currentCargo);
       const subjects = Object.entries(disciplinas).map(([name, topics]) => {
         const normalized = normalizeSubject(name);
         const frequency = examQuestions.filter(q => {
@@ -839,7 +842,10 @@
       const ranked = frequencies.size > 1
         ? subjects.filter(subject => subject.frequency > 0 && subject.scheduled > 0).map(subject => subject.name)
         : [];
-      return { cycle, total, ranked, disciplines: subjects.length };
+      return {
+        cycle, total, ranked, disciplines: subjects.length,
+        scheduledDisciplines: subjects.filter(subject => subject.scheduled > 0).length
+      };
     }
 
     function renderCronograma(disciplinas) {
@@ -852,16 +858,17 @@
       const diasSem = Number(document.getElementById('cronDiasSem').value || 6);
       const nivel = document.getElementById('cronNivel').value || 'intermediario';
       const horizon = document.getElementById('cronPrazo').value;
-      const split = {
-        iniciante: '60% Teoria · 25% Questões · 15% Revisão',
-        intermediario: '35% Teoria · 50% Questões · 15% Revisão',
-        avancado: '15% Lei Seca/Mapas · 70% Questões da Banca · 15% Redação/Erros'
+      const [theoryRatio, theoryLabel] = {
+        iniciante: [0.60, 'Teoria base'],
+        intermediario: [0.40, 'Teoria aplicada'],
+        avancado: [0.20, 'Teoria / lei seca']
       }[nivel];
+      const split = `${Math.round(theoryRatio * 100)}% ${theoryLabel} · ${Math.round((1 - theoryRatio) * 100)}% Questões nos blocos de conteúdo`;
 
       const examDate = new Date(`${currentState.data_prova}T12:00:00`);
       const weeks = Number(horizon);
       let deadline = null;
-      let deadlineLabel = 'Até cobrir o conteúdo disponível';
+      let deadlineLabel = 'Até cobrir o conteúdo disponível e concluir as revisões';
       if (weeks > 0) {
         deadline = new Date(startDate);
         deadline.setDate(deadline.getDate() + weeks * 7);
@@ -875,18 +882,18 @@
       const activeDays = {
         3: [1, 3, 5], 4: [1, 2, 4, 5], 5: [1, 2, 3, 4, 5], 6: [1, 2, 3, 4, 5, 6], 7: [0, 1, 2, 3, 4, 5, 6]
       }[diasSem];
+      const blocksPerDay = Math.min(horas, 3);
       const dates = [];
-      let capacity = 0;
       if (deadline) {
         for (const date = new Date(startDate); date < deadline; date.setDate(date.getDate() + 1)) {
-          if (!activeDays.includes(date.getDay())) continue;
-          dates.push(new Date(date));
+          if (activeDays.includes(date.getDay())) dates.push(new Date(date));
         }
-        capacity = dates.length * horas - Math.floor(dates.length / diasSem);
       }
 
-      const { cycle, total, ranked, disciplines } = buildStudyCycle(disciplinas, deadline ? capacity : Infinity);
-      const coverage = `${cycle.length} de ${total} tópicos (${disciplines} disciplinas no conteúdo de referência)`;
+      const { cycle, total, ranked, disciplines, scheduledDisciplines } = buildStudyCycle(
+        disciplinas, deadline ? dates.length * blocksPerDay : Infinity
+      );
+      const coverage = `${cycle.length} de ${total} tópicos · ${scheduledDisciplines} de ${disciplines} disciplinas`;
       const reference = portalData?.cargos?.[currentCargo]
         ? 'Fonte do conteúdo: edital verticalizado do portal.'
         : `Fonte do conteúdo: ${fallbackEdital?.titulo || 'trilha de referência'}. Confira o edital oficial do cargo.`;
@@ -894,7 +901,7 @@
         ? 'O portal ainda não tem tópicos cadastrados para este cargo.'
         : cycle.length < total
           ? `Atenção: possivelmente você não conseguirá esgotar o edital no prazo e na carga horária escolhidos. Cabem ${cycle.length} de ${total} tópicos. ${ranked.length
-            ? `O cronograma priorizou automaticamente as matérias com maior incidência no banco de questões de referência do concurso: ${ranked.join(', ')}. A incidência é estimada pela amostra disponível.`
+            ? `O cronograma priorizou as matérias mais representadas ${currentState.uf === 'AL' ? 'no simulado de referência Cebraspe' : 'no banco estadual de questões'}: ${ranked.join(', ')}. A prioridade usa a amostra disponível.`
             : cycle.length
               ? 'O banco disponível não permite estimar a incidência por banca para este cargo. O cronograma distribuiu as vagas pelo ciclo de disciplinas.'
               : 'Nenhum bloco para tópicos novos cabe nas datas e nos dias de estudo escolhidos.'}`
@@ -911,31 +918,90 @@
         `Nível: ${nivel} (${split})`,
         `Cobertura planejada: ${coverage}.`,
         reference,
+        'As revisões vencidas em dias de folga passam para o próximo dia de estudo.',
         ...(warning ? [warning] : [])
       ];
 
+      const reviewIntervals = [
+        { days: 1, label: '24h', activity: 'recordação ativa', pending: [] },
+        { days: 7, label: '7d', activity: 'flashcards e questões erradas', pending: [] },
+        { days: 30, label: '30d', activity: 'teste de recuperação', pending: [] }
+      ];
+      const weeklyPractices = [
+        { label: '🎯 Simulado cronometrado e correção', max: 60 },
+        { label: '✍️ Redação e revisão do texto', max: 40 },
+        { label: '🏃 TAF · prática conforme as provas do cargo', max: 40 }
+      ];
+      const nextDate = new Date(startDate);
+      const weekStart = new Date(startDate);
+      weekStart.setDate(weekStart.getDate() - (weekStart.getDay() + 6) % 7);
       let cursor = 0;
       let day = 0;
-      const date = new Date(startDate);
-      while (cursor < cycle.length) {
-        if (!deadline) {
-          while (!activeDays.includes(date.getDay())) date.setDate(date.getDate() + 1);
-        }
-        const studyDate = deadline ? dates[day] : new Date(date);
-        date.setDate(date.getDate() + 1);
+      let week = 1;
+      const nextWeek = new Date(weekStart);
+      nextWeek.setDate(nextWeek.getDate() + 7);
+      const fragment = document.createDocumentFragment();
+      while (cycle.length && (deadline ? day < dates.length
+        : cursor < cycle.length || reviewIntervals.some(interval => interval.pending.length))) {
+        while (!deadline && !activeDays.includes(nextDate.getDay())) nextDate.setDate(nextDate.getDate() + 1);
+        const studyDate = deadline ? dates[day] : new Date(nextDate);
+        nextDate.setDate(nextDate.getDate() + 1);
+
+        // Distribute the three practices over the last three active days of each week.
+        const weekdayOrder = (studyDate.getDay() + 6) % 7;
+        const remainingInWeek = activeDays.filter(dow => (dow + 6) % 7 > weekdayOrder).length;
+        const practice = weeklyPractices[weeklyPractices.length - 1 - remainingInWeek];
+        const focusMinutes = horas * 50;
+        const practiceMinutes = practice ? Math.min(practice.max, Math.round(focusMinutes * 0.30)) : 0;
+        const reviewMinutes = Math.round(focusMinutes * 0.15);
+        const contentMinutes = focusMinutes - practiceMinutes - reviewMinutes;
+
         day++;
-        const weeklyPractice = day % diasSem === 0;
-        const dow = studyDate.getDay();
-        const week = Math.ceil(day / diasSem);
-        const heading = `Dia ${day} · ${weekNames[dow]} (${studyDate.toLocaleDateString('pt-BR')})`;
+        if (studyDate >= nextWeek) {
+          week++;
+          nextWeek.setDate(nextWeek.getDate() + 7);
+        }
+        const heading = `Dia ${day} · ${weekNames[studyDate.getDay()]} (${studyDate.toLocaleDateString('pt-BR')})`;
         const blocks = [];
-        const topics = cycle.slice(cursor, cursor + horas - Number(weeklyPractice));
+        const addBlock = (minutes, label, breakdown = '') => blocks.push({ minutes, label, breakdown });
+        const dueReviews = [];
+        for (const interval of reviewIntervals) {
+          const due = [];
+          while (interval.pending.length && interval.pending[0].date <= studyDate) {
+            due.push(...interval.pending.shift().topics);
+          }
+          if (due.length) dueReviews.push({ ...interval, topics: due });
+        }
+
+        const topics = cycle.slice(cursor, cursor + blocksPerDay);
         cursor += topics.length;
-        topics.forEach(({ disc, topic }) => blocks.push(`📘 1h · ${disc} → ${topic} (estudo, questões e revisão de 24h conforme o nível)`));
-        if (weeklyPractice) blocks.push('🎯 1h · Simulado cronometrado, caderno de erros, redação e revisão de 7 dias');
-        const reviewHours = horas - blocks.length;
-        if (reviewHours) blocks.push(`🔁 ${reviewHours}h · Revisão e questões dos tópicos já estudados`);
-        blocks.push('🏃 TAF · Sessão física complementar fora da carga de estudo');
+        if (topics.length) {
+          const base = Math.floor(contentMinutes / topics.length);
+          topics.forEach(({ disc, topic }, index) => {
+            const minutes = base + Number(index < contentMinutes % topics.length);
+            const theory = Math.round(minutes * theoryRatio);
+            addBlock(minutes, `📘 ${disc} → ${topic}`, `${theory} min ${theoryLabel} + ${minutes - theory} min Questões`);
+          });
+          for (const interval of reviewIntervals) {
+            const dueDate = new Date(studyDate);
+            dueDate.setDate(dueDate.getDate() + interval.days);
+            interval.pending.push({ date: dueDate, topics });
+          }
+        } else {
+          addBlock(contentMinutes, '📝 Questões mistas e correção dos erros do ciclo');
+        }
+        if (dueReviews.length) {
+          const base = Math.floor(reviewMinutes / dueReviews.length);
+          dueReviews.forEach(({ label, activity, topics }, index) => {
+            const minutes = base + Number(index < reviewMinutes % dueReviews.length);
+            addBlock(minutes, `🔁 Revisão ${label} · ${activity}`,
+              topics.map(({ disc, topic }) => `${disc} → ${topic}`).join(' | '));
+          });
+        } else {
+          addBlock(reviewMinutes, '🔁 Recordação ativa dos tópicos do ciclo');
+        }
+        if (practice) addBlock(practiceMinutes, practice.label);
+        addBlock(horas * 10, '☕ Pausas ao longo da sessão');
 
         const card = el('div', 'cron-day');
         const head = el('div', 'cron-day-head');
@@ -943,12 +1009,16 @@
         head.append(el('strong', '', heading), el('span', 'pill pill-gold', detail));
         card.append(head);
         exportLines.push(`\n${heading} [${detail}]`);
-        for (const block of blocks) {
-          card.append(el('div', 'cron-block', block));
-          exportLines.push(`  - ${block}`);
+        for (const { minutes, label, breakdown } of blocks) {
+          const block = el('div', 'cron-block', `${minutes} min · ${label}`);
+          block.dataset.minutes = minutes;
+          if (breakdown) block.append(el('div', '', breakdown));
+          card.append(block);
+          exportLines.push(`  - ${minutes} min · ${label}${breakdown ? ` (${breakdown})` : ''}`);
         }
-        grid.append(card);
+        fragment.append(card);
       }
+      grid.append(fragment);
 
       currentCronText = exportLines.join('\n');
       document.getElementById('cronResumoTxt').textContent =
