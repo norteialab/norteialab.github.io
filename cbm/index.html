@@ -87,10 +87,10 @@
         </div>
       </div>
 
-      <section class="card parceiros-card" aria-labelledby="parceiros-titulo">
-        <span class="pill parceiros-badge">PARCEIROS DE VIDEOAULAS</span>
-        <h2 id="parceiros-titulo">Cursos Completos em Video (Parceiros Oficiais)</h2>
-        <p>Em breve mais uma surpresa para voce — estamos fechando condicoes exclusivas com os maiores cursinhos preparatorios para Bombeiro Militar.</p>
+      <section class="card fontes-card" aria-labelledby="fontes-titulo">
+        <h2 id="fontes-titulo">Onde conferir o concurso</h2>
+        <p>Confirme datas, vagas e requisitos no edital oficial e nas retificações.</p>
+        <button class="btn btn-outline btn-sm" type="button" onclick="goView('provas')">Abrir Editais &amp; Provas</button>
       </section>
 
       <!-- RESUMO DO CARGO ATIVO -->
@@ -320,8 +320,8 @@
     <section class="view" id="view-redacao">
       <div class="page-head">
         <div>
-          <h1>✍️ Oficina Ativa de Redação &amp; Modelo Nota 10</h1>
-          <p id="redFormato">Leia o comando, escreva seu rascunho no espaço abaixo com contador automático de linhas e revele a Redação Modelo Nota 10 para comparar!</p>
+          <h1>✍️ Oficina de Redação com Texto-Modelo</h1>
+          <p id="redFormato">Leia o comando, escreva seu rascunho no espaço abaixo com contador automático de linhas e revele o texto-modelo para comparar!</p>
         </div>
         <button class="btn btn-green btn-sm" type="button" id="btnShareRed">📤 Compartilhar Oficina</button>
       </div>
@@ -368,7 +368,7 @@
       <div class="card" id="ctaProtocoloTaf" style="margin-top:16px;background:linear-gradient(135deg,#0f172a 0%,#7f1d1d 100%);color:#fff;border:1px solid #dc2626;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
         <div style="flex:1;min-width:240px;">
           <div style="display:inline-block;background:#fbbf24;color:#0f172a;font-size:.72rem;font-weight:800;padding:3px 9px;border-radius:999px;margin-bottom:6px;text-transform:uppercase;">🔥 Novo • Protocolo Completo (11 Págs)</div>
-          <h3 style="margin:0 0 4px;color:#fff;font-size:1.1rem;">Protocolo TAF 8 Semanas — Do Zero à Aprovação nos CBMs</h3>
+          <h3 style="margin:0 0 4px;color:#fff;font-size:1.1rem;">Protocolo TAF 8 Semanas — Preparação para os CBMs</h3>
           <p style="margin:0;color:#e2e8f0;font-size:.86rem;">Progressão completa em 3 níveis (<em>Recruta do Sofá</em>, <em>Cadete em Combustão</em> e <em>Águia 193</em>), Manual Técnico de Execução, Abdominal Supra/Infra com peso e Módulos Estaduais (CBMSC, CBMMG, CBMPR, CBMES).</p>
         </div>
         <a id="btnComprarProtocoloTaf" href="https://pay.kiwify.com.br/ytpZkHP" target="_blank" rel="noopener noreferrer" data-event="clique_kiwify_taf" class="btn" style="background:#22c55e;color:#052e16;font-weight:800;padding:12px 18px;border-radius:10px;text-decoration:none;white-space:nowrap;">🏋️ Baixar Protocolo TAF — R$ 19,90</a>
@@ -407,7 +407,7 @@
       <div class="page-head">
         <div>
           <h1>⚡ Flashcards de Memorização Ativa (500 Cartões)</h1>
-          <p><strong>50 flashcards por disciplina!</strong> Filtre pela matéria desejada, clique no cartão para virar e ganhe +5 pts no Ranking a cada cartão dominado.</p>
+          <p><strong>50 flashcards por disciplina!</strong> Filtre por matéria e vire o cartão para conferir a resposta. Cada vez que você marcar “Dominei”, serão somados 5 pontos ao seu progresso local.</p>
         </div>
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
           <select id="filtroFcDisc" style="min-width:210px;">
@@ -439,7 +439,7 @@
       <div class="page-head">
         <div>
           <h1>🔥 Charlie Mike — 20 Vídeos de Motivação &amp; Canções de TFM</h1>
-          <p><strong>Continue a Missão!</strong> Marque as canções que você já decorou para chegar afiado no Curso de Formação (+5 pts no Ranking cada).</p>
+          <p><strong>Continue a Missão!</strong> Marque as canções que você já decorou para chegar afiado no Curso de Formação (+5 pts no seu progresso local a cada marcação).</p>
         </div>
         <span class="pill pill-gold" id="cmDecoradasCount">0 / 20 decoradas</span>
       </div>
@@ -463,18 +463,15 @@
     </footer>
   </main>
 
-  <!-- RIGHT RAIL (RANKING + OFERTAS DO DIA + OPT-IN SELF-ATTRIBUTION) -->
+  <!-- BARRA LATERAL -->
   <aside class="right-rail">
-    <!-- RANKING -->
+    <!-- PROGRESSO LOCAL -->
     <div class="rail-card">
       <div class="rail-title">
-        <span>🏆 Pelotão de Constância</span>
-        <span class="pill pill-gold" id="meusPontos">0 pts</span>
+        <span>Seu Progresso Local</span>
+        <span class="pill pill-gold" id="meusPontos" aria-live="polite">0 pts</span>
       </div>
-      <div id="rankingLista"></div>
-      <div class="pts-legend">
-        +10 pts por tópico do Edital • +15 pts por acerto no Simulado • +5 pts por Flashcard revisado.
-      </div>
+      <p class="pts-legend">Pontos acumulados neste navegador para este estado. Cada acerto no simulado soma 15 pts. Marcar um tópico do edital soma 10 pts. Marcar uma revisão, um flashcard como dominado ou uma canção como decorada soma 5 pts.</p>
     </div>
 
     <!-- CAPTURA OPT-IN + SELF-ATTRIBUTION -->
@@ -579,7 +576,7 @@
       { t: 'Constância vence intensidade', p: 'Estudar 2 horas todo dia por 90 dias supera estudar 10 horas em um domingo e parar na terça-feira.' },
       { t: 'Caderno de Erros é ouro', p: 'Cada questão errada hoje no simulado gratuito é uma questão a menos que vai te eliminar no dia da prova.' },
       { t: 'O TAF reprova quem só lê PDF', p: 'Comece barra, corrida e natação hoje. Ninguém ganha resistência em 15 dias após o resultado da objetiva.' },
-      { t: 'Revisão 24h / 7d / 30d', p: 'Sem revisão espaçada, o cérebro descarta até 70% do conteúdo em uma semana. Use os botões do Edital Verticalizado.' },
+      { t: 'Revisão 24h / 7d / 30d', p: 'Use os botões do Edital Verticalizado para registrar as revisões de cada tópico.' },
       { t: 'Padrão de caserna começa antes', p: 'Organização de horários, sono regulado e disciplina silenciosa já moldam o futuro Bombeiro Militar.' },
       { t: 'Foco na banca do seu Estado', p: 'Cebraspe, IDECAN, FCC e AOCP cobram o mesmo assunto de formas bem diferentes. Treine no estilo da sua banca.' }
     ];
@@ -587,7 +584,7 @@
     const MOTIVACOES = [
       { t: 'Enquanto muitos esperam o edital sair, você já está na frente.', p: 'Cada tópico marcado no edital e cada treino físico de hoje constrói sua margem de segurança na classificação.' },
       { t: 'A farda não escolhe o mais inteligente — escolhe o mais constante.', p: 'Faça o bloco de questões de hoje, revise 3 flashcards e cumpra seu treino de TAF sem negociar com a preguiça.' },
-      { t: 'Disciplina é fazer o que precisa ser feito mesmo sem vontade.', p: 'Feche o ciclo de revisão 24h/7d/30d e mantenha seu nome subindo no Pelotão de Constância.' }
+      { t: 'Disciplina é fazer o que precisa ser feito mesmo sem vontade.', p: 'Registre suas revisões de 24h, 7d e 30d no Edital Verticalizado.' }
     ];
 
     function el(tag, cls, text) {
@@ -622,26 +619,12 @@
     function addPoints(delta) {
       const next = Math.max(0, getPoints() + delta);
       localStorage.setItem(`norteia_pts_${currentState.uf}`, String(next));
-      renderRanking();
+      renderLocalProgress();
     }
 
-    function renderRanking() {
+    function renderLocalProgress() {
       const pts = getPoints();
       document.getElementById('meusPontos').textContent = `${pts} pts`;
-      const pelotao = [
-        { nome: 'Sd. Guerreiro (Meta)', pts: 420 },
-        { nome: 'Al. Alfa (Foco TAF)', pts: 290 },
-        { nome: 'Cad. Bravo (Revisão)', pts: 180 },
-        { nome: 'Você (NorteiaLab)', pts, me: true },
-        { nome: 'Al. Charlie (Início)', pts: 60 }
-      ].sort((a, b) => b.pts - a.pts);
-      const box = document.getElementById('rankingLista');
-      box.replaceChildren();
-      pelotao.forEach((p, i) => {
-        const row = el('div', `rank-row${p.me ? ' me' : ''}`);
-        row.append(el('span', '', `${i + 1}º ${p.nome}`), el('strong', '', `${p.pts} pts`));
-        box.append(row);
-      });
     }
 
     function getCargoConfig() {
@@ -1361,7 +1344,7 @@
       const ul = document.getElementById('redCriterios');
       ul.replaceChildren(...red.criterios.map(c => el('li', '', c)));
       document.getElementById('btnShareRed').onclick = () => shareWhatsApp(
-        `✍️ Estou treinando na Oficina Ativa de Redação Nota 10 do ${currentState.sigla} no NorteiaLab!\n\nAcesse grátis: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
+        `✍️ Estou treinando na Oficina de Redação do ${currentState.sigla} no NorteiaLab!\n\nAcesse grátis: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
       );
 
       const grid = document.getElementById('redTemasGrid');
@@ -1395,7 +1378,7 @@
         ta.addEventListener('input', () => { localStorage.setItem(storeKey, ta.value); updCount(); });
         updCount();
 
-        const btnModel = el('button', 'btn btn-gold btn-sm', '👁️ Revelar Redação Modelo Nota 10 (4 parágrafos)');
+        const btnModel = el('button', 'btn btn-gold btn-sm', '👁️ Revelar texto-modelo (4 parágrafos)');
         btnModel.type = 'button';
         const modelBox = el('div');
         modelBox.style.cssText = 'display:none;margin-top:12px;background:var(--bg);border:1px solid rgba(34,197,94,0.45);border-radius:10px;padding:14px;font-size:0.86rem;color:#e5e7eb;line-height:1.6;';
@@ -1408,7 +1391,7 @@
         btnModel.onclick = () => {
           const open = modelBox.style.display === 'none';
           modelBox.style.display = open ? 'block' : 'none';
-          btnModel.textContent = open ? '✕ Ocultar Redação Modelo' : '👁️ Revelar Redação Modelo Nota 10 (4 parágrafos)';
+          btnModel.textContent = open ? '✕ Ocultar texto-modelo' : '👁️ Revelar texto-modelo (4 parágrafos)';
         };
 
         card.append(ta, counter, btnModel, modelBox);
@@ -1856,7 +1839,7 @@
       c2.innerHTML = `
         <span class="pill pill-blue">DISCURSIVA FOCADA NO ESTADO</span>
         <h2 style="margin:10px 0 6px;color:#fff;">${mat.titulo_redacao}</h2>
-        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">Caderno de Redação com temas exclusivos da realidade do ${currentState.estado}, estrutura nota máxima, folha pautada e checklist de correção.</p>
+        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">Caderno de Redação com temas exclusivos da realidade do ${currentState.estado}, modelos de estrutura, folha pautada e checklist de correção.</p>
         <div style="font-size:1.7rem;font-weight:900;color:#fff;margin-bottom:14px;">${mat.preco_redacao}</div>
         <a class="btn btn-primary" style="width:100%;" href="${mat.url_redacao}" target="_blank" rel="noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}">Garantir Caderno de Redação ↗</a>
       `;
@@ -1983,7 +1966,7 @@
       if (mat) {
         simCta = el('div');
         simCta.style.cssText = 'margin:10px 0 4px;padding:10px 12px;border-radius:10px;background:var(--gold-soft);border:1px solid rgba(245,158,11,0.45);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;';
-        simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 3 Simulados Completos no padrão da banca + Redações Nota 10?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="noopener noreferrer">Garantir Kit PDF ↗</a>`;
+        simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 3 Simulados Completos no padrão da banca + modelos de redação?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="noopener noreferrer">Garantir Kit PDF ↗</a>`;
       }
       mountBox('vitrineSimulado', vitrinesCtx.simulado, 4, simCta);
     }
@@ -2072,7 +2055,7 @@
       renderFlashcards();
       renderCharlieMike();
       renderKit();
-      renderRanking();
+      renderLocalProgress();
     }
 
     init().catch(err => {

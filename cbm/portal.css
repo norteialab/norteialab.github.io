@@ -126,15 +126,6 @@ a { color: inherit; }
   font-size: 0.86rem; font-weight: 800; display: flex; justify-content: space-between;
   align-items: center; margin-bottom: 9px; color: #fff;
 }
-.rank-row {
-  display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  padding: 6px 9px; border-radius: 8px; font-size: 0.79rem; margin-bottom: 5px;
-  background: var(--surface-2); border: 1px solid transparent;
-}
-.rank-row.me {
-  background: rgba(245, 158, 11, 0.16); border-color: rgba(245, 158, 11, 0.65);
-  color: #fff; font-weight: 800;
-}
 .pts-legend {
   font-size: 0.7rem; color: var(--muted); line-height: 1.4; margin-top: 7px;
   background: var(--bg); padding: 7px 9px; border-radius: 8px;
@@ -179,11 +170,8 @@ a { color: inherit; }
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 18px; margin-bottom: 16px;
 }
-.parceiros-card .parceiros-badge {
-  background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
-}
-.parceiros-card h2 { margin-top: 6px; font-size: 1.05rem; }
-.parceiros-card p { margin-top: 4px; max-width: 68ch; color: var(--muted); font-size: 0.88rem; }
+.fontes-card h2 { margin-top: 6px; font-size: 1.05rem; }
+.fontes-card p { margin-top: 4px; max-width: 68ch; color: var(--muted); font-size: 0.88rem; }
 .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }

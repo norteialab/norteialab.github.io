@@ -1,4 +1,4 @@
-.guia-parceiros {
+.guia-radar {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -12,29 +12,29 @@
   font-size: 0.875rem;
 }
 
-.guia-parceiros p {
+.guia-radar p {
   margin: 0;
   color: #cbd5e1;
 }
 
-.guia-parceiros p span {
+.guia-radar p span {
   display: block;
   color: #94a3b8;
   font-size: 0.8rem;
 }
 
-.guia-parceiros a {
+.guia-radar a {
   color: #cbd5e1;
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
 
-.guia-parceiros a:hover {
+.guia-radar a:hover {
   color: #fff;
 }
 
-.guia-parceiros a:focus-visible {
+.guia-radar a:focus-visible {
   outline: 2px solid #cbd5e1;
   outline-offset: 4px;
 }
