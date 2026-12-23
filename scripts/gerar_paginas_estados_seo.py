@@ -9,6 +9,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://norteialab.github.io"
 ESTADOS = ("AL", "PR", "BA", "ES", "MG", "RJ", "SP", "SC", "DF")
+SIMULADOS_KIT = {
+    "AL": "3 simulados Cebraspe de 120 itens cada (360 itens)",
+    "PR": "3 simulados no padrão IBFC/AOCP de 60 questões cada (180 questões)",
+    "BA": "3 simulados no padrão FCC/UNEB de 60 questões cada (180 questões)",
+    "ES": "3 simulados IDECAN de 80 questões cada (240 questões)",
+}
+ENTREGA = "Entrega imediata e garantia de 7 dias via Kiwify"
+CHECKOUT_TAF = "https://pay.kiwify.com.br/ytpZkHP"
 
 
 def carregar(nome):
@@ -41,6 +49,24 @@ def indice_taf(descricao):
     return escape(descricao.split(" — digite", 1)[0].split(" (digite", 1)[0])
 
 
+def botao_checkout(url, texto, uf, evento):
+    return (
+        f'<a class="action" href="{escape(url)}" rel="sponsored" data-event="{evento}" '
+        f'data-uf="{uf}" data-destination="kiwify">{escape(texto)}</a>'
+    )
+
+
+def renderizar_oferta(titulo, itens, botao):
+    lista = "\n".join(f"            <li>{escape(item)}</li>" for item in itens)
+    return f"""          <article class="product panel-box">
+            <h3>{escape(titulo)}</h3>
+            <ul>
+{lista}
+            </ul>
+            {botao}
+          </article>"""
+
+
 def renderizar_pagina(uf, estado, portal, kit):
     sigla = escape(estado["sigla"])
     nome = escape(estado["estado"])
@@ -65,12 +91,44 @@ def renderizar_pagina(uf, estado, portal, kit):
         f' ({escape(prova["ano"])})</li>'
         for prova in portal["provas_anteriores"]
     )
-    botao_kit = ""
-    if kit and kit.get("url_kit"):
-        botao_kit = (
-            f'        <a class="action" href="{escape(kit["url_kit"])}" rel="sponsored">'
-            f'Kit PDF · {escape(kit["titulo_kit"])} · {escape(kit["preco_kit"])}</a>\n'
+    descricao_alertas = "Receba por e-mail novidades sobre banca, edital, retificações e simulados."
+    if uf in SIMULADOS_KIT:
+        botao_estadual = botao_checkout(
+            kit["url_kit"], f'Comprar kit CBM-{uf} · {kit["preco_kit"]}', uf, "clique_kiwify"
         )
+        oferta_estadual = renderizar_oferta(
+            kit["titulo_kit"],
+            (
+                SIMULADOS_KIT[uf],
+                "Gabarito comentado",
+                "Edital verticalizado e mapas mentais ilustrados",
+                "Temas e modelos de redação",
+                ENTREGA,
+            ),
+            botao_estadual,
+        )
+    else:
+        descricao_alertas += f" Avisaremos também quando o Kit PDF do CBM-{uf} for lançado."
+        botao_estadual = (
+            '<a class="action" href="#estadoOptinForm">Avise-me quando sair o kit do meu estado</a>'
+        )
+        oferta_estadual = f"""          <article class="product panel-box">
+            <h3>Alerta gratuito do CBM-{uf}</h3>
+            <p>Cadastre seu e-mail para receber o aviso de lançamento do Kit PDF do CBM-{uf}.</p>
+            {botao_estadual}
+          </article>"""
+    botao_taf = botao_checkout(CHECKOUT_TAF, "Comprar protocolo TAF · R$ 19,90", "BR", "clique_kiwify_taf")
+    oferta_taf = renderizar_oferta(
+        "Protocolo TAF Nacional",
+        (
+            "Periodização de treino em 12 semanas",
+            "Índices masculinos e femininos por CBM",
+            "Treinos de barra, corrida, natação e abdominal",
+            "Prevenção de lesões e planilha imprimível",
+            ENTREGA,
+        ),
+        botao_taf,
+    )
 
     return f"""<!doctype html>
 <!-- Gerado por scripts/gerar_paginas_estados_seo.py -->
@@ -112,7 +170,10 @@ def renderizar_pagina(uf, estado, portal, kit):
     }}
     .estado-taf thead, .estado-taf tbody tr:nth-child(even) {{ background: var(--panel); }}
     .estado-taf th:first-child {{ width: 30%; }}
-    .estado-alertas form {{ display: flex; flex-wrap: wrap; gap: .5rem; }}
+    .estado-alertas form {{ display: flex; flex-wrap: wrap; gap: .5rem; scroll-margin-top: 1rem; }}
+    .estado-ofertas .kits-grid {{ margin-top: .8rem; }}
+    .estado-ofertas ul {{ margin-block: 0 .25rem; padding-inline-start: 1.25rem; font-size: .9rem; }}
+    .estado-ofertas li + li {{ margin-top: .2rem; }}
     .estado-alertas input[type=email] {{
       flex: 1 1 16rem;
       min-width: 0;
@@ -157,7 +218,7 @@ def renderizar_pagina(uf, estado, portal, kit):
     <div class="wrap" style="padding-block: 1.55rem 3.5rem">
       <section class="estado-secao panel-box estado-alertas" aria-labelledby="alertas-titulo">
         <h2 id="alertas-titulo">Receba Alertas Grátis do {sigla}</h2>
-        <p id="alertas-descricao" class="muted">Receba por e-mail novidades sobre banca, edital, retificações e simulados.</p>
+        <p id="alertas-descricao" class="muted">{descricao_alertas}</p>
         <form id="estadoOptinForm" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST" aria-describedby="alertas-descricao">
           <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital">
           <input type="hidden" name="_captcha" value="false">
@@ -198,12 +259,17 @@ def renderizar_pagina(uf, estado, portal, kit):
           </tbody>
         </table>
       </section>
-      <section class="estado-secao" aria-labelledby="materiais">
+      <section class="estado-secao estado-ofertas" aria-labelledby="materiais">
         <h2 id="materiais">Materiais de preparação</h2>
-        <div class="hero-actions">
-{botao_kit}        <a class="action" href="https://pay.kiwify.com.br/ytpZkHP" rel="sponsored">Protocolo TAF</a>
+        <div class="product-grid kits-grid">
+{oferta_estadual}
+{oferta_taf}
         </div>
       </section>
+      <nav class="hero-actions" aria-label="Comprar materiais ou receber o alerta estadual">
+        {botao_estadual}
+        {botao_taf}
+      </nav>
     </div>
   </main>
   <footer class="site-footer">

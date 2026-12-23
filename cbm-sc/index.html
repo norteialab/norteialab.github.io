@@ -38,7 +38,10 @@
     }
     .estado-taf thead, .estado-taf tbody tr:nth-child(even) { background: var(--panel); }
     .estado-taf th:first-child { width: 30%; }
-    .estado-alertas form { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .estado-alertas form { display: flex; flex-wrap: wrap; gap: .5rem; scroll-margin-top: 1rem; }
+    .estado-ofertas .kits-grid { margin-top: .8rem; }
+    .estado-ofertas ul { margin-block: 0 .25rem; padding-inline-start: 1.25rem; font-size: .9rem; }
+    .estado-ofertas li + li { margin-top: .2rem; }
     .estado-alertas input[type=email] {
       flex: 1 1 16rem;
       min-width: 0;
@@ -83,7 +86,7 @@
     <div class="wrap" style="padding-block: 1.55rem 3.5rem">
       <section class="estado-secao panel-box estado-alertas" aria-labelledby="alertas-titulo">
         <h2 id="alertas-titulo">Receba Alertas Grátis do CBM-SC</h2>
-        <p id="alertas-descricao" class="muted">Receba por e-mail novidades sobre banca, edital, retificações e simulados.</p>
+        <p id="alertas-descricao" class="muted">Receba por e-mail novidades sobre banca, edital, retificações e simulados. Avisaremos também quando o Kit PDF do CBM-SC for lançado.</p>
         <form id="estadoOptinForm" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST" aria-describedby="alertas-descricao">
           <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital">
           <input type="hidden" name="_captcha" value="false">
@@ -207,12 +210,31 @@
           </tbody>
         </table>
       </section>
-      <section class="estado-secao" aria-labelledby="materiais">
+      <section class="estado-secao estado-ofertas" aria-labelledby="materiais">
         <h2 id="materiais">Materiais de preparação</h2>
-        <div class="hero-actions">
-        <a class="action" href="https://pay.kiwify.com.br/ytpZkHP" rel="sponsored">Protocolo TAF</a>
+        <div class="product-grid kits-grid">
+          <article class="product panel-box">
+            <h3>Alerta gratuito do CBM-SC</h3>
+            <p>Cadastre seu e-mail para receber o aviso de lançamento do Kit PDF do CBM-SC.</p>
+            <a class="action" href="#estadoOptinForm">Avise-me quando sair o kit do meu estado</a>
+          </article>
+          <article class="product panel-box">
+            <h3>Protocolo TAF Nacional</h3>
+            <ul>
+            <li>Periodização de treino em 12 semanas</li>
+            <li>Índices masculinos e femininos por CBM</li>
+            <li>Treinos de barra, corrida, natação e abdominal</li>
+            <li>Prevenção de lesões e planilha imprimível</li>
+            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
+            </ul>
+            <a class="action" href="https://pay.kiwify.com.br/ytpZkHP" rel="sponsored" data-event="clique_kiwify_taf" data-uf="BR" data-destination="kiwify">Comprar protocolo TAF · R$ 19,90</a>
+          </article>
         </div>
       </section>
+      <nav class="hero-actions" aria-label="Comprar materiais ou receber o alerta estadual">
+        <a class="action" href="#estadoOptinForm">Avise-me quando sair o kit do meu estado</a>
+        <a class="action" href="https://pay.kiwify.com.br/ytpZkHP" rel="sponsored" data-event="clique_kiwify_taf" data-uf="BR" data-destination="kiwify">Comprar protocolo TAF · R$ 19,90</a>
+      </nav>
     </div>
   </main>
   <footer class="site-footer">

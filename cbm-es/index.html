@@ -38,7 +38,10 @@
     }
     .estado-taf thead, .estado-taf tbody tr:nth-child(even) { background: var(--panel); }
     .estado-taf th:first-child { width: 30%; }
-    .estado-alertas form { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .estado-alertas form { display: flex; flex-wrap: wrap; gap: .5rem; scroll-margin-top: 1rem; }
+    .estado-ofertas .kits-grid { margin-top: .8rem; }
+    .estado-ofertas ul { margin-block: 0 .25rem; padding-inline-start: 1.25rem; font-size: .9rem; }
+    .estado-ofertas li + li { margin-top: .2rem; }
     .estado-alertas input[type=email] {
       flex: 1 1 16rem;
       min-width: 0;
@@ -194,13 +197,37 @@
           </tbody>
         </table>
       </section>
-      <section class="estado-secao" aria-labelledby="materiais">
+      <section class="estado-secao estado-ofertas" aria-labelledby="materiais">
         <h2 id="materiais">Materiais de preparação</h2>
-        <div class="hero-actions">
-        <a class="action" href="https://pay.kiwify.com.br/MUQLHpE" rel="sponsored">Kit PDF · Kit completo CBM-ES · R$ 47</a>
-        <a class="action" href="https://pay.kiwify.com.br/ytpZkHP" rel="sponsored">Protocolo TAF</a>
+        <div class="product-grid kits-grid">
+          <article class="product panel-box">
+            <h3>Kit completo CBM-ES</h3>
+            <ul>
+            <li>3 simulados IDECAN de 80 questões cada (240 questões)</li>
+            <li>Gabarito comentado</li>
+            <li>Edital verticalizado e mapas mentais ilustrados</li>
+            <li>Temas e modelos de redação</li>
+            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
+            </ul>
+            <a class="action" href="https://pay.kiwify.com.br/MUQLHpE" rel="sponsored" data-event="clique_kiwify" data-uf="ES" data-destination="kiwify">Comprar kit CBM-ES · R$ 47</a>
+          </article>
+          <article class="product panel-box">
+            <h3>Protocolo TAF Nacional</h3>
+            <ul>
+            <li>Periodização de treino em 12 semanas</li>
+            <li>Índices masculinos e femininos por CBM</li>
+            <li>Treinos de barra, corrida, natação e abdominal</li>
+            <li>Prevenção de lesões e planilha imprimível</li>
+            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
+            </ul>
+            <a class="action" href="https://pay.kiwify.com.br/ytpZkHP" rel="sponsored" data-event="clique_kiwify_taf" data-uf="BR" data-destination="kiwify">Comprar protocolo TAF · R$ 19,90</a>
+          </article>
         </div>
       </section>
+      <nav class="hero-actions" aria-label="Comprar materiais ou receber o alerta estadual">
+        <a class="action" href="https://pay.kiwify.com.br/MUQLHpE" rel="sponsored" data-event="clique_kiwify" data-uf="ES" data-destination="kiwify">Comprar kit CBM-ES · R$ 47</a>
+        <a class="action" href="https://pay.kiwify.com.br/ytpZkHP" rel="sponsored" data-event="clique_kiwify_taf" data-uf="BR" data-destination="kiwify">Comprar protocolo TAF · R$ 19,90</a>
+      </nav>
     </div>
   </main>
   <footer class="site-footer">
