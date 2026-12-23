@@ -1,0 +1,36 @@
+.venda { width: min(100% - 2rem, 62rem); }
+.venda .brand { display: inline-flex; align-items: center; gap: .5rem; letter-spacing: normal; }
+.venda .brand img { border-radius: 50%; }
+.venda h1, .venda h2, .venda .action { text-transform: none; letter-spacing: normal; }
+.venda h1 { font-size: clamp(2.55rem, 7vw, 5rem); line-height: 1; text-wrap: balance; }
+.venda h2 { font-size: clamp(1.65rem, 4vw, 2.2rem); }
+.venda p { max-width: 65ch; }
+.venda p + p { margin-top: .6rem; }
+.venda section > :is(h2, h3) + :is(p, ul) { margin-top: .6rem; }
+.venda-cabecalho { padding-block: clamp(2rem, 6vw, 4.5rem); background: var(--surface); border-bottom: 1px solid var(--line); }
+.venda-abertura, .venda-duas-colunas { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+.venda-abertura { align-items: center; }
+.venda-resumo { margin-top: 1rem; color: var(--muted); }
+.venda-oferta { background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--amber); padding: clamp(1rem, 3vw, 1.8rem); }
+.venda-preco { font: 800 2.85rem/1 var(--display); margin-bottom: .65rem; }
+.venda .action.venda-cta { background: var(--amber); color: var(--bg); border-color: var(--amber); font-size: 1.25rem; text-align: center; }
+.venda .action.venda-cta:hover { background: #ffc86a; }
+.venda .action { margin-top: .75rem; }
+.venda-oferta .action { width: 100%; }
+.venda-conteudo > section + section { margin-top: 1.6rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
+.venda ul, .venda ol { padding-inline-start: 1.4rem; }
+.venda li + li { margin-top: .3rem; }
+.venda-questao { padding: clamp(.85rem, 2.5vw, 1.35rem); margin-top: .8rem; background: var(--surface); border-left: 2px solid var(--green); }
+.venda-questao h3 { color: var(--green-text); margin-bottom: .55rem; }
+.venda details { margin-top: .6rem; }
+.venda summary { cursor: pointer; color: var(--green-text); font-weight: 700; padding-block: .4rem; }
+.venda table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .9rem; line-height: 1.35; }
+.venda caption { text-align: left; font-weight: 700; margin-block: .6rem; }
+.venda :is(th, td) { border-bottom: 1px solid var(--line); text-align: left; padding: .5rem .35rem; vertical-align: top; overflow-wrap: anywhere; }
+.venda tbody th { font-weight: 600; }
+.venda-legal { display: flex; gap: .5rem 1.15rem; flex-wrap: wrap; }
+.venda-confirmacao { color: #86efac; }
+@media (min-width: 49rem) {
+  .venda-abertura { grid-template-columns: minmax(0, 1fr) minmax(14rem, 18rem); gap: 3rem; }
+  .venda-duas-colunas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
