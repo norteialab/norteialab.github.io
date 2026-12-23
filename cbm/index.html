@@ -15,7 +15,7 @@
   <link rel="icon" type="image/jpeg" href="../img/logo_norteialab.jpg" />
   <link rel="apple-touch-icon" href="../img/logo_norteialab.jpg" />
   <link rel="preload" as="image" href="../img/hero_militar_tatico.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="./portal.css?v=20261222" />
+  <link rel="stylesheet" href="./portal.css?v=20261223" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
   <meta name="google-adsense-account" content="ca-pub-6024278761320561">
@@ -270,6 +270,26 @@
         </div>
       </div>
       <div id="simAviso" class="card" style="border-left:4px solid var(--red);display:none;"></div>
+      <section class="card sim-optin no-print" aria-labelledby="sim-optin-titulo">
+        <h2 id="sim-optin-titulo">Receba alertas gratuitos do seu CBM</h2>
+        <p>Receba por e-mail avisos sobre editais e retificações do estado que você escolher.</p>
+        <form class="optin-form" id="simOptinForm" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital via Simulado" />
+          <input type="hidden" name="_captcha" value="false" />
+          <div class="sim-optin-fields">
+            <label for="simOptinEmail">E-mail
+              <input type="email" name="email" id="simOptinEmail" autocomplete="email" required />
+            </label>
+            <label for="simOptinUf">Estado
+              <select name="uf_cargo" id="simOptinUf" required>
+                <option value="">Carregando estados…</option>
+              </select>
+            </label>
+            <button type="submit" class="btn btn-gold btn-sm">Quero avisos grátis</button>
+          </div>
+          <p id="simOptinMsg" role="status"></p>
+        </form>
+      </section>
       <div class="card" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:12px 14px;">
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
           <select id="filtroSimDisc" style="min-width:190px;"><option value="">Todas as Matérias (Prova Completa)</option></select>
@@ -1929,6 +1949,7 @@
       }
       localStorage.setItem('norteia_optin_ok', JSON.stringify({ email, origem, uf }));
     });
+    configurarAvisosEdital('simOptinForm', 'simOptinMsg');
 
     const UF_COORDS = {
       AC:[-9.97,-67.81], AL:[-9.66,-35.73], AP:[0.03,-51.07], AM:[-3.11,-60.02], BA:[-12.97,-38.50],
@@ -2063,6 +2084,12 @@
       ]);
 
       currentState = states.find(s => s.uf === requestedUf) || states.find(s => s.uf === 'AL');
+      const simOptinUf = document.getElementById('simOptinUf');
+      const opcoesUf = [...states]
+        .sort((a, b) => a.estado.localeCompare(b.estado, 'pt-BR'))
+        .map(({ estado, uf }) => new Option(`${estado} (${uf})`, uf, uf === currentState.uf));
+      simOptinUf.replaceChildren(...opcoesUf);
+      simOptinUf.value = currentState.uf;
       document.getElementById('btnSimuladoGratis').dataset.uf = currentState.uf;
       portalData = portais[currentState.uf] || null;
       fallbackEdital = editais[currentState.uf] || editais.BASE;

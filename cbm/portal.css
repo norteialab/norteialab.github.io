@@ -433,6 +433,13 @@ select:focus, input:focus { border-color: var(--gold); }
 /* OPT-IN */
 .optin-form { display: flex; flex-direction: column; gap: 8px; }
 .optin-form input, .optin-form select { width: 100%; font-size: 0.82rem; padding: 8px 10px; }
+.sim-optin h2 { font-size: 1.05rem; }
+.sim-optin > p { color: var(--muted); font-size: 0.88rem; margin: 4px 0 12px; }
+.sim-optin .optin-form { gap: 0; }
+.sim-optin-fields { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+.sim-optin-fields label { display: grid; gap: 4px; min-width: 0; flex: 1 1 12rem; font-size: 0.82rem; }
+#simOptinMsg { font-size: 0.82rem; overflow-wrap: anywhere; }
+#simOptinMsg:not(:empty) { margin-top: 8px; }
 
 /* BARRA SUPERIOR DE ESTADOS POR PROXIMIDADE */
 .uf-bar {

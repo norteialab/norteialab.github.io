@@ -31,11 +31,19 @@ TAF_ITEMS = (
     "Prevenção de lesões e planilha imprimível",
 )
 FAQ = (
+    ("Como recebo o material?",
+     "A entrega é imediata após a confirmação do pagamento. A Kiwify envia ao e-mail informado na compra o link para a área de membros, onde você acessa o PDF."),
+    ("Qual é o prazo de acesso?",
+     "Esta oferta não informa um prazo fixo para acesso à área de membros. Para confirmar o prazo antes da compra, escreva para contato.norteialab@gmail.com. Você pode guardar o PDF baixado para consultar depois."),
+    ("Como funciona a garantia?",
+     "A garantia é incondicional. Você pode solicitar o reembolso integral pela Kiwify em até 7 dias após a compra."),
+    ("Quais são as formas de pagamento?",
+     "O checkout da Kiwify aceita Pix, cartão de crédito e boleto."),
+    ("O que faço se o e-mail de acesso não chegar?",
+     "Após a confirmação do pagamento, verifique as pastas de spam e lixeira. Se não encontrar o e-mail, escreva para contato.norteialab@gmail.com e informe o e-mail usado na compra."),
     ("Em que formato vem o material?", "O material é digital e entregue em PDF."),
-    ("Quando recebo o acesso?", "A Kiwify envia o acesso por e-mail assim que o pagamento é confirmado."),
     ("O PDF será atualizado quando sair um novo edital?",
      "A compra dá acesso à edição anunciada nesta página. Consulte o edital oficial para conferir alterações no concurso."),
-    ("Como peço reembolso?", "Solicite o reembolso pela Kiwify em até 7 dias após a compra."),
 )
 
 HEADER = """  <header class="site-header">
@@ -85,8 +93,12 @@ def lista(items):
     return "<ul>\n" + "\n".join(f"        <li>{escape(item)}</li>" for item in items) + "\n      </ul>"
 
 
-def gabarito(label, text):
-    return f"<details><summary>{escape(label)}</summary><p>{escape(text)}</p></details>"
+def gabarito(label, text, *, link_contato=False):
+    resposta = escape(text)
+    if link_contato:
+        email = "contato.norteialab@gmail.com"
+        resposta = resposta.replace(email, f'<a href="mailto:{email}">{email}</a>')
+    return f"<details><summary>{escape(label)}</summary><p>{resposta}</p></details>"
 
 
 def amostra_questoes(questoes, ids, certo_errado):
@@ -177,7 +189,7 @@ def venda(slug, title, uf, codigo, price, price_label, description, items, sampl
         outro = "Quem procura aulas em vídeo, correção individual de redação ou um plano de treino para o TAF."
     cta = (f'<a class="action venda-cta" href="{checkout}" data-event="clique_checkout_kiwify" '
            f'data-uf="{uf}" data-destination="kiwify">Comprar na Kiwify</a>')
-    faq = "\n".join("      " + gabarito(q, a) for q, a in FAQ)
+    faq = "\n".join("      " + gabarito(q, a, link_contato=True) for q, a in FAQ)
     body = f"""  <div class="venda-cabecalho">
     <div class="wrap venda venda-abertura">
       <div>
@@ -222,8 +234,8 @@ def venda(slug, title, uf, codigo, price, price_label, description, items, sampl
       </div>
     </section>
     <!-- TODO_COMBO_KIWIFY: criar produto combo na Kiwify antes de exibir -->
-    <section>
-      <h2>Perguntas frequentes</h2>
+    <section id="faq-compra" aria-labelledby="faq-compra-titulo">
+      <h2 id="faq-compra-titulo">Perguntas frequentes sobre a compra</h2>
 {faq}
     </section>
   </main>"""

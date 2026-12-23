@@ -93,8 +93,10 @@ def renderizar_pagina(uf, estado, portal, kit):
     )
     descricao_alertas = "Receba por e-mail novidades sobre banca, edital, retificações e simulados."
     if uf in SIMULADOS_KIT:
-        botao_estadual = botao_checkout(
-            kit["url_kit"], f'Comprar kit CBM-{uf} · {kit["preco_kit"]}', uf, "clique_kiwify"
+        botao_estadual = (
+            f'<a class="action" href="../kit-cbm-{uf.lower()}/" data-event="clique_card_kit" '
+            f'data-uf="{uf}" data-destination="pagina_venda">'
+            f'Ver kit CBM-{uf} · {escape(kit["preco_kit"])}</a>'
         )
         oferta_estadual = renderizar_oferta(
             kit["titulo_kit"],
