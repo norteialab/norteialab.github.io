@@ -193,5 +193,25 @@
       </nav>
     </footer>
   </main>
+  <script>
+    (() => {
+      const query = new URLSearchParams(window.location.search);
+      const source = query.get('utm_source');
+      const utms = {
+        utm_source: source || 'bio_direto',
+        utm_medium: source ? query.get('utm_medium') : 'bio',
+        utm_campaign: query.get('utm_campaign'),
+      };
+
+      document.querySelectorAll('.bio-link').forEach((link) => {
+        const url = new URL(link.href);
+        for (const [key, value] of Object.entries(utms)) {
+          if (value) url.searchParams.set(key, value);
+        }
+        link.href = url.href;
+        link.dataset.utmSource = utms.utm_source;
+      });
+    })();
+  </script>
 </body>
 </html>

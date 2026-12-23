@@ -23,6 +23,7 @@
       && control.hostname === 'pay.kiwify.com.br';
     const params = { uf: uf || 'BR', destino: destination, item_id: item, faixa: tier };
 
+    if (name === 'clique_bio') params.utm_source = control.dataset.utmSource;
     if (name === 'clique_afiliado') params.loja = destination;
     if (name && (uf || checkout) && name !== 'clique_checkout_kiwify') {
       gtag('event', name, params);
