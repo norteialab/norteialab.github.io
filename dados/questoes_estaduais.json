@@ -375,8 +375,8 @@
     {
       "id": "sc_01",
       "cargo": "praca",
-      "disciplina": "Primeiros Socorros (CBMSC)",
-      "enunciado": "(Estilo CBMSC) Na avaliação primária de trauma (protocolo XABCDE — PHTLS), a primeira prioridade absoluta ao abordar uma vítima com sangramento arterial ativo em membro inferior é:",
+      "disciplina": "Primeiros Socorros (CBM-SC)",
+      "enunciado": "(Estilo CBM-SC) Na avaliação primária de trauma (protocolo XABCDE — PHTLS), a primeira prioridade absoluta ao abordar uma vítima com sangramento arterial ativo em membro inferior é:",
       "alternativas": [
         "Avaliar pupilas (letra D).",
         "Conter a hemorragia exsanguinante (letra X).",
@@ -390,8 +390,8 @@
     {
       "id": "sc_02",
       "cargo": "praca",
-      "disciplina": "Proteção Contra Incêndio (CBMSC)",
-      "enunciado": "(Estilo CBMSC) Incêndios em equipamentos elétricos energizados (como quadros de força) são classificados como Classe:",
+      "disciplina": "Proteção Contra Incêndio (CBM-SC)",
+      "enunciado": "(Estilo CBM-SC) Incêndios em equipamentos elétricos energizados (como quadros de força) são classificados como Classe:",
       "alternativas": [
         "Classe A.",
         "Classe B.",
@@ -405,8 +405,8 @@
     {
       "id": "sc_03",
       "cargo": "oficial",
-      "disciplina": "Direito Administrativo (CFO CBMSC)",
-      "enunciado": "(Estilo CFO CBMSC) A responsabilidade civil do Estado por danos causados por seus agentes nessa qualidade a terceiros (Art. 37, § 6º, CF/88) é, em regra:",
+      "disciplina": "Direito Administrativo (CFO CBM-SC)",
+      "enunciado": "(Estilo CFO CBM-SC) A responsabilidade civil do Estado por danos causados por seus agentes nessa qualidade a terceiros (Art. 37, § 6º, CF/88) é, em regra:",
       "alternativas": [
         "Subjetiva, exigindo prova de dolo.",
         "Objetiva, na modalidade risco administrativo, assegurado o direito de regresso nos casos de dolo ou culpa.",

@@ -7,19 +7,19 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://norteialab.github.io"
 ADSENSE = "ca-pub-6024278761320561"
 KITS = {
-    "AL": ("Kit Reta Final CBM-AL 2027", "rMceUGe",
+    "AL": ("Kit Reta Final CBM-AL 2027",
            "3 simulados Cebraspe de 120 itens cada (360 itens)",
            ("ceb_002", "ceb_048", "ceb_051")),
-    "PR": ("Guia Pré-Edital CBM-PR 2027", "P9gcIxP",
+    "PR": ("Guia Pré-Edital CBM-PR 2027",
            "3 simulados no padrão IBFC/AOCP de 60 questões cada (180 questões)",
            ("mc_001", "mc_009", "mc_023")),
-    "BA": ("Guia Pré-Edital CBM-BA 2027", "sMCjaav",
+    "BA": ("Guia Pré-Edital CBM-BA 2027",
            "3 simulados no padrão FCC/UNEB de 60 questões cada (180 questões)",
            ("mc_002", "mc_054", "mc_041")),
-    "ES": ("Guia Pré-Edital CBM-ES 2027", "MUQLHpE",
+    "ES": ("Guia Pré-Edital CBM-ES 2027",
            "3 simulados IDECAN de 80 questões cada (240 questões)",
            ("mc_003", "mc_060", "mc_044")),
-    "PE": ("Kit Completo CBM-PE 2027", "QK5oruR",
+    "PE": ("Kit Completo CBM-PE 2027",
            "3 simulados completos de 60 questões (180 questões comentadas no padrão da banca)",
            ("mc_004", "mc_055", "mc_072")),
 }
@@ -179,15 +179,14 @@ def head_venda(slug, title, description, price, checkout):
   </script>"""
 
 
-def venda(slug, title, uf, codigo, price, price_label, description, items, sample):
-    checkout = f"https://pay.kiwify.com.br/{codigo}"
+def venda(slug, title, uf, checkout, price, price_label, description, items, sample):
     if uf == "BR":
         publico = "Candidatos aos CBMs que buscam organizar a preparação para o Teste de Aptidão Física."
         outro = "Quem procura aulas individuais ou material para a prova objetiva."
     else:
         publico = f"Candidatos ao CBM-{uf} que querem revisar o conteúdo e praticar com simulados e redação."
         outro = "Quem procura aulas em vídeo, correção individual de redação ou um plano de treino para o TAF."
-    cta = (f'<a class="action venda-cta" href="{checkout}" data-event="clique_checkout_kiwify" '
+    cta = (f'<a class="action venda-cta" href="{checkout}" rel="sponsored" data-event="clique_checkout_kiwify" '
            f'data-uf="{uf}" data-destination="kiwify">Comprar na Kiwify</a>')
     faq = "\n".join("      " + gabarito(q, a, link_contato=True) for q, a in FAQ)
     body = f"""  <div class="venda-cabecalho">
@@ -245,7 +244,7 @@ def venda(slug, title, uf, codigo, price, price_label, description, items, sampl
 def obrigado():
     catalogo = {
         uf: {"title": title, "path": f"../kit-cbm-{uf.lower()}/", "summary": simulados, "price": "R$ 47"}
-        for uf, (title, _, simulados, _) in KITS.items()
+        for uf, (title, simulados, _) in KITS.items()
     }
     ufs = sorted(estado["uf"] for estado in json.loads((ROOT / "dados/cbms_brasil.json").read_text()))
     return pagina("Cadastro de alertas confirmado", '  <meta name="robots" content="noindex,follow">', f"""  <div class="venda-cabecalho">
@@ -289,9 +288,10 @@ def obrigado():
 
 def main():
     banco = json.loads((ROOT / "dados/banco_questoes_nacional.json").read_text())
+    checkouts = json.loads((ROOT / "dados/kiwify_links.json").read_text())
     paginas = {
         f"kit-cbm-{uf.lower()}": venda(
-            f"kit-cbm-{uf.lower()}", title, uf, codigo, "47.00", "R$ 47",
+            f"kit-cbm-{uf.lower()}", title, uf, checkouts[uf]["url_kit"], "47.00", checkouts[uf]["preco_kit"],
             f"Prepare-se para o CBM-{uf} com {simulados}, edital verticalizado e modelos de redação.",
             (simulados, *(("Gabarito comentado",) if uf != "PE" else ()),
              "Edital verticalizado e mapas mentais ilustrados", "Temas e modelos de redação"),
@@ -300,10 +300,10 @@ def main():
                 ids, uf == "AL",
             ),
         )
-        for uf, (title, codigo, simulados, ids) in KITS.items()
+        for uf, (title, simulados, ids) in KITS.items()
     }
     paginas["protocolo-taf"] = venda(
-        "protocolo-taf", TAF_TITLE, "BR", "ytpZkHP", "19.90", "R$ 19,90",
+        "protocolo-taf", TAF_TITLE, "BR", "https://pay.kiwify.com.br/ytpZkHP", "19.90", "R$ 19,90",
         "Planeje 12 semanas de treino para o TAF dos Bombeiros Militares com índices masculinos e femininos por CBM.",
         TAF_ITEMS, amostra_taf(),
     )

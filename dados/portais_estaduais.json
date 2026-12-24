@@ -11,10 +11,10 @@
     "provas_anteriores": [
       {
         "ano": "2026/2027",
-        "titulo": "Edital CBM-AL — Soldado e Oficial (Cebraspe)",
+        "titulo": "Edital nº 1/2026 retificado — Soldado e Oficial",
         "banca": "Cebraspe",
         "obs": "120 itens (50 Básicos + 70 Específicos) + Discursiva. Prova prevista: 24/01/2027.",
-        "url": "https://www.cebraspe.org.br/concursos/CBM_AL_26"
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/3D5D1C0089076EA50FA0B3FDBADADD579AB5E8139D87C01235DE8AD0C0621566.html"
       },
       {
         "ano": "2021",
@@ -34,8 +34,8 @@
     "cargos": {
       "praca": {
         "nome": "Praça (Soldado QPBM/1 e QPBM/2)",
-        "escolaridade": "Nível Médio + CNH",
-        "remuneracao": "Até R$ 5.200+ (após formação)",
+        "escolaridade": "Ensino médio e CNH conforme a qualificação",
+        "remuneracao": "Aluno-Soldado R$ 2.354,67 · Soldado R$ 6.067,53",
         "estrutura_prova": "120 itens Certo/Errado (50 Básicos + 70 Específicos) + Discursiva",
         "diferencial": "Diferente do Oficial, o Soldado cobra Mecânica Geral (motores 4 tempos, Otto/Diesel, freios e sistemas automotivos) junto com Ciências da Natureza.",
         "enxoval_nota_cargo": "No Curso de Formação de Praças (CFP — CE/Maceió), priorize meias de marcha anti-bolha, bermuda térmica preta, calção vermelho de TFM, camisetas vermelhas/brancas e kit de manutenção de coturno para revistas diárias.",
@@ -211,7 +211,7 @@
       "oficial": {
         "nome": "Oficial de Estado-Maior (CFO)",
         "escolaridade": "Nível Médio + CNH B",
-        "remuneracao": "Cadete R$ 3.874–4.716 | Aspirante R$ 11.563,77",
+        "remuneracao": "Cadete R$ 3.874,43 a R$ 4.716,51 · Aspirante R$ 11.563,77",
         "estrutura_prova": "120 itens Certo/Errado (50 Básicos + 70 Específicos) + Discursiva",
         "diferencial": "No lugar de Mecânica Geral, o CFO exige domínio sólido de Direito Constitucional e Direito Administrativo (atos, poderes, licitações e responsabilidade civil).",
         "enxoval_nota_cargo": "No Curso de Formação de Oficiais (CFO — Maceió), além do TFM padrão (calção vermelho, camisetas vermelha/branca), inclua prancheta tática, caderneta impermeável de campo, organizadores de armário e traje civil sóbrio para formaturas.",
@@ -398,7 +398,7 @@
       }
     },
     "taf": {
-      "resumo": "TAF eliminatório do CBM-AL (Cebraspe) com 5 testes — atenção especial à Natação de 50m em piscina, que mais elimina candidatos despreparados.",
+      "resumo": "Referência do Edital nº 1/2026 do Cebraspe. O TAF eliminatório tem cinco provas distribuídas em três dias.",
       "observacao_dia": "Leve atestado médico cardiológico atualizado conforme prazo do edital, traje de natação regulamentar e tênis amaciado para os 1.600 metros.",
       "testes": [
         {
@@ -408,10 +408,10 @@
           "unidade_f": "seg",
           "tipo_m": "min",
           "tipo_f": "min",
-          "meta_m": 5,
-          "meta_f": 15,
-          "desc_m": "Dinâmica (flexão de braços) — mín. 5 repetições",
-          "desc_f": "Isometria (queixo acima da barra) — mín. 15 segundos"
+          "meta_m": 6,
+          "meta_f": 12,
+          "desc_m": "Barra dinâmica: mínimo de 6 repetições",
+          "desc_f": "Isometria: mínimo de 12 s, com extensão final dos cotovelos"
         },
         {
           "id": "flexao",
@@ -420,10 +420,10 @@
           "unidade_f": "rep",
           "tipo_m": "min",
           "tipo_f": "min",
-          "meta_m": 22,
-          "meta_f": 14,
-          "desc_m": "4 apoios no solo — mín. 22 repetições",
-          "desc_f": "Apoio feminino conforme edital — mín. 14 repetições"
+          "meta_m": 26,
+          "meta_f": 32,
+          "desc_m": "Mínimo de 26 repetições em quatro apoios",
+          "desc_f": "Mínimo de 32 repetições em seis apoios"
         },
         {
           "id": "abdominal",
@@ -432,10 +432,10 @@
           "unidade_f": "rep",
           "tipo_m": "min",
           "tipo_f": "min",
-          "meta_m": 35,
-          "meta_f": 28,
-          "desc_m": "Mínimo de 35 repetições em 60 segundos",
-          "desc_f": "Mínimo de 28 repetições em 60 segundos"
+          "meta_m": 42,
+          "meta_f": 36,
+          "desc_m": "Mínimo de 42 repetições em 1 minuto",
+          "desc_f": "Mínimo de 36 repetições em 1 minuto"
         },
         {
           "id": "corrida",
@@ -444,10 +444,10 @@
           "unidade_f": "min",
           "tipo_m": "max",
           "tipo_f": "max",
-          "meta_m": 7.5,
-          "meta_f": 9.0,
-          "desc_m": "Tempo máximo: 7,5 min (7min30s) — digite em minutos decimais (ex: 7.2)",
-          "desc_f": "Tempo máximo: 9,0 min (9min00s) — digite em minutos decimais (ex: 8.5)"
+          "meta_m": 8,
+          "meta_f": 9,
+          "desc_m": "Máximo de 8 min",
+          "desc_f": "Máximo de 9 min"
         },
         {
           "id": "natacao",
@@ -456,10 +456,10 @@
           "unidade_f": "seg",
           "tipo_m": "max",
           "tipo_f": "max",
-          "meta_m": 55,
-          "meta_f": 65,
-          "desc_m": "Nado livre em piscina — tempo máximo 55 segundos",
-          "desc_f": "Nado livre em piscina — tempo máximo 65 segundos"
+          "meta_m": 51,
+          "meta_f": 57,
+          "desc_m": "Máximo de 51 s",
+          "desc_f": "Máximo de 57 s"
         }
       ]
     },
@@ -574,31 +574,38 @@
     "badge_hero": "PARANÁ • COMISSÃO FORMADA (PORT. 119/2026) • PRÉ-EDITAL",
     "headline": "Prepare-se antes do edital do CBM-PR sair. Quem antecipa o ECAFI e o conteúdo sai na frente.",
     "descricao_hero": "Portal personalizado para o CBM-PR: trilha separada para Soldado (nível superior) e Oficial/CFO, edital verticalizado baseado no último edital oficial, simulador do ECAFI em 2 dias (incl. Circuito Kettlebells 10kg e Natação 100m) e enxoval da APMG/Guatupê.",
-    "regra_eliminatoria": "ECAFI 2 Dias",
-    "regra_eliminatoria_sub": "inclui Circuito Resgate + 100m natação",
-    "referencia_url": "https://www.bombeiros.pr.gov.br/",
-    "referencia_label": "Portal Oficial CBM-PR",
+    "regra_eliminatoria": "TAF · referência",
+    "regra_eliminatoria_sub": "Índices conforme o edital do cargo",
+    "referencia_url": "https://www.bombeiros.pr.gov.br/Pagina/Concursos",
+    "referencia_label": "Página oficial de concursos do CBM-PR",
     "provas_anteriores": [
       {
-        "ano": "2025",
-        "titulo": "Edital nº 01/2025 — Soldado CBM-PR (Retificado)",
-        "banca": "IBFC / Comissão PR",
-        "obs": "Referência mais recente de matérias (incl. ECA e Geografia/História do PR) e índices do ECAFI.",
-        "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-09/edital_no_01_-_cbmpr_-_retificado_0.pdf"
+        "ano": "2026",
+        "titulo": "Portaria nº 119/2026 — Comissão de Soldado",
+        "banca": "Comissão estadual",
+        "obs": "O ato designa a comissão organizadora.",
+        "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17582/185"
       },
       {
-        "ano": "2024/2025",
-        "titulo": "Vestibular / Concurso CFO CBM-PR (Cadete)",
-        "banca": "NC/UFPR / Banca Oficial",
-        "obs": "Exigência elevada em Ciências da Natureza, Língua Estrangeira e Redação dissertativa.",
-        "url": "https://www.bombeiros.pr.gov.br/"
+        "ano": "2025",
+        "titulo": "Edital nº 01/2025 — Soldado CBM-PR",
+        "banca": "IBFC",
+        "obs": "A página de concursos reúne o edital retificado e os atos da seleção de 2025.",
+        "url": "https://www.bombeiros.pr.gov.br/Pagina/Concursos"
+      },
+      {
+        "ano": "2025",
+        "titulo": "Edital de abertura nº 01/2025 — Cadete Bombeiro Militar",
+        "banca": "IBFC",
+        "obs": "Referência para o Curso de Formação de Oficiais.",
+        "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-09/edital_de_abertura_-_concurso_publico_no_01-2025_-_cadete_cbmpr_-_retificado.pdf"
       }
     ],
     "cargos": {
       "praca": {
         "nome": "Praça (Soldado Bombeiro Militar)",
-        "escolaridade": "Nível Superior (ref. Portaria 119/2026)",
-        "remuneracao": "R$ 6.100+ (após formação)",
+        "escolaridade": "Nível superior no Edital nº 01/2025",
+        "remuneracao": "Consulte o edital de Soldado",
         "estrutura_prova": "Prova Objetiva (múltipla escolha) + Discursiva + ECAFI (2 dias)",
         "diferencial": "Forte peso em Língua Portuguesa, Raciocínio Matemático, Ciências da Natureza, Geografia/História do Paraná e ECA (Lei nº 8.069/1990).",
         "enxoval_nota_cargo": "No CFP do CBM-PR, a padronização exige camisetas brancas e pretas sem estampas, calção preto TFM, calção térmico preto, coturno preto engraxável (vedado auto-brilho), sunga/maiô macaquinho preto e chinelo preto simples.",
@@ -723,8 +730,8 @@
       },
       "oficial": {
         "nome": "Oficial (Cadete — CFO CBM-PR)",
-        "escolaridade": "Nível Médio / Superior conforme edital CFO",
-        "remuneracao": "Cadete R$ 4.000+ | 2º Tenente R$ 11.500+",
+        "escolaridade": "Nível superior no Edital de Cadete nº 01/2025",
+        "remuneracao": "Consulte o edital de Cadete",
         "estrutura_prova": "Prova Objetiva aprofundada + Redação Discursiva + ECAFI (2 dias)",
         "diferencial": "Inclui Língua Estrangeira (Inglês ou Espanhol), aprofundamento em Direitos (Constitucional, Administrativo e Penal Militar) e redação de alto rigor.",
         "enxoval_nota_cargo": "Na Academia Policial Militar do Guatupê (APMG — CFO), além do enxoval padrão TFM/natação, prepare itens completos de alojamento para internato, cabides padronizados, kit engraxate e traje civil discreto.",
@@ -929,7 +936,7 @@
       }
     },
     "taf": {
-      "resumo": "ECAFI do CBM-PR aplicado em 2 dias (6 testes oficiais verificados) — destaque para o Circuito de Simulação de Resgate (kettlebells 10kg) e Natação de 100 metros.",
+      "resumo": "Referências de treino para o ECAFI. Consulte os anexos do edital do seu cargo para conferir as provas, os índices e a execução.",
       "observacao_dia": "Treine transições de carga (kettlebells de 10 kg em cada mão) e natação contínua de 100m sem tocar o fundo da piscina.",
       "testes": [
         {
@@ -1100,8 +1107,8 @@
     "descricao_hero": "Portal personalizado para o CBM-BA (ref. FCC/UNEB): trilha separada Soldado x Oficial, edital verticalizado com Igualdade Racial e de Gênero, simulador do TAF + THE (Altura e Espaço Confinado) e enxoval oficial do CFAP/RUBM-BA.",
     "regra_eliminatoria": "TAF + THE",
     "regra_eliminatoria_sub": "inclui Espaço Confinado e Altura",
-    "referencia_url": "https://www.ba.gov.br/bombeiros/concursos/curso-de-formacao-de-soldado-cfsd-2022",
-    "referencia_label": "Portal Oficial CBM-BA",
+    "referencia_url": "https://www.ba.gov.br/administracao/noticias/2026-06/8805/governador-anuncia-concurso-publico-para-policia-militar-e-corpo-de-bombeiros",
+    "referencia_label": "Anúncio do Governo da Bahia — 600 Soldados e 60 Oficiais",
     "provas_anteriores": [
       {
         "ano": "2022/2023",
@@ -1111,18 +1118,18 @@
         "url": "https://www.ba.gov.br/bombeiros/concursos/curso-de-formacao-de-soldado-cfsd-2022"
       },
       {
-        "ano": "2023/2024",
-        "titulo": "Edital CFO CBM-BA — Oficial Bombeiro Militar",
+        "ano": "2024/2025",
+        "titulo": "CFO 2024 — página da seleção de Oficial",
         "banca": "UNEB / CPS",
         "obs": "Referência de Língua Estrangeira, Direitos (Penal Militar/Processual) e Discursiva.",
-        "url": "https://www.ba.gov.br/bombeiros"
+        "url": "https://www.cfopmbm2024.uneb.br/"
       }
     ],
     "cargos": {
       "praca": {
-        "nome": "Praça (Soldado — 600 Vagas)",
+        "nome": "Praça (Soldado)",
         "escolaridade": "Nível Médio + CNH B",
-        "remuneracao": "R$ 4.900+ (após formação)",
+        "remuneracao": "Consulte o edital da seleção",
         "estrutura_prova": "Objetiva (Conhecimentos Gerais + Específicos) + Redação + TAF/THE",
         "diferencial": "A Bahia tem disciplina obrigatória de Igualdade Racial e de Gênero (incluindo o Estatuto baiano — Lei 13.182/2014) além de História da Bahia.",
         "enxoval_nota_cargo": "No CFAP (Simões Filho — RUBM-BA), destaque para calção vermelho de tactel com distintivo, camisas vermelhas algodão, tênis predominantemente preto, toalha vermelho-escuro/vinho e kit rancho (prato, caneca e talheres).",
@@ -1287,9 +1294,9 @@
         }
       },
       "oficial": {
-        "nome": "Oficial (CFO — 60 Vagas)",
+        "nome": "Oficial (CFO)",
         "escolaridade": "Nível Médio / Superior conforme edital CFO",
-        "remuneracao": "Aspirante / 1º Tenente R$ 9.500+",
+        "remuneracao": "Consulte o edital da seleção",
         "estrutura_prova": "Objetiva ampliada (com Língua Estrangeira) + Discursiva + TAF/THE",
         "diferencial": "Cobra Língua Estrangeira (Inglês/Espanhol), Direito Processual Penal Militar e profundidade jurídica maior nos blocos específicos.",
         "enxoval_nota_cargo": "Na Academia de Bombeiros (CFO-BA), além dos uniformes de TFM do RUBM-BA (calção vermelho, camiseta branca/vermelha, cinto vermelho com fivela prateada), prepare enxoval de cama branco (lençóis + colcha fustão/piquet branca).",
@@ -1677,8 +1684,8 @@
     "descricao_hero": "Portal personalizado para o CBM-ES (ref. IDECAN): separação Praça x Oficial, edital verticalizado forte em exatas/natureza, simulador do TAF em 2 dias com a famosa Natação no Mar (200m) e enxoval do CEIB (Vitória/ES).",
     "regra_eliminatoria": "Natação no Mar",
     "regra_eliminatoria_sub": "200m em águas abertas (2º dia)",
-    "referencia_url": "https://cb.es.gov.br/cfsd2023",
-    "referencia_label": "Portal Oficial CBM-ES",
+    "referencia_url": "https://cb.es.gov.br/editais-cfo",
+    "referencia_label": "Página oficial de editais para Oficial do CBM-ES",
     "provas_anteriores": [
       {
         "ano": "2022/2023",
@@ -1688,18 +1695,18 @@
         "url": "https://cb.es.gov.br/cfsd2023"
       },
       {
-        "ano": "2022/2024",
-        "titulo": "Edital CFO CBM-ES — Oficial Combatente",
+        "ano": "2026",
+        "titulo": "Edital nº 001/2026 — Oficial Combatente",
         "banca": "IDECAN",
-        "obs": "80 questões de múltipla escolha (5 alternativas), sem zerar nenhuma disciplina e mínimo 50%.",
-        "url": "https://cb.es.gov.br/"
+        "obs": "6 vagas imediatas e 400 em cadastro de reserva. O Anexo V descreve o exame físico.",
+        "url": "https://cb.es.gov.br/media/PDF%27s/CONCURSOS/CFO/EDITAL%20DE%20ABERTURA%20N%C2%BA%20001_2026%20-%20CFO%20CBMES.pdf"
       }
     ],
     "cargos": {
       "praca": {
-        "nome": "Praça (Soldado Combatente — 100 Vagas)",
+        "nome": "Praça (Soldado Combatente)",
         "escolaridade": "Nível Médio + CNH B",
-        "remuneracao": "R$ 4.600+ (após formação)",
+        "remuneracao": "Consulte o edital de Soldado",
         "estrutura_prova": "Prova Objetiva (múltipla escolha, 5 alternativas) + Redação + TAF (2 dias)",
         "diferencial": "Foco forte em Português, Matemática, RLM, Física, Química, Biologia, Informática e Legislação estadual (Lei 3.196/78).",
         "enxoval_nota_cargo": "No CEIB (Vitória/ES), além das camisetas brancas TFM, calção azul/preto e tênis discreto, garanta óculos de natação com proteção UV e sunga/maiô reforçados para treinos de águas abertas no mar.",
@@ -1799,10 +1806,10 @@
         }
       },
       "oficial": {
-        "nome": "Oficial Combatente (CFO — Ref. IDECAN)",
-        "escolaridade": "Nível Médio + CNH B",
-        "remuneracao": "Aspirante / 2º Tenente R$ 9.800+",
-        "estrutura_prova": "80 questões objetivas (5 alternativas, sem zerar disciplina e mín. 50%) + Discursiva + TAF",
+        "nome": "Oficial Combatente (CFO 2026)",
+        "escolaridade": "Ensino médio completo",
+        "remuneracao": "Aluno Oficial R$ 4.113,27 a R$ 5.484,36 · 2º Tenente R$ 10.221,74",
+        "estrutura_prova": "80 questões objetivas e prova discursiva",
         "diferencial": "Bloco denso de nível ensino médio aprofundado (Linguagens, Matemática, História, Geografia, Física, Química e Biologia) no estilo técnico e exigente do IDECAN.",
         "enxoval_nota_cargo": "Para o CFO no CEIB/ES, além do kit TFM e natação em mar aberto, prepare prancheta, cadernos de instrução, material de expediente, roupa de cama neutra e vestuário civil sóbrio.",
         "disciplinas": {
@@ -1902,7 +1909,7 @@
       }
     },
     "taf": {
-      "resumo": "TAF do CBM-ES em 2 dias (5 testes) — atenção total ao 2º Dia: Natação no Mar (200m em águas abertas), diferencial clássico do concurso capixaba.",
+      "resumo": "Índices do Anexo V do Edital nº 001/2026 para Oficial Combatente. Para Soldado, consulte o edital do cargo.",
       "observacao_dia": "Não treine natação apenas em piscina: pratique respiração bilateral, orientação em águas abertas e resistência contínua para 200 metros no mar.",
       "testes": [
         {
@@ -1912,10 +1919,10 @@
           "unidade_f": "seg",
           "tipo_m": "min",
           "tipo_f": "min",
-          "meta_m": 5,
-          "meta_f": 15,
-          "desc_m": "Dinâmica — mínimo 5 repetições",
-          "desc_f": "Isometria — mínimo 15 segundos"
+          "meta_m": 7,
+          "meta_f": 21,
+          "desc_m": "Barra dinâmica: mínimo de 7 repetições",
+          "desc_f": "Barra estática: mínimo de 21 s"
         },
         {
           "id": "abdominal",
@@ -1924,10 +1931,10 @@
           "unidade_f": "rep",
           "tipo_m": "min",
           "tipo_f": "min",
-          "meta_m": 35,
-          "meta_f": 28,
-          "desc_m": "Mínimo 35 repetições em 60 segundos",
-          "desc_f": "Mínimo 28 repetições em 60 segundos"
+          "meta_m": 40,
+          "meta_f": 30,
+          "desc_m": "Mínimo de 40 repetições",
+          "desc_f": "Mínimo de 30 repetições"
         },
         {
           "id": "flexao",
@@ -1936,10 +1943,10 @@
           "unidade_f": "rep",
           "tipo_m": "min",
           "tipo_f": "min",
-          "meta_m": 25,
-          "meta_f": 16,
-          "desc_m": "Mínimo 25 repetições",
-          "desc_f": "Mínimo 16 repetições"
+          "meta_m": 28,
+          "meta_f": 24,
+          "desc_m": "Mínimo de 28 repetições",
+          "desc_f": "Mínimo de 24 repetições"
         },
         {
           "id": "corrida2400",
@@ -1948,10 +1955,10 @@
           "unidade_f": "min",
           "tipo_m": "max",
           "tipo_f": "max",
-          "meta_m": 12.0,
-          "meta_f": 14.0,
-          "desc_m": "Tempo máximo: 12,0 min (digite em min decimais)",
-          "desc_f": "Tempo máximo: 14,0 min (digite em min decimais)"
+          "meta_m": 12.666666666666666,
+          "meta_f": 15.75,
+          "desc_m": "Máximo de 12 min 40 s",
+          "desc_f": "Máximo de 15 min 45 s"
         },
         {
           "id": "natacao_mar",
@@ -1960,10 +1967,10 @@
           "unidade_f": "min",
           "tipo_m": "max",
           "tipo_f": "max",
-          "meta_m": 5.0,
-          "meta_f": 6.0,
-          "desc_m": "Águas abertas (mar) — referência máx. 5,0 min",
-          "desc_f": "Águas abertas (mar) — referência máx. 6,0 min"
+          "meta_m": 5,
+          "meta_f": 5,
+          "desc_m": "Máximo de 5 min",
+          "desc_f": "Máximo de 5 min"
         }
       ]
     },
@@ -2059,33 +2066,33 @@
     "badge_hero": "MINAS GERAIS • CBMMG • TRILHA SOLDADO & OFICIAL (ABM)",
     "headline": "Conquiste sua farda no CBMMG. Domine o conteúdo e prepare-se para o TAF com Natação 50m e Shuttle-Run.",
     "descricao_hero": "Portal personalizado para o CBMMG (ref. IDECAN / CSE-CBMMG): separação real Soldado (CFSd) x Oficial (CFO), edital verticalizado 24h/7d/30d, simulador do TAF com 5 testes oficiais e enxoval da Academia de Bombeiros Militar (ABM).",
-    "regra_eliminatoria": "TAF 5 Provas",
-    "regra_eliminatoria_sub": "inclui Natação 50m + Shuttle-Run",
-    "referencia_url": "https://www.bombeiros.mg.gov.br/",
-    "referencia_label": "Portal Oficial CBMMG",
+    "regra_eliminatoria": "TAF · referência",
+    "regra_eliminatoria_sub": "Editais de formação para 2027",
+    "referencia_url": "https://www.bombeiros.mg.gov.br/concursos-publicos",
+    "referencia_label": "Página oficial de concursos do CBM-MG",
     "provas_anteriores": [
       {
-        "ano": "2024/2025",
-        "titulo": "Edital CFSd CBMMG — Soldado Bombeiro Militar",
+        "ano": "2027",
+        "titulo": "Curso de Formação de Soldados — Edital nº 10/2026",
         "banca": "IDECAN",
-        "obs": "Referência mais recente de matérias, redação e índices do TAF em Minas Gerais.",
-        "url": "https://www.bombeiros.mg.gov.br/"
+        "obs": "Edital, provas e atos do CFSd 2027.",
+        "url": "https://www.bombeiros.mg.gov.br/cfsd2027"
       },
       {
-        "ano": "2024/2025",
-        "titulo": "Edital CFO CBMMG — Oficial Bombeiro Militar",
+        "ano": "2027",
+        "titulo": "Curso de Formação de Oficiais — Edital nº 09/2026",
         "banca": "IDECAN",
-        "obs": "Referência para o Curso de Formação de Oficiais na ABM/MG.",
-        "url": "https://www.bombeiros.mg.gov.br/"
+        "obs": "Edital, provas e atos do CFO 2027.",
+        "url": "https://www.bombeiros.mg.gov.br/cfo2027"
       }
     ],
     "cargos": {
       "praca": {
         "nome": "Praça (Soldado — CFSd CBMMG)",
-        "escolaridade": "Nível Médio / Superior conforme edital vigente",
-        "remuneracao": "R$ 5.000+ (após formação)",
-        "estrutura_prova": "Prova Objetiva + Redação + TAF (5 provas pontuadas) + Saúde/Psico",
-        "diferencial": "O TAF do CBMMG é eliminatório e classificatório (vale pontos!) — destaque para a Natação 50m sem apoio e o teste de agilidade Shuttle-Run.",
+        "escolaridade": "Nível superior",
+        "remuneracao": "R$ 4.562,30 no curso · R$ 5.332,60 como Soldado de 1ª Classe",
+        "estrutura_prova": "50 questões objetivas e etapas previstas no Edital nº 10/2026",
+        "diferencial": "A prova objetiva inclui Proteção e Defesa Civil.",
         "enxoval_nota_cargo": "No CFSd/ABM-MG, atenção a camisetas brancas lisas, shorts pretos/azuis para TFM, tênis esportivo discreto, kit alojamento com cadeados de senha e coturno preto engraxável (*verificar modelo específico do edital).",
         "disciplinas": {
           "Língua Portuguesa": {
@@ -2222,10 +2229,10 @@
       },
       "oficial": {
         "nome": "Oficial (Cadete — CFO CBMMG)",
-        "escolaridade": "Nível Médio / Superior conforme edital CFO",
-        "remuneracao": "Cadete R$ 7.100+ | 2º Tenente R$ 11.000+",
-        "estrutura_prova": "Objetiva de alta complexidade + Redação Discursiva + TAF + Exames",
-        "diferencial": "Maior peso em Língua Portuguesa, Língua Estrangeira, Direitos (Constitucional, Administrativo e Direitos Humanos), Física/Química e Redação.",
+        "escolaridade": "Nível superior em bacharelado ou licenciatura",
+        "remuneracao": "R$ 7.506,80 no curso · R$ 11.547,07 como 2º Tenente",
+        "estrutura_prova": "50 questões objetivas e redação, além das etapas previstas no Edital nº 09/2026",
+        "diferencial": "O edital inclui Inglês e redação.",
         "enxoval_nota_cargo": "Na Academia de Bombeiros Militar (ABM — Pampulha/BH), além do enxoval TFM e natação, prepare kit completo de internato (roupa de cama padrão, cabides, organizadores) e material de expediente (*verificar modelo específico do edital).",
         "disciplinas": {
           "Língua Portuguesa": {
@@ -2376,7 +2383,7 @@
       }
     },
     "taf": {
-      "resumo": "TAF do CBMMG composto por 5 provas (eliminatório e classificatório): Corrida 2.400m, Abdominal 60s, Barra Fixa (pronação), Shuttle-Run e Natação 50m.",
+      "resumo": "O TCF dos editais de formação de 2027 atribui pontos por faixa de desempenho. As marcas abaixo correspondem à faixa de 12 pontos por modalidade no Anexo III.",
       "observacao_dia": "Na Barra Fixa masculina do CBMMG a pegada é em pronação (palmas para frente). Na Natação 50m é proibido tocar o fundo ou apoiar-se nas bordas.",
       "testes": [
         {
@@ -2386,10 +2393,10 @@
           "unidade_f": "seg",
           "tipo_m": "min",
           "tipo_f": "min",
-          "meta_m": 5,
-          "meta_f": 15,
-          "desc_m": "Dinâmica em pronação — referência mín. 5 rep.",
-          "desc_f": "Isometria (queixo acima) — referência mín. 15s"
+          "meta_m": 3,
+          "meta_f": 1,
+          "desc_m": "3 repetições",
+          "desc_f": "1 s de isometria"
         },
         {
           "id": "abdominal",
@@ -2398,10 +2405,10 @@
           "unidade_f": "rep",
           "tipo_m": "min",
           "tipo_f": "min",
-          "meta_m": 32,
-          "meta_f": 26,
-          "desc_m": "Referência mín. 32 repetições em 1 min",
-          "desc_f": "Referência mín. 26 repetições em 1 min"
+          "meta_m": 40,
+          "meta_f": 32,
+          "desc_m": "40 repetições em 60 s",
+          "desc_f": "32 repetições em 60 s"
         },
         {
           "id": "shuttle",
@@ -2410,10 +2417,10 @@
           "unidade_f": "seg",
           "tipo_m": "max",
           "tipo_f": "max",
-          "meta_m": 11.5,
-          "meta_f": 12.8,
-          "desc_m": "Ida e volta com blocos — referência máx. 11,5s",
-          "desc_f": "Ida e volta com blocos — referência máx. 12,8s"
+          "meta_m": 10.84,
+          "meta_f": 12.22,
+          "desc_m": "Até 10,84 s",
+          "desc_f": "Até 12,22 s"
         },
         {
           "id": "corrida",
@@ -2422,10 +2429,10 @@
           "unidade_f": "min",
           "tipo_m": "max",
           "tipo_f": "max",
-          "meta_m": 12.0,
-          "meta_f": 14.0,
-          "desc_m": "Tempo máximo referência: 12,0 min",
-          "desc_f": "Tempo máximo referência: 14,0 min"
+          "meta_m": 12.75,
+          "meta_f": 16.433333333333334,
+          "desc_m": "Até 12 min 45 s",
+          "desc_f": "Até 16 min 26 s"
         },
         {
           "id": "natacao",
@@ -2434,10 +2441,10 @@
           "unidade_f": "seg",
           "tipo_m": "max",
           "tipo_f": "max",
-          "meta_m": 55,
-          "meta_f": 65,
-          "desc_m": "50m nado livre sem apoio — ref. máx. 55s",
-          "desc_f": "50m nado livre sem apoio — ref. máx. 65s"
+          "meta_m": 58,
+          "meta_f": 70,
+          "desc_m": "Até 58 s",
+          "desc_f": "Até 1 min 10 s"
         }
       ]
     },
@@ -2514,32 +2521,32 @@
     "badge_hero": "RIO DE JANEIRO • CBMERJ • SMTV PUBLICADO + CFO 50 VAGAS",
     "headline": "Entre para o CBMERJ. Treine para a prova e para a temida Natação de 100m em tentativa única.",
     "descricao_hero": "Portal personalizado para o CBMERJ: trilha separada Soldado/SMTV (Instituto AOCP) x Oficial CFO (UERJ), edital verticalizado, simulador do TAF com Natação 100m (tentativa única) e enxoval da ABMDP II / CFAP.",
-    "regra_eliminatoria": "100m Natação",
-    "regra_eliminatoria_sub": "apenas 1 tentativa no TAF CBMERJ",
-    "referencia_url": "https://www.cbmerj.rj.gov.br/",
-    "referencia_label": "Portal Oficial CBMERJ",
+    "regra_eliminatoria": "TAF · referência",
+    "regra_eliminatoria_sub": "Índices variam por seleção",
+    "referencia_url": "https://www.cbmerj.rj.gov.br/cursos-e-concursos/",
+    "referencia_label": "Página oficial de cursos e concursos do CBM-RJ",
     "provas_anteriores": [
       {
-        "ano": "2025/2026",
-        "titulo": "Edital SMTV / Soldado CBMERJ — Instituto AOCP",
+        "ano": "2026",
+        "titulo": "Avisos oficiais de seleções para o SMTV",
         "banca": "Instituto AOCP",
         "obs": "Referência direta para vagas de praças/temporários e combate a incêndio.",
-        "url": "https://www.cbmerj.rj.gov.br/"
+        "url": "https://www.cbmerj.rj.gov.br/cursos-e-concursos/"
       },
       {
-        "ano": "2025/2026",
-        "titulo": "Vestibular CFO CBMERJ — DSEA / UERJ",
+        "ano": "2026",
+        "titulo": "Edital CFO 2026 — DSEA/UERJ",
         "banca": "UERJ",
         "obs": "Provas acadêmicas UERJ + etapas específicas do CBMERJ (TAF e Saúde).",
-        "url": "https://www.vestibular.uerj.br/"
+        "url": "https://cbmerj.rj.gov.br/wp-content/uploads/2025/12/Edital-CFO-2026.pdf"
       }
     ],
     "cargos": {
       "praca": {
-        "nome": "Praça (Soldado / SMTV — Instituto AOCP)",
+        "nome": "Praça (referências para Soldado e SMTV)",
         "escolaridade": "Nível Médio",
         "remuneracao": "Conforme graduação CBMERJ",
-        "estrutura_prova": "Prova Objetiva (Português, RLM/Mat, Noções Técnicas) + TAF (4 provas)",
+        "estrutura_prova": "Consulte o edital da seleção para as etapas e o programa",
         "diferencial": "Foco objetivo em Língua Portuguesa, Raciocínio Lógico, Matemática e preparo aquático intenso (Natação 100m).",
         "enxoval_nota_cargo": "No CFAP/CBMERJ: shorts preto de tactel, camiseta vermelha lisa de algodão ou tecido misto (evite tecido sintético pelo risco térmico) e rede preta para coque (*verificar modelo específico do edital).",
         "disciplinas": {
@@ -2574,7 +2581,7 @@
       "oficial": {
         "nome": "Oficial (Cadete — CFO CBMERJ / UERJ)",
         "escolaridade": "Nível Médio (Vestibular UERJ)",
-        "remuneracao": "Cadete R$ 4.200+ | 2º Tenente R$ 9.000+",
+        "remuneracao": "Consulte o edital do CFO para a remuneração de cada etapa",
         "estrutura_prova": "Exame de Qualificação / Prova UERJ (Linguagens, Exatas, Natureza, Humanas) + Redação + TAF",
         "diferencial": "Padrão acadêmico da UERJ com questões interdisciplinares, leitura de obras literárias, redação exigente e formação na ABMDP II.",
         "enxoval_nota_cargo": "Na Academia de Bombeiro Militar Dom Pedro II (ABMDP II): shorts preto tactel, camiseta vermelha algodão/misto, enxoval completo de internato, traje civil sóbrio e kit de apresentação (*verificar modelo específico do edital).",
@@ -2712,7 +2719,7 @@
       }
     },
     "taf": {
-      "resumo": "TAF do CBMERJ com 4 modalidades eliminatórias — atenção máxima à Natação 100m, que tradicionalmente concede apenas UMA tentativa!",
+      "resumo": "Metas de treino. O CFO e as seleções de Praças podem adotar provas e índices distintos. Confira o edital do cargo.",
       "observacao_dia": "Na Barra Fixa (pronação), o queixo deve ultrapassar a barra sem impulso de pernas. Chegue nadando 100m confortavelmente abaixo de 2 minutos.",
       "testes": [
         {
@@ -2838,31 +2845,38 @@
     "badge_hero": "SÃO PAULO • CBPMESP / PMESP • BANCA VUNESP (SD & BARRO BRANCO)",
     "headline": "Rumo ao Corpo de Bombeiros de São Paulo (CBPMESP). Domine a VUNESP e o TAF.",
     "descricao_hero": "Portal personalizado para ingresso nos Bombeiros de SP via PMESP (VUNESP): trilha separada Soldado 2ª Classe (ESSd/ESB) x Oficial Barro Branco (APMBB), edital verticalizado, TAF com Cooper 12 min e enxoval oficial SP.",
-    "regra_eliminatoria": "VUNESP + TAF",
-    "regra_eliminatoria_sub": "Flexão, Abdominal, 50m e Cooper 12 min",
-    "referencia_url": "https://www.vunesp.com.br/",
-    "referencia_label": "Portal Oficial VUNESP (PMESP/CBPMESP)",
+    "regra_eliminatoria": "TAF · referência",
+    "regra_eliminatoria_sub": "Tabelas conforme o edital da PM",
+    "referencia_url": "https://www.ssp.sp.gov.br/noticia/61055",
+    "referencia_label": "Comunicado oficial da seleção de Aluno-Soldado",
     "provas_anteriores": [
       {
-        "ano": "2024/2025",
-        "titulo": "Prova Soldado PM 2ª Classe — PMESP / VUNESP",
+        "ano": "2026/2027",
+        "titulo": "Concurso Aluno-Soldado PM — VUNESP",
         "banca": "VUNESP",
-        "obs": "60 questões objetivas + Redação. Porta de entrada para a Escola Superior de Bombeiros (ESB).",
-        "url": "https://www.vunesp.com.br/"
+        "obs": "2.000 vagas para Aluno-Soldado PM. Confira o edital para as etapas de ingresso.",
+        "url": "https://www.vunesp.com.br/PMES2603"
       },
       {
-        "ano": "2024/2025",
-        "titulo": "Prova Aluno-Oficial CFO — Barro Branco (APMBB) / VUNESP",
-        "banca": "VUNESP",
-        "obs": "80 questões objetivas (Humanas, Linguagens, Exatas/Natureza, Adm Pública) + Redação 0–20 pts.",
-        "url": "https://www.vunesp.com.br/"
+        "ano": "Referência",
+        "titulo": "Ingresso como Soldado PM de 2ª Classe",
+        "banca": "PMESP",
+        "obs": "Requisitos e atribuições do cargo.",
+        "url": "https://concursos.policiamilitar.sp.gov.br/ingresso-como-soldado-pm-de-2a-classe/"
+      },
+      {
+        "ano": "Referência",
+        "titulo": "Ingresso como Aluno-Oficial PM — Barro Branco",
+        "banca": "PMESP",
+        "obs": "Requisitos e etapas da carreira de Oficial.",
+        "url": "https://concursos.policiamilitar.sp.gov.br/ingresso-como-aluno-oficial-pm/"
       }
     ],
     "cargos": {
       "praca": {
-        "nome": "Praça (Soldado PM 2ª Classe → ESB Bombeiros)",
-        "escolaridade": "Nível Médio (17 a 30 anos, altura mín. 1,55m F / 1,60m M)",
-        "remuneracao": "R$ 4.850+ inicial",
+        "nome": "Praça (Aluno-Soldado PM)",
+        "escolaridade": "Ensino médio, conforme edital de Aluno-Soldado PM",
+        "remuneracao": "Consulte o edital de Aluno-Soldado PM",
         "estrutura_prova": "60 questões objetivas (VUNESP) + Redação + TAF",
         "diferencial": "Português (20q) e Matemática (15q) somam mais da metade da prova objetiva de Soldado na VUNESP.",
         "enxoval_nota_cargo": "Na ESSd/ESB (SP): calça jeans azul-marinho, camiseta branca gola careca, sunga azul-royal (M) / maiô + touca preta (F), tênis/meias/sandália pretos e protetor auditivo com CA (*verificar modelo específico do edital).",
@@ -2958,9 +2972,9 @@
         }
       },
       "oficial": {
-        "nome": "Oficial (Barro Branco — APMBB / CFO)",
+        "nome": "Oficial (Aluno-Oficial PM — Barro Branco)",
         "escolaridade": "Nível Médio (17 a 30 anos)",
-        "remuneracao": "Aluno-Oficial R$ 4.800+ | 2º Tenente R$ 9.500+",
+        "remuneracao": "Consulte o edital de Aluno-Oficial PM",
         "estrutura_prova": "80 questões VUNESP (24 Linguagens, 30 Mat/Natureza, 20 Humanas, 6 Específicas) + Redação",
         "diferencial": "Inclui Filosofia, Sociologia, Língua Estrangeira (Inglês/Espanhol) e Física/Química/Biologia em nível vestibular.",
         "enxoval_nota_cargo": "Na Academia do Barro Branco (APMBB): kit completo de internato, jeans azul-marinho, camisetas brancas gola careca, kit natação (sunga azul-royal / maiô + touca preta), cadeados com segredo e protetor auditivo CA (*verificar modelo específico do edital).",
@@ -3139,7 +3153,7 @@
       }
     },
     "taf": {
-      "resumo": "TAF PMESP/CBPMESP com 4 testes pontuados (escala 0 a 100 por teste — necessário atingir o mínimo em cada teste e média global) + testes aquáticos para ingresso no Corpo de Bombeiros.",
+      "resumo": "Metas de treino para as provas físicas da Polícia Militar. Consulte as tabelas de pontuação e os critérios no edital da seleção.",
       "observacao_dia": "Na PMESP o Cooper é por distância percorrida em 12 minutos (em metros). Atenção à execução exata da flexão/apoio e do abdominal remador.",
       "testes": [
         {
@@ -3261,37 +3275,37 @@
     ]
   },
   "SC": {
-    "subtitulo_barra": "CBMSC • Santa Catarina (CFP & CFO CEBM)",
-    "badge_hero": "SANTA CATARINA • CBMSC • CEBM (SOLDADO & OFICIAL)",
-    "headline": "Conquiste sua vaga no CBMSC. Prepare-se para Primeiros Socorros, SCI e o TAF completo com Meio-Sugado.",
-    "descricao_hero": "Portal personalizado para o CBMSC: separação real Soldado (CFP) x Oficial (CFO — CEBM), edital verticalizado com Primeiros Socorros e Proteção Contra Incêndio, simulador do TAF (6 provas incl. Apoio 4 Tempos e Cooper 12 min) e guia do CEBM.",
+    "subtitulo_barra": "CBM-SC • Santa Catarina (CFP & CFO CEBM)",
+    "badge_hero": "SANTA CATARINA • CBM-SC • CEBM (SOLDADO & OFICIAL)",
+    "headline": "Conquiste sua vaga no CBM-SC. Prepare-se para Primeiros Socorros, SCI e o TAF completo com Meio-Sugado.",
+    "descricao_hero": "Portal personalizado para o CBM-SC: separação real Soldado (CFP) x Oficial (CFO — CEBM), edital verticalizado com Primeiros Socorros e Proteção Contra Incêndio, simulador do TAF (6 provas incl. Apoio 4 Tempos e Cooper 12 min) e guia do CEBM.",
     "regra_eliminatoria": "TAF 6 Provas",
     "regra_eliminatoria_sub": "inclui Meio-Sugado + Cooper + Natação",
     "referencia_url": "https://www.cbm.sc.gov.br/",
-    "referencia_label": "Portal Oficial CBMSC",
+    "referencia_label": "Portal oficial dos Bombeiros de Santa Catarina",
     "provas_anteriores": [
       {
-        "ano": "2023/2024",
-        "titulo": "Edital CFP CBMSC — Soldado Bombeiro Militar",
-        "banca": "Banca Estadual / CBMSC",
-        "obs": "Referência oficial com Primeiros Socorros, Proteção Contra Incêndio e TAF de 6 provas.",
-        "url": "https://www.cbm.sc.gov.br/"
+        "ano": "2026",
+        "titulo": "Edital nº 001/2026 — Formação de Praças",
+        "banca": "IDIB",
+        "obs": "Edital de abertura no Diário Oficial, com a tabela de índices no Anexo III.",
+        "url": "https://jcconcursos.com.br/media/uploads/anexos/concurso-corpo-bombeiros-santa-catarina-edital-1-2026-soldados.pdf"
       },
       {
-        "ano": "2023/2024",
-        "titulo": "Edital CFO CBMSC — Oficial Bombeiro Militar (CEBM)",
-        "banca": "Banca Estadual / CBMSC",
-        "obs": "Referência com Inglês, RLM, Direito Administrativo, Constitucional e Administração Pública.",
-        "url": "https://www.cbm.sc.gov.br/"
+        "ano": "2026",
+        "titulo": "Edital nº 002/2026 — Formação de Oficiais",
+        "banca": "IDIB",
+        "obs": "Edital de abertura no Diário Oficial, com a tabela de índices no Anexo III.",
+        "url": "https://jcconcursos.com.br/media/uploads/anexos/concurso-corpo-bombeiros-santa-catarina-edital-2-2026-oficiais.pdf"
       }
     ],
     "cargos": {
       "praca": {
-        "nome": "Praça (Soldado — CFP CBMSC)",
-        "escolaridade": "Nível Superior (requisito estadual SC)",
-        "remuneracao": "R$ 6.000+ inicial",
+        "nome": "Praça (Soldado — CFP)",
+        "escolaridade": "Nível superior, conforme Edital nº 001/2026",
+        "remuneracao": "R$ 8.015,00 para Aluno-Soldado e Soldado no edital de abertura",
         "estrutura_prova": "Prova Objetiva + Redação + TAF (6 provas) + Saúde/Psico/Toxicológico",
-        "diferencial": "Diferente de muitos estados, o CBMSC cobra Noções de Primeiros Socorros (APH) e Segurança e Proteção Contra Incêndios já na prova objetiva!",
+        "diferencial": "Diferente de muitos estados, o CBM-SC cobra Noções de Primeiros Socorros (APH) e Segurança e Proteção Contra Incêndios já na prova objetiva!",
         "enxoval_nota_cargo": "No CEBM (Florianópolis/SC — Dia Zero), as instruções de turma definem padrões exatos de camiseta, calção, tênis, toalha e identificação com Nome de Guerra e tipo sanguíneo (*verificar modelo específico do edital).",
         "disciplinas": {
           "Língua Portuguesa": {
@@ -3411,22 +3425,22 @@
             "t7": "Critérios de risco e de ocupação para enquadramento conforme a IN 1, Parte 2",
             "t8": "Exigibilidade dos sistemas de segurança conforme as características do imóvel na IN 1, Parte 2"
           },
-          "Legislação Institucional CBMSC": {
+          "Legislação Institucional CBM-SC": {
             "t1": "Âmbito de aplicação do Estatuto e situações funcionais na Lei Estadual nº 6.218/1983",
             "t2": "Hierarquia e disciplina militar conforme o Estatuto estadual",
             "t3": "Valor militar, ética e deveres previstos na Lei Estadual nº 6.218/1983",
             "t4": "Direitos e prerrogativas militares previstos no Estatuto",
             "t5": "Definição e classificação das transgressões no Decreto Estadual nº 12.112/1980",
             "t6": "Punições disciplinares e competência para sua aplicação no regulamento",
-            "t7": "Finalidades e competências do CBMSC na LC Estadual nº 724/2018",
+            "t7": "Finalidades e competências do CBM-SC na LC Estadual nº 724/2018",
             "t8": "Estrutura de comando e funções dos órgãos de direção e execução na LC nº 724/2018"
           }
         }
       },
       "oficial": {
-        "nome": "Oficial (Cadete — CFO CBMSC / CEBM)",
-        "escolaridade": "Nível Superior (Direito ou área prevista no edital)",
-        "remuneracao": "Cadete R$ 6.000+ | 2º Tenente R$ 16.000+",
+        "nome": "Oficial (Cadete — CFO)",
+        "escolaridade": "Nível superior em qualquer área, bacharelado ou licenciatura plena",
+        "remuneracao": "R$ 21.284,40 como 2º Tenente no edital de abertura",
         "estrutura_prova": "Objetiva de alto nível (incl. Inglês, RLM, Direitos e Adm Pública) + Redação + TAF",
         "diferencial": "Um dos melhores planos de carreira do país; exige domínio de Direito Administrativo, Constitucional, Administração Pública, Inglês e Raciocínio Lógico-Analítico.",
         "enxoval_nota_cargo": "No CFO do CEBM (Trindade — Florianópolis/SC), prepare enxoval completo de internato, kit de natação/corrida, material acadêmico e aguarde a Nota de Matrícula para padronização de bordados/tarjetas (*verificar modelo específico do edital).",
@@ -3569,21 +3583,21 @@
             "t10": "Princípios e fases do processo administrativo",
             "t11": "Estatuto militar, regulamento disciplinar e EC catarinense nº 33/2003"
           },
-          "Legislação Institucional CBMSC": {
+          "Legislação Institucional CBM-SC": {
             "t1": "Âmbito de aplicação do Estatuto e situações funcionais na Lei Estadual nº 6.218/1983",
             "t2": "Hierarquia e disciplina militar conforme o Estatuto estadual",
             "t3": "Valor militar, ética e deveres previstos na Lei Estadual nº 6.218/1983",
             "t4": "Direitos e prerrogativas militares previstos no Estatuto",
             "t5": "Definição e classificação das transgressões no Decreto Estadual nº 12.112/1980",
             "t6": "Punições disciplinares e competência para sua aplicação no regulamento",
-            "t7": "Finalidades e competências do CBMSC na LC Estadual nº 724/2018",
+            "t7": "Finalidades e competências do CBM-SC na LC Estadual nº 724/2018",
             "t8": "Estrutura de comando e funções dos órgãos de direção e execução na LC nº 724/2018"
           }
         }
       }
     },
     "taf": {
-      "resumo": "TAF eliminatório do CBMSC com 6 provas clássicas: Barra Fixa, Meio-Sugado (Apoio 4 tempos), Abdominal Remador, Corrida 50m, Cooper 12 min e Natação 50m.",
+      "resumo": "Índices do exame físico no Anexo III dos editais de abertura nº 001 e 002/2026.",
       "observacao_dia": "Treine especificamente o Apoio de 4 tempos (meio-sugado) por 60 segundos — é um exercício técnico que gera alto desgaste cardiorrespiratório antes da corrida.",
       "testes": [
         {
@@ -3595,8 +3609,8 @@
           "tipo_f": "min",
           "meta_m": 3,
           "meta_f": 10,
-          "desc_m": "Dinâmica — referência mín. 3 repetições",
-          "desc_f": "Estática (sustentação) — referência mín. 10 segundos"
+          "desc_m": "Mínimo de 3 repetições",
+          "desc_f": "Mínimo de 10 s de isometria"
         },
         {
           "id": "sugado",
@@ -3605,10 +3619,10 @@
           "unidade_f": "rep",
           "tipo_m": "min",
           "tipo_f": "min",
-          "meta_m": 20,
-          "meta_f": 15,
-          "desc_m": "Referência mín. 20 repetições em 60s",
-          "desc_f": "Referência mín. 15 repetições em 60s"
+          "meta_m": 16,
+          "meta_f": 12,
+          "desc_m": "Mínimo de 16 repetições",
+          "desc_f": "Mínimo de 12 repetições"
         },
         {
           "id": "abdominal",
@@ -3617,10 +3631,10 @@
           "unidade_f": "rep",
           "tipo_m": "min",
           "tipo_f": "min",
-          "meta_m": 30,
-          "meta_f": 25,
-          "desc_m": "Referência mín. 30 repetições em 60s",
-          "desc_f": "Referência mín. 25 repetições em 60s"
+          "meta_m": 32,
+          "meta_f": 26,
+          "desc_m": "Mínimo de 32 repetições",
+          "desc_f": "Mínimo de 26 repetições"
         },
         {
           "id": "vel50",
@@ -3629,10 +3643,10 @@
           "unidade_f": "seg",
           "tipo_m": "max",
           "tipo_f": "max",
-          "meta_m": 8.5,
-          "meta_f": 9.5,
-          "desc_m": "Referência máx. 8,5 segundos",
-          "desc_f": "Referência máx. 9,5 segundos"
+          "meta_m": 8,
+          "meta_f": 9,
+          "desc_m": "Máximo de 8 s",
+          "desc_f": "Máximo de 9 s"
         },
         {
           "id": "cooper",
@@ -3643,8 +3657,8 @@
           "tipo_f": "min",
           "meta_m": 2400,
           "meta_f": 2000,
-          "desc_m": "Distância mínima em 12 min: 2.400 metros",
-          "desc_f": "Distância mínima em 12 min: 2.000 metros"
+          "desc_m": "Mínimo de 2.400 m em 12 min",
+          "desc_f": "Mínimo de 2.000 m em 12 min"
         },
         {
           "id": "natacao",
@@ -3655,8 +3669,8 @@
           "tipo_f": "max",
           "meta_m": 70,
           "meta_f": 80,
-          "desc_m": "50m estilo livre — ref. máx. 70s (1min10s)",
-          "desc_f": "50m estilo livre — ref. máx. 80s (1min20s)"
+          "desc_m": "Máximo de 1 min 10 s",
+          "desc_f": "Máximo de 1 min 20 s"
         }
       ]
     },
@@ -3669,7 +3683,7 @@
       ],
       "temas": [
         {
-          "titulo": "Enchentes no Vale do Itajaí e a atuação estratégica do CBMSC em desastres",
+          "titulo": "Enchentes no Vale do Itajaí e a atuação estratégica do CBM-SC em desastres",
           "eixo": "Defesa Civil SC",
           "dica": "Relacione monitoramento meteorológico, resgate técnico em inundações e prevenção comunitária."
         },
@@ -3687,7 +3701,7 @@
     },
     "mapas_mentais": [
       {
-        "disciplina": "APH & SCI (Diferencial CBMSC)",
+        "disciplina": "APH & SCI (Diferencial CBM-SC)",
         "icone": "🚑",
         "cor": "#dc2626",
         "centro": "XABCDE + Classes de Fogo",
@@ -3700,7 +3714,7 @@
         ]
       },
       {
-        "disciplina": "TAF CBMSC",
+        "disciplina": "TAF CBM-SC",
         "icone": "🏃",
         "cor": "#22c55e",
         "centro": "6 Provas + Cooper",
@@ -3715,13 +3729,13 @@
     ],
     "flashcards": [
       {
-        "disciplina": "APH (CBMSC)",
+        "disciplina": "APH (CBM-SC)",
         "pergunta": "No protocolo XABCDE do atendimento pré-hospitalar (PHTLS), o que significa a letra 'X'?",
         "resposta": "Controle de hemorragias exsanguinantes (grandes sangramentos externos que matam antes da obstrução de via aérea).",
         "dica_memoria": "X vem antes do A: primeiro estanca o sangramento grave!"
       },
       {
-        "disciplina": "SCI (CBMSC)",
+        "disciplina": "SCI (CBM-SC)",
         "pergunta": "Por que NÃO se deve usar jato pleno de água em incêndio Classe C?",
         "resposta": "Porque incêndios Classe C envolvem equipamentos elétricos energizados e a água conduz eletricidade, gerando risco de choque elétrico.",
         "dica_memoria": "Classe C = Corrente elétrica → use CO2 ou PQS!"
@@ -3733,24 +3747,24 @@
     "badge_hero": "DISTRITO FEDERAL • CBMDF • BANCA IDECAN (CFPBM & CFOBM)",
     "headline": "Uma das melhores remunerações do Brasil. Treine para o IDECAN e para o TAF em dia único do CBMDF.",
     "descricao_hero": "Portal personalizado para o CBMDF (ref. IDECAN): trilha separada Soldado (CFPBM) x Oficial (CFOBM — ABMil), edital verticalizado com RIDE/DF e Legislação CBMDF, simulador do TAF em dia único (Natação 100m em 2:07 M / 2:27 F) e enxoval ABMil.",
-    "regra_eliminatoria": "TAF Dia Único",
-    "regra_eliminatoria_sub": "1 tentativa por teste (100m em 2:07 M)",
-    "referencia_url": "https://www.cbm.df.gov.br/",
-    "referencia_label": "Portal Oficial CBMDF",
+    "regra_eliminatoria": "TAF · referência",
+    "regra_eliminatoria_sub": "Índices variam por especialidade",
+    "referencia_url": "https://www.cbm.df.gov.br/lai/concursos/concurso-publico-2025/",
+    "referencia_label": "Página oficial do concurso de 2025 do CBM-DF",
     "provas_anteriores": [
       {
-        "ano": "2024/2025",
-        "titulo": "Edital CFPBM CBMDF — Soldado Operacional (IDECAN)",
+        "ano": "2025",
+        "titulo": "Editais e atos do concurso para Praça e Oficial",
         "banca": "IDECAN",
-        "obs": "Nível superior + CNH B. Referência completa de matérias, discursiva e TAF em dia único.",
-        "url": "https://www.cbm.df.gov.br/"
+        "obs": "A página oficial reúne os editais por cargo e as atualizações do concurso.",
+        "url": "https://www.cbm.df.gov.br/lai/concursos/concurso-publico-2025/"
       },
       {
-        "ano": "2024/2025",
-        "titulo": "Edital CFOBM CBMDF — Oficial Combatente (IDECAN)",
+        "ano": "2025",
+        "titulo": "Comunicado oficial da abertura do concurso",
         "banca": "IDECAN",
-        "obs": "Nível superior. Formação na ABMil visando o posto de 2º Tenente.",
-        "url": "https://www.cbm.df.gov.br/"
+        "obs": "Concurso com seleções para diversos quadros e especialidades.",
+        "url": "https://www.cbm.df.gov.br/cbmdf-abre-edital-para-selecao-e-ingresso-de-candidatos-as-fileiras-da-corporacao/"
       }
     ],
     "cargos": {
@@ -4052,7 +4066,7 @@
       }
     },
     "taf": {
-      "resumo": "TAF do CBMDF realizado em UM ÚNICO DIA, filmado e com apenas UMA tentativa por exercício — exige índices fortes na Barra, 2.400m e Natação 100m!",
+      "resumo": "Marcas de treino para barra, corrida e natação. Confira os exercícios e os índices no edital de cada especialidade.",
       "observacao_dia": "Natação 100m em 2min07s (M) e 2min27s (F) + Corrida 2.400m em 12min00s (M) e 13min05s (F) no mesmo dia exigem condicionamento de alto nível.",
       "testes": [
         {

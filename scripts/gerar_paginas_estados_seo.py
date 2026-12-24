@@ -4,6 +4,7 @@
 import json
 from html import escape
 from pathlib import Path
+from urllib.parse import urlencode
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,9 +24,9 @@ def carregar(nome):
     return json.loads((ROOT / "dados" / nome).read_text(encoding="utf-8"))
 
 
-def renderizar_cargo(cargo):
+def renderizar_cargo(chave, cargo):
     disciplinas = "\n".join(f"            <li>{escape(nome)}</li>" for nome in cargo["disciplinas"])
-    return f"""        <article class="panel-box">
+    return f"""        <article id="{chave}" class="panel-box">
           <h3>{escape(cargo['nome'])}</h3>
           <dl>
             <dt>Escolaridade</dt>
@@ -40,7 +41,7 @@ def renderizar_cargo(cargo):
 {disciplinas}
           </ul>
           <h4>Enxoval do curso de formação</h4>
-          <p>{escape(cargo['enxoval_nota_cargo'])}</p>
+          <p>{escape(cargo['enxoval_nota_cargo'])} Confirme a lista na nota de matrícula do seu curso.</p>
         </article>"""
 
 
@@ -67,16 +68,59 @@ def renderizar_oferta(titulo, itens, botao):
           </article>"""
 
 
-def renderizar_pagina(uf, estado, portal, kit):
+def renderizar_enxoval(catalogo, uf):
+    itens = {item["id"]: item for categoria in catalogo["categorias"] for item in categoria["itens"]}
+    config = catalogo["afiliados_config"]
+    cards = []
+    for chave, titulo in (("enx_oculos", "Óculos e touca de natação"), ("enx_engraxe", "Manutenção do coturno"),
+                          ("enx_lencol", "Roupa de cama")):
+        item = itens[chave]
+        busca = item["busca"]
+        amazon = item["url_amazon"] or "https://www.amazon.com.br/s?" + urlencode(
+            {"k": busca, "tag": config["amazon_tag"]}
+        )
+        busca_shopee = "https://shopee.com.br/search?" + urlencode({"keyword": busca})
+        shopee = item["url_shopee"] or "https://shope.ee/an_redir?" + urlencode(
+            {"origin_link": busca_shopee, "affiliate_id": config["shopee_aff_id"], "sub_id": "norteialab"}
+        )
+        lojas = (
+            ("Mercado Livre · vitrine", item["url_ml"], "mercado_livre"),
+            ("Amazon" if item["url_amazon"] else "Amazon · busca", amazon, "amazon"),
+            ("Shopee" if item["url_shopee"] else "Shopee · busca", shopee, "shopee"),
+        )
+        links = "\n".join(
+            f'              <a class="merchant" href="{escape(url)}" rel="sponsored noopener noreferrer" '
+            f'target="_blank" data-event="clique_afiliado" data-uf="{uf}" '
+            f'data-destination="{loja}" data-item="{chave}">{nome}</a>'
+            for nome, url, loja in lojas
+        )
+        dicas = "\n".join(f"                <li>{escape(dica)}</li>" for dica in item["o_que_observar"])
+        cards.append(f"""          <article class="product panel-box">
+            <h3>{titulo}</h3>
+            <details>
+              <summary>O que observar ao comprar?</summary>
+              <ul>
+{dicas}
+              </ul>
+            </details>
+            <div class="merchants">
+{links}
+            </div>
+          </article>""")
+    return "\n".join(cards)
+
+
+def renderizar_pagina(uf, estado, portal, kit, catalogo):
     sigla = escape(estado["sigla"])
     nome = escape(estado["estado"])
-    titulo = f"Concurso {sigla} 2027: Edital, TAF, Simulados e Enxoval | NorteiaLab"
+    titulo = f"Concurso {sigla}: Edital, TAF, Simulados e Enxoval | NorteiaLab"
     descricao = (
         f"Prepare-se para o concurso {sigla} em {nome}. Consulte provas e disciplinas de "
         "Praça e Oficial, índices do TAF, enxoval e simulados do NorteiaLab."
     )
     canonical = f"{SITE}/cbm-{uf.lower()}/"
-    cargos = "\n".join(renderizar_cargo(portal["cargos"][cargo]) for cargo in ("praca", "oficial"))
+    cargos = "\n".join(renderizar_cargo(cargo, portal["cargos"][cargo]) for cargo in ("praca", "oficial"))
+    enxoval = renderizar_enxoval(catalogo, uf)
     taf = portal["taf"]
     testes = "\n".join(
         f"""          <tr>
@@ -111,7 +155,11 @@ def renderizar_pagina(uf, estado, portal, kit):
                 "Temas e modelos de redação",
                 ENTREGA,
             ),
-            botao_estadual,
+            "\n            ".join((
+                botao_estadual,
+                botao_checkout(kit["url_kit"], f'Comprar kit · {kit["preco_kit"]}', uf, "clique_checkout_kiwify"),
+                botao_checkout(kit["url_redacao"], f'Comprar redação · {kit["preco_redacao"]}', uf, "clique_checkout_kiwify"),
+            )),
         )
     else:
         descricao_alertas += f" Avisaremos também quando o Kit PDF do CBM-{uf} for lançado."
@@ -219,7 +267,7 @@ def renderizar_pagina(uf, estado, portal, kit):
     <section class="hero sub-hero estado-hero" aria-labelledby="concurso">
       <div class="wrap hero-content">
         <p class="edition">{nome} · {escape(estado['status_curto'])}</p>
-        <h1 id="concurso">Concurso {sigla} 2027 — Edital, Simulados, TAF e Enxoval</h1>
+        <h1 id="concurso">Concurso {sigla} — Edital, Simulados, TAF e Enxoval</h1>
         <p class="hero-detail">{escape(estado['resumo'])}</p>
         <div class="hero-actions">
           <a class="action primary" href="../cbm/?uf={uf}" data-event="navegacao" data-uf="{uf}" data-destination="portal">Abrir o Portal Interativo Completo</a>
@@ -253,7 +301,11 @@ def renderizar_pagina(uf, estado, portal, kit):
       </section>
       <section class="estado-secao" aria-labelledby="cargos">
         <h2 id="cargos">Praça e Oficial</h2>
-        <p>Os dados abaixo seguem as referências do portal estadual. Confira o edital do cargo para a edição em que pretende concorrer.</p>
+        <p>Escolaridade, provas e disciplinas seguem as edições indicadas nas referências. Confira o edital do cargo antes de se inscrever.</p>
+        <nav class="hero-actions" aria-label="Navegar por cargo">
+          <a class="action" href="#praca">Praça</a>
+          <a class="action" href="#oficial">Oficial</a>
+        </nav>
         <div class="estado-cargos">
 {cargos}
         </div>
@@ -273,6 +325,14 @@ def renderizar_pagina(uf, estado, portal, kit):
 {testes}
           </tbody>
         </table>
+      </section>
+      <section class="estado-secao" aria-labelledby="enxoval">
+        <h2 id="enxoval">Enxoval do curso de formação</h2>
+        <p>Confira a nota de matrícula antes de comprar para confirmar os modelos e as quantidades. Esta seção inclui links de afiliados.</p>
+        <div class="product-grid">
+{enxoval}
+        </div>
+        <p><a class="action" href="../cbm/?uf={uf}&amp;view=enxoval">Abrir checklist completo de enxoval</a></p>
       </section>
       <section class="estado-secao estado-ofertas" aria-labelledby="materiais">
         <h2 id="materiais">Materiais de preparação</h2>
@@ -312,9 +372,10 @@ def main():
     portais = carregar("portais_estaduais.json")
     estados = {estado["uf"]: estado for estado in carregar("cbms_brasil.json")}
     kits = carregar("kiwify_links.json")
+    catalogo = json.loads((ROOT / "enxoval_afiliados.json").read_text(encoding="utf-8"))
     paginas = {
         ROOT / f"cbm-{uf.lower()}" / "index.html": renderizar_pagina(
-            uf, estados[uf], portais[uf], kits.get(uf)
+            uf, estados[uf], portais[uf], kits.get(uf), catalogo
         )
         for uf in ESTADOS
     }

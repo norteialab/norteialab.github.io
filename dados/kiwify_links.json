@@ -30,5 +30,10 @@
     "titulo_redacao": "Redação CBM-PR",
     "preco_redacao": "R$ 19",
     "url_redacao": "https://pay.kiwify.com.br/f4hr0Sq"
+  },
+  "PE": {
+    "titulo_kit": "Kit completo CBM-PE",
+    "preco_kit": "R$ 47",
+    "url_kit": "https://pay.kiwify.com.br/QK5oruR"
   }
 }

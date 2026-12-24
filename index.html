@@ -330,6 +330,8 @@
         : 'Nenhum resultado. Experimente outro termo ou selecione o filtro Todos.';
     }
 
+    const staticPortals = new Set(['AL', 'PR', 'BA', 'ES', 'MG', 'RJ', 'SP', 'SC', 'DF']);
+
     function mountCard(state, section) {
       const card = stateCard.content.firstElementChild.cloneNode(true);
       for (const [selector, value] of Object.entries({
@@ -337,13 +339,13 @@
         '.vagas': state.vagas ?? 'A confirmar', '.banca': state.banca ?? 'A confirmar'
       })) card.querySelector(selector).textContent = value;
       const link = card.querySelector('a');
-      const fullPortals = new Set(['PE', 'AL', 'PR', 'BA', 'ES', 'MG', 'RJ', 'SP', 'SC', 'DF']);
-      link.href = state.url_externa ?? `./cbm/?uf=${state.uf}`;
+      const hasStaticPortal = staticPortals.has(state.uf);
+      link.href = hasStaticPortal ? `./cbm-${state.uf.toLowerCase()}/` : state.url_externa ?? `./cbm/?uf=${state.uf}`;
       link.dataset.uf = state.uf;
       link.dataset.destination = state.url_externa ? 'portal_pe' : 'portal_estadual';
-      link.textContent = fullPortals.has(state.uf) ? 'Abrir Portal Completo (Praça & Oficial)' : 'Abrir Portal Estadual + Enxoval';
+      link.textContent = (hasStaticPortal || state.uf === 'PE') ? 'Abrir Portal Completo (Praça & Oficial)' : 'Abrir Portal Estadual + Enxoval';
       link.setAttribute('aria-label', `${link.textContent} — ${state.estado}`);
-      link.classList.toggle('primary', state.destaque || fullPortals.has(state.uf));
+      link.classList.toggle('primary', state.destaque || (hasStaticPortal || state.uf === 'PE'));
       if (state.data_prova && state.grupo === 'edital_publicado') {
         const countdown = card.querySelector('.countdown');
         countdown.dataset.exam = state.data_prova;
@@ -439,7 +441,8 @@
           || (destination.pathname === '/s' && destination.searchParams.has('k'))
           || destination.pathname === '/search'
           || destination.searchParams.get('origin_link')?.startsWith('https://shopee.com.br/search?');
-        const linkType = destination.pathname.startsWith('/social/') ? 'Perfil' : isSearch ? 'Busca' : '';
+        const isShowcase = destination.hostname === 'meli.la' || destination.pathname.startsWith('/social/');
+        const linkType = isShowcase ? 'Vitrine' : isSearch ? 'Busca' : '';
         if (linkType) link.append(createEl('small', '', linkType));
         link.href = url;
         link.target = '_blank';
