@@ -140,6 +140,7 @@ a { color: inherit; }
   display: flex; justify-content: space-between; align-items: flex-start;
   flex-wrap: wrap; gap: 12px; margin-bottom: 18px;
 }
+.page-head > *, .filter-controls { min-width: 0; max-width: 100%; }
 .page-head h2 { font-size: 1.5rem; font-weight: 800; line-height: 1.2; color: #fff; }
 .page-head p { color: var(--muted); font-size: 0.89rem; margin-top: 4px; max-width: 720px; }
 
@@ -212,6 +213,7 @@ select, input[type="text"], input[type="email"], input[type="number"] {
   background: var(--bg); border: 1px solid var(--border); color: #fff;
   padding: 8px 11px; border-radius: 9px; font-size: 0.86rem; outline: none;
 }
+select { max-width: 100%; }
 select:focus, input:focus { border-color: var(--gold); }
 
 /* EDITAL VERTICALIZADO */
@@ -479,8 +481,8 @@ select:focus, input:focus { border-color: var(--gold); }
 
 /* RESPONSIVE */
 @media (max-width: 1220px) {
-  .main { margin-right: 0; max-width: 100%; }
-  .right-rail { position: static; width: 100%; border-left: none; border-top: 1px solid var(--border); margin-left: 268px; width: calc(100% - 268px); }
+  .main { margin-right: 0; width: auto; max-width: none; }
+  .right-rail { position: static; width: auto; border-left: none; border-top: 1px solid var(--border); margin-left: 268px; }
   body { flex-direction: column; }
 }
 @media (max-width: 900px) {
