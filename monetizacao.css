@@ -1,9 +1,10 @@
-.ad-slot { display: none; }
-.ad-slot:has(> *) {
-  display: block;
+.ad-slot {
+  min-inline-size: 0;
   min-block-size: var(--ad-slot-height, 0px);
+  margin-block: 1.5rem;
 }
-ol:has(+ .ad-slot:not(:has(> *)) + ol[start]) { margin-bottom: 0; }
+.ad-slot:empty,
+.ad-slot:has(> ins[data-ad-status="unfilled"]) { display: none; }
 
 .oferta-lateral, .oferta-mobile { display: none; }
 .oferta-link {

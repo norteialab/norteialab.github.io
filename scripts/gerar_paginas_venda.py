@@ -5,7 +5,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://norteialab.github.io"
-ADSENSE = "ca-pub-6024278761320561"
 KITS = {
     "AL": ("Kit Reta Final CBM-AL 2027",
            "3 simulados Cebraspe de 120 itens cada (360 itens)",
@@ -172,8 +171,6 @@ def head_venda(slug, title, description, price, checkout):
   <meta property="og:description" content="{escape(description)}">
   <meta property="og:url" content="{url}">
   <meta property="og:image" content="{SITE}/img/hero_militar_tatico.jpg">
-  <meta name="google-adsense-account" content="{ADSENSE}">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE}" crossorigin="anonymous"></script>
   <script type="application/ld+json">
 {json_html(schema)}
   </script>"""

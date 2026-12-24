@@ -345,7 +345,10 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo):
         {botao_estadual}
         {botao_taf}
       </nav>
-      <div class="ad-slot" data-ad-slot="estado-{uf.lower()}-fim" aria-hidden="true"><!-- ADSENSE: colar bloco manual aqui --></div>
+      <div class="ad-slot" data-ad-slot="estado-{uf.lower()}-fim">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6024278761320561" data-ad-slot="1544688244" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>
+      </div>
     </div>
   </main>
   <footer class="site-footer">

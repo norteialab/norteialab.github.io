@@ -270,7 +270,6 @@
           <button class="btn btn-outline btn-sm" type="button" id="btnRefazerSim">Refazer Simulado</button>
         </div>
       </div>
-      <div class="ad-slot" data-ad-slot="simulado-gratis-resultado" aria-hidden="true"><!-- ADSENSE: colar bloco manual aqui --></div>
       <div id="simAviso" class="card" style="border-left:4px solid var(--red);display:none;"></div>
       <section class="card sim-optin no-print" aria-labelledby="sim-optin-titulo">
         <h2 id="sim-optin-titulo">Receba alertas gratuitos do seu CBM</h2>
@@ -305,6 +304,17 @@
       </div>
       <div id="simLista"></div>
       <div id="vitrineSimulado"></div>
+      <div class="ad-slot" data-ad-slot="simulado-gratis-resultado">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6024278761320561" data-ad-slot="1544688244" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>
+          // A aba do simulado começa oculta. Aguarde o espaço ter largura antes de pedir o anúncio.
+          new ResizeObserver(([entry], observer) => {
+            if (!entry.contentRect.width) return;
+            observer.disconnect();
+            (adsbygoogle = window.adsbygoogle || []).push({});
+          }).observe(document.currentScript.parentElement);
+        </script>
+      </div>
     </section>
 
     <!-- 6. EDITAIS & PROVAS ANTERIORES INTERATIVAS -->
