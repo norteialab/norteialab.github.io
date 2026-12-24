@@ -695,7 +695,9 @@
       document.getElementById('cargoPill').textContent = currentCargo === 'oficial' ? '⭐ TRILHA OFICIAL (CFO)' : '🚒 TRILHA PRAÇA (SOLDADO)';
       document.getElementById('cargoTitulo').textContent = cfg.nome;
       document.getElementById('cargoMeta').textContent = `${cfg.escolaridade} · ${cfg.remuneracao}`;
-      document.getElementById('cargoDiferencial').textContent = `${cfg.estrutura_prova} — ${cfg.diferencial}`;
+      document.getElementById('cargoDiferencial').textContent = cfg.requisitos
+        ? [cfg.vagas, cfg.requisitos, cfg.estrutura_prova, cfg.etapas].join(' ')
+        : `${cfg.estrutura_prova} — ${cfg.diferencial}`;
       document.getElementById('cronCargoLbl').textContent = cfg.nome;
       document.getElementById('enxNotaCargo').textContent = `📌 Atenção (${cfg.nome}): ${cfg.enxoval_nota_cargo}`;
       document.getElementById('optinUfCargo').value = `${currentState.sigla} - ${cfg.nome}`;
@@ -704,6 +706,8 @@
       renderEdital(cfg.disciplinas);
       renderCronograma(cfg.disciplinas);
       renderSimulado();
+      renderProvas();
+      renderTaf();
     }
 
     function renderInicioDisciplinas(disciplinas) {
@@ -1186,6 +1190,8 @@
     }
 
     function getTargetExamSize() {
+      const tamanho = portalData?.cargos?.[currentCargo]?.questoes;
+      if (tamanho) return tamanho;
       if (currentState.uf === 'AL') return 120;
       if (currentState.uf === 'MG') return 50;
       if (currentState.uf === 'ES' || (currentState.uf === 'SP' && currentCargo === 'oficial')) return 80;
@@ -1259,6 +1265,10 @@
         }));
         document.getElementById('simTitulo').textContent = `Simulado Completo ${currentState.sigla} — ${simFullList.length} Questões (${getCargoConfig().nome})`;
         document.getElementById('simSub').textContent = `Treino com ${simFullList.length} questões de múltipla escolha e comentários.`;
+        if (!custom.length && portalData?.cargos?.[currentCargo]?.questoes) {
+          document.getElementById('simTitulo').textContent = `Simulado de treino — ${currentState.sigla} · ${getCargoConfig().nome}`;
+          document.getElementById('simSub').textContent = `${simFullList.length} questões comentadas do banco nacional. A distribuição por disciplina e a pontuação podem diferir da prova oficial.`;
+        }
       }
 
       document.getElementById('badgeQ').textContent = simFullList.length;
@@ -1343,7 +1353,7 @@
         const upd = () => { document.getElementById('provaAtivaPlacar').textContent = `Acertos: ${ac} / ${resp}`; };
         upd();
 
-        const isCeb = currentState.uf === 'AL' || (p.banca || '').toLowerCase().includes('cebraspe');
+        const isCeb = currentState.uf === 'AL' || (currentState.uf !== 'PA' && (p.banca || '').toLowerCase().includes('cebraspe'));
         let pool = [];
         if (isCeb) {
           const offset = (examIdx * 20) % Math.max(1, (bancoNacional.cebraspe_120 || []).length);
@@ -1394,10 +1404,10 @@
         document.getElementById('provaInterativaBox').style.display = 'none';
       };
 
-      // Cartão-Resposta Interativo (60 / 80 / 120 questões)
+      // Cartão-resposta da prova de referência
       const totalQ = getTargetExamSize();
       const opts = currentState.uf === 'AL' ? ['C', 'E'] : ['A', 'B', 'C', 'D', 'E'];
-      const storeKey = `norteia_cartao_${currentState.uf}`;
+      const storeKey = `norteia_cartao_${currentState.uf}` + (getCargoConfig().questoes ? `_${currentCargo}` : '');
       const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
       const cGrid = document.getElementById('cartaoResposta');
 
@@ -1512,7 +1522,8 @@
     }
 
     function renderTaf() {
-      const taf = portalData?.taf || DEFAULT_TAF;
+      const referencia = portalData?.taf || DEFAULT_TAF;
+      const taf = { ...referencia, testes: referencia.testes.filter(t => !t.cargo || t.cargo === currentCargo) };
       const sexo = document.getElementById('tafSexo').value;
       const storeKey = `norteia_taf_${currentState.uf}_${sexo}`;
       const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
@@ -2191,9 +2202,7 @@
       renderNearbyUfBar(states);
       renderCargoView();
       renderMapas();
-      renderProvas();
       renderRedacao();
-      renderTaf();
       renderEnxoval();
       renderContextualVitrines();
       renderFlashcards();

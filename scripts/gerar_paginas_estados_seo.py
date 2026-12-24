@@ -9,7 +9,7 @@ from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://norteialab.github.io"
-ESTADOS = ("AL", "PR", "BA", "ES", "MG", "RJ", "SP", "SC", "DF")
+ESTADOS = ("AL", "PR", "BA", "ES", "MG", "RJ", "SP", "SC", "DF", "RS", "CE", "GO", "PA", "PB")
 SIMULADOS_KIT = {
     "AL": "3 simulados Cebraspe de 120 itens cada (360 itens)",
     "PR": "3 simulados no padrão IBFC/AOCP de 60 questões cada (180 questões)",
@@ -26,15 +26,22 @@ def carregar(nome):
 
 def renderizar_cargo(chave, cargo):
     disciplinas = "\n".join(f"            <li>{escape(nome)}</li>" for nome in cargo["disciplinas"])
+    campos = (
+        ("vagas", "Vagas e banca"),
+        ("escolaridade", "Escolaridade"),
+        ("requisitos", "Idade e altura mínima"),
+        ("remuneracao", "Remuneração"),
+        ("estrutura_prova", "Estrutura da prova"),
+        ("etapas", "Demais etapas"),
+    )
+    detalhes = "\n".join(
+        f"            <dt>{rotulo}</dt>\n            <dd>{escape(cargo[campo])}</dd>"
+        for campo, rotulo in campos if campo in cargo
+    )
     return f"""        <article id="{chave}" class="panel-box">
           <h3>{escape(cargo['nome'])}</h3>
           <dl>
-            <dt>Escolaridade</dt>
-            <dd>{escape(cargo['escolaridade'])}</dd>
-            <dt>Remuneração</dt>
-            <dd>{escape(cargo['remuneracao'])}</dd>
-            <dt>Estrutura da prova</dt>
-            <dd>{escape(cargo['estrutura_prova'])}</dd>
+{detalhes}
           </dl>
           <h4>Disciplinas</h4>
           <ul>
@@ -121,6 +128,9 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo):
     canonical = f"{SITE}/cbm-{uf.lower()}/"
     cargos = "\n".join(renderizar_cargo(cargo, portal["cargos"][cargo]) for cargo in ("praca", "oficial"))
     enxoval = renderizar_enxoval(catalogo, uf)
+    nota_enxoval = escape(portal.get("enxoval", ""))
+    if nota_enxoval:
+        nota_enxoval += " "
     taf = portal["taf"]
     testes = "\n".join(
         f"""          <tr>
@@ -328,7 +338,7 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo):
       </section>
       <section class="estado-secao" aria-labelledby="enxoval">
         <h2 id="enxoval">Enxoval do curso de formação</h2>
-        <p>Confira a nota de matrícula antes de comprar para confirmar os modelos e as quantidades. Esta seção inclui links de afiliados.</p>
+        <p>{nota_enxoval}Confira a nota de matrícula antes de comprar para confirmar os modelos e as quantidades. Esta seção inclui links de afiliados.</p>
         <div class="product-grid">
 {enxoval}
         </div>

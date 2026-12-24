@@ -4174,5 +4174,1110 @@
         "dica_memoria": "CBMDF 100m = 2:07 (M) / 2:27 (F)."
       }
     ]
+  },
+  "RS": {
+    "referencia_url": "https://bombeiros.rs.gov.br/soldado-bombeiro-militar-2025",
+    "referencia_label": "CBM-RS · acompanhamento do concurso de Soldado",
+    "provas_anteriores": [
+      {
+        "ano": "2025",
+        "titulo": "Edital de Soldado revisado, com o exame físico no item 10.3",
+        "banca": "Fundatec",
+        "obs": "Requisitos de inclusão e seis exercícios físicos.",
+        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202508/21130423-973-01-edital-da-drh-n-sd-b-012025-abertura-das-inscricoes-rev-07-final-01.pdf"
+      },
+      {
+        "ano": "2018",
+        "titulo": "Edital de Capitão e ingresso no CSBM",
+        "banca": "Fundação La Salle",
+        "obs": "Consulte as cinco fases e o item 8.3 sobre o exame físico.",
+        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202207/08101513-edital-da-dresa-n-csbm-01-2018-capitao-qpm2-abertura-inscricoes.pdf"
+      },
+      {
+        "ano": "2023",
+        "titulo": "Enxoval do curso básico de formação",
+        "banca": "ABM",
+        "obs": "Referência para Soldado.",
+        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202307/11161427-enxoval-cbfbm-2023.pdf"
+      },
+      {
+        "ano": "2024",
+        "titulo": "Enxoval básico do CSBM",
+        "banca": "ABM",
+        "obs": "Referência para Oficial.",
+        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202409/17171153-comunicado-n-csbm-01-2024-enxoval.pdf"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado de 1ª Classe",
+        "vagas": "400 vagas em 2025, pela Fundatec.",
+        "escolaridade": "Ensino médio até a inclusão e CNH ou permissão válida de categoria B ou superior.",
+        "requisitos": "Até 25 anos no período de inscrição. Altura de 1,65 m para homens e 1,60 m para mulheres.",
+        "remuneracao": "R$ 5.944,85 e vantagens, conforme o edital de 2025.",
+        "estrutura_prova": "80 questões objetivas. Exigiram-se 50 de 100 pontos e pelo menos um acerto em cada matéria. Legislação e Direitos Humanos somaram 30 questões.",
+        "etapas": "Saúde, capacitação física geral e específica, exame psicológico e sindicância da vida pregressa para inclusão.",
+        "enxoval_nota_cargo": "Na lista de 2023 da ABM, o calção era preto e liso. A camiseta branca tinha gola redonda, meia manga e nenhuma estampa.",
+        "disciplinas": {
+          "Português": {
+            "t1": "Interpretação e inferência",
+            "t2": "Coesão e pontuação",
+            "t3": "Concordância e regência"
+          },
+          "Matemática e Raciocínio Lógico": {
+            "t1": "Porcentagens e proporções",
+            "t2": "Proposições e equivalências",
+            "t3": "Problemas de contagem"
+          },
+          "Ciências Naturais": {
+            "t1": "Química",
+            "t2": "Física",
+            "t3": "Biologia"
+          },
+          "Conhecimentos Gerais": {
+            "t1": "História",
+            "t2": "Geografia"
+          },
+          "Informática": {
+            "t1": "Sistemas operacionais",
+            "t2": "Edição de textos e planilhas",
+            "t3": "Navegação e correio eletrônico"
+          },
+          "Direitos Humanos e Cidadania": {
+            "t1": "Declaração Universal dos Direitos Humanos",
+            "t2": "Garantias fundamentais"
+          },
+          "Legislação Específica": {
+            "t1": "Organização do CBM-RS",
+            "t2": "Estatuto dos servidores militares estaduais"
+          }
+        },
+        "questoes": 80
+      },
+      "oficial": {
+        "nome": "Oficial · Capitão (CSBM)",
+        "vagas": "50 vagas em 2018, pela Fundação La Salle. No RS, o edital denominou a formação de Curso Superior de Bombeiro Militar (CSBM).",
+        "escolaridade": "Bacharelado em Ciências Jurídicas e Sociais (Direito) e CNH de categoria B ou superior.",
+        "requisitos": "Até 29 anos no último dia de inscrição. Altura de 1,65 m para homens e 1,60 m para mulheres.",
+        "remuneracao": "R$ 11.620,55 e vantagens no posto de Capitão, em valores de 2018.",
+        "estrutura_prova": "80 questões objetivas, com mínimo de 60 pontos e cortes por matéria. A discursiva teve 10 questões e exigiu 50 de 100 pontos. Houve avaliação de títulos.",
+        "etapas": "Saúde, capacitação física, exame psicológico, prova oral e sindicância da vida pregressa.",
+        "enxoval_nota_cargo": "O comunicado do CSBM de 2024 incluiu jogo branco de lençóis de solteiro. Confira o tamanho do colchão e as peças do conjunto antes de separar a roupa de cama.",
+        "disciplinas": {
+          "Português": {
+            "t1": "Interpretação e inferência",
+            "t2": "Coesão e pontuação",
+            "t3": "Concordância e regência"
+          },
+          "Direito Administrativo": {
+            "t1": "Princípios administrativos",
+            "t2": "Atos e poderes administrativos",
+            "t3": "Responsabilidade do Estado"
+          },
+          "Direito Civil": {
+            "t1": "Pessoas naturais e jurídicas",
+            "t2": "Obrigações e responsabilidade civil"
+          },
+          "Direito Constitucional": {
+            "t1": "Direitos e garantias fundamentais",
+            "t2": "Organização do Estado",
+            "t3": "Segurança pública"
+          },
+          "Direito da Criança e do Adolescente": {
+            "t1": "Proteção integral",
+            "t2": "Medidas de proteção"
+          },
+          "Direito Internacional e Direitos Humanos": {
+            "t1": "Tratados internacionais",
+            "t2": "Proteção dos direitos humanos"
+          },
+          "Direito Penal": {
+            "t1": "Teoria do crime",
+            "t2": "Crimes contra a administração pública"
+          },
+          "Direito Processual Penal": {
+            "t1": "Inquérito policial",
+            "t2": "Ação penal e provas"
+          },
+          "Direito Penal e Processual Penal Militar": {
+            "t1": "Crimes militares",
+            "t2": "Penas",
+            "t3": "Inquérito policial militar"
+          }
+        },
+        "questoes": 80
+      }
+    },
+    "taf": {
+      "resumo": "O edital de Soldado de 2025 exigiu aprovação em três exercícios gerais e três específicos. Para Oficial, o CSBM de 2018 cobrou três exercícios em solo e pista. Use apenas as linhas do seu cargo como metas de treino para 2027.",
+      "observacao_dia": "No CSBM, a flexão feminina foi feita com apoio dos joelhos. No exame de Soldado, a corrida precedeu a corda, o resgate e a natação.",
+      "testes": [
+        {
+          "id": "sd_barra",
+          "nome": "Soldado · Barra fixa",
+          "cargo": "praca",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 5,
+          "desc_m": "Mínimo de 5 repetições",
+          "unidade_f": "s",
+          "tipo_f": "min",
+          "meta_f": 16,
+          "desc_f": "Mínimo de 16 s em suspensão"
+        },
+        {
+          "id": "sd_abd",
+          "nome": "Soldado · Remador em 1 min",
+          "cargo": "praca",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 42,
+          "desc_m": "Mínimo de 42 repetições",
+          "unidade_f": "rep",
+          "tipo_f": "min",
+          "meta_f": 34,
+          "desc_f": "Mínimo de 34 repetições"
+        },
+        {
+          "id": "sd_corrida",
+          "nome": "Soldado · Corrida em 12 min",
+          "cargo": "praca",
+          "unidade_m": "m",
+          "tipo_m": "min",
+          "meta_m": 2500,
+          "desc_m": "Mínimo de 2.500 m",
+          "unidade_f": "m",
+          "tipo_f": "min",
+          "meta_f": 2100,
+          "desc_f": "Mínimo de 2.100 m"
+        },
+        {
+          "id": "sd_corda",
+          "nome": "Soldado · Subida na corda",
+          "cargo": "praca",
+          "unidade_m": "m",
+          "tipo_m": "min",
+          "meta_m": 4,
+          "desc_m": "Mínimo de 4 m",
+          "unidade_f": "m",
+          "tipo_f": "min",
+          "meta_f": 4,
+          "desc_f": "Mínimo de 4 m"
+        },
+        {
+          "id": "sd_resgate",
+          "nome": "Soldado · Resgate de 50 m",
+          "cargo": "praca",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 28,
+          "desc_m": "Até 28 s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 36,
+          "desc_f": "Até 36 s"
+        },
+        {
+          "id": "sd_nat",
+          "nome": "Soldado · Natação de 50 m",
+          "cargo": "praca",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 80,
+          "desc_m": "Até 1min20s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 85,
+          "desc_f": "Até 1min25s"
+        },
+        {
+          "id": "of_flex",
+          "nome": "Oficial · Flexão no solo",
+          "cargo": "oficial",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 15,
+          "desc_m": "Mínimo de 15 repetições",
+          "unidade_f": "rep",
+          "tipo_f": "min",
+          "meta_f": 10,
+          "desc_f": "Mínimo de 10 repetições com joelhos apoiados"
+        },
+        {
+          "id": "of_abd",
+          "nome": "Oficial · Abdominal em 1 min",
+          "cargo": "oficial",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 35,
+          "desc_m": "Mínimo de 35 repetições",
+          "unidade_f": "rep",
+          "tipo_f": "min",
+          "meta_f": 30,
+          "desc_f": "Mínimo de 30 repetições"
+        },
+        {
+          "id": "of_corrida",
+          "nome": "Oficial · Corrida em 12 min",
+          "cargo": "oficial",
+          "unidade_m": "m",
+          "tipo_m": "min",
+          "meta_m": 2400,
+          "desc_m": "Mínimo de 2.400 m",
+          "unidade_f": "m",
+          "tipo_f": "min",
+          "meta_f": 2000,
+          "desc_f": "Mínimo de 2.000 m"
+        }
+      ]
+    },
+    "enxoval": "Na Academia de Bombeiro Militar do RS, o curso básico e o CSBM têm comunicados próprios. Confira no documento da sua turma as cores da roupa de banho, o modelo do tênis e os utensílios de refeição."
+  },
+  "CE": {
+    "referencia_url": "https://www.cev.uece.br/cbmce2025/",
+    "referencia_label": "CEV/UECE · provas, gabaritos e comunicados de Soldado",
+    "provas_anteriores": [
+      {
+        "ano": "2025",
+        "titulo": "Edital de Soldado no Diário Oficial do Ceará",
+        "banca": "CEV/UECE",
+        "obs": "O item 12 apresenta os testes físicos.",
+        "url": "https://www.cev.uece.br/wp-content/uploads/2025/04/doe20250428p02.pdf"
+      },
+      {
+        "ano": "2025",
+        "titulo": "Página do concurso de 2º Tenente no Instituto Consulpam",
+        "banca": "Consulpam",
+        "obs": "Editais e acompanhamento da seleção do CFO.",
+        "url": "https://www.consulpam.com.br/index.php?acao=ver&id=714&menu=concursos"
+      },
+      {
+        "ano": "2025",
+        "titulo": "Edital de 2º Tenente publicado no Diário Oficial (cópia em PDF)",
+        "banca": "Consulpam",
+        "obs": "Veja o quadro do item 12.3.",
+        "url": "https://dhg1h5j42swfq.cloudfront.net/2025/08/28192051/edital-bombeiro-ce-2025.pdf"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado QPBM",
+        "vagas": "450 vagas imediatas e 900 em cadastro de reserva no edital de 2025 da CEV/UECE.",
+        "escolaridade": "Ensino médio completo e CNH B válida na convocação para admissão.",
+        "requisitos": "18 anos ou mais no ingresso e até 29 na inscrição. Altura de 1,62 m para homens e 1,57 m para mulheres.",
+        "remuneracao": "R$ 2.935,04 como Aluno-Soldado e R$ 5.893,30 após a promoção a Soldado (2025).",
+        "estrutura_prova": "100 questões objetivas, 40 básicas e 60 específicas. Exigiram-se ao menos 20 pontos no primeiro bloco, 30 no segundo e um ponto por disciplina. Legislação do CBM-CE teve o maior peso em número de questões, com 14 itens.",
+        "etapas": "Inspeção de saúde com avaliação médica, odontológica, biométrica e toxicológica, avaliação psicológica, exame físico e investigação social.",
+        "enxoval_nota_cargo": "O Comunicado 08/2026 para Soldado indicou coturno preto, tênis inteiramente preto, sem detalhes, e toalha de banho branca. Confira também o padrão do uniforme de sala.",
+        "disciplinas": {
+          "Português": {
+            "t1": "Interpretação e inferência",
+            "t2": "Coesão e pontuação",
+            "t3": "Concordância e regência"
+          },
+          "Matemática e Raciocínio Lógico": {
+            "t1": "Porcentagens e proporções",
+            "t2": "Proposições e equivalências",
+            "t3": "Problemas de contagem"
+          },
+          "Atualidades e História do Ceará": {
+            "t1": "Formação histórica do Ceará",
+            "t2": "Sociedade e economia cearenses"
+          },
+          "Administração Pública e Ética": {
+            "t1": "Princípios da administração",
+            "t2": "Ética no serviço público"
+          },
+          "Legislação do CBM-CE": {
+            "t1": "Estatuto dos militares estaduais",
+            "t2": "Código disciplinar"
+          },
+          "Direito Constitucional": {
+            "t1": "Direitos e garantias fundamentais",
+            "t2": "Organização do Estado",
+            "t3": "Segurança pública"
+          },
+          "Direito Penal e Processual Penal Militar": {
+            "t1": "Crimes militares",
+            "t2": "Penas",
+            "t3": "Inquérito policial militar"
+          },
+          "Física": {
+            "t1": "Cinemática e leis de Newton",
+            "t2": "Trabalho e energia",
+            "t3": "Calor e temperatura"
+          },
+          "Química": {
+            "t1": "Estrutura atômica e ligações",
+            "t2": "Reações e estequiometria",
+            "t3": "Soluções e concentrações"
+          },
+          "Biologia e Primeiros Socorros": {
+            "t1": "Anatomia e fisiologia",
+            "t2": "Avaliação inicial e atendimento de emergências"
+          }
+        },
+        "questoes": 100
+      },
+      "oficial": {
+        "nome": "Oficial · Cadete do CFO",
+        "vagas": "50 vagas imediatas e 80 em cadastro de reserva no edital de 2025 do Instituto Consulpam.",
+        "escolaridade": "Curso superior completo reconhecido pelo MEC e CNH B válida.",
+        "requisitos": "18 anos ou mais no ingresso e até 29 na inscrição. Altura de 1,62 m para homens e 1,57 m para mulheres.",
+        "remuneracao": "Em 2025, R$ 5.342,49 como Cadete, R$ 8.408,82 como Aspirante e R$ 9.469,93 como 2º Tenente.",
+        "estrutura_prova": "100 questões objetivas, 40 básicas e 60 específicas. Exigiram-se ao menos 20 pontos no primeiro bloco, 30 no segundo e um ponto por disciplina. Cada questão valeu um ponto e a convocação também dependeu da classificação.",
+        "etapas": "Inspeção de saúde com avaliação médica, odontológica, biométrica e toxicológica, avaliação psicológica, exame físico e investigação social.",
+        "enxoval_nota_cargo": "O Comunicado 07/2026 do CFO previu uniforme da AESP e segunda pele vermelha de manga longa, com proteção UV e identificação branca. Aguarde o padrão de impressão da turma.",
+        "disciplinas": {
+          "Português": {
+            "t1": "Interpretação e inferência",
+            "t2": "Coesão e pontuação",
+            "t3": "Concordância e regência"
+          },
+          "Matemática e Raciocínio Lógico": {
+            "t1": "Porcentagens e proporções",
+            "t2": "Proposições e equivalências",
+            "t3": "Problemas de contagem"
+          },
+          "Atualidades e História do Ceará": {
+            "t1": "Formação histórica do Ceará",
+            "t2": "Sociedade e economia cearenses"
+          },
+          "Administração Pública e Ética": {
+            "t1": "Princípios da administração",
+            "t2": "Ética no serviço público"
+          },
+          "Legislação do CBM-CE": {
+            "t1": "Estatuto dos militares estaduais",
+            "t2": "Código disciplinar"
+          },
+          "Direito Constitucional": {
+            "t1": "Direitos e garantias fundamentais",
+            "t2": "Organização do Estado",
+            "t3": "Segurança pública"
+          },
+          "Direito Penal e Processual Penal Militar": {
+            "t1": "Crimes militares",
+            "t2": "Penas",
+            "t3": "Inquérito policial militar"
+          },
+          "Física": {
+            "t1": "Cinemática e leis de Newton",
+            "t2": "Trabalho e energia",
+            "t3": "Calor e temperatura"
+          },
+          "Química": {
+            "t1": "Estrutura atômica e ligações",
+            "t2": "Reações e estequiometria",
+            "t3": "Soluções e concentrações"
+          },
+          "Biologia e Primeiros Socorros": {
+            "t1": "Anatomia e fisiologia",
+            "t2": "Avaliação inicial e atendimento de emergências"
+          }
+        },
+        "questoes": 100
+      }
+    },
+    "taf": {
+      "resumo": "Os dois editais de 2025 exigiram êxito em pelo menos seis dos sete testes, obrigatoriamente incluindo a natação de 100 m. No primeiro dia foram avaliados natação, velocidade e barra. Os quatro testes restantes ficaram para o segundo dia.",
+      "observacao_dia": "A corrida de 2.400 m teve apenas uma tentativa. O deslocamento em apneia exige a conclusão correta do percurso.",
+      "testes": [
+        {
+          "id": "nat100",
+          "nome": "Natação de 100 m",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 110,
+          "desc_m": "Até 1min50s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 120,
+          "desc_f": "Até 2min00s"
+        },
+        {
+          "id": "vel50",
+          "nome": "Corrida de 50 m",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 10,
+          "desc_m": "Até 10 s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 12,
+          "desc_f": "Até 12 s"
+        },
+        {
+          "id": "barra_ce",
+          "nome": "Barra fixa",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 7,
+          "desc_m": "Mínimo de 7 repetições",
+          "unidade_f": "s",
+          "tipo_f": "min",
+          "meta_f": 16,
+          "desc_f": "Mínimo de 16 s em suspensão"
+        },
+        {
+          "id": "corrida2400",
+          "nome": "Corrida de 2.400 m",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 720,
+          "desc_m": "Até 12min00s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 870,
+          "desc_f": "Até 14min30s"
+        },
+        {
+          "id": "abd_ce",
+          "nome": "Abdominal em 1 min",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 42,
+          "desc_m": "Mínimo de 42 repetições",
+          "unidade_f": "rep",
+          "tipo_f": "min",
+          "meta_f": 34,
+          "desc_f": "Mínimo de 34 repetições"
+        },
+        {
+          "id": "flex_ce",
+          "nome": "Flexão no solo",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 34,
+          "desc_m": "Mínimo de 34 repetições em 4 apoios",
+          "unidade_f": "rep",
+          "tipo_f": "min",
+          "meta_f": 32,
+          "desc_f": "Mínimo de 32 repetições em 6 apoios"
+        },
+        {
+          "id": "apneia",
+          "nome": "Deslocamento subaquático em apneia",
+          "unidade_m": "m",
+          "tipo_m": "min",
+          "meta_m": 25,
+          "desc_m": "Mínimo de 25 m com execução correta",
+          "unidade_f": "m",
+          "tipo_f": "min",
+          "meta_f": 25,
+          "desc_f": "Mínimo de 25 m com execução correta"
+        }
+      ]
+    },
+    "enxoval": "Para a AESP do Ceará, separe o uniforme de trânsito e sala de aula das peças de educação física. Os comunicados de março de 2026 trazem listas distintas para Soldado e CFO."
+  },
+  "GO": {
+    "referencia_url": "https://goias.gov.br/administracao/edital-004-2022-concurso-cbm-go-soldado-combatente-cadete/",
+    "referencia_label": "Governo de Goiás · atos e retificações do edital 004/2022",
+    "provas_anteriores": [
+      {
+        "ano": "2022",
+        "titulo": "Edital retificado de Soldado e Cadete, com as tabelas 12.1 a 12.5",
+        "banca": "Instituto AOCP",
+        "obs": "Confira os requisitos nos itens 3.3 e 3.4.",
+        "url": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/07/130123-Ed00422-Retificado-69a.pdf"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado Combatente",
+        "vagas": "500 vagas no edital 004/2022 do Instituto AOCP.",
+        "escolaridade": "Curso superior em qualquer área reconhecido pelo MEC e CNH B ou superior na posse.",
+        "requisitos": "De 18 a 30 anos no último dia de inscrição. Altura de 1,65 m para homens e 1,60 m para mulheres.",
+        "remuneracao": "R$ 6.353,13 de vencimento no edital de 2022.",
+        "estrutura_prova": "50 questões objetivas e redação de 20 a 30 linhas. Os mínimos foram 25 de 50 pontos na objetiva e 10 de 20 na redação. Atividade Bombeiro Militar concentrou 15 das 50 questões.",
+        "etapas": "TAF, avaliação médica, análise da vida pregressa e investigação social.",
+        "enxoval_nota_cargo": "Na apresentação ao Comando da Academia e Ensino Bombeiro Militar, confirme o uniforme inicial do curso de praças. Verifique a cor dos cadarços e o acabamento do coturno antes de comprar o kit de manutenção.",
+        "disciplinas": {
+          "Português": {
+            "t1": "Interpretação e inferência",
+            "t2": "Coesão e pontuação",
+            "t3": "Concordância e regência"
+          },
+          "Realidade de Goiás": {
+            "t1": "Formação social e histórica",
+            "t2": "Geografia e economia goianas",
+            "t3": "Cultura e política estadual"
+          },
+          "Informática": {
+            "t1": "Sistemas operacionais",
+            "t2": "Edição de textos e planilhas",
+            "t3": "Navegação e correio eletrônico"
+          },
+          "Raciocínio Lógico Quantitativo": {
+            "t1": "Operações e proporções",
+            "t2": "Sequências e problemas lógicos"
+          },
+          "Noções de Direito": {
+            "t1": "Direitos fundamentais",
+            "t2": "Princípios da administração pública"
+          },
+          "Legislação do CBM-GO": {
+            "t1": "Organização da corporação",
+            "t2": "Estatuto e deveres funcionais"
+          },
+          "Atividade Bombeiro Militar": {
+            "t1": "Prevenção e combate a incêndios",
+            "t2": "Salvamento e primeiros socorros"
+          },
+          "Redação": {
+            "t1": "Delimitação do tema e tese",
+            "t2": "Progressão dos argumentos",
+            "t3": "Coesão e revisão do texto"
+          }
+        },
+        "questoes": 50
+      },
+      "oficial": {
+        "nome": "Oficial · Cadete (CFO)",
+        "vagas": "60 vagas no edital 004/2022 do Instituto AOCP.",
+        "escolaridade": "Bacharelado ou licenciatura em qualquer área reconhecida pelo MEC e CNH B ou superior na posse.",
+        "requisitos": "Regra geral de 18 a 32 anos no último dia de inscrição. Altura de 1,65 m para homens e 1,60 m para mulheres. O item 3.4 prevê exceção de idade para o efetivo ativo do CBM-GO.",
+        "remuneracao": "R$ 8.433,73 como Cadete no edital de 2022.",
+        "estrutura_prova": "50 questões objetivas e redação de 20 a 30 linhas. Os mínimos foram 25 de 50 pontos na objetiva e 10 de 20 na redação. Física e Química somaram 10 questões, além de cinco de Biologia.",
+        "etapas": "TAF, avaliação médica, análise da vida pregressa e investigação social.",
+        "enxoval_nota_cargo": "Peça a relação própria da turma de cadetes para conferir a identificação das peças, a roupa de cama e o material de piscina. O edital permitiu óculos e touca no TAF de 50 m.",
+        "disciplinas": {
+          "Português": {
+            "t1": "Interpretação e inferência",
+            "t2": "Coesão e pontuação",
+            "t3": "Concordância e regência"
+          },
+          "Realidade de Goiás": {
+            "t1": "Formação social e histórica",
+            "t2": "Geografia e economia goianas",
+            "t3": "Cultura e política estadual"
+          },
+          "Informática": {
+            "t1": "Sistemas operacionais",
+            "t2": "Edição de textos e planilhas",
+            "t3": "Navegação e correio eletrônico"
+          },
+          "Raciocínio Lógico Quantitativo": {
+            "t1": "Operações e proporções",
+            "t2": "Sequências e problemas lógicos"
+          },
+          "Noções de Direito": {
+            "t1": "Direitos fundamentais",
+            "t2": "Princípios da administração pública"
+          },
+          "Legislação do CBM-GO": {
+            "t1": "Organização da corporação",
+            "t2": "Estatuto e deveres funcionais"
+          },
+          "Atividade Bombeiro Militar": {
+            "t1": "Prevenção e combate a incêndios",
+            "t2": "Salvamento e primeiros socorros"
+          },
+          "Física": {
+            "t1": "Cinemática e leis de Newton",
+            "t2": "Trabalho e energia",
+            "t3": "Calor e temperatura"
+          },
+          "Química": {
+            "t1": "Estrutura atômica e ligações",
+            "t2": "Reações e estequiometria",
+            "t3": "Soluções e concentrações"
+          },
+          "Biologia": {
+            "t1": "Citologia",
+            "t2": "Genética",
+            "t3": "Ecologia e saúde"
+          },
+          "Redação": {
+            "t1": "Delimitação do tema e tese",
+            "t2": "Progressão dos argumentos",
+            "t3": "Coesão e revisão do texto"
+          }
+        },
+        "questoes": 50
+      }
+    },
+    "taf": {
+      "resumo": "Em 2022, os dois cargos exigiram 22 de 50 pontos, sem zerar nenhum teste. Houve uma tentativa por exercício no mesmo dia. A tabela mostra a primeira marca que pontua e um exemplo de meta de treino. Somadas, as cinco metas de exemplo rendem 23 pontos para homens e 24 para mulheres.",
+      "observacao_dia": "Use a pontuação das tabelas 12.1 a 12.5. Atingir apenas a primeira faixa de todos os exercícios é insuficiente.",
+      "testes": [
+        {
+          "id": "go_barra",
+          "nome": "Barra fixa",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 3,
+          "desc_m": "Mínimo de 3 repetições. Meta de 7 (5 pontos)",
+          "unidade_f": "s",
+          "tipo_f": "min",
+          "meta_f": 15,
+          "desc_f": "Mínimo de 15 s em suspensão. Meta de 26 s (6 pontos)"
+        },
+        {
+          "id": "go_solo",
+          "nome": "Flexão no solo",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 22,
+          "desc_m": "Mínimo de 22 repetições em 4 apoios. Meta de 26 (5 pontos)",
+          "unidade_f": "rep",
+          "tipo_f": "min",
+          "meta_f": 22,
+          "desc_f": "Mínimo de 22 repetições em 6 apoios. Meta de 26 (5 pontos)"
+        },
+        {
+          "id": "go_trav",
+          "nome": "Travessia em altura",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 60,
+          "desc_m": "Até 1min00s. Meta de 50 s (4 pontos)",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 60,
+          "desc_f": "Até 1min00s. Meta de 50 s (4 pontos)"
+        },
+        {
+          "id": "go_corr",
+          "nome": "Corrida em 12 min",
+          "unidade_m": "m",
+          "tipo_m": "min",
+          "meta_m": 2400,
+          "desc_m": "Mínimo de 2.400 m. Meta de 2.900 m (5 pontos)",
+          "unidade_f": "m",
+          "tipo_f": "min",
+          "meta_f": 2100,
+          "desc_f": "Mínimo de 2.100 m. Meta de 2.600 m (5 pontos)"
+        },
+        {
+          "id": "go_nat",
+          "nome": "Natação de 50 m",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 60,
+          "desc_m": "Até 1min00s. Meta de 52 s (4 pontos)",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 65,
+          "desc_f": "Até 1min05s. Meta de 57 s (4 pontos)"
+        }
+      ]
+    },
+    "enxoval": "Em Goiás, organize o material de piscina separado das peças de apresentação. No teste de natação do edital 004/2022, os únicos acessórios admitidos para auxiliar o nado eram touca e óculos. Para o curso, confira as instruções do CAEBM."
+  },
+  "PA": {
+    "referencia_url": "https://cdn.cebraspe.org.br/concursos/cbm_pa_23_cfp/arquivos/ED_34_CBM_PA_CFP_RETIFICACAO_SUBITEM_18.5_ED_ABERTURA.PDF",
+    "referencia_label": "CBM-PA · retificação da remuneração de Soldado no Edital 34/2024",
+    "provas_anteriores": [
+      {
+        "ano": "2023",
+        "titulo": "Edital de abertura do Curso de Formação de Praças",
+        "banca": "Cebraspe",
+        "obs": "Consulte os itens 4, 8 e 12 e a retificação da remuneração.",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFP/arquivos/ED_1_CBM_PA_CFP_ABERTURA.PDF"
+      },
+      {
+        "ano": "2023",
+        "titulo": "Edital de abertura do Curso de Formação de Oficiais",
+        "banca": "Cebraspe",
+        "obs": "Consulte as regras da redação e do teste físico.",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFO/arquivos/ED_1_CBM_PA_CFO_ABERTURA.PDF"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado (CFP)",
+        "vagas": "1.823 vagas no edital de 2023 do Cebraspe.",
+        "escolaridade": "Ensino médio completo e CNH B.",
+        "requisitos": "Mínimo de 18 anos na matrícula e máximo de 30 ao solicitar a inscrição. Altura de 1,60 m para homens e 1,55 m para mulheres.",
+        "remuneracao": "R$ 1.320,03 como Aluno-Soldado e R$ 4.488,10 após o CFP, mais auxílio-alimentação. O Edital 34/2024 corrigiu o valor após o curso.",
+        "estrutura_prova": "60 questões objetivas, com mínimo de 30 pontos e sem zerar disciplina. Cada uma das seis disciplinas teve 10 questões.",
+        "etapas": "Avaliação psicológica, avaliação de saúde, teste físico e investigação de antecedentes durante o concurso.",
+        "enxoval_nota_cargo": "A lista de apresentação do CFP de 2023 incluiu jeans azul-índigo, cinto vermelho e tênis preto. Confira o modelo da fivela e as instruções de identificação da camiseta.",
+        "disciplinas": {
+          "Português": {
+            "t1": "Interpretação e inferência",
+            "t2": "Coesão e pontuação",
+            "t3": "Concordância e regência"
+          },
+          "Matemática": {
+            "t1": "Proporções e porcentagens",
+            "t2": "Funções e equações",
+            "t3": "Geometria plana e espacial"
+          },
+          "Biologia": {
+            "t1": "Citologia",
+            "t2": "Genética",
+            "t3": "Ecologia e saúde"
+          },
+          "Química": {
+            "t1": "Estrutura atômica e ligações",
+            "t2": "Reações e estequiometria",
+            "t3": "Soluções e concentrações"
+          },
+          "Física": {
+            "t1": "Cinemática e leis de Newton",
+            "t2": "Trabalho e energia",
+            "t3": "Calor e temperatura"
+          },
+          "Noções de Direito": {
+            "t1": "Direitos e deveres fundamentais",
+            "t2": "Estatuto estadual e ingresso na corporação"
+          }
+        },
+        "questoes": 60
+      },
+      "oficial": {
+        "nome": "Oficial · Aluno do CFO",
+        "vagas": "120 vagas no edital de 2023 do Cebraspe.",
+        "escolaridade": "Graduação em qualquer área reconhecida pelo MEC e CNH B.",
+        "requisitos": "Mínimo de 18 anos na matrícula e máximo de 30 ao solicitar a inscrição. Altura de 1,60 m para homens e 1,55 m para mulheres. Consulte a exceção do item 4.3.1 para integrantes do CBM-PA.",
+        "remuneracao": "No edital de 2023, R$ 5.728,08 como Aluno Oficial e R$ 5.896,56 como Aspirante, além do auxílio-alimentação.",
+        "estrutura_prova": "60 questões objetivas, com mínimo de 30 pontos e sem zerar disciplina. A redação dissertativa de até 30 linhas exigiu pelo menos 10 de 20 pontos.",
+        "etapas": "Avaliação psicológica, avaliação de saúde, teste físico e investigação de antecedentes durante o concurso.",
+        "enxoval_nota_cargo": "Para o CFO do Pará, confirme na convocação se o uniforme de apresentação difere do usado no CFP. Verifique as peças de piscina e a cor das toalhas antes de bordar as iniciais.",
+        "disciplinas": {
+          "Português": {
+            "t1": "Interpretação e inferência",
+            "t2": "Coesão e pontuação",
+            "t3": "Concordância e regência"
+          },
+          "Inglês": {
+            "t1": "Compreensão de textos",
+            "t2": "Inferência lexical",
+            "t3": "Conectores e referências pronominais"
+          },
+          "Matemática e Raciocínio Lógico": {
+            "t1": "Porcentagens e proporções",
+            "t2": "Proposições e equivalências",
+            "t3": "Problemas de contagem"
+          },
+          "Biologia": {
+            "t1": "Citologia",
+            "t2": "Genética",
+            "t3": "Ecologia e saúde"
+          },
+          "Física": {
+            "t1": "Cinemática e leis de Newton",
+            "t2": "Trabalho e energia",
+            "t3": "Calor e temperatura"
+          },
+          "Química": {
+            "t1": "Estrutura atômica e ligações",
+            "t2": "Reações e estequiometria",
+            "t3": "Soluções e concentrações"
+          },
+          "Direito Administrativo": {
+            "t1": "Princípios administrativos",
+            "t2": "Atos e poderes administrativos",
+            "t3": "Responsabilidade do Estado"
+          },
+          "Direito Militar": {
+            "t1": "Legislação penal militar",
+            "t2": "Infrações e deveres militares"
+          },
+          "Redação": {
+            "t1": "Delimitação do tema e tese",
+            "t2": "Progressão dos argumentos",
+            "t3": "Coesão e revisão do texto"
+          }
+        },
+        "questoes": 60
+      }
+    },
+    "taf": {
+      "resumo": "Os editais de 2023 do CFP e do CFO adotaram os mesmos quatro índices. O primeiro dia reuniu abdominal, flexão de braços e corrida. A natação de 50 m ficou para o segundo dia. Use as marcas como metas de treino até a publicação de nova seleção.",
+      "observacao_dia": "Na flexão, os homens usaram mãos e pés. As mulheres também apoiaram os joelhos.",
+      "testes": [
+        {
+          "id": "pa_abd",
+          "nome": "Abdominal a 45° em 1 min",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 32,
+          "desc_m": "Mínimo de 32 repetições",
+          "unidade_f": "rep",
+          "tipo_f": "min",
+          "meta_f": 26,
+          "desc_f": "Mínimo de 26 repetições"
+        },
+        {
+          "id": "pa_solo",
+          "nome": "Flexão no solo",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 23,
+          "desc_m": "Mínimo de 23 repetições em 4 apoios",
+          "unidade_f": "rep",
+          "tipo_f": "min",
+          "meta_f": 17,
+          "desc_f": "Mínimo de 17 repetições em 6 apoios"
+        },
+        {
+          "id": "pa_corr",
+          "nome": "Corrida em 12 min",
+          "unidade_m": "m",
+          "tipo_m": "min",
+          "meta_m": 2200,
+          "desc_m": "Mínimo de 2.200 m",
+          "unidade_f": "m",
+          "tipo_f": "min",
+          "meta_f": 1800,
+          "desc_f": "Mínimo de 1.800 m"
+        },
+        {
+          "id": "pa_nat",
+          "nome": "Natação de 50 m",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 60,
+          "desc_m": "Até 1min00s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 65,
+          "desc_f": "Até 1min05s"
+        }
+      ]
+    },
+    "enxoval": "O enxoval do CFP do Pará de 2023 indicava toalhas vermelhas para banho e rosto. Se o material de piscina for exigido novamente, confira a vedação dos óculos e o ajuste da touca antes da apresentação."
+  },
+  "PB": {
+    "referencia_url": "https://bombeiros.pb.gov.br/concursos/concursos-publicos/",
+    "referencia_label": "CBM-PB · concursos públicos e convocações",
+    "provas_anteriores": [
+      {
+        "ano": "2027",
+        "titulo": "Edital do CFO 2027 via ENEM 2026",
+        "banca": "CBM-PB e Inep",
+        "obs": "Confira os itens 18.3 e 20.4 para a média e o exame físico.",
+        "url": "https://bombeiros.pb.gov.br/wp-content/uploads/2026/11/EDITAL-CFO-2027.pdf"
+      },
+      {
+        "ano": "2023",
+        "titulo": "Edital de Soldado e índices específicos do CFSd de bombeiros",
+        "banca": "IBFC",
+        "obs": "O quadro dos bombeiros inclui natação.",
+        "url": "https://bombeiros.pb.gov.br/wp-content/uploads/2023/07/EDITAL-CFSD-2023.pdf"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado (CFSd)",
+        "vagas": "200 vagas para bombeiros no concurso conjunto de 2023, organizado pelo IBFC. São vagas históricas, separadas das do CFO 2027.",
+        "escolaridade": "Ensino médio completo ou equivalente, com certificado e histórico.",
+        "requisitos": "De 18 a 32 anos no ano da matrícula. Altura de 1,60 m para homens e 1,55 m para mulheres.",
+        "remuneracao": "Em 2023, bolsa de um salário mínimo mais auxílio-alimentação durante o curso e R$ 4.206,87 após a formação, antes dos adicionais.",
+        "estrutura_prova": "80 questões objetivas. O edital exigiu 40% em cada disciplina e 45 dos 90 pontos da prova. A redação de 15 a 30 linhas exigiu 5 de 10 pontos.",
+        "etapas": "Exames psicológico, de saúde e de aptidão física. Consulte a tabela específica de bombeiros do item 14.",
+        "enxoval_nota_cargo": "O CFSd de 2023 pediu short ou calção, camiseta e tênis para as provas em terra e sunga ou maiô para os 50 m. Confira separadamente o uniforme de apresentação ao curso.",
+        "disciplinas": {
+          "Português": {
+            "t1": "Interpretação e inferência",
+            "t2": "Coesão e pontuação",
+            "t3": "Concordância e regência"
+          },
+          "Raciocínio Lógico": {
+            "t1": "Proposições e equivalências",
+            "t2": "Sequências e problemas de lógica"
+          },
+          "Geografia e História da Paraíba": {
+            "t1": "Formação histórica do estado",
+            "t2": "Território e economia da Paraíba"
+          },
+          "Inglês ou Espanhol": {
+            "t1": "Interpretação de texto",
+            "t2": "Vocabulário em contexto"
+          },
+          "Informática": {
+            "t1": "Sistemas operacionais",
+            "t2": "Edição de textos e planilhas",
+            "t3": "Navegação e correio eletrônico"
+          },
+          "Noções de Direito e Sociologia": {
+            "t1": "Direitos fundamentais",
+            "t2": "Cidadania e relações sociais"
+          },
+          "Redação": {
+            "t1": "Delimitação do tema e tese",
+            "t2": "Progressão dos argumentos",
+            "t3": "Coesão e revisão do texto"
+          }
+        },
+        "questoes": 80
+      },
+      "oficial": {
+        "nome": "Oficial · CFO 2027 via ENEM 2026",
+        "vagas": "20 vagas, sendo 16 de ampla concorrência e 4 reservadas à população negra. O Inep aplica o ENEM e o CBM-PB faz a classificação.",
+        "escolaridade": "Curso superior reconhecido pelo MEC, com conclusão comprovada na pré-matrícula. A nota do ENEM não substitui o diploma.",
+        "requisitos": "Para candidatos civis, de 18 a 32 anos até 31/12/2027, inclusive. Altura de 1,60 m para homens e 1,55 m para mulheres. O capítulo de requisitos detalha as regras específicas por categoria.",
+        "remuneracao": "Valores de referência de maio de 2026, com auxílio-alimentação. Cadete recebe R$ 3.669,03 no 1º ano, R$ 4.022,39 no 2º e R$ 4.446,25 no 3º. A previsão é de R$ 9.300,14 para Aspirante e R$ 11.142,96 para 2º Tenente.",
+        "estrutura_prova": "O CBM-PB soma as quatro notas de área e a redação do ENEM 2026 e divide por cinco. A média fica com duas casas decimais, sem arredondar. Só entram na classificação as inscrições homologadas.",
+        "etapas": "Exames complementares de saúde, aptidão física e avaliação psicológica. Há avaliação social e, para a reserva de vagas, heteroidentificação. O curso começa após a homologação e a convocação.",
+        "enxoval_nota_cargo": "Para os 100 m do CFO 2027, o item 20.4.4.2 exige sunga ou maiô, touca e óculos de natação. Aguarde a lista da ABMAP para comprar uniforme e roupa de cama.",
+        "disciplinas": {
+          "Linguagens, Códigos e suas Tecnologias": {
+            "t1": "Leitura e interpretação de gêneros textuais",
+            "t2": "Língua estrangeira e manifestações culturais"
+          },
+          "Ciências Humanas e suas Tecnologias": {
+            "t1": "História e geografia",
+            "t2": "Filosofia e sociologia"
+          },
+          "Ciências da Natureza e suas Tecnologias": {
+            "t1": "Biologia",
+            "t2": "Física",
+            "t3": "Química"
+          },
+          "Matemática e suas Tecnologias": {
+            "t1": "Geometria e proporcionalidade",
+            "t2": "Gráficos e estatística"
+          },
+          "Redação": {
+            "t1": "Delimitação do tema e tese",
+            "t2": "Progressão dos argumentos",
+            "t3": "Coesão e revisão do texto"
+          }
+        },
+        "questoes": 180
+      }
+    },
+    "taf": {
+      "resumo": "O CFO 2027 exige aprovação nas cinco provas. No primeiro dia ocorrem os 50 m, o remador e a natação. No segundo, barra e corrida de 1.600 m. Há uma tentativa na resistência e até duas nas demais provas. Para Soldado, use as linhas do CFSd de 2023 apenas como metas de treino.",
+      "observacao_dia": "A distância na piscina dobra de 50 m no CFSd de 2023 para 100 m no CFO 2027. Selecione o cargo para consultar as respectivas metas.",
+      "testes": [
+        {
+          "id": "sd_barra",
+          "nome": "Soldado · Barra fixa",
+          "cargo": "praca",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 7,
+          "desc_m": "Mínimo de 7 repetições",
+          "unidade_f": "s",
+          "tipo_f": "min",
+          "meta_f": 15,
+          "desc_f": "Mínimo de 15 s em suspensão"
+        },
+        {
+          "id": "sd_vel",
+          "nome": "Soldado · Corrida de 100 m",
+          "cargo": "praca",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 15,
+          "desc_m": "Até 15 s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 17,
+          "desc_f": "Até 17 s"
+        },
+        {
+          "id": "sd_corr",
+          "nome": "Soldado · Corrida de 2.400 m",
+          "cargo": "praca",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 720,
+          "desc_m": "Até 12min00s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 840,
+          "desc_f": "Até 14min00s"
+        },
+        {
+          "id": "sd_abd",
+          "nome": "Soldado · Abdominal em 1 min",
+          "cargo": "praca",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 35,
+          "desc_m": "Mínimo de 35 repetições",
+          "unidade_f": "rep",
+          "tipo_f": "min",
+          "meta_f": 30,
+          "desc_f": "Mínimo de 30 repetições"
+        },
+        {
+          "id": "sd_nat",
+          "nome": "Soldado · Natação de 50 m",
+          "cargo": "praca",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 60,
+          "desc_m": "Até 1min00s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 70,
+          "desc_f": "Até 1min10s"
+        },
+        {
+          "id": "of_vel",
+          "nome": "Oficial · Corrida de 50 m",
+          "cargo": "oficial",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 9,
+          "desc_m": "Até 9 s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 10,
+          "desc_f": "Até 10 s"
+        },
+        {
+          "id": "of_abd",
+          "nome": "Oficial · Remador em 1 min",
+          "cargo": "oficial",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 40,
+          "desc_m": "Mínimo de 40 repetições",
+          "unidade_f": "rep",
+          "tipo_f": "min",
+          "meta_f": 35,
+          "desc_f": "Mínimo de 35 repetições"
+        },
+        {
+          "id": "of_nat",
+          "nome": "Oficial · Natação de 100 m",
+          "cargo": "oficial",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 130,
+          "desc_m": "Até 2min10s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 140,
+          "desc_f": "Até 2min20s"
+        },
+        {
+          "id": "of_barra",
+          "nome": "Oficial · Barra fixa",
+          "cargo": "oficial",
+          "unidade_m": "rep",
+          "tipo_m": "min",
+          "meta_m": 7,
+          "desc_m": "Mínimo de 7 repetições",
+          "unidade_f": "s",
+          "tipo_f": "min",
+          "meta_f": 15,
+          "desc_f": "Mínimo de 15 s em suspensão"
+        },
+        {
+          "id": "of_corr",
+          "nome": "Oficial · Corrida de 1.600 m",
+          "cargo": "oficial",
+          "unidade_m": "s",
+          "tipo_m": "max",
+          "meta_m": 460,
+          "desc_m": "Até 7min40s",
+          "unidade_f": "s",
+          "tipo_f": "max",
+          "meta_f": 540,
+          "desc_f": "Até 9min00s"
+        }
+      ]
+    },
+    "enxoval": "Na Paraíba, separe os itens do exame físico dos materiais de matrícula. Os óculos e a touca são obrigatórios na prova do CFO 2027. Para Soldado, confira o comunicado do CFSd antes de usar a lista da academia de oficiais."
   }
 }
