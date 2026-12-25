@@ -21,6 +21,7 @@
   <script src="../analytics.js" defer></script>
   <meta name="google-adsense-account" content="ca-pub-6024278761320561">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6024278761320561" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../alertas.css">
 </head>
 <body>
   <!-- MOBILE TOPBAR -->
@@ -272,26 +273,6 @@
       </div>
       <div id="simKitStrip" class="no-print" style="margin:0 0 12px;padding:8px 12px;border-radius:8px;background:rgba(251,191,36,0.08);border:1px solid rgba(251,191,36,0.28);font-size:0.86rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;"></div>
       <div id="simAviso" class="card" style="border-left:4px solid var(--red);display:none;"></div>
-      <section class="card sim-optin no-print" aria-labelledby="sim-optin-titulo">
-        <h2 id="sim-optin-titulo">Receba alertas gratuitos do seu CBM</h2>
-        <p>Receba por e-mail avisos sobre editais e retificações do estado que você escolher.</p>
-        <form class="optin-form" id="simOptinForm" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital via Simulado" />
-          <input type="hidden" name="_captcha" value="false" />
-          <div class="sim-optin-fields">
-            <label for="simOptinEmail">E-mail
-              <input type="email" name="email" id="simOptinEmail" autocomplete="email" required />
-            </label>
-            <label for="simOptinUf">Estado
-              <select name="uf_cargo" id="simOptinUf" required>
-                <option value="">Carregando estados…</option>
-              </select>
-            </label>
-            <button type="submit" class="btn btn-gold btn-sm">Quero avisos grátis</button>
-          </div>
-          <p id="simOptinMsg" role="status"></p>
-        </form>
-      </section>
       <div class="card" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:12px 14px;">
         <div class="filter-controls" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
           <select id="filtroSimDisc" style="min-width:190px;"><option value="">Todas as Matérias (Prova Completa)</option></select>
@@ -305,6 +286,7 @@
       </div>
       <div id="simLista"></div>
       <div id="simKitPosResultado" class="card no-print" style="margin-top:16px;border:1px solid rgba(251,191,36,0.45);background:linear-gradient(135deg,rgba(127,29,29,0.28),rgba(30,41,59,0.85));"></div>
+      <section id="simOptin" class="no-print"></section>
       <div id="vitrineSimulado"></div>
       <div class="ad-slot" data-ad-slot="simulado-gratis-resultado">
         <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6024278761320561" data-ad-slot="1544688244" data-ad-format="auto" data-full-width-responsive="true"></ins>
@@ -556,7 +538,7 @@
     </div>
   </aside>
 
-  <script src="../avisos-edital.js"></script>
+  <script src="../avisos-edital.js?v=3"></script>
   <script>
     const params = new URLSearchParams(location.search);
     const requestedUf = (params.get('uf') || 'AL').toUpperCase();
@@ -1243,13 +1225,13 @@
     }
 
     function renderSimulado() {
-      const ufLow = currentState.uf.toLowerCase();
-      const temKit = Boolean(kiwifyData?.[currentState.uf]?.url_kit);
+      const checkout = kiwifyData?.[currentState.uf]?.url_kit;
+      const temKit = Boolean(checkout);
       const strip = document.getElementById('simKitStrip');
       const posCard = document.getElementById('simKitPosResultado');
       if (strip) {
         strip.innerHTML = temKit
-          ? `<span>📘 Prefere imprimir e treinar offline com gabarito comentado?</span><a href="../kit-cbm-${ufLow}/" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="pagina_venda" style="color:#fde68a;font-weight:800;text-decoration:none;">Ver Kit ${currentState.sigla} (R$ 47) →</a>`
+          ? `<span>📘 Prefere imprimir 6 simulados e treinar offline com gabarito comentado?</span><a href="${checkout}" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="kiwify" style="color:#fde68a;font-weight:800;text-decoration:none;">Ver Kit ${currentState.sigla} (R$ 47) →</a>`
           : `<span>🏋️ Treinando para o ${currentState.sigla}? Garanta o preparo físico junto com o estudo:</span><a href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda" style="color:#fde68a;font-weight:800;text-decoration:none;">Protocolo TAF 12 Semanas (R$ 19,90) →</a>`;
       }
       if (posCard) {
@@ -1257,20 +1239,11 @@
           ? `<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
               <div>
                 <h3 style="margin:0 0 4px;color:#fde68a;">📘 Gostou do treino? Leve o Kit Completo ${currentState.sigla} em PDF</h3>
-                <p style="margin:0;font-size:0.9rem;color:#e2e8f0;">Simulados completos no padrão da banca, gabarito comentado, edital verticalizado, mapas mentais e redações modelo · Garantia de 7 dias via Kiwify.</p>
+                <p style="margin:0;font-size:0.9rem;color:#e2e8f0;">6 simulados completos no padrão da banca, gabarito comentado, edital verticalizado, mapas mentais e redações modelo · Garantia de 7 dias via Kiwify.</p>
               </div>
-              <a class="btn btn-gold" href="../kit-cbm-${ufLow}/" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="pagina_venda" style="white-space:nowrap;">Ver Kit ${currentState.sigla} · R$ 47 →</a>
+              <a class="btn btn-gold" href="${checkout}" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="kiwify" style="white-space:nowrap;">Ver Kit ${currentState.sigla} · R$ 47 →</a>
             </div>`
-          : `<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
-              <div>
-                <h3 style="margin:0 0 4px;color:#fde68a;">📘 Quer o Kit de Simulados em PDF do ${currentState.sigla}?</h3>
-                <p style="margin:0;font-size:0.9rem;color:#e2e8f0;">Ative o aviso gratuito acima para receber em primeira mão o lançamento do Kit ${currentState.sigla} — ou já comece seu treino físico hoje.</p>
-              </div>
-              <div style="display:flex;gap:8px;flex-wrap:wrap;">
-                <a class="btn btn-outline btn-sm" href="#simOptinEmail">Avisar quando lançar</a>
-                <a class="btn btn-gold btn-sm" href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">Protocolo TAF · R$ 19,90 →</a>
-              </div>
-            </div>`;
+          : '';
       }
       const isCebraspe = currentState.uf === 'AL';
       const targetSize = getTargetExamSize();
@@ -1980,26 +1953,19 @@
       document.getElementById('kitTitulo').textContent = `Materiais de preparação — ${currentState.sigla}`;
       if (!mat) {
         navCta.style.display = 'none';
-        grid.innerHTML = `<div class="card"><h3>Material em preparação para ${currentState.sigla}</h3><p style="color:var(--muted);margin-top:6px;">Cadastre seu e-mail na barra lateral para ser avisado assim que o Kit PDF completo deste estado for liberado.</p></div>`;
+        grid.textContent = 'Não foi possível carregar os materiais. Recarregue a página.';
         return;
       }
-      const kitSpecs = {
-        AL: '3 Simulados Completos Cebraspe (120 itens Certo/Errado cada = 360 itens inéditos comentados) + Edital Soldado/Oficial + 3 Folhas de Gabarito + TAF & Enxoval.',
-        PR: '3 Simulados Completos padrão IBFC/AOCP (60 questões cada = 180 questões inéditas comentadas — certas e erradas) + ECA/Geo-PR + ECAFI 2 dias.',
-        BA: '3 Simulados Completos padrão FCC/UNEB (60 questões cada = 180 questões inéditas comentadas — certas e erradas) + Igualdade Racial BA + TAF/THE.',
-        ES: '3 Simulados Completos padrão IDECAN (80 questões cada = 240 questões inéditas comentadas — certas e erradas) + TAF Mar 200m + Edital Soldado/Oficial.',
-        PE: '3 simulados de 60 questões com gabarito comentado, edital verticalizado e modelos de redação.'
-      };
-      navCta.textContent = `📘 Kit 3 Simulados (${mat.preco_kit})`;
+      navCta.textContent = `📘 Kit 6 Simulados (${mat.preco_kit})`;
 
       const c1 = el('div', 'card');
       c1.style.borderColor = 'rgba(245,158,11,0.6)';
       c1.innerHTML = `
-        <span class="pill pill-gold">3 SIMULADOS COMPLETOS · PADRÃO DA BANCA</span>
+        <span class="pill pill-gold">6 SIMULADOS COMPLETOS · PADRÃO DA BANCA</span>
         <h2 style="margin:10px 0 6px;color:#fff;">${mat.titulo_kit}</h2>
-        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">${kitSpecs[currentState.uf] || '3 Simulados completos em PDF no padrão oficial da banca com comentários detalhados de certas e erradas.'}</p>
+        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">6 simulados completos em PDF com gabarito comentado e folha de desempenho.</p>
         <div style="font-size:1.7rem;font-weight:900;color:var(--gold);margin-bottom:14px;">${mat.preco_kit}</div>
-        <a class="btn btn-gold" style="width:100%;" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-destination="kiwify" data-event="clique_kiwify" data-uf="${currentState.uf}">Garantir Kit 3 Simulados via Kiwify ↗</a>
+        <a class="btn btn-gold" style="width:100%;" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-destination="kiwify" data-event="clique_kiwify" data-uf="${currentState.uf}">Garantir Kit 6 Simulados via Kiwify ↗</a>
       `;
 
       grid.append(c1);
@@ -2023,7 +1989,7 @@
       }
       localStorage.setItem('norteia_optin_ok', JSON.stringify({ email, origem, uf }));
     });
-    configurarAvisosEdital('simOptinForm', 'simOptinMsg');
+
 
     const UF_COORDS = {
       AC:[-9.97,-67.81], AL:[-9.66,-35.73], AP:[0.03,-51.07], AM:[-3.11,-60.02], BA:[-12.97,-38.50],
@@ -2116,6 +2082,12 @@
             tiers.append(row);
           });
 
+          // As lojas bloqueiam imagens externas na vitrine de Redação.
+          if (targetId === 'vitrineRedacao') {
+            card.append(top, tiers);
+            grid.append(card);
+            return;
+          }
           const img = el('img');
           img.src = it.img === 'https://img.olx.com.br/images/26/261675733824141.jpg'
             ? '../img/enxoval/bizu_caderno_erros.svg' : it.img;
@@ -2138,7 +2110,7 @@
       if (mat) {
         simCta = el('div');
         simCta.style.cssText = 'margin:10px 0 4px;padding:10px 12px;border-radius:10px;background:var(--gold-soft);border:1px solid rgba(245,158,11,0.45);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;';
-        simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 3 Simulados Completos no padrão da banca + modelos de redação?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}" data-destination="kiwify">Garantir Kit PDF ↗</a>`;
+        simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 6 Simulados Completos no padrão da banca + modelos de redação?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}" data-destination="kiwify">Garantir Kit PDF ↗</a>`;
       }
       mountBox('vitrineSimulado', vitrinesCtx.simulado, 4, simCta);
     }
@@ -2199,6 +2171,7 @@
           #sc-home [role=status], #sc-home strong {color:#fcd68f}
           .sc-options {display:flex;gap:7px;flex-wrap:wrap}
           #sc-home a {display:block;color:inherit;text-decoration:none;border-top:1px solid var(--border);padding:10px 0}
+          #sc-quiz a {background:#dc2626;color:white;padding:12px;border-radius:8px;text-align:center;font-weight:700;margin-top:10px}
           #sc-home a:hover {text-decoration:underline}
           #sc-home strong {display:block}
           #sc-home aside {border-left:3px solid var(--gold);padding-left:12px;margin-top:10px}
@@ -2257,6 +2230,9 @@
       }
 
       const moodKey = `norteia_${uf}_humor`;
+      hero.insertAdjacentHTML('afterend', '<section id="inicioOptin" class="no-print"></section>');
+      montarAlerta('inicioOptin', uf);
+
       function mission(key) {
         const [, task, view] = moods[key];
         document.querySelectorAll('#sc-home [data-mood]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mood === key));
@@ -2286,6 +2262,17 @@
           clearInterval(interval);
           const result = index === 2 ? 'Acertou!' : index < 0 ? 'Tempo esgotado.' : 'Quase!';
           choices(quiz, result + ' A resposta é 24. Para calcular 15% de 160, some 10% (16) e 5% (8).', ['Tentar de novo'], challenge);
+          const checkout = kiwifyData?.[uf]?.url_kit;
+          if (!checkout) return;
+          const copy = document.createElement('p');
+          copy.textContent = index === 2
+            ? 'Mandou bem. No Kit são 6 simulados completos nesse padrão, com folha de desempenho pra ver onde reprovaria hoje.'
+            : 'Essa derruba muita gente. É esse tipo de pegadinha que os 6 simulados treinam.';
+          const link = document.createElement('a');
+          link.href = checkout;
+          link.rel = 'sponsored';
+          link.textContent = index === 2 ? `Ver o Kit CBM-${uf} · R$ 47` : 'Treinar com o Kit · R$ 47';
+          quiz.append(copy, link);
         }
         choices(quiz, 'Uma turma tem 160 alunos. Se 15% faltaram, quantos alunos faltaram?', ['16','20','24','32','40'], finish);
         quiz.prepend(timer);
@@ -2347,12 +2334,7 @@
       currentState = states.find(s => s.uf === requestedUf) || states.find(s => s.uf === 'AL');
       const cargoInicial = params.get('cargo') || localStorage.getItem(`norteia_cargo_${currentState.uf}`);
       currentCargo = cargoInicial === 'oficial' ? 'oficial' : 'praca';
-      const simOptinUf = document.getElementById('simOptinUf');
-      const opcoesUf = [...states]
-        .sort((a, b) => a.estado.localeCompare(b.estado, 'pt-BR'))
-        .map(({ estado, uf }) => new Option(`${estado} (${uf})`, uf, uf === currentState.uf));
-      simOptinUf.replaceChildren(...opcoesUf);
-      simOptinUf.value = currentState.uf;
+      montarAlerta('simOptin', currentState.uf);
       document.getElementById('btnSimuladoGratis').dataset.uf = currentState.uf;
       portalData = portais[currentState.uf] || null;
       fallbackEdital = editais[currentState.uf] || editais.BASE;

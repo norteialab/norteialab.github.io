@@ -1,0 +1,18 @@
+.alerta-cbm {
+  background:#131d31; border:1px solid #243454; border-radius:14px;
+  padding:clamp(16px,3vw,24px); margin:16px 0; color:#fff; color-scheme:dark;
+}
+.alerta-cbm h2 { font-size:1.25rem; margin:0; color:#fff; }
+.alerta-cbm p, .alerta-cbm small { display:block; margin:6px 0 0; color:#cbd5e1; line-height:1.5; }
+.alerta-cbm p:empty { display:none; }
+.alerta-cbm form { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 8px; }
+.alerta-cbm :is(input,select,button) {
+  min-width:0; min-height:46px; padding:10px 12px; font:inherit; font-size:1rem;
+  background:#091225; color:white; border:1px solid #516684; border-radius:8px;
+}
+.alerta-cbm input { flex:1 1 145px; }
+.alerta-cbm input::placeholder { color:#b8c6da; }
+.alerta-cbm select { width:78px; }
+.alerta-cbm button { cursor:pointer; font-weight:700; background:#dc2626; border:none; flex:1 0 auto; }
+.alerta-cbm button:hover { background:#b91c1c; }
+.alerta-cbm :focus-visible { outline:3px solid #ffd27b; outline-offset:2px; }

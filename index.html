@@ -49,38 +49,18 @@
     #vitrine-grid .merchant[aria-disabled=true] { color: var(--muted); border-color: var(--line); }
     .vitrine-mais { display: flex; justify-content: center; margin-top: 1rem; }
     .alertas-topo { background: var(--surface); border-bottom: 1px solid var(--line); padding-block: 1rem; }
-    .alertas-topo form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; margin-top: .5rem; }
-    .alertas-topo :is(input[type=email], select) {
-      width: 100%;
-      min-width: 0;
-      min-height: 44px;
-      padding: .5rem .75rem;
-      font: inherit;
-      color: var(--text);
-      background: var(--bg);
-      border: 1px solid #545e51;
-      border-radius: 2px;
-    }
-    .alertas-topo button { grid-column: 1 / -1; }
-    .alertas-topo [role=status] { font-size: .875rem; font-weight: 700; }
-    .alertas-topo [role=status]:not(:empty) { margin-top: .5rem; }
-    @media (min-width: 42rem) {
-      .alertas-topo form { grid-template-columns: minmax(0, 20rem) auto auto; justify-content: start; }
-      .alertas-topo button { grid-column: auto; }
-    }
   </style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="./analytics.js" defer></script>
   <meta name="google-adsense-account" content="ca-pub-6024278761320561">
-<!-- MailerLite Universal -->
-<script>
-    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
-    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
-    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-    ml('account', '2887005');
-</script>
-<!-- End MailerLite Universal -->
+
+  <link rel="stylesheet" href="alertas.css">
+<style>
+    button.metric { cursor:pointer; color:inherit; align-items:stretch; }
+    .metric span { color:var(--muted); font-size:.9rem; }
+    button.metric:is(:hover,:focus-visible) { outline:2px solid var(--accent); }
+    [data-group], #resultado { scroll-margin-top:6rem; }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -104,19 +84,17 @@
         <a class="action" href="#alertas-topo" data-event="navegacao" data-uf="BR" data-destination="alertas">Receber alertas grátis</a>
       </div>
       <p class="hero-motto">PREPARO DIÁRIO • FOCO NA MISSÃO • RUMO A 2027</p>
-      <dl class="metrics">
-        <div class="metric"><dt>Editais publicados</dt><dd><strong data-count="edital_publicado">4</strong></dd></div>
-        <div class="metric"><dt>Autorizados / comissão</dt><dd><strong data-count="autorizado_comissao">5</strong></dd></div>
-        <div class="metric"><dt>Fase TAF e etapas seguintes</dt><dd><strong data-count="prova_feita_taf">6</strong></dd></div>
-        <div class="metric"><dt>Total de UFs monitoradas</dt><dd><strong data-count="total">27</strong></dd></div>
-      </dl>
+      <div class="metrics">
+        <button class="metric" type="button" disabled><span>Editais publicados</span><strong data-count="edital_publicado">4</strong></button>
+        <button class="metric" type="button" disabled><span>Autorizados / comissão</span><strong data-count="autorizado_comissao">5</strong></button>
+        <button class="metric" type="button" disabled><span>Fase TAF e etapas seguintes</span><strong data-count="prova_feita_taf">6</strong></button>
+        <button class="metric" type="button" disabled><span>Total de UFs monitoradas</span><strong data-count="total">27</strong></button>
+      </div>
     </div>
   </section>
   <section id="alertas-topo" class="alertas-topo" aria-label="Alertas grátis por estado">
     <div class="wrap">
-      <p id="topOptinDescricao" class="muted">Avisamos só quando sair banca, edital, retificação ou simulado do seu estado. Sem spam.</p>
-      <div class="ml-embedded" data-form="cN1NSC"></div>
-      <p id="topOptinMsg" role="status"></p>
+      <div id="topOptin"></div>
     </div>
   </section>
   <main class="wrap">
@@ -150,56 +128,56 @@
           <h3>Kit completo CBM-AL</h3>
           <span class="kit-destaque">MAIS PROCURADO</span>
           <ul>
-            <li>3 simulados Cebraspe de 120 itens cada (360 itens)</li>
+            <li>6 simulados completos no padrão da banca</li>
             <li>Gabarito comentado</li>
             <li>Edital verticalizado e mapas mentais ilustrados</li>
             <li>Temas e modelos de redação</li>
             <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
           </ul>
-          <a class="action" href="./kit-cbm-al/" data-event="clique_card_kit" data-uf="AL" data-destination="pagina_venda">Ver kit CBM-AL · R$ 47</a>
+          <a class="action" href="https://pay.kiwify.com.br/rMceUGe" rel="sponsored" data-event="clique_card_kit" data-uf="AL" data-destination="kiwify">Ver kit CBM-AL · R$ 47</a>
         </article>
         <article class="product panel-box">
           <h3>Kit completo CBM-PR</h3>
           <ul>
-            <li>3 simulados no padrão IBFC/AOCP de 60 questões cada (180 questões)</li>
+            <li>6 simulados completos no padrão da banca</li>
             <li>Gabarito comentado</li>
             <li>Edital verticalizado e mapas mentais ilustrados</li>
             <li>Temas e modelos de redação</li>
             <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
           </ul>
-          <a class="action" href="./kit-cbm-pr/" data-event="clique_card_kit" data-uf="PR" data-destination="pagina_venda">Ver guia CBM-PR · R$ 47</a>
+          <a class="action" href="https://pay.kiwify.com.br/P9gcIxP" rel="sponsored" data-event="clique_card_kit" data-uf="PR" data-destination="kiwify">Ver guia CBM-PR · R$ 47</a>
         </article>
         <article class="product panel-box">
           <h3>Kit completo CBM-BA</h3>
           <ul>
-            <li>3 simulados no padrão FCC/UNEB de 60 questões cada (180 questões)</li>
+            <li>6 simulados completos no padrão da banca</li>
             <li>Gabarito comentado</li>
             <li>Edital verticalizado e mapas mentais ilustrados</li>
             <li>Temas e modelos de redação</li>
             <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
           </ul>
-          <a class="action" href="./kit-cbm-ba/" data-event="clique_card_kit" data-uf="BA" data-destination="pagina_venda">Ver guia CBM-BA · R$ 47</a>
+          <a class="action" href="https://pay.kiwify.com.br/sMCjaav" rel="sponsored" data-event="clique_card_kit" data-uf="BA" data-destination="kiwify">Ver guia CBM-BA · R$ 47</a>
         </article>
         <article class="product panel-box">
           <h3>Kit completo CBM-ES</h3>
           <ul>
-            <li>3 simulados IDECAN de 80 questões cada (240 questões)</li>
+            <li>6 simulados completos no padrão da banca</li>
             <li>Gabarito comentado</li>
             <li>Edital verticalizado e mapas mentais ilustrados</li>
             <li>Temas e modelos de redação</li>
             <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
           </ul>
-          <a class="action" href="./kit-cbm-es/" data-event="clique_card_kit" data-uf="ES" data-destination="pagina_venda">Ver guia CBM-ES · R$ 47</a>
+          <a class="action" href="https://pay.kiwify.com.br/MUQLHpE" rel="sponsored" data-event="clique_card_kit" data-uf="ES" data-destination="kiwify">Ver guia CBM-ES · R$ 47</a>
         </article>
         <article class="product panel-box">
           <h3>Kit completo CBM-PE 2027</h3>
           <ul>
-            <li>3 simulados completos de 60 questões (180 questões comentadas no padrão da banca)</li>
+            <li>6 simulados completos no padrão da banca</li>
             <li>Edital verticalizado e mapas mentais ilustrados</li>
             <li>Temas e modelos de redação</li>
             <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
           </ul>
-          <a class="action" href="./kit-cbm-pe/" data-event="clique_card_kit" data-uf="PE" data-destination="pagina_venda">Ver kit CBM-PE · R$ 47</a>
+          <a class="action" href="https://pay.kiwify.com.br/QK5oruR" rel="sponsored" data-event="clique_card_kit" data-uf="PE" data-destination="kiwify">Ver kit CBM-PE · R$ 47</a>
         </article>
         <article class="product panel-box">
           <h3>Protocolo TAF Nacional</h3>
@@ -266,7 +244,7 @@
     </article>
   </template>
 
-  <script src="./avisos-edital.js"></script>
+  <script src="./avisos-edital.js?v=3"></script>
   <script>
     const search = document.querySelector('#busca');
     const results = document.querySelector('#resultado');
@@ -293,9 +271,11 @@
 
     function applyFilters() {
       const term = normalize(search.value);
+      const exact = indexedCards.find(({state}) => normalize(state.uf) === term.replace(/^cbm/, ''));
+      document.querySelector('#kits').hidden = Boolean(term || region);
       let count = 0;
       for (const { card, state, terms } of indexedCards) {
-        const visible = (!region || state.regiao === region) && terms.some((text) => text.includes(term));
+        const visible = exact ? state === exact.state : (!region || state.regiao === region) && terms.some((text) => text.includes(term));
         card.hidden = !visible;
         count += Number(visible);
       }
@@ -358,6 +338,18 @@
         indexedCards.push(...entries.map((state) => mountCard(state, section)));
       }
       document.querySelector('[data-count="total"]').textContent = states.length;
+      for (const button of document.querySelectorAll('.metric')) {
+        button.disabled = false;
+        button.onclick = () => {
+          search.value = '';
+          chips[0].click();
+          const group = button.querySelector('strong').dataset.count;
+          const target = group === 'total' ? results : document.querySelector(`[data-group="${group}"]`);
+          target.tabIndex = -1;
+          target.focus({preventScroll:true});
+          target.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+        };
+      }
       search.disabled = false;
       search.addEventListener('input', applyFilters);
       for (const chip of chips) {
@@ -511,13 +503,7 @@
 
     loadVitrine().catch(() => {});
 
-    function registrarOptinHome({ uf_cargo, origem }) {
-      if (typeof gtag === 'function') {
-        gtag('event', 'lead_optin', { uf: uf_cargo, origem_self_attribution: origem, local: 'home_radar' });
-      }
-    }
-
-    if (document.getElementById('topOptinForm')) configurarAvisosEdital('topOptinForm', 'topOptinMsg', registrarOptinHome);
+    montarAlerta('topOptin');
   </script>
 </body>
 </html>

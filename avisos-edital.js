@@ -41,6 +41,10 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
       });
       if (!response.ok) throw new Error('Falha no envio');
       const result = await response.json();
+      if (/needs activation/i.test(result.message)) {
+        exibirMensagem('Cadastro temporariamente indisponível. Tente novamente mais tarde.', true);
+        return;
+      }
       if (result.success !== true && result.success !== 'true') {
         throw new Error('Cadastro não confirmado');
       }
@@ -62,4 +66,26 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
     msg.append(' ', link);
     aoConfirmar?.(dados);
   });
+}
+
+function montarAlerta(id, uf = '') {
+  const bloco = document.getElementById(id);
+  bloco.classList.add('alerta-cbm');
+  bloco.innerHTML = `
+    <h2>Alerta grátis do seu estado</h2>
+    <p>Edital, banca, retificação e simulado novo do seu CBM — direto no seu e-mail. Sem spam.</p>
+    <form id="${id}Form" method="post" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="Alerta estadual NorteiaLab">
+      <input type="email" name="email" placeholder="Seu e-mail" aria-label="Seu e-mail" autocomplete="email" required>
+      <select name="uf_cargo" aria-label="Estado" required><option value="">UF</option></select>
+      <button type="submit">Quero receber alertas</button>
+    </form>
+    <small>Grátis. Cancele quando quiser.</small>
+    <p id="${id}Msg" role="status"></p>`;
+  const select = bloco.querySelector('select');
+  for (const sigla of 'AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO'.split(' ')) {
+    select.add(new Option(sigla, sigla, uf === sigla, uf === sigla));
+  }
+  configurarAvisosEdital(id + 'Form', id + 'Msg');
 }

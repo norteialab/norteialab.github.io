@@ -39,23 +39,9 @@
     }
     .estado-taf thead, .estado-taf tbody tr:nth-child(even) { background: var(--panel); }
     .estado-taf th:first-child { width: 30%; }
-    .estado-alertas form { display: flex; flex-wrap: wrap; gap: .5rem; scroll-margin-top: 1rem; }
     .estado-ofertas .kits-grid { margin-top: .8rem; }
     .estado-ofertas ul { margin-block: 0 .25rem; padding-inline-start: 1.25rem; font-size: .9rem; }
     .estado-ofertas li + li { margin-top: .2rem; }
-    .estado-alertas input[type=email] {
-      flex: 1 1 16rem;
-      min-width: 0;
-      min-height: 44px;
-      padding: .5rem .75rem;
-      font: inherit;
-      color: var(--text);
-      background: var(--bg);
-      border: 1px solid #545e51;
-      border-radius: 2px;
-    }
-    .estado-alertas [role=status] { font-size: .875rem; font-weight: 700; }
-    .estado-alertas [role=status]:empty { margin: 0; }
     .estado-rodape { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
     .vivo-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .85rem; margin-bottom: .65rem; font-size: .85rem; }
     .vivo-selo { display: inline-block; padding: .2rem .65rem; border-radius: 999px; background: #991b1b; color: #fff; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: .75rem; }
@@ -89,15 +75,8 @@
   <script src="../analytics.js" defer></script>
   <meta name="google-adsense-account" content="ca-pub-6024278761320561">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6024278761320561" crossorigin="anonymous"></script>
-<!-- MailerLite Universal -->
-<script>
-    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
-    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
-    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-    ml('account', '2887005');
-</script>
-<!-- End MailerLite Universal -->
+
+  <link rel="stylesheet" href="../alertas.css">
 </head>
 <body class="estado-com-oferta">
   <header class="site-header">
@@ -170,12 +149,7 @@
         <p id="bisuTexto" style="margin:.4rem 0 .85rem;">Crase antes de verbo, palavra masculina ou pronome de tratamento (exceto Senhora/Senhorita/Dona) é PROIBIDA.</p>
         <button type="button" class="action" id="btnOutroBisu">Ver outro bisu</button>
       </section>
-      <section class="estado-secao panel-box estado-alertas" aria-labelledby="alertas-titulo">
-        <h2 id="alertas-titulo">Receba Alertas Grátis do CBM-SP</h2>
-        <p id="alertas-descricao" class="muted">Receba por e-mail novidades sobre banca, edital, retificações e simulados. Avisaremos também quando o Kit PDF do CBM-SP for lançado.</p>
-        <div class="ml-embedded" data-form="cN1NSC"></div>
-        <p id="estadoOptinMsg" role="status"></p>
-      </section>
+      <section class="estado-secao" id="estadoOptin"></section>
       <section class="estado-secao" aria-labelledby="editais">
         <h2 id="editais">Editais e provas de referência</h2>
         <p><a href="https://www.ssp.sp.gov.br/noticia/61055">Comunicado oficial da seleção de Aluno-Soldado</a></p>
@@ -388,10 +362,10 @@
       <a class="oferta-link taf-sec" href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">TAF <span>R$ 19,90</span></a>
     </div>
   </aside>
-  <script src="../avisos-edital.js"></script>
+  <script src="../avisos-edital.js?v=3"></script>
   <script src="../template-vivo.js" defer></script>
   <script>
-    configurarAvisosEdital('estadoOptinForm', 'estadoOptinMsg');
+    montarAlerta('estadoOptin', 'SP');
   </script>
 </body>
 </html>

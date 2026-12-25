@@ -84,8 +84,9 @@
         card.querySelector('p').textContent = 'Banca de referência · ' + referencia;
         const url = kits[uf]?.url_kit;
         const kit = card.querySelector('.kit');
-        kit.href = url || '../#alertas-topo';
-        kit.textContent = url ? 'Comprar Kit · R$ 47' : 'Em breve / Receber aviso';
+        if (!url) throw new Error('Checkout indisponível');
+        kit.href = url;
+        kit.textContent = 'Kit com 6 simulados · R$ 47';
         kit.classList.toggle('aviso', !url);
         const portal = card.querySelector('.portal');
         portal.href = uf === 'PE' ? 'https://norteialab.github.io/simulado-cbm-pe-2027/' : `../cbm/?uf=${uf}`;
