@@ -2142,6 +2142,182 @@
       mountBox('vitrineSimulado', vitrinesCtx.simulado, 4, simCta);
     }
 
+    // Início Vivo CBM-SC
+    function renderInicioSC(state) {
+      const hero = document.querySelector('#view-inicio .hero-banner');
+      const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo' });
+      const day = Date.parse(today.format(new Date())) / 86400000;
+      const regional = day % 3 === 0;
+      const moods = {
+        focado: ['Focado', 'Resolva cinco questões e anote o motivo de cada erro.', 'simulado'],
+        ansioso: ['Ansioso', 'Escolha um único tópico do edital para estudar hoje.', 'edital'],
+        cansado: ['Cansado', regional ? 'Tá cansado hoje, né? Descansa — amanhã tu volta e dá um banho.' : 'Descanse hoje e deixe uma revisão curta planejada para amanhã.', 'cronograma'],
+        desanimado: ['Desanimado', 'Revise só dois cartões. Cada resposta já conta.', 'flashcards']
+      };
+      const tips = [
+        'Antes de responder, procure palavras como “exceto” e “incorreta” no enunciado.',
+        'Ao corrigir uma questão, explique por que a alternativa que você marcou estava errada.',
+        'Bisu pra dar um banho na prova: conheça os mínimos do seu edital.'
+      ];
+      const remaining = Date.parse(state.data_prova) / 86400000 - day;
+      const countdown = remaining > 0 ? (remaining === 1 ? 'Falta 1 dia' : 'Faltam ' + remaining + ' dias') + ' para a prova'
+        : remaining === 0 ? 'A prova é hoje' : 'Próxima prova sem data definida';
+
+      hero.classList.add('sc-hero');
+      hero.querySelector('h1').textContent = regional
+        ? 'E aí, futuro bombeiro, capaz que tu vai deixar pra amanhã, né?'
+        : 'Vamos treinar para o CBM-SC?';
+      hero.querySelector('p').textContent = countdown;
+      hero.querySelector('.hero-badge').textContent = 'CBM-SC · Santa Catarina';
+      hero.lastElementChild.insertAdjacentHTML('beforeend',
+        '<button class="btn btn-outline" type="button" onclick="goView(\'enxoval\')">🎒 Enxoval</button>');
+      hero.insertAdjacentHTML('afterbegin', `
+        <style>
+          #view-inicio .sc-hero {background:#02091a; padding-right:32%; isolation:isolate}
+          .sc-hero::before {content:"";position:absolute;inset:0;background:url('../img/mascote_oficial.png') center/340px no-repeat;opacity:.05;z-index:-1}
+          .sc-art {position:absolute;right:0;top:0;width:32%;height:100%;background:url('../img/mascote_oficial.png') center 70%/contain no-repeat;mask-image:linear-gradient(90deg,transparent,#000 20%,#000 90%,transparent)}
+          .sc-art img {position:absolute;width:24%;left:18%;top:19%;transform:rotate(-9deg);border-radius:3px}
+          #sc-home {font-size:.94rem;line-height:1.5}
+          #sc-home h2 {font-size:1.12rem;margin-bottom:8px}
+          #sc-home .sc-moods {display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+          #sc-home button {cursor:pointer;color:inherit;font:inherit;font-weight:600;border:1px solid #475065;background:var(--surface-2);padding:9px 12px;border-radius:10px}
+          #sc-home button:is(:hover,:focus-visible,[aria-pressed=true]) {border-color:var(--gold);color:#ffe29a;background:#38291b}
+          #sc-home .sc-moods button {padding:6px 0;display:flex;align-items:center;justify-content:center;gap:6px}
+          .sc-moods img {width:68px;border-radius:50%}
+          #sc-home [role=status], .sc-options {margin-top:12px}
+          #sc-home [role=status], #sc-home strong {color:#fcd68f}
+          .sc-options {display:flex;gap:7px;flex-wrap:wrap}
+          #sc-home a {display:block;color:inherit;text-decoration:none;border-top:1px solid var(--border);padding:10px 0}
+          #sc-home a:hover {text-decoration:underline}
+          #sc-home strong {display:block}
+          #sc-home aside {border-left:3px solid var(--gold);padding-left:12px;margin-top:10px}
+          @media(max-width:1080px){
+            #sc-home .sc-moods button {flex-direction:column;font-size:clamp(.65rem,2.9vw,.84rem)}
+            .sc-moods img {width:min(14vw,64px)}
+          }
+          @media(max-width:680px){
+            #view-inicio .sc-hero {padding:16px}
+            .sc-hero h1, .sc-hero p {width:63%}
+            .sc-art {width:40%;height:165px;top:22px}
+            .sc-hero .btn {flex:1 1 45%;white-space:normal;font-size:.76rem;padding:9px 4px}
+            #sc-home .card {padding:12px}
+            #sc-home .grid-2 {grid-template-columns:1fr;gap:0}
+          }
+        </style>
+        <div class="sc-art"><img src="./bandeira-sc.svg" alt="Bandeira de Santa Catarina"></div>`);
+      hero.insertAdjacentHTML('afterend', `
+        <div id="sc-home">
+          <section class="card">
+            <h2>Como você está se sentindo hoje?</h2>
+            <div class="sc-moods">${Object.entries(moods).map(([key,[label]]) =>
+              `<button type="button" data-mood="${key}" aria-pressed="false"><img alt="" src="../img/mascotes/mascote_${key}.jpg">${label}</button>`).join('')}</div>
+            <div role="status" id="sc-mission">Escolha um mascote para receber sua missão do dia.</div>
+          </section>
+          <div class="grid-2">
+            <section class="card">
+              <h2>Desafio de 10 segundos</h2>
+              <p>Estilo IDIB · CBM-SC</p>
+              <div id="sc-quiz" aria-live="polite"></div>
+            </section>
+            <section class="card">
+              <h2>Diagnóstico em 3 cliques</h2>
+              <div id="sc-plan" aria-live="polite"></div>
+            </section>
+          </div>
+          <section class="card">
+            <h2>Últimas notícias · Santa Catarina</h2>
+            <div id="sc-news"></div>
+            <aside><strong>Bisu do dia</strong>${regional ? tips[2] : tips[day % 2]}</aside>
+          </section>
+        </div>`);
+
+      function choices(box, prompt, options, select) {
+        box.replaceChildren(prompt);
+        const row = document.createElement('div');
+        row.className = 'sc-options';
+        options.forEach((label, index) => {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.textContent = label;
+          button.onclick = () => select(index);
+          row.append(button);
+        });
+        box.append(row);
+      }
+
+      const moodKey = 'norteia_SC_humor';
+      function mission(key) {
+        const [, task, view] = moods[key];
+        document.querySelectorAll('#sc-home [data-mood]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mood === key));
+        choices(document.getElementById('sc-mission'), 'Missão do dia · ' + task, ['Abrir missão'], () => goView(view));
+      }
+      document.querySelectorAll('#sc-home [data-mood]').forEach(b => {
+        b.onclick = () => {
+          mission(b.dataset.mood);
+          localStorage.setItem(moodKey, JSON.stringify({ day, key: b.dataset.mood }));
+        };
+      });
+      try {
+        const saved = JSON.parse(localStorage.getItem(moodKey));
+        if (saved?.day === day && Object.hasOwn(moods, saved.key)) mission(saved.key);
+      } catch { /* Ignora registro inválido. */ }
+
+      const quiz = document.getElementById('sc-quiz');
+      function challenge() {
+        let seconds = 10;
+        const timer = document.createElement('strong');
+        timer.textContent = '10 s';
+        const interval = setInterval(() => {
+          timer.textContent = --seconds + ' s';
+          if (!seconds) finish(-1);
+        }, 1000);
+        function finish(index) {
+          clearInterval(interval);
+          const result = index === 2 ? 'Acertou!' : index < 0 ? 'Tempo esgotado.' : 'Quase!';
+          choices(quiz, result + ' A resposta é 24. Para calcular 15% de 160, some 10% (16) e 5% (8).', ['Tentar de novo'], challenge);
+        }
+        choices(quiz, 'Uma turma tem 160 alunos. Se 15% faltaram, quantos alunos faltaram?', ['16','20','24','32','40'], finish);
+        quiz.prepend(timer);
+      }
+      choices(quiz, '', ['Começar desafio'], challenge);
+
+      const plan = document.getElementById('sc-plan');
+      function diagnose() {
+        choices(plan, '1/3 · Qual é sua maior dificuldade?', ['Teoria','Questões','TAF'], area => {
+          choices(plan, '2/3 · Quanto tempo você tem?', ['10 min','20 min','40 min'], time => {
+            choices(plan, '3/3 · Já estudou esse assunto?', ['Sim','Ainda não'], studied => {
+              const [task, view] = [
+                [['Revise um mapa mental','mapas'], ['Escolha um tópico do edital','edital']],
+                [['Refaça questões e corrija os erros','simulado'], ['Pratique com flashcards','flashcards']],
+                [['Confira seus índices no simulador','taf'], ['Leia as regras do TAF no edital','provas']]
+              ][area][studied];
+              choices(plan, `Prioridade do dia · ${task}. Reserve ${[10,20,40][time]} minutos.`,
+                ['Começar','Refazer'], action => action ? diagnose() : goView(view));
+            });
+          });
+        });
+      }
+      diagnose();
+
+      const news = document.getElementById('sc-news');
+      fetch('../dados/noticias_curadas.json').then(r => r.json()).then(data => {
+        for (const item of [...(data.estados?.SC || []), ...(data.nacional || [])]) {
+          if (!item.url.startsWith('https://')) continue;
+          const link = document.createElement('a');
+          link.href = item.url;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          const tag = document.createElement('strong');
+          tag.textContent = item.tag + ' ↗';
+          link.append(tag, item.titulo);
+          news.append(link);
+        }
+        if (!news.childElementCount) news.textContent = 'Nenhuma notícia disponível.';
+      }).catch(() => {
+        news.textContent = 'Consulte os avisos na aba Editais & Provas.';
+      });
+    }
+
     async function init() {
       const [states, portais, editais, kiwify, catalog, qEstaduais, mapasJson, fcJson, bancoJson, cmJson, vitCtxJson] = await Promise.all([
         fetch('../dados/cbms_brasil.json').then(r => r.json()),
@@ -2191,6 +2367,8 @@
       document.getElementById('heroBadge').textContent = portalData?.badge_hero || `${currentState.estado.toUpperCase()} • ${currentState.status_curto.toUpperCase()}`;
       document.getElementById('heroHeadline').textContent = `Concurso ${currentState.sigla} — Portal Preparatório`;
       document.getElementById('heroDesc').textContent = currentState.resumo;
+
+      if (currentState.uf === 'SC') renderInicioSC(currentState);
 
       // KPI 1 (Countdown or Status)
       if (currentState.data_prova) {
