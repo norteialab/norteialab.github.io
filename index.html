@@ -329,7 +329,6 @@
         : 'Nenhum resultado. Experimente outro termo ou selecione o filtro Todos.';
     }
 
-    const staticPortals = new Set(['AL', 'PR', 'BA', 'ES', 'MG', 'RJ', 'SP', 'SC', 'DF', 'RS', 'CE', 'GO', 'PA', 'PB', 'MT', 'MS', 'MA', 'PI', 'RN']);
 
     function mountCard(state, section) {
       const card = stateCard.content.firstElementChild.cloneNode(true);
@@ -338,13 +337,12 @@
         '.vagas': state.vagas ?? 'A confirmar', '.banca': state.banca ?? 'A confirmar'
       })) card.querySelector(selector).textContent = value;
       const link = card.querySelector('a');
-      const hasStaticPortal = staticPortals.has(state.uf);
-      link.href = hasStaticPortal ? `./cbm-${state.uf.toLowerCase()}/` : state.url_externa ?? `./cbm/?uf=${state.uf}`;
+      link.href = state.url_externa ?? `./cbm-${state.uf.toLowerCase()}/`;
       link.dataset.uf = state.uf;
       link.dataset.destination = state.url_externa ? 'portal_pe' : 'portal_estadual';
-      link.textContent = (hasStaticPortal || state.uf === 'PE') ? 'Abrir Portal Completo (Praça & Oficial)' : 'Abrir Portal Estadual + Enxoval';
+      link.textContent = "Abrir Portal Completo (Praça & Oficial)";
       link.setAttribute('aria-label', `${link.textContent} — ${state.estado}`);
-      link.classList.toggle('primary', state.destaque || (hasStaticPortal || state.uf === 'PE'));
+      link.classList.add("primary");
       if (state.data_prova && state.grupo === 'edital_publicado') {
         const countdown = card.querySelector('.countdown');
         countdown.dataset.exam = state.data_prova;

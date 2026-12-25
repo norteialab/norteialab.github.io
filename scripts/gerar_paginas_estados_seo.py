@@ -388,16 +388,17 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, *, incluir_radar=False)
 
 def main():
     portais = carregar("portais_estaduais.json")
-    lote4 = carregar("portais_lote4.json")
-    portais.update(lote4)
+    com_radar = carregar("portais_lote4.json")
+    com_radar.update(carregar("portais_lote5.json"))
+    portais.update(com_radar)
     estados = {estado["uf"]: estado for estado in carregar("cbms_brasil.json")}
     kits = carregar("kiwify_links.json")
     catalogo = json.loads((ROOT / "enxoval_afiliados.json").read_text(encoding="utf-8"))
     paginas = {
         ROOT / f"cbm-{uf.lower()}" / "index.html": renderizar_pagina(
-            uf, estados[uf], portais[uf], kits.get(uf), catalogo, incluir_radar=uf in lote4
+            uf, estados[uf], portais[uf], kits.get(uf), catalogo, incluir_radar=uf in com_radar
         )
-        for uf in (*ESTADOS, *lote4)
+        for uf in (*ESTADOS, *com_radar)
     }
     for arquivo, conteudo in paginas.items():
         arquivo.parent.mkdir(exist_ok=True)

@@ -1,0 +1,605 @@
+{
+  "SE": {
+    "status_curto": "Soldado e Cadete · IBFC 2018",
+    "resumo": "Sergipe abriu 200 vagas de Soldado e 12 de Cadete em editais separados. A prova de Cadete incluiu língua estrangeira e redação. As vagas e os índices abaixo são históricos.",
+    "referencia_url": "https://www.acheconcursos.com.br/imagens/anexo/14521/edital-cbm-se-2018.pdf",
+    "referencia_label": "Edital 02/2018 · Soldado Combatente, com tabelas do TAF no item 9",
+    "provas_anteriores": [
+      {
+        "url": "https://fs.ibfc.org.br/arquivos/ea056f9a39ef994bf77a3b1a468114c2.pdf",
+        "titulo": "IBFC · Caderno de Soldado",
+        "ano": "2018"
+      },
+      {
+        "url": "https://fs.ibfc.org.br/arquivos/ba4e1be4fcd3e34e57bce59ca66ecf4b.pdf",
+        "titulo": "IBFC · Caderno de Cadete, edital 03/2018",
+        "ano": "2018"
+      }
+    ],
+    "taf": {
+      "resumo": "Soldado, edital 02/2018. Cada marca abaixo começa a pontuar. A aprovação exigia pelo menos 25 pontos no conjunto das cinco provas e nenhuma nota zero. Para Cadete, consulte o edital 03/2018.",
+      "testes": [
+        {
+          "nome": "Barra fixa",
+          "desc_m": "1 repetição",
+          "desc_f": "10 s em suspensão"
+        },
+        {
+          "nome": "Abdominal em 2 min",
+          "desc_m": "9 repetições",
+          "desc_f": "5 repetições"
+        },
+        {
+          "nome": "Flexão em 2 min",
+          "desc_m": "20 em quatro apoios",
+          "desc_f": "20 em seis apoios"
+        },
+        {
+          "nome": "Corrida em 12 min",
+          "desc_m": "2.200 m",
+          "desc_f": "1.800 m"
+        },
+        {
+          "nome": "Natação livre de 50 m",
+          "desc_m": "Até 2 min",
+          "desc_f": "Até 2 min 05 s"
+        }
+      ]
+    },
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado BM de 3ª Classe",
+        "vagas": "200 vagas de combatente pelo IBFC em 2018.",
+        "escolaridade": "Ensino médio completo.",
+        "estrutura_prova": "65 questões objetivas. Ciências da Natureza concentrou 15 questões.",
+        "etapas": "TAF, avaliação psicológica e pesquisa de conduta social, reputação e idoneidade. Acompanhe a convocação para o curso de formação.",
+        "disciplinas": [
+          "Língua Portuguesa",
+          "Informática básica e Atualidades",
+          "Conhecimentos gerais de Sergipe",
+          "Matemática",
+          "Ciências da Natureza e suas Tecnologias",
+          "Noções de Direito",
+          "Legislação do CBMSE"
+        ],
+        "enxoval_nota_cargo": "Para a piscina, separe traje de banho, touca e toalha. Confira as cores exigidas para o treinamento no CFSD.",
+        "remuneracao": "R$ 3.370,00 após o curso, em 2018.",
+        "requisitos": "18 a 35 anos na inscrição. Altura de 1,65 m para homens e 1,60 m para mulheres."
+      },
+      "oficial": {
+        "nome": "Oficial · Cadete BM Combatente",
+        "vagas": "12 vagas pelo IBFC no edital 03/2018.",
+        "escolaridade": "Graduação completa.",
+        "estrutura_prova": "Caderno com 70 questões objetivas, incluindo os dois blocos de língua estrangeira, e um tema de redação. Confira a opção de idioma na inscrição.",
+        "etapas": "TAF, avaliação psicológica e pesquisa de conduta social, reputação e idoneidade. Acompanhe a convocação para o curso de formação.",
+        "disciplinas": [
+          "Língua Portuguesa",
+          "Língua estrangeira (Inglês ou Espanhol)",
+          "Informática básica e Atualidades",
+          "Conhecimentos gerais de Sergipe",
+          "Matemática",
+          "Ciências da Natureza e suas Tecnologias",
+          "Noções de Direito",
+          "Legislação do CBMSE"
+        ],
+        "enxoval_nota_cargo": "Confira o padrão do uniforme de Cadete antes de encomendar peças com identificação ou insígnias."
+      }
+    }
+  },
+  "AM": {
+    "status_curto": "Soldado e 2º Tenente · FGV 2021",
+    "resumo": "O edital de dezembro de 2021 abriu 453 vagas. A FGV aplicou as provas em 2022. Nos dois cargos, o candidato precisava escrever sobre a legislação da corporação e produzir uma redação.",
+    "referencia_url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_retificado_6_cbmam.pdf",
+    "referencia_label": "FGV · Edital do CBMAM retificado em agosto de 2022",
+    "provas_anteriores": [
+      {
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_cbmam_-_versao_final_-_03.12.pdf",
+        "titulo": "FGV · Edital original de abertura",
+        "ano": "2021"
+      },
+      {
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_retificado_5_cbmam.pdf",
+        "titulo": "FGV · Versão anterior com retificações",
+        "ano": "2022"
+      }
+    ],
+    "taf": {
+      "resumo": "Quadro do item 13 da versão retificada. No primeiro dia, o candidato faz os três exercícios em terra. A natação ocorre no segundo dia. Flexão e abdominal admitem duas tentativas, corrida e natação apenas uma.",
+      "testes": [
+        {
+          "nome": "Membros superiores",
+          "desc_m": "5 flexões na barra",
+          "desc_f": "15 flexões em seis apoios"
+        },
+        {
+          "nome": "Abdominal supra",
+          "desc_m": "35 repetições",
+          "desc_f": "30 repetições"
+        },
+        {
+          "nome": "Corrida em até 12 min",
+          "desc_m": "2.400 m",
+          "desc_f": "2.000 m"
+        },
+        {
+          "nome": "Natação",
+          "desc_m": "25 m em estilo livre",
+          "desc_f": "25 m em estilo livre"
+        }
+      ]
+    },
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado Bombeiro Militar",
+        "vagas": "400 vagas no edital da FGV.",
+        "escolaridade": "Ensino médio completo.",
+        "estrutura_prova": "60 questões objetivas, dez por disciplina. Na etapa escrita, questão sobre legislação do CBMAM em até 15 linhas e redação em até 30 linhas.",
+        "etapas": "Exames médicos, TAF, avaliação psicológica, avaliação de títulos e sindicância de vida pregressa com investigação social.",
+        "disciplinas": [
+          "Língua Portuguesa",
+          "Geografia e História do Amazonas",
+          "Raciocínio lógico-matemático",
+          "Legislação do CBMAM",
+          "Noções de Direito Constitucional"
+        ],
+        "enxoval_nota_cargo": "Separe a roupa para as atividades em terra do traje de piscina. Verifique as quantidades de camisetas e meias pedidas pelo curso.",
+        "remuneracao": "R$ 2.449,10 como Aluno-Soldado e R$ 4.831,43 após o curso, na edição consultada.",
+        "requisitos": "A partir de 18 anos e até 35 anos, 11 meses e 29 dias na inscrição. Altura de 1,60 m para homens e 1,55 m para mulheres."
+      },
+      "oficial": {
+        "nome": "Oficial · 2º Tenente",
+        "vagas": "53 vagas no edital da FGV.",
+        "escolaridade": "Graduação completa.",
+        "estrutura_prova": "80 questões objetivas, com 15 de Português e 15 de raciocínio lógico. Na etapa escrita, questão sobre legislação do CBMAM em até 15 linhas e redação em até 30 linhas.",
+        "etapas": "Exames médicos, TAF, avaliação psicológica, avaliação de títulos e sindicância de vida pregressa com investigação social.",
+        "disciplinas": [
+          "Língua Portuguesa",
+          "Física",
+          "Química",
+          "Geografia e História do Amazonas",
+          "Raciocínio lógico-matemático",
+          "Legislação do CBMAM",
+          "Noções de Direito Constitucional"
+        ],
+        "enxoval_nota_cargo": "Organize o material de estudo e os itens de treino aquático separadamente. Aguarde o padrão do CFO para comprar calçados de uniforme.",
+        "remuneracao": "R$ 7.180,34 no primeiro ano do CFO e R$ 12.468,18 como 2º Tenente na tabela do edital.",
+        "requisitos": "A partir de 18 anos e até 35 anos, 11 meses e 29 dias na inscrição. Altura de 1,60 m para homens e 1,55 m para mulheres."
+      }
+    }
+  },
+  "TO": {
+    "status_curto": "Aluno-Praça e Cadete · Cebraspe 2022",
+    "resumo": "O edital de 2022 ofertou 110 vagas, com provas em 2023. Os dois cargos tiveram discursiva de Atualidades. A prova de Cadete incluiu Física e Química, enquanto a de Aluno-Praça cobrou Informática.",
+    "referencia_url": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/ED_1_2022_CBM_TO_ABERTURA.PDF",
+    "referencia_label": "Cebraspe · Edital de abertura de 2022, itens 6 e 9",
+    "provas_anteriores": [
+      {
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_TO_21/arquivos/ED_1_2021_CBMTO_ABERTURA.PDF",
+        "titulo": "Cebraspe · Edição anterior para comparar os programas",
+        "ano": "2021"
+      }
+    ],
+    "taf": {
+      "resumo": "Avaliação física do edital de 2022. A barra masculina é dinâmica e a feminina é estática. Verifique a posição dos apoios nas flexões e os critérios de repetição válida no item 9.5.",
+      "testes": [
+        {
+          "nome": "Barra fixa",
+          "desc_m": "6 repetições",
+          "desc_f": "13 s em suspensão"
+        },
+        {
+          "nome": "Natação livre de 50 m",
+          "desc_m": "Até 50 s",
+          "desc_f": "Até 60 s"
+        },
+        {
+          "nome": "Flexão abdominal",
+          "desc_m": "38 repetições",
+          "desc_f": "34 repetições"
+        },
+        {
+          "nome": "Flexão de cotovelos",
+          "desc_m": "34 em quatro apoios",
+          "desc_f": "34 em seis apoios"
+        },
+        {
+          "nome": "Corrida em 12 min",
+          "desc_m": "2.400 m",
+          "desc_f": "2.100 m"
+        }
+      ]
+    },
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Aluno-Praça",
+        "vagas": "100 vagas pelo Cebraspe.",
+        "escolaridade": "Ensino médio completo.",
+        "estrutura_prova": "50 questões objetivas em cinco blocos de dez e discursiva sobre Atualidades.",
+        "etapas": "Avaliação física, avaliação psicológica, avaliação de saúde e investigação social e da vida pregressa.",
+        "disciplinas": [
+          "Língua Portuguesa",
+          "Normas relativas ao CBMTO",
+          "Matemática",
+          "Conhecimentos sobre o Tocantins",
+          "Atualidades na discursiva",
+          "Noções de Informática"
+        ],
+        "enxoval_nota_cargo": "Verifique se a escola exige touca padronizada e qual modelo de traje de banho aceita nas aulas de natação.",
+        "remuneracao": "R$ 1.836,05 durante a formação, conforme o edital de 2022.",
+        "requisitos": "18 anos na inclusão e até 32 na inscrição, ressalvadas as exceções do edital. Altura de 1,63 m para homens e 1,60 m para mulheres."
+      },
+      "oficial": {
+        "nome": "Oficial · Cadete",
+        "vagas": "10 vagas pelo Cebraspe.",
+        "escolaridade": "Graduação em qualquer área.",
+        "estrutura_prova": "50 questões objetivas e discursiva de Atualidades em cinco horas. Física e Química somavam 20 questões.",
+        "etapas": "Avaliação física, avaliação psicológica, avaliação de saúde e investigação social e da vida pregressa.",
+        "disciplinas": [
+          "Língua Portuguesa",
+          "Normas relativas ao CBMTO",
+          "Matemática",
+          "Conhecimentos sobre o Tocantins",
+          "Atualidades na discursiva",
+          "Física",
+          "Química"
+        ],
+        "enxoval_nota_cargo": "No CFO, confira se o uniforme de educação física exige identificação. Só mande bordar depois de confirmar nome de guerra e medidas.",
+        "remuneracao": "R$ 5.297,71 como Cadete I na edição de 2022.",
+        "requisitos": "18 anos na inclusão e até 32 na inscrição, ressalvadas as exceções do edital. Altura de 1,63 m para homens e 1,60 m para mulheres."
+      }
+    }
+  },
+  "RO": {
+    "status_curto": "Soldado de carreira 2014 e Oficial 2022",
+    "resumo": "Para Soldado efetivo, a referência é o edital 061/2014 da Funcab. O processo 10/2022 tratou de serviço temporário. Já o concurso de Oficiais do Cebraspe separou as vagas de combatente das de Engenharia Civil.",
+    "referencia_url": "https://cdn.cebraspe.org.br/concursos/cbm_ro_22/arquivos/ED_1_2022_CBM_RO_ABT.PDF",
+    "referencia_label": "Cebraspe · Edital 4/2022 para Oficiais",
+    "provas_anteriores": [
+      {
+        "url": "https://rondonia.ro.gov.br/wp-content/uploads/2014/05/061-Abertura-de-Concurso-Publico-Bombeiro-Militar-Soldado-e-Oficiais.pdf",
+        "titulo": "Governo de Rondônia · Edital 061 para Soldado e Oficiais",
+        "ano": "2014"
+      }
+    ],
+    "taf": {
+      "resumo": "Compare os índices do edital de Soldado de 2014 com os de Oficial de 2022. O tempo de suspensão feminina e os limites de natação mudaram entre as edições.",
+      "testes": [
+        {
+          "nome": "Soldado · Barra fixa",
+          "desc_m": "5 repetições",
+          "desc_f": "30 s de suspensão"
+        },
+        {
+          "nome": "Oficial · Barra fixa",
+          "desc_m": "5 repetições pronadas",
+          "desc_f": "32 s de suspensão"
+        },
+        {
+          "nome": "Ambos · Abdominal curl up em 60 s",
+          "desc_m": "34 repetições",
+          "desc_f": "25 repetições"
+        },
+        {
+          "nome": "Soldado · Corrida em 12 min",
+          "desc_m": "2.400 m",
+          "desc_f": "1.800 m"
+        },
+        {
+          "nome": "Oficial · Corrida em 12 min",
+          "desc_m": "2.400 m",
+          "desc_f": "2.000 m"
+        },
+        {
+          "nome": "Soldado · Natação de 50 m",
+          "desc_m": "Até 1 min",
+          "desc_f": "Até 1 min 10 s"
+        },
+        {
+          "nome": "Oficial · Natação de 50 m",
+          "desc_m": "Até 50 s",
+          "desc_f": "Até 50 s"
+        }
+      ]
+    },
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado Combatente",
+        "vagas": "46 vagas no edital da Funcab de 2014.",
+        "escolaridade": "Ensino médio completo.",
+        "estrutura_prova": "80 questões objetivas e redação. Matemática e os conteúdos regionais tinham 20 questões cada.",
+        "etapas": "TAF, avaliação psicológica, exames de saúde, investigação social e curso de formação.",
+        "disciplinas": [
+          "Língua Portuguesa e Atualidades",
+          "História e Geografia do Brasil",
+          "Matemática",
+          "Informática básica",
+          "História e Geografia de Rondônia"
+        ],
+        "enxoval_nota_cargo": "A previsão de curso era de seis meses. Verifique o regime de permanência antes de calcular trocas de uniforme e itens de higiene.",
+        "remuneracao": "R$ 3.182,68 na tabela de 2014."
+      },
+      "oficial": {
+        "nome": "Oficial · Quadro Combatente",
+        "vagas": "5 vagas pelo Cebraspe em 2022. Outras 3 eram para o quadro complementar.",
+        "escolaridade": "Curso superior em Direito para combatente. Engenharia Civil para o outro quadro.",
+        "estrutura_prova": "100 questões objetivas e quatro dissertativas sobre Legislação Institucional.",
+        "etapas": "TAF, psicotécnico, exames médicos e toxicológico, investigação social, títulos e CFOBM.",
+        "disciplinas": [
+          "Direito Penal e Processual Penal, comum e militar",
+          "Direito Civil e Administrativo",
+          "Direito Financeiro e Ambiental",
+          "Direito Constitucional",
+          "Legislação Institucional",
+          "Língua Portuguesa",
+          "História e Geografia de Rondônia"
+        ],
+        "enxoval_nota_cargo": "Use a relação do CFOBM para comprar fardamento. O curso do quadro complementar tem convocação própria.",
+        "remuneracao": "R$ 7.932,89 como Aspirante após o CFOBM, segundo o edital."
+      }
+    }
+  },
+  "AC": {
+    "status_curto": "Soldado 2022 e nova banca para Oficiais",
+    "resumo": "O Acre contratou o IDECAN para a seleção de Oficiais Combatentes e de Saúde em 2026. Para estudar a prova anterior de combatente, consulte a edição de 2015. A seleção de Soldado de 2022 foi organizada pelo IBFC.",
+    "referencia_url": "https://arquivos.qconcursos.com/regulamento/arquivo/60108/cbm_ac_2022_edital_n_001_soldado-edital.pdf",
+    "referencia_label": "SEPLAG · Edital de Soldado e retificações até o edital 004/2022",
+    "provas_anteriores": [
+      {
+        "url": "https://arquivos.qconcursos.com/regulamento/arquivo/4460/cbm_ac_2015-edital.pdf",
+        "titulo": "Funcab · Edital histórico de Aluno Oficial",
+        "ano": "2015"
+      },
+      {
+        "url": "https://folha.qconcursos.com/n/concursos-pm-ac-e-bombeiros-ac-banca-contratada-2026",
+        "titulo": "Folha Dirigida · Contratação do IDECAN e perfis previstos",
+        "ano": "2026"
+      }
+    ],
+    "taf": {
+      "resumo": "Soldado Combatente, edição de 2022. A tabela usa os índices da prova de aptidão física do IBFC. O concurso de Oficial de 2015, por exemplo, previa natação de 200 m. Confira o novo edital antes de usar índices do CFO.",
+      "testes": [
+        {
+          "nome": "Barra fixa",
+          "desc_m": "6 repetições",
+          "desc_f": "11 s de suspensão"
+        },
+        {
+          "nome": "Flexão em 1 min",
+          "desc_m": "20 repetições",
+          "desc_f": "15 repetições"
+        },
+        {
+          "nome": "Abdominal em 1 min",
+          "desc_m": "36 repetições",
+          "desc_f": "26 repetições"
+        },
+        {
+          "nome": "Corrida em 12 min",
+          "desc_m": "2.400 m",
+          "desc_f": "2.000 m"
+        },
+        {
+          "nome": "Natação de 100 m",
+          "desc_m": "Até 3 min",
+          "desc_f": "Até 3 min 30 s"
+        }
+      ]
+    },
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Aluno Soldado Combatente",
+        "vagas": "153 vagas imediatas e 32 em cadastro de reserva pelo IBFC.",
+        "escolaridade": "Graduação completa.",
+        "estrutura_prova": "65 questões valendo 120 pontos. Exigência de 60 pontos e nota acima de zero em cada bloco de conhecimentos.",
+        "etapas": "Prova de aptidão física, exame psicotécnico, exames médico e toxicológico e investigação criminal e social.",
+        "disciplinas": [
+          "Língua Portuguesa e Matemática",
+          "História e Geografia do Acre",
+          "Informática básica",
+          "Estatuto dos Militares do Acre",
+          "Noções de Direito Administrativo, Constitucional e Penal Militar",
+          "Física e Química"
+        ],
+        "enxoval_nota_cargo": "Separe um saco para roupa molhada e confira o modelo do traje de piscina. As exigências da prova física e do curso podem variar.",
+        "remuneracao": "R$ 4.344,22 no edital de 2022.",
+        "requisitos": "Em 2022, mínimo de 18 anos na matrícula e máximo de 32 na inscrição. Altura de 1,60 m para homens e 1,55 m para mulheres."
+      },
+      "oficial": {
+        "nome": "Oficial · Aluno Oficial Combatente",
+        "vagas": "15 vagas na edição da Funcab de 2015. A nova banca é o IDECAN.",
+        "escolaridade": "Em 2015, nível superior. Para a nova seleção, verifique a exigência de Direito para combatentes e a habilitação profissional para Saúde.",
+        "estrutura_prova": "Na edição anterior, 70 questões objetivas e uma questão subjetiva de Direito Constitucional, valendo 20 pontos.",
+        "etapas": "Prova de aptidão física, exame psicotécnico, exames médico e toxicológico e investigação criminal e social.",
+        "disciplinas": [
+          "Física, Química e Matemática",
+          "Língua Portuguesa",
+          "Noções de Direito Administrativo, Constitucional e Penal Militar",
+          "Informática",
+          "Inglês ou Espanhol",
+          "Atualidades"
+        ],
+        "enxoval_nota_cargo": "O curso de 2015 previa semi-internato. Aguarde as regras da nova turma antes de adquirir roupa de cama e material de alojamento.",
+        "remuneracao": "R$ 3.796,74 no primeiro ano do CFO de 2015."
+      }
+    }
+  },
+  "AP": {
+    "status_curto": "Soldado 2022 e Oficial 2025 · FCC",
+    "resumo": "No Amapá, a Fundação Carlos Chagas organizou dois concursos para cadastro de reserva. Foram 1.500 posições para Soldado e 180 para Oficial Combatente. A inclusão no cadastro depende da classificação e as convocações seguem atos do Estado.",
+    "referencia_url": "https://jcconcursos.com.br/media/uploads/anexos/concurso-bombeiros-ap-edital-2022.pdf",
+    "referencia_label": "Edital de abertura de Soldado QPCBM de 2022",
+    "provas_anteriores": [
+      {
+        "url": "https://blog.grancursosonline.com.br/concurso-bombeiros-ap-oficial-edital-publicado-2025/",
+        "titulo": "Oficial Combatente · Programa e requisitos do edital 01/2025",
+        "ano": "2025"
+      },
+      {
+        "url": "https://diofe.portal.ap.gov.br/portal/edicoes/visualizar_pdf/9818/",
+        "titulo": "Diário Oficial do Amapá · Convocação e índices físicos do QOCBM",
+        "ano": "2026"
+      }
+    ],
+    "taf": {
+      "resumo": "Índices da convocação para Oficial Combatente do edital 01/2025. Os três primeiros exercícios ocorrem no primeiro dia. Na barra feminina, o corpo fica paralelo ao solo. Para Soldado, siga a convocação específica da terceira fase.",
+      "testes": [
+        {
+          "nome": "Barra fixa",
+          "desc_m": "5 repetições",
+          "desc_f": "10 repetições horizontais"
+        },
+        {
+          "nome": "Abdominal em 1 min",
+          "desc_m": "40 repetições",
+          "desc_f": "38 repetições"
+        },
+        {
+          "nome": "Natação de 100 m",
+          "desc_m": "Até 2 min",
+          "desc_f": "Até 2 min 30 s"
+        },
+        {
+          "nome": "Corrida em 12 min",
+          "desc_m": "2.400 m",
+          "desc_f": "2.100 m"
+        },
+        {
+          "nome": "Flexão de braços sobre o step",
+          "desc_m": "30 repetições",
+          "desc_f": "28 repetições"
+        },
+        {
+          "nome": "Corrida de 50 m",
+          "desc_m": "Até 8 s",
+          "desc_f": "Até 9 s"
+        }
+      ]
+    },
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado QPCBM",
+        "vagas": "1.500 posições em cadastro de reserva pela FCC em 2022.",
+        "escolaridade": "Ensino médio completo.",
+        "estrutura_prova": "60 questões de múltipla escolha em quatro horas. Português e Matemática tiveram dez questões cada.",
+        "etapas": "Exame documental, avaliação das capacidades físicas, avaliação psicológica, exame de saúde e investigação social.",
+        "disciplinas": [
+          "Língua Portuguesa",
+          "Matemática",
+          "Física, Química e Biologia",
+          "História e Geografia do Amapá",
+          "Noções de Informática e de Direito",
+          "Legislação específica"
+        ],
+        "enxoval_nota_cargo": "Confira o prazo entre convocação e apresentação ao CFSD. Priorize a conferência dos documentos antes das compras de uniforme.",
+        "remuneracao": "R$ 2.827,00 na 2ª Classe e R$ 5.313,18 na 1ª Classe, conforme o edital.",
+        "requisitos": "Edital de 2022 com mínimo de 18 anos na matrícula e limite de 30 anos. Altura de 1,60 m para homens e 1,55 m para mulheres."
+      },
+      "oficial": {
+        "nome": "Oficial · Quadro Combatente",
+        "vagas": "180 posições em cadastro de reserva pela FCC em 2025.",
+        "escolaridade": "Graduação em qualquer área.",
+        "estrutura_prova": "70 questões objetivas. Português, raciocínio lógico e Matemática e Ciências Naturais somaram 45 questões.",
+        "etapas": "Exame documental, avaliação das capacidades físicas, avaliação psicológica, exame de saúde e investigação social.",
+        "disciplinas": [
+          "Língua Portuguesa",
+          "Raciocínio Lógico e Matemática",
+          "Ciências Naturais",
+          "História e Geografia do Amapá",
+          "Noções de Direito",
+          "Noções de Gestão Pública"
+        ],
+        "enxoval_nota_cargo": "O teste tem piscina e corrida em dias distintos. Para o curso, consulte a padronização de traje de banho e uniforme de pista.",
+        "remuneracao": "R$ 8.381,86 como Aluno Oficial no edital de 2025."
+      }
+    }
+  },
+  "RR": {
+    "status_curto": "Soldado e Cadete · IDECAN 2026",
+    "resumo": "Roraima publicou dois editais com 200 vagas imediatas e 100 para cadastro de reserva. A redação distingue a seleção de Cadete da de Soldado. Confira também a distribuição das vagas entre capital e interior.",
+    "referencia_url": "https://portal.rr.gov.br/governo-de-roraima-lanca-editais-do-concurso-do-corpo-de-bombeiros-com-300-vagas-para-oficiais-e-pracas/",
+    "referencia_label": "Governo de Roraima · Abertura dos concursos de 2026",
+    "provas_anteriores": [
+      {
+        "url": "https://www.acheconcursos.com.br/concursos-roraima/concurso-bombeiros-cbm-rr-2026-300-vagas-91461",
+        "titulo": "Editais 01 e 02, composição das provas e tabelas físicas",
+        "ano": "2026"
+      }
+    ],
+    "taf": {
+      "resumo": "Exame de avaliação física de Soldado em 2026. A tabela mostra o início da faixa de um ponto em cada exercício. Barra, salto e corrida são no primeiro dia. Flexão, abdominal e natação ficam para o segundo. Consulte a ordem própria do CFO.",
+      "testes": [
+        {
+          "nome": "Barra fixa pronada",
+          "desc_m": "3 repetições",
+          "desc_f": "1 repetição"
+        },
+        {
+          "nome": "Salto horizontal",
+          "desc_m": "1,80 m",
+          "desc_f": "1,45 m"
+        },
+        {
+          "nome": "Corrida em 12 min",
+          "desc_m": "2.300 m",
+          "desc_f": "2.000 m"
+        },
+        {
+          "nome": "Flexão de braços no solo",
+          "desc_m": "25 repetições",
+          "desc_f": "13 repetições"
+        },
+        {
+          "nome": "Abdominal supra em 1 min",
+          "desc_m": "30 repetições",
+          "desc_f": "26 repetições"
+        },
+        {
+          "nome": "Natação de 50 m",
+          "desc_m": "Até 46,99 s",
+          "desc_f": "Até 54,99 s"
+        }
+      ]
+    },
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado de 2ª Classe",
+        "vagas": "IDECAN, edital 01/2026. Das 180 imediatas, 130 para a capital e 50 para o interior. Mais 90 em reserva.",
+        "escolaridade": "Ensino médio completo.",
+        "estrutura_prova": "90 questões objetivas. Português e Legislação específica valem 15 questões cada.",
+        "etapas": "Avaliação biopsicossocial quando aplicável, exames médico, odontológico e toxicológico, avaliação física, avaliação psicológica e investigação social.",
+        "disciplinas": [
+          "Língua Portuguesa",
+          "Raciocínio Lógico-Matemático",
+          "Física e Química",
+          "Noções de Direito Constitucional, Administrativo e Ambiental",
+          "Noções de Informática",
+          "Legislação específica",
+          "Atualidades gerais, História e Geografia"
+        ],
+        "enxoval_nota_cargo": "Confira a unidade de apresentação e as condições de alojamento antes de organizar bagagem, material de higiene e roupa de cama.",
+        "remuneracao": "R$ 3.082,30 durante a formação e R$ 5.128,32 como Soldado de 1ª Classe.",
+        "requisitos": "18 a 35 anos. Altura de 1,60 m para homens e 1,55 m para mulheres. CNH categoria B."
+      },
+      "oficial": {
+        "nome": "Oficial · Cadete Combatente",
+        "vagas": "IDECAN, edital 02/2026. São 20 vagas imediatas e 10 em reserva.",
+        "escolaridade": "Graduação completa.",
+        "estrutura_prova": "80 questões de múltipla escolha e redação. O programa inclui Administração Pública e Inglês.",
+        "etapas": "Avaliação biopsicossocial quando aplicável, exames médico, odontológico e toxicológico, avaliação física, avaliação psicológica e investigação social.",
+        "disciplinas": [
+          "Língua Portuguesa",
+          "Raciocínio Lógico-Matemático",
+          "Física e Química",
+          "Noções de Direito Constitucional, Administrativo e Ambiental",
+          "Noções de Informática",
+          "Legislação específica",
+          "Noções de Administração Pública",
+          "Inglês"
+        ],
+        "enxoval_nota_cargo": "Aguarde a relação do CFO para confirmar cobertura, calçado e identificação das peças de Cadete. Separe o material de natação do uniforme de apresentação.",
+        "remuneracao": "R$ 12.727,23 como Cadete e R$ 13.020,08 como Aspirante após o CFO.",
+        "requisitos": "18 a 35 anos. Altura de 1,60 m para homens e 1,55 m para mulheres. CNH categoria B."
+      }
+    }
+  }
+}
