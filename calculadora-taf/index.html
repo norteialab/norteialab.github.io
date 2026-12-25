@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de TAF gratuita | NorteiaLab</title>
+<meta name="description" content="Simule cinco provas do TAF dos Bombeiros. Ajuste as metas ao edital e confira seu desempenho em corrida, barra, flexão, abdominal e natação.">
+<link rel="canonical" href="https://norteialab.github.io/calculadora-taf/">
+<link rel="icon" href="/img/logo_norteialab.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
+<script defer src="/analytics.js"></script>
+<script async crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6024278761320561"></script>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#0b0d0c;color:#f2f3ec;font:100%/1.5 system-ui,sans-serif}
+body{max-width:960px;margin:auto;padding:0 4vw 2rem}
+a{color:#c6dca9;text-underline-offset:4px}
+header,nav,footer,.controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header,footer{padding:18px 0;font-size:.9rem}
+header{border-bottom:1px solid #303932}
+header a:first-child{color:inherit;font-size:1.2rem;font-weight:800;text-decoration:none}
+.intro{position:relative;overflow:hidden;padding:30px 0 22px}
+svg{position:absolute;right:-94px;top:18px;width:300px;transform:rotate(-22deg);z-index:-1}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.05;letter-spacing:-.05em;margin:0 0 12px}
+p{color:#bec9bf;margin:0;max-width:62ch}
+.intro p{max-width:min(70%,58ch)}
+button,input,select{font:inherit;color:inherit;background:#171b18;border:1px solid #566153;border-radius:5px;padding:9px}
+button,select{cursor:pointer}
+button{background:none;color:#c6dca9;font-size:.9rem}
+:focus-visible{outline:2px solid #ffd588;outline-offset:3px}
+.controls{margin:8px 0 20px}
+select{margin-left:6px}
+.row,.columns{display:grid;grid-template-columns:1.65fr 1fr 1fr 1.3fr;gap:16px;align-items:center}
+.columns,small,.unit,.note{font-size:.84rem;color:#b7c0b6}
+.columns{padding-bottom:7px}
+.row{border-top:1px solid #343d35;padding:14px 0}
+small,output{display:block}
+input{width:100%;min-width:0;font-variant-numeric:tabular-nums}
+label{min-width:0}
+.goal{background:transparent;border-color:#39463b;color:#d0d9d0}
+.unit{display:none}
+.result{color:#b7c0b6;font-weight:650;font-size:.92rem}
+progress{width:100%;height:7px;display:block;margin-top:7px;accent-color:currentColor;border:0;background:#303932;border-radius:4px;overflow:hidden}
+progress::-webkit-progress-bar{background:#303932}
+progress::-webkit-progress-value{background:currentColor}
+progress::-moz-progress-bar{background:currentColor}
+.note{max-width:none;border-top:1px solid #343d35;padding:15px 0}
+nav{padding:18px 0;border-top:1px solid #343d35}
+.primary{background:#ffd588;color:#251909;font-weight:750;border-radius:5px;padding:13px 18px;text-decoration:none}
+.primary:hover{background:#ffe6b8}
+footer{justify-content:flex-start;margin-top:24px}
+@media(max-width:780px){
+ svg{display:none}.intro p{max-width:none}.columns{display:none}
+ .row{grid-template-columns:1fr 1fr;gap:10px}
+ .result{grid-area:1/2}.unit{display:block;margin-bottom:4px}
+}
+@media(max-width:440px){
+ body{padding-inline:14px}header{font-size:.78rem}header a:first-child{font-size:1rem}
+ nav{flex-direction:column}.primary{width:100%;text-align:center}
+ select,button{padding:9px 5px}
+}
+</style>
+</head>
+<body>
+<header><a href="/">NorteiaLab</a><a href="/">← Radar 27 Estados</a></header>
+<main>
+<div class="intro">
+<svg aria-hidden="true" viewBox="0 0 300 160" fill="none" stroke="#57694b" stroke-width="2">
+ <rect x="4" y="4" width="292" height="152" rx="76"/>
+ <rect x="16" y="16" width="268" height="128" rx="64"/>
+ <rect x="28" y="28" width="244" height="104" rx="52" stroke="#ffd588"/>
+ <rect x="40" y="40" width="220" height="80" rx="40"/>
+ <path d="M116 120v36m12-36v36m12-36v36m12-36v36"/>
+</svg>
+<h1>Calculadora de TAF</h1>
+<p>Escolha o sexo, ajuste as metas ao seu edital e preencha as provas que já fez. Os valores iniciais são exemplos de treino. A simulação não determina a aprovação oficial.</p>
+</div>
+<div class="controls">
+<label>Sexo <select id="sexo"><option>Masculino</option><option>Feminino</option></select></label>
+<button type="button" id="limpar">Limpar resultados</button>
+</div>
+<div class="columns" aria-hidden="true"><span>Prova</span><span>Seu resultado</span><span>Meta editável</span><span>Situação</span></div>
+<div id="provas"></div>
+<noscript>Ative o JavaScript para simular as provas.</noscript>
+<p class="note">Aprovado ao atingir a meta. Atenção se faltar até 10% da meta ou se o tempo exceder o limite em até 10%. Reprovado se a diferença desfavorável for maior. A barra mostra o progresso até a meta. Trocar o sexo restaura as metas de exemplo e limpa os resultados.</p>
+<nav aria-label="Próximos passos"><a class="primary" href="/protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">Conhecer o Protocolo TAF →</a><a href="/">Ver Radar dos 27 CBMs</a></nav>
+<aside aria-label="Publicidade">
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6024278761320561" data-ad-slot="1544688244" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+</main>
+<footer><a href="/guias/como-passar-no-taf.html">Guia do TAF</a><a href="/politica-de-privacidade.html">Privacidade</a><a href="/termos-de-uso.html">Termos</a></footer>
+<script>
+const sex = document.querySelector('#sexo');
+const list = document.querySelector('#provas');
+// Referências de treino do portal CBM. Tempos em centésimos para comparar limites exatos.
+function parseValue(text, timed, seconds) {
+  const value = text.trim().replace(',', '.');
+  if (timed) {
+    const clock = /^(\d{1,3}):([0-5]\d(?:\.\d{1,2})?)$/.exec(value);
+    if (clock) return Math.round((Number(clock[1])*60 + Number(clock[2]))*100);
+  }
+  if (seconds && /^\d{1,5}(?:\.\d{1,2})?$/.test(value)) return Math.round(Number(value)*100);
+  return !seconds && /^\d{1,5}$/.test(value) ? Number(value) : NaN;
+}
+function render() {
+  const female = sex.selectedIndex === 1;
+  const tests = [
+    ['Corrida 2.400 m', 'mm:ss ou segundos', female?'14:00':'12:00', true],
+    ['Barra fixa', female?'isometria em segundos':'repetições', female?15:5],
+    ['Flexão', female?'repetições · 6 apoios':'repetições · 4 apoios', female?32:26],
+    ['Abdominal', 'remador em 1 min · reps', female?26:32],
+    ['Natação 50 m', 'segundos ou mm:ss', female?75:60, true]
+  ];
+  list.replaceChildren();
+  for (const [name, unit, goal, timed=false] of tests) {
+    const seconds = timed || unit.includes('segundos');
+    const row = document.createElement('div');
+    row.className = 'row';
+    row.innerHTML = `
+      <div><strong>${name}</strong><small>${unit}</small></div>
+      <label><span class="unit">Seu resultado</span><input placeholder="${timed?'mm:ss':'—'}" aria-label="${name}, resultado em ${unit}"></label>
+      <label><span class="unit">Meta editável</span><input class="goal" value="${goal}" aria-label="${name}, meta em ${unit}"></label>
+      <div class="result"><output>A preencher</output><progress aria-label="Progresso em ${name}" value="0" max="100"></progress></div>`;
+    const [input, target] = row.querySelectorAll('input');
+    const output = row.querySelector('output');
+    const bar = row.querySelector('progress');
+    for (const field of [input,target]) field.inputMode = timed?'text':seconds?'decimal':'numeric';
+    function update() {
+      const value = parseValue(input.value,timed,seconds);
+      const limit = parseValue(target.value,timed,seconds);
+      const invalid = !(value >= 0) || (timed && value === 0);
+      let status = 'A preencher', color = '#b7c0b6', percent = 0;
+      if (!(limit > 0)) status = 'Revise a meta';
+      else if (input.value.trim() && invalid) status = timed?'Use mm:ss ou segundos':'Revise o valor';
+      else if (!invalid) {
+        const gap = timed ? value-limit : limit-value;
+        percent = Math.max(0,Math.min(100,100*(1-gap/limit)));
+        [status,color] = gap <= 0 ? ['Aprovado','#b9dc99'] :
+          gap*10 <= limit ? ['Atenção','#ffd588'] : ['Reprovado','#ff9c90'];
+      }
+      output.textContent = status;
+      output.parentElement.style.color = color;
+      bar.value = percent;
+    }
+    row.addEventListener('input',update);
+    list.append(row);
+  }
+}
+sex.addEventListener('change',render);
+document.querySelector('#limpar').addEventListener('click',()=>{
+  for (const field of list.querySelectorAll('input:not(.goal)')) {
+    field.value = '';
+    field.dispatchEvent(new Event('input',{bubbles:true}));
+  }
+});
+render();
+</script>
+</body>
+</html>

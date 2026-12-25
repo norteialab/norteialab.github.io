@@ -72,3 +72,54 @@
   }
   .oferta-mobile .oferta-link { width: fit-content; margin-inline: auto; }
 }
+
+/* O Radar compartilha a faixa da oferta nas páginas estaduais. */
+@media screen {
+  html:has(.radar-barra) {
+    --radar-altura: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+    scroll-padding-bottom: var(--radar-altura);
+  }
+  body:has(.radar-barra), body:has(.radar-barra) .sidebar {
+    padding-bottom: var(--radar-altura);
+  }
+  .radar-barra {
+    position: fixed;
+    inset: auto auto 0 0;
+    z-index: 41;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: .5rem .75rem calc(.5rem + env(safe-area-inset-bottom, 0px));
+    pointer-events: none;
+  }
+  .radar-barra a { pointer-events: auto; }
+  .radar-barra .radar-voltar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding-inline: .65rem;
+    border: 1px solid #566153;
+    border-radius: 5px;
+    background: #171b18;
+    color: #d7e6c4;
+    font: 600 .8125rem/1.25 system-ui, sans-serif;
+    text-decoration: none;
+    text-align: center;
+  }
+  .radar-voltar:is(:hover,:focus-visible) { outline: 2px solid #ffd588; }
+  @media (width >= 1200px) {
+    .radar-barra .oferta-link { display: none; }
+  }
+  @media (width < 1200px) {
+    .radar-barra.oferta-mobile { right: 0; }
+    .radar-barra .oferta-link { margin-inline: auto 0; }
+  }
+  @media (max-width: 430px) {
+    .radar-barra.oferta-mobile { padding-inline: .4rem; }
+    .radar-barra.oferta-mobile a { flex: 1; padding-inline: .2rem; font-size: .78rem; }
+  }
+}
+@media print { .radar-barra { display: none; } }
