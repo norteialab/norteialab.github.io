@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="../alertas.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
-  <link rel="stylesheet" href="./editorial-vivo.css">
+  <link rel="stylesheet" href="./editorial-vivo.css?v=20261225b">
 </head>
 <body>
 <header>
@@ -36,19 +36,32 @@
   </div>
 </header>
 <div class="breadcrumb"><a href="../index.html">Início</a> › <a href="index.html">Guias</a> › Altura e Idade</div>
+<div class="progresso" aria-hidden="true"></div>
 <main>
+  <aside class="leitura">
+    <strong>Neste guia</strong>
+    <nav aria-label="Neste guia">
+      <a href="#resumo">Resumo</a>
+      <a href="#idade">Idade máxima</a>
+      <a href="#escolaridade">Escolaridade</a>
+      <a href="#cnh">CNH e tatuagens</a>
+      <a href="#relacionados">Leia também</a>
+    </nav>
+    <a href="https://wa.me/?text=https://norteialab.github.io/guias/altura-idade-cbm.html" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+    <button type="button" aria-live="polite">Copiar link</button>
+  </aside>
   <article>
     <div class="hero">
       <span>📋 Guia oficial</span>
       <h1>Altura, idade, CNH e escolaridade nos CBMs</h1>
-      <small>Atualizado em 25/12/2026 · 2 min de leitura</small>
+      <small><time datetime="2026-12-21">Publicado em 21/12/2026</time> · Atualizado em 25/12/2026 · 2&nbsp;min&nbsp;de&nbsp;leitura</small>
     </div>
     <section class="resumo">
-      <h2>⚡ Resumo em 30 segundos</h2>
+      <h2 id="resumo">⚡ Resumo em 30 segundos</h2>
       <p>Confira a idade na data do edital. Depois, compare as exigências de altura, diploma e CNH do seu cargo. A tabela abaixo reúne oito CBMs.</p>
     </section>
      <p>Antes de montar seu plano de estudos, confira os requisitos do cargo. O limite de idade agora tem regra nacional. Altura, escolaridade e CNH ainda exigem uma visita ao edital do seu estado.</p>
-     <h2>1. Qual é a idade máxima para ser bombeiro militar?</h2>
+     <h2 id="idade">1. Qual é a idade máxima para ser bombeiro militar?</h2>
      <p>Desde 23 de dezembro de 2026, a Lei nº 15.598/2026 fixa o limite em <strong>35 anos para praças e oficiais combatentes</strong> e <strong>40 anos para oficiais médicos, de saúde ou de outras especializações previstas no estado ou no Distrito Federal</strong>. Nos novos concursos, vale a idade na <strong>data de publicação do edital</strong>. Quem tem 35 anos nessa data e faz 36 antes da prova ainda atende ao limite geral.</p>
      <p><a href="lei-15598-idade-35-anos-bombeiro-militar.html">Leia a explicação completa da Lei 15.598/2026</a></p>
      <h3>Altura e escolaridade por estado</h3>
@@ -69,15 +82,15 @@
        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6024278761320561" data-ad-slot="1544688244" data-ad-format="auto" data-full-width-responsive="true"></ins>
        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
      </div>
-     <h2>2. Escolaridade: Ensino Médio vs. Ensino Superior</h2>
+     <h2 id="escolaridade">2. Escolaridade: Ensino Médio vs. Ensino Superior</h2>
      <p>Enquanto estados como Pernambuco, Alagoas, Paraná, Minas Gerais, Bahia e São Paulo aceitam <strong>Ensino Médio completo</strong> para Soldado, corporações como <strong>CBM-SC, CBMDF e CBMGO</strong> exigem <strong>Nível Superior</strong> (inclusive tecnólogo reconhecido pelo MEC). Já para o Curso de Formação de Oficiais (CFO), a tendência nacional é exigir nível superior ou graduação específica conforme o estatuto local.</p>
-     <h2>3. CNH e Tatuagens: o que realmente reprova?</h2>
+     <h2 id="cnh">3. CNH e Tatuagens: o que realmente reprova?</h2>
      <ul>
        <li><strong>CNH:</strong> A maioria dos editais exige Carteira Nacional de Habilitação categoria <strong>B</strong> (ou superior) no ato da matrícula — não na data da inscrição.</li>
        <li><strong>Tatuagens:</strong> Conforme jurisprudência consolidada do STF (Tema 838), tatuagens <strong>não podem impedir o ingresso</strong>, salvo se fizerem apologia a crimes, ideologias terroristas, discriminação ou atentarem contra a honra militar.</li>
      </ul>
     <section class="relacionados">
-      <h2>📚 Leia também</h2>
+      <h2 id="relacionados">📚 Leia também</h2>
       <div>
         <a href="como-passar-no-taf.html">Como passar no TAF</a>
         <a href="notas-de-corte-cbm.html">Notas de corte dos CBMs</a>
@@ -134,6 +147,49 @@
 </main>
 <script src="../avisos-edital.js"></script>
 <script>
+  const barra = document.querySelector('.progresso');
+  const artigo = document.querySelector('article');
+  const atalhos = [...document.querySelectorAll('.leitura nav a')];
+  const secoes = atalhos.map(link => document.querySelector(link.hash));
+  const larga = matchMedia('(min-width: 1280px)');
+  let atual;
+  function acompanharLeitura() {
+    if (!larga.matches) return;
+    const { bottom } = artigo.getBoundingClientRect();
+    const fim = Math.max(1, scrollY + bottom - innerHeight);
+    barra.style.transform = 'scaleX(' + Math.min(1, scrollY / fim) + ')';
+    const limite = Math.min(160, innerHeight / 3);
+    let indice = secoes.findLastIndex(secao => secao.getBoundingClientRect().top <= limite);
+    if (scrollY + innerHeight >= document.documentElement.scrollHeight - 1) {
+      // As últimas âncoras podem dividir a mesma posição de rolagem.
+      const destino = atalhos.findIndex(link => link.hash === location.hash);
+      indice = destino >= indice && destino >= 0 ? destino : atalhos.length - 1;
+    }
+    const ativo = atalhos[Math.max(0, indice)];
+    if (ativo !== atual) {
+      atual?.removeAttribute('aria-current');
+      ativo.setAttribute('aria-current', 'location');
+      atual = ativo;
+    }
+  }
+  window.addEventListener('scroll', acompanharLeitura, { passive: true });
+  window.addEventListener('resize', acompanharLeitura);
+  window.addEventListener('hashchange', acompanharLeitura);
+  new ResizeObserver(acompanharLeitura).observe(artigo);
+  const copiar = document.querySelector('.leitura button');
+  let retorno;
+  copiar.addEventListener('click', async () => {
+    const url = document.querySelector('link[rel="canonical"]').href;
+    try {
+      await navigator.clipboard.writeText(url);
+      copiar.textContent = 'Link copiado!';
+      clearTimeout(retorno);
+      retorno = setTimeout(() => { copiar.textContent = 'Copiar link'; }, 2000);
+    } catch {
+      window.prompt('Copie o link do guia', url);
+    }
+  });
+
   montarAlerta('alertas');
   const uf = document.querySelector('#uf');
   const abrir = document.querySelector('#abrir');

@@ -77,7 +77,7 @@
   <link rel="stylesheet" href="../alertas.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
-  <link rel="stylesheet" href="./editorial-vivo.css">
+  <link rel="stylesheet" href="./editorial-vivo.css?v=20261225b">
 </head>
 <body>
 <header>
@@ -95,15 +95,28 @@
   </div>
 </header>
 <div class="breadcrumb"><a href="../index.html">Início</a> › <a href="index.html">Guias</a> › Lei 15.598/2026</div>
+<div class="progresso" aria-hidden="true"></div>
 <main>
+  <aside class="leitura">
+    <strong>Neste guia</strong>
+    <nav aria-label="Neste guia">
+      <a href="#resumo">Resumo</a>
+      <a href="#mudancas">O que muda</a>
+      <a href="#inscricao">Antes da inscrição</a>
+      <a href="#perguntas">Dúvidas frequentes</a>
+      <a href="#relacionados">Leia também</a>
+    </nav>
+    <a href="https://wa.me/?text=https://norteialab.github.io/guias/lei-15598-idade-35-anos-bombeiro-militar.html" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+    <button type="button" aria-live="polite">Copiar link</button>
+  </aside>
   <article>
     <div class="hero">
       <span>🚨 Notícia quente</span>
       <h1>Ei, você que tem até 35 anos: agora pode ser bombeiro</h1>
-      <small>Atualizado em 25/12/2026 · 3 min de leitura</small>
+      <small><time datetime="2026-12-25">Publicado em 25/12/2026</time> · 3&nbsp;min&nbsp;de&nbsp;leitura</small>
     </div>
     <section class="resumo">
-      <h2>⚡ Resumo em 30 segundos</h2>
+      <h2 id="resumo">⚡ Resumo em 30 segundos</h2>
      <ul>
        <li><strong>Até 35 anos, inclusive</strong> para praças e oficiais combatentes da PM e dos Bombeiros.</li>
        <li><strong>Até 40 anos, inclusive</strong> para oficiais médicos, de saúde ou de outras especializações previstas no estado ou no Distrito Federal.</li>
@@ -111,17 +124,17 @@
      </ul>
     </section>
      <p>Se você já passou dos 30 e achava que o sonho da farda tinha prazo vencido, respira: em 23 de dezembro foi publicada a Lei nº 15.598, teto nacional de 35 anos pra PM e Bombeiros, 40 pra oficiais de saúde. Mas atenção ao detalhe que decide se você entra: a idade conta na data de publicação do edital, e vale pros próximos editais.</p>
-     <h2>O que muda na prática? Um dia pode decidir</h2>
+     <h2 id="mudancas">O que muda na prática? Um dia pode decidir</h2>
      <p>Imagine que você completa 36 anos em 10 de abril e quer uma vaga de soldado. Se o edital sair em <strong>9 de abril</strong>, você ainda tem 35 e atende ao requisito de idade. Pode apagar as velinhas no dia seguinte sem medo da data da prova.</p>
      <p>Se o mesmo edital sair em <strong>10 de abril</strong>, você já terá 36 anos e estará acima do limite para essa vaga. Para um oficial médico, faça a mesma conta com o aniversário de 41 anos.</p>
      <div class="ad-slot" data-ad-slot="guia-lei-15598-meio">
        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6024278761320561" data-ad-slot="1544688244" data-ad-format="auto" data-full-width-responsive="true"></ins>
        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
      </div>
-     <h2>Antes de se inscrever</h2>
+     <h2 id="inscricao">Antes de se inscrever</h2>
      <p>Abra o edital e procure a seção “Requisitos para ingresso”. Confira o cargo e a especialidade. A Lei nº 15.598 alterou o critério de idade da Lei nº 14.751/2023. Você ainda precisa cumprir as demais exigências do concurso.</p>
      <p>Confira o <a href="altura-idade-cbm.html">guia de altura, idade, escolaridade e CNH</a> e use a <a href="../calculadora-taf/">calculadora do TAF</a> para comparar seu desempenho com as metas do teste físico.</p>
-     <h2>Perguntas frequentes</h2>
+     <h2 id="perguntas">Perguntas frequentes</h2>
      <h3>Posso fazer a prova com 36 anos?</h3>
      <p>Sim, pelo critério de idade, se você tinha até 35 anos quando o edital foi publicado. Para os cargos de oficial abrangidos pela exceção, o limite nessa data é de 40 anos.</p>
      <h3>Tenho diploma na área da saúde. Meu limite sobe para 40 anos?</h3>
@@ -132,7 +145,7 @@
      <p>Sim. A lei abrange as polícias militares e os corpos de bombeiros militares dos estados e do Distrito Federal.</p>
      <p class="meta">Fonte oficial · <a href="https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761">Lei nº 15.598, de 23 de dezembro de 2026, no Diário Oficial da União</a>, edição extra 241-D, seção 1, página 3.</p>
     <section class="relacionados">
-      <h2>📚 Leia também</h2>
+      <h2 id="relacionados">📚 Leia também</h2>
       <div>
         <a href="como-passar-no-taf.html">Como passar no TAF</a>
         <a href="notas-de-corte-cbm.html">Notas de corte dos CBMs</a>
@@ -189,6 +202,49 @@
 </main>
 <script src="../avisos-edital.js"></script>
 <script>
+  const barra = document.querySelector('.progresso');
+  const artigo = document.querySelector('article');
+  const atalhos = [...document.querySelectorAll('.leitura nav a')];
+  const secoes = atalhos.map(link => document.querySelector(link.hash));
+  const larga = matchMedia('(min-width: 1280px)');
+  let atual;
+  function acompanharLeitura() {
+    if (!larga.matches) return;
+    const { bottom } = artigo.getBoundingClientRect();
+    const fim = Math.max(1, scrollY + bottom - innerHeight);
+    barra.style.transform = 'scaleX(' + Math.min(1, scrollY / fim) + ')';
+    const limite = Math.min(160, innerHeight / 3);
+    let indice = secoes.findLastIndex(secao => secao.getBoundingClientRect().top <= limite);
+    if (scrollY + innerHeight >= document.documentElement.scrollHeight - 1) {
+      // As últimas âncoras podem dividir a mesma posição de rolagem.
+      const destino = atalhos.findIndex(link => link.hash === location.hash);
+      indice = destino >= indice && destino >= 0 ? destino : atalhos.length - 1;
+    }
+    const ativo = atalhos[Math.max(0, indice)];
+    if (ativo !== atual) {
+      atual?.removeAttribute('aria-current');
+      ativo.setAttribute('aria-current', 'location');
+      atual = ativo;
+    }
+  }
+  window.addEventListener('scroll', acompanharLeitura, { passive: true });
+  window.addEventListener('resize', acompanharLeitura);
+  window.addEventListener('hashchange', acompanharLeitura);
+  new ResizeObserver(acompanharLeitura).observe(artigo);
+  const copiar = document.querySelector('.leitura button');
+  let retorno;
+  copiar.addEventListener('click', async () => {
+    const url = document.querySelector('link[rel="canonical"]').href;
+    try {
+      await navigator.clipboard.writeText(url);
+      copiar.textContent = 'Link copiado!';
+      clearTimeout(retorno);
+      retorno = setTimeout(() => { copiar.textContent = 'Copiar link'; }, 2000);
+    } catch {
+      window.prompt('Copie o link do guia', url);
+    }
+  });
+
   montarAlerta('alertas');
   const uf = document.querySelector('#uf');
   const abrir = document.querySelector('#abrir');

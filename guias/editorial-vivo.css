@@ -24,7 +24,7 @@ header { border-bottom: 4px solid var(--sinal) }
 .brand img { width: 44px; border-radius: 50% }
 nav { gap: 24px; font-size: 15px; font-weight: 650 }
 header a, .estado a, .btn, .relacionados a { color: inherit; text-decoration: none }
-nav a:nth-child(3), header a:hover, footer a, .alerta-cbm a { color: var(--ouro) }
+header nav a:nth-child(3), header a:hover, footer a, .alerta-cbm a { color: var(--ouro) }
 .breadcrumb { padding: 16px 0; font-size: 14px; color: #485973 }
 .breadcrumb a { color: inherit }
 main {
@@ -197,4 +197,63 @@ footer { text-align: center; font-size: 14px; padding: 30px 5% }
   .resumo h2 { font-size: 18px }
   .grid-guias, .relacionados div { grid-template-columns: minmax(0,1fr) }
   .relacionados a { flex-direction: row; align-items: center; padding: 10px 16px }
+}
+
+.guia-item time {
+  display: block;
+  margin-top: 8px;
+  color: #4d607b;
+  font-size: 14px;
+}
+.leitura, .progresso { display: none }
+@media screen and (min-width: 1280px) {
+  .nav-wrap, main, .breadcrumb { width: min(95%, 1460px) }
+  main {
+    grid-template-columns: 190px minmax(0, 1fr) clamp(310px, 24vw, 370px);
+    gap: 22px;
+  }
+  article [id] { scroll-margin-top: 24px }
+  .progresso {
+    display: block;
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 100;
+    height: 4px;
+    background: var(--sinal);
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+  .leitura {
+    display: block;
+    position: sticky;
+    top: 24px;
+    max-height: calc(100dvh - 48px);
+    overflow: auto;
+    padding: 12px 5px;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .leitura strong { color: var(--noite); font-size: 17px }
+  .leitura nav { display: block; margin: 14px 0 18px }
+  .leitura a, .leitura button {
+    display: block;
+    text-decoration: none;
+    color: #485973;
+    padding: 9px 10px;
+    border-left: 3px solid var(--linha);
+  }
+  .leitura a[aria-current] { color: #a91d21; border-color: var(--sinal); background: #fff }
+  .leitura > a, .leitura button {
+    width: 100%;
+    background: transparent;
+    border: 1px solid #bccada;
+    border-radius: 8px;
+    margin-top: 8px;
+    font: inherit;
+    font-weight: 650;
+    text-align: center;
+    cursor: pointer;
+    color: var(--noite);
+  }
+  .leitura a:hover, .leitura button:hover { color: #a91d21; background: white }
 }
