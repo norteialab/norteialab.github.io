@@ -82,6 +82,17 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
     }
 
     form.reset();
+    try {
+      const mlData = new FormData();
+      mlData.append('fields[email]', dados.email);
+      mlData.append('ml-submit', '1');
+      mlData.append('anticsrf', 'true');
+      fetch('https://assets.mailerlite.com/jsonp/2887005/forms/207832885762196675/subscribe', {
+        method: 'POST',
+        mode: 'no-cors',
+        body: mlData
+      }).catch(() => {});
+    } catch {}
     exibirMensagem('✅ Cadastro confirmado! Você já está na lista de alertas.');
     const foguete = document.createElement('span');
     foguete.className = 'alerta-foguete';
