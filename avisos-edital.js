@@ -1,3 +1,28 @@
+async function tocarConfirmacao() {
+  let audio;
+  try {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    audio = new AudioContext();
+    if (audio.state !== 'running') return;
+    const inicio = audio.currentTime;
+    const tom = audio.createOscillator();
+    const volume = audio.createGain();
+    tom.frequency.value = 880;
+    volume.gain.setValueAtTime(0, inicio);
+    volume.gain.linearRampToValueAtTime(0.045, inicio + 0.012);
+    volume.gain.exponentialRampToValueAtTime(0.0001, inicio + 0.36);
+    tom.connect(volume).connect(audio.destination);
+    const fim = new Promise(resolve => { tom.onended = resolve; });
+    tom.start(inicio);
+    tom.stop(inicio + 0.38);
+    await fim;
+  } catch {
+    // O navegador pode bloquear o áudio.
+  } finally {
+    if (audio) audio.close().catch(() => {});
+  }
+}
+
 function configurarAvisosEdital(formId, msgId, aoConfirmar) {
   const form = document.getElementById(formId);
   const msg = document.getElementById(msgId);
@@ -57,7 +82,13 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
     }
 
     form.reset();
-    exibirMensagem('Cadastro confirmado! Você receberá os avisos deste CBM por e-mail.');
+    exibirMensagem('✅ Cadastro confirmado! Você já está na lista de alertas.');
+    const foguete = document.createElement('span');
+    foguete.className = 'alerta-foguete';
+    foguete.setAttribute('aria-hidden', 'true');
+    foguete.textContent = '🚀';
+    msg.prepend(foguete, ' ');
+    tocarConfirmacao();
     const uf = dados.uf_cargo.toUpperCase().match(/^(?:CBM-)?([A-Z]{2})(?:\s|$)/)?.[1];
     if (uf && typeof gtag === 'function') gtag('event', 'envio_alerta_uf', { uf });
     const link = document.createElement('a');

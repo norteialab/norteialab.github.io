@@ -2321,7 +2321,7 @@
       const news = document.getElementById('sc-news');
       fetch('../dados/noticias_curadas.json').then(r => r.json()).then(data => {
         for (const item of [...(data.estados?.[uf] || []), ...(data.nacional || [])]) {
-          const temFonte = fonteEspecifica(item.url);
+          const temFonte = /^\.\.\/guias\/[a-z0-9-]+\.html$/.test(item.url) || fonteEspecifica(item.url);
           const link = document.createElement(temFonte ? 'a' : 'div');
           if (temFonte) {
             link.href = item.url;

@@ -16,3 +16,15 @@
 .alerta-cbm button { cursor:pointer; font-weight:700; background:#dc2626; border:none; flex:1 0 auto; }
 .alerta-cbm button:hover { background:#b91c1c; }
 .alerta-cbm :focus-visible { outline:3px solid #ffd27b; outline-offset:2px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .alerta-foguete {
+    display:inline-block;
+    animation:subir-foguete 650ms ease-out;
+  }
+  @keyframes subir-foguete {
+    0% { transform:translate(-4px, 5px) scale(.75); }
+    55% { transform:translate(3px, -8px) scale(1.15); }
+    100% { transform:none; }
+  }
+}
