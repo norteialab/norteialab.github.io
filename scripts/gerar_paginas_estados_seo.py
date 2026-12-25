@@ -315,6 +315,9 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), *, incl
     .bisu-card {{ border-left: 4px solid #fbbf24; }}
     .bisu-head {{ display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .5rem; }}
     .bisu-cat {{ display: inline-block; font-size: .78rem; font-weight: 800; padding: .15rem .55rem; border-radius: 999px; background: rgba(251,191,36,.15); color: #fde68a; }}
+    .oferta-mobile-dupla {{ display: grid; grid-template-columns: 1fr 1fr; gap: .45rem; width: 100%; }}
+    .oferta-mobile-dupla .oferta-link {{ justify-content: center; text-align: center; font-size: .82rem; padding: .55rem .4rem; white-space: nowrap; }}
+    .oferta-mobile-dupla .oferta-link.taf-sec {{ background: #1e293b; border: 1px solid #fbbf24; color: #fde68a; }}
     @media (min-width: 48rem) {{
       .estado-cargos {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
     }}
@@ -470,8 +473,11 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), *, incl
       <a href="mailto:contato.norteialab@gmail.com">Contato</a>
     </nav>
   </footer>
-  <aside class="oferta-mobile" aria-label="Material de preparação">
-    {link_oferta}{produto} <span>• {escape(preco)}</span></a>
+  <aside class="oferta-mobile" aria-label="Materiais de preparação">
+    <div class="oferta-mobile-dupla">
+      {f'<a class="oferta-link" href="../kit-cbm-{uf.lower()}/" data-event="clique_card_kit" data-uf="{uf}" data-destination="pagina_venda">Kit {uf} <span>R$ 47</span></a>' if uf in SIMULADOS_KIT else f'<a class="oferta-link" href="../cbm/?uf={uf}&amp;view=simulado" data-event="clique_simulado_gratis" data-uf="{uf}" data-destination="simulado">Simulados <span>Grátis</span></a>'}
+      <a class="oferta-link taf-sec" href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">TAF <span>R$ 19,90</span></a>
+    </div>
   </aside>
   <script src="../avisos-edital.js"></script>
   <script src="../template-vivo.js" defer></script>
