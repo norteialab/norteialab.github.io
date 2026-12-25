@@ -57,6 +57,27 @@
     .estado-alertas [role=status] { font-size: .875rem; font-weight: 700; }
     .estado-alertas [role=status]:empty { margin: 0; }
     .estado-rodape { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+    .vivo-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .85rem; margin-bottom: .65rem; font-size: .85rem; }
+    .vivo-selo { display: inline-block; padding: .2rem .65rem; border-radius: 999px; background: #991b1b; color: #fff; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: .75rem; }
+    .vivo-contagem { display: inline-block; padding: .2rem .65rem; border-radius: 999px; background: rgba(251,191,36,.16); border: 1px solid #fbbf24; color: #fde68a; font-weight: 700; }
+    .vivo-atualizado { color: var(--muted); font-size: .82rem; }
+    .vivo-frase { margin: .5rem 0 .9rem; font-style: italic; color: #e2e8f0; border-left: 3px solid #fbbf24; padding-left: .75rem; max-width: 58ch; }
+    .humor-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-top: .85rem; }
+    @media (min-width: 40rem) { .humor-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    .humor-btn { display: flex; flex-direction: column; align-items: center; gap: .45rem; padding: .75rem .5rem; background: var(--panel); border: 2px solid var(--line); border-radius: 10px; color: var(--text); cursor: pointer; font: inherit; font-weight: 700; transition: border-color .15s, transform .15s; }
+    .humor-btn img { width: 76px; height: 76px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(251,191,36,.35); }
+    .humor-btn[aria-pressed="true"] { border-color: #fbbf24; background: rgba(251,191,36,.1); transform: translateY(-2px); }
+    .humor-missao { margin-top: .9rem; padding: 1rem; border-radius: 8px; background: var(--bg); border: 1px solid var(--line); }
+    .humor-missao h3 { margin: 0 0 .35rem; color: #fde68a; }
+    .humor-missao p { margin: 0 0 .75rem; }
+    .vivo-noticias { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .55rem; }
+    .vivo-noticias li { padding: .6rem .75rem; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; font-size: .92rem; }
+    .vivo-tag-oficial, .vivo-tag-radar { display: inline-block; font-size: .72rem; font-weight: 800; padding: .12rem .45rem; border-radius: 4px; margin-right: .45rem; text-transform: uppercase; }
+    .vivo-tag-oficial { background: #166534; color: #dcfce7; }
+    .vivo-tag-radar { background: #92400e; color: #fef3c7; }
+    .bisu-card { border-left: 4px solid #fbbf24; }
+    .bisu-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .5rem; }
+    .bisu-cat { display: inline-block; font-size: .78rem; font-weight: 800; padding: .15rem .55rem; border-radius: 999px; background: rgba(251,191,36,.15); color: #fde68a; }
     @media (min-width: 48rem) {
       .estado-cargos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
@@ -76,9 +97,14 @@
   <main>
     <section class="hero sub-hero estado-hero" aria-labelledby="concurso">
       <div class="wrap hero-content">
-        <p class="edition">Ceará · Editais de 2025</p>
+        <div class="vivo-meta">
+          <span class="vivo-selo">Editais de 2025</span>
+          <span class="vivo-contagem" id="vivoContagem" data-prova="">Editais de 2025</span>
+          <span class="vivo-atualizado">Atualizado em 25/12/2026</span>
+        </div>
         <h1 id="concurso">Concurso CBM-CE — Edital, Simulados, TAF e Enxoval</h1>
         <p class="hero-detail">Em 2025, a CEV/UECE organizou a seleção de Soldado e o Consulpam, a de 2º Tenente. Os editais somaram 500 vagas imediatas. Para 2027, use esses números e índices como referência histórica.</p>
+        <p class="vivo-frase" id="vivoFraseDia">“Constância vence talento quando o talento não treina todo dia.”</p>
         <div class="hero-actions">
           <a class="action primary" href="../cbm/?uf=CE" data-event="navegacao" data-uf="CE" data-destination="portal">Abrir o Portal Interativo Completo</a>
           <a class="action" href="../cbm/?uf=CE&amp;view=simulado" data-event="clique_simulado_gratis" data-uf="CE" data-destination="simulado">Fazer simulado grátis</a>
@@ -89,6 +115,46 @@
       <aside class="oferta-lateral" aria-label="Material de preparação">
         <a class="oferta-link" href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">Protocolo TAF <span>R$ 19,90</span></a>
       </aside>
+      <section class="estado-secao panel-box" aria-labelledby="humor-titulo">
+        <h2 id="humor-titulo">Como você está se sentindo hoje?</h2>
+        <p class="muted">Escolha o seu momento e receba uma missão prática sob medida para manter a constância no CBM-CE:</p>
+        <div class="humor-grid" role="group" aria-label="Escolha seu estado de ânimo">
+          <button type="button" class="humor-btn" data-humor="focado" aria-pressed="true">
+            <img src="../img/mascotes/mascote_focado.jpg" alt="Mascote NorteiaLab focado" width="76" height="76" loading="lazy">
+            <span>Focado</span>
+          </button>
+          <button type="button" class="humor-btn" data-humor="cansado" aria-pressed="false">
+            <img src="../img/mascotes/mascote_cansado.jpg" alt="Mascote NorteiaLab cansado" width="76" height="76" loading="lazy">
+            <span>Cansado</span>
+          </button>
+          <button type="button" class="humor-btn" data-humor="ansioso" aria-pressed="false">
+            <img src="../img/mascotes/mascote_ansioso.jpg" alt="Mascote NorteiaLab ansioso" width="76" height="76" loading="lazy">
+            <span>Ansioso</span>
+          </button>
+          <button type="button" class="humor-btn" data-humor="desanimado" aria-pressed="false">
+            <img src="../img/mascotes/mascote_desanimado.jpg" alt="Mascote NorteiaLab desanimado" width="76" height="76" loading="lazy">
+            <span>Desanimado</span>
+          </button>
+        </div>
+        <div class="humor-missao" id="humorMissao" data-uf="CE"></div>
+      </section>
+      <section class="estado-secao panel-box" aria-labelledby="noticias-titulo">
+        <h2 id="noticias-titulo">Últimas notícias curadas e fontes oficiais (CBM-CE)</h2>
+        <p class="muted">Links oficiais de edital, banca e monitoramento diário do radar NorteiaLab:</p>
+        <ul class="vivo-noticias">
+          <li><span class="vivo-tag-oficial">Fonte Oficial</span> <a href="https://www.cev.uece.br/cbmce2025/" target="_blank" rel="noopener noreferrer">CEV/UECE · provas, gabaritos e comunicados de Soldado</a></li>
+          <li><span class="vivo-tag-oficial">Edital / Banca</span> <a href="https://www.cev.uece.br/wp-content/uploads/2025/04/doe20250428p02.pdf" target="_blank" rel="noopener noreferrer">Edital de Soldado no Diário Oficial do Ceará (2025)</a></li>
+          <li><span class="vivo-tag-oficial">Edital / Banca</span> <a href="https://www.consulpam.com.br/index.php?acao=ver&amp;id=714&amp;menu=concursos" target="_blank" rel="noopener noreferrer">Página do concurso de 2º Tenente no Instituto Consulpam (2025)</a></li>
+        </ul>
+      </section>
+      <section class="estado-secao panel-box bisu-card" aria-labelledby="bisu-titulo">
+        <div class="bisu-head">
+          <h2 id="bisu-titulo" style="margin:0;">Bisu do Dia</h2>
+          <span class="bisu-cat" id="bisuCat">Português</span>
+        </div>
+        <p id="bisuTexto" style="margin:.4rem 0 .85rem;">Crase antes de verbo, palavra masculina ou pronome de tratamento (exceto Senhora/Senhorita/Dona) é PROIBIDA.</p>
+        <button type="button" class="action" id="btnOutroBisu">Ver outro bisu</button>
+      </section>
       <section class="estado-secao panel-box estado-alertas" aria-labelledby="alertas-titulo">
         <h2 id="alertas-titulo">Receba Alertas Grátis do CBM-CE</h2>
         <p id="alertas-descricao" class="muted">Receba por e-mail novidades sobre banca, edital, retificações e simulados. Avisaremos também quando o Kit PDF do CBM-CE for lançado.</p>
@@ -328,10 +394,11 @@
       <a href="mailto:contato.norteialab@gmail.com">Contato</a>
     </nav>
   </footer>
-  <aside class="oferta-mobile radar-barra" aria-label="Radar e preparação">
-<a class="oferta-link" href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">Protocolo TAF <span>• R$ 19,90</span></a>
+  <aside class="oferta-mobile" aria-label="Material de preparação">
+    <a class="oferta-link" href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">Protocolo TAF <span>• R$ 19,90</span></a>
   </aside>
   <script src="../avisos-edital.js"></script>
+  <script src="../template-vivo.js" defer></script>
   <script>
     configurarAvisosEdital('estadoOptinForm', 'estadoOptinMsg');
   </script>

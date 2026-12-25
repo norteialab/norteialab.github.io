@@ -2,6 +2,7 @@
 """Gera as páginas estáticas dos concursos estaduais com dados do repositório."""
 
 import json
+from datetime import datetime
 from html import escape
 from pathlib import Path
 from urllib.parse import urlencode
@@ -9,6 +10,7 @@ from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://norteialab.github.io"
+DATA_ATUALIZACAO = datetime.now().strftime("%d/%m/%Y")
 ESTADOS = ("AL", "PR", "BA", "ES", "MG", "RJ", "SP", "SC", "DF", "RS", "CE", "GO", "PA", "PB")
 SIMULADOS_KIT = {
     "AL": "3 simulados Cebraspe de 120 itens cada (360 itens)",
@@ -117,7 +119,37 @@ def renderizar_enxoval(catalogo, uf):
     return "\n".join(cards)
 
 
-def renderizar_pagina(uf, estado, portal, kit, catalogo, *, incluir_radar=False):
+def renderizar_noticias_curadas(uf, estado, portal, radar_items):
+    itens = []
+    # 1. Sempre prioriza a fonte oficial do edital / banca / CBM
+    ref_url = portal.get("referencia_url") or estado.get("link_oficial") or ""
+    ref_label = portal.get("referencia_label") or f"Portal Oficial {estado['sigla']}"
+    if ref_url and "jcconcursos" not in ref_url.lower():
+        itens.append(
+            f'          <li><span class="vivo-tag-oficial">Fonte Oficial</span> '
+            f'<a href="{escape(ref_url)}" target="_blank" rel="noopener noreferrer">{escape(ref_label)}</a></li>'
+        )
+    # 2. Provas/editais oficiais cadastrados (evitando JC Concursos)
+    for prova in portal.get("provas_anteriores", [])[:2]:
+        purl = prova.get("url", "")
+        if purl and "jcconcursos" not in purl.lower() and purl != ref_url:
+            itens.append(
+                f'          <li><span class="vivo-tag-oficial">Edital / Banca</span> '
+                f'<a href="{escape(purl)}" target="_blank" rel="noopener noreferrer">{escape(prova["titulo"])} ({escape(prova["ano"])})</a></li>'
+            )
+    # 3. Itens curados do radar (excluindo JC Concursos)
+    for r in radar_items:
+        if isinstance(r, dict) and r.get("uf") == uf and "jcconcursos" not in (r.get("link", "") + r.get("titulo", "")).lower():
+            itens.append(
+                f'          <li><span class="vivo-tag-radar">{escape(r.get("categoria", "Radar"))}</span> '
+                f'<a href="{escape(r["link"])}" target="_blank" rel="noopener noreferrer">{escape(r["titulo"])}</a></li>'
+            )
+            if len(itens) >= 5:
+                break
+    return "\n".join(itens)
+
+
+def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), *, incluir_radar=False):
     links_radar = ""
     if incluir_radar:
         links_radar = """
@@ -262,6 +294,27 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, *, incluir_radar=False)
     .estado-alertas [role=status] {{ font-size: .875rem; font-weight: 700; }}
     .estado-alertas [role=status]:empty {{ margin: 0; }}
     .estado-rodape {{ display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }}
+    .vivo-meta {{ display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .85rem; margin-bottom: .65rem; font-size: .85rem; }}
+    .vivo-selo {{ display: inline-block; padding: .2rem .65rem; border-radius: 999px; background: #991b1b; color: #fff; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: .75rem; }}
+    .vivo-contagem {{ display: inline-block; padding: .2rem .65rem; border-radius: 999px; background: rgba(251,191,36,.16); border: 1px solid #fbbf24; color: #fde68a; font-weight: 700; }}
+    .vivo-atualizado {{ color: var(--muted); font-size: .82rem; }}
+    .vivo-frase {{ margin: .5rem 0 .9rem; font-style: italic; color: #e2e8f0; border-left: 3px solid #fbbf24; padding-left: .75rem; max-width: 58ch; }}
+    .humor-grid {{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-top: .85rem; }}
+    @media (min-width: 40rem) {{ .humor-grid {{ grid-template-columns: repeat(4, minmax(0, 1fr)); }} }}
+    .humor-btn {{ display: flex; flex-direction: column; align-items: center; gap: .45rem; padding: .75rem .5rem; background: var(--panel); border: 2px solid var(--line); border-radius: 10px; color: var(--text); cursor: pointer; font: inherit; font-weight: 700; transition: border-color .15s, transform .15s; }}
+    .humor-btn img {{ width: 76px; height: 76px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(251,191,36,.35); }}
+    .humor-btn[aria-pressed="true"] {{ border-color: #fbbf24; background: rgba(251,191,36,.1); transform: translateY(-2px); }}
+    .humor-missao {{ margin-top: .9rem; padding: 1rem; border-radius: 8px; background: var(--bg); border: 1px solid var(--line); }}
+    .humor-missao h3 {{ margin: 0 0 .35rem; color: #fde68a; }}
+    .humor-missao p {{ margin: 0 0 .75rem; }}
+    .vivo-noticias {{ list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .55rem; }}
+    .vivo-noticias li {{ padding: .6rem .75rem; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; font-size: .92rem; }}
+    .vivo-tag-oficial, .vivo-tag-radar {{ display: inline-block; font-size: .72rem; font-weight: 800; padding: .12rem .45rem; border-radius: 4px; margin-right: .45rem; text-transform: uppercase; }}
+    .vivo-tag-oficial {{ background: #166534; color: #dcfce7; }}
+    .vivo-tag-radar {{ background: #92400e; color: #fef3c7; }}
+    .bisu-card {{ border-left: 4px solid #fbbf24; }}
+    .bisu-head {{ display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .5rem; }}
+    .bisu-cat {{ display: inline-block; font-size: .78rem; font-weight: 800; padding: .15rem .55rem; border-radius: 999px; background: rgba(251,191,36,.15); color: #fde68a; }}
     @media (min-width: 48rem) {{
       .estado-cargos {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
     }}
@@ -281,9 +334,14 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, *, incluir_radar=False)
   <main>
     <section class="hero sub-hero estado-hero" aria-labelledby="concurso">
       <div class="wrap hero-content">
-        <p class="edition">{nome} · {escape(portal.get('status_curto', estado['status_curto']))}</p>
+        <div class="vivo-meta">
+          <span class="vivo-selo">{escape(portal.get('status_curto', estado['status_curto']))}</span>
+          <span class="vivo-contagem" id="vivoContagem" data-prova="{escape(estado.get('prova_data') or '')}">{escape(estado.get('status_curto', 'Acompanhamento ativo'))}</span>
+          <span class="vivo-atualizado">Atualizado em {DATA_ATUALIZACAO}</span>
+        </div>
         <h1 id="concurso">Concurso {sigla} — Edital, Simulados, TAF e Enxoval</h1>
         <p class="hero-detail">{escape(portal.get('resumo', estado['resumo']))}</p>
+        <p class="vivo-frase" id="vivoFraseDia">“Constância vence talento quando o talento não treina todo dia.”</p>
         <div class="hero-actions">
           <a class="action primary" href="../cbm/?uf={uf}" data-event="navegacao" data-uf="{uf}" data-destination="portal">Abrir o Portal Interativo Completo</a>
           <a class="action" href="../cbm/?uf={uf}&amp;view=simulado" data-event="clique_simulado_gratis" data-uf="{uf}" data-destination="simulado">Fazer simulado grátis</a>
@@ -294,6 +352,44 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, *, incluir_radar=False)
       <aside class="oferta-lateral" aria-label="Material de preparação">
         {link_oferta}{produto} <span>{escape(preco)}</span></a>
       </aside>
+      <section class="estado-secao panel-box" aria-labelledby="humor-titulo">
+        <h2 id="humor-titulo">Como você está se sentindo hoje?</h2>
+        <p class="muted">Escolha o seu momento e receba uma missão prática sob medida para manter a constância no {sigla}:</p>
+        <div class="humor-grid" role="group" aria-label="Escolha seu estado de ânimo">
+          <button type="button" class="humor-btn" data-humor="focado" aria-pressed="true">
+            <img src="../img/mascotes/mascote_focado.jpg" alt="Mascote NorteiaLab focado" width="76" height="76" loading="lazy">
+            <span>Focado</span>
+          </button>
+          <button type="button" class="humor-btn" data-humor="cansado" aria-pressed="false">
+            <img src="../img/mascotes/mascote_cansado.jpg" alt="Mascote NorteiaLab cansado" width="76" height="76" loading="lazy">
+            <span>Cansado</span>
+          </button>
+          <button type="button" class="humor-btn" data-humor="ansioso" aria-pressed="false">
+            <img src="../img/mascotes/mascote_ansioso.jpg" alt="Mascote NorteiaLab ansioso" width="76" height="76" loading="lazy">
+            <span>Ansioso</span>
+          </button>
+          <button type="button" class="humor-btn" data-humor="desanimado" aria-pressed="false">
+            <img src="../img/mascotes/mascote_desanimado.jpg" alt="Mascote NorteiaLab desanimado" width="76" height="76" loading="lazy">
+            <span>Desanimado</span>
+          </button>
+        </div>
+        <div class="humor-missao" id="humorMissao" data-uf="{uf}"></div>
+      </section>
+      <section class="estado-secao panel-box" aria-labelledby="noticias-titulo">
+        <h2 id="noticias-titulo">Últimas notícias curadas e fontes oficiais ({sigla})</h2>
+        <p class="muted">Links oficiais de edital, banca e monitoramento diário do radar NorteiaLab:</p>
+        <ul class="vivo-noticias">
+{renderizar_noticias_curadas(uf, estado, portal, radar_items)}
+        </ul>
+      </section>
+      <section class="estado-secao panel-box bisu-card" aria-labelledby="bisu-titulo">
+        <div class="bisu-head">
+          <h2 id="bisu-titulo" style="margin:0;">Bisu do Dia</h2>
+          <span class="bisu-cat" id="bisuCat">Português</span>
+        </div>
+        <p id="bisuTexto" style="margin:.4rem 0 .85rem;">Crase antes de verbo, palavra masculina ou pronome de tratamento (exceto Senhora/Senhorita/Dona) é PROIBIDA.</p>
+        <button type="button" class="action" id="btnOutroBisu">Ver outro bisu</button>
+      </section>
       <section class="estado-secao panel-box estado-alertas" aria-labelledby="alertas-titulo">
         <h2 id="alertas-titulo">Receba Alertas Grátis do {sigla}</h2>
         <p id="alertas-descricao" class="muted">{descricao_alertas}</p>
@@ -378,6 +474,7 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, *, incluir_radar=False)
     {link_oferta}{produto} <span>• {escape(preco)}</span></a>
   </aside>
   <script src="../avisos-edital.js"></script>
+  <script src="../template-vivo.js" defer></script>
   <script>
     configurarAvisosEdital('estadoOptinForm', 'estadoOptinMsg');
   </script>
@@ -394,9 +491,12 @@ def main():
     estados = {estado["uf"]: estado for estado in carregar("cbms_brasil.json")}
     kits = carregar("kiwify_links.json")
     catalogo = json.loads((ROOT / "enxoval_afiliados.json").read_text(encoding="utf-8"))
+    radar_path = ROOT / "dados" / "radar_vistos.json"
+    radar_raw = json.loads(radar_path.read_text(encoding="utf-8")) if radar_path.exists() else {}
+    radar_items = radar_raw.get("itens", []) if isinstance(radar_raw, dict) else (radar_raw if isinstance(radar_raw, list) else [])
     paginas = {
         ROOT / f"cbm-{uf.lower()}" / "index.html": renderizar_pagina(
-            uf, estados[uf], portais[uf], kits.get(uf), catalogo, incluir_radar=uf in com_radar
+            uf, estados[uf], portais[uf], kits.get(uf), catalogo, radar_items, incluir_radar=uf in com_radar
         )
         for uf in (*ESTADOS, *com_radar)
     }
