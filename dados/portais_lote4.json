@@ -2,7 +2,6 @@
   "MT": {
     "status_curto": "Carreira militar · Editais 006 e 007/2022",
     "resumo": "A UFMT organizou os dois concursos de carreira para cadastro de reserva. O edital de Oficial exigiu Direito e redação. As seleções de bombeiros temporários têm regras próprias.",
-    "referencia_url": "https://arquivos.qconcursos.com/regulamento/arquivo/60125/cbm_mt_2022_soldado_edital_n_006-edital.pdf",
     "referencia_label": "Soldado · Edital 006/2022 da SEPLAG e da SESP (2022)",
     "provas_anteriores": [
       {
@@ -13,7 +12,7 @@
       {
         "url": "https://www.bombeiros.mt.gov.br/documents/18620746/19096555/ITE%2B02%2BRegimento%2Binterno%2Bdo%2BCEIB.pdf/08d16864-08b6-5a03-2097-3e7e42917b3b#page=24",
         "titulo": "Regimento do Centro de Ensino e Instrução de Bombeiros, item 26",
-        "ano": "2020"
+        "ano": "2021"
       }
     ],
     "cargos": {
@@ -104,17 +103,14 @@
   "MS": {
     "status_curto": "CFSD e CFO · IDECAN 2022",
     "resumo": "O IDECAN organizou os concursos para Soldado e Oficial. Os editais de 2022 abriram 250 e dez vagas, respectivamente. Em setembro de 2026, o Decreto 16.804 ampliou as vagas do CFO.",
-    "referencia_url": "https://dhg1h5j42swfq.cloudfront.net/2022/09/23084507/soldado-cbm-ms-2022.pdf",
     "referencia_label": "Edital de Soldado · Prova no item 7 e exame físico no item 11 (2022)",
     "provas_anteriores": [
       {
-        "url": "https://dhg1h5j42swfq.cloudfront.net/2022/09/23084516/oficiais-cbm-ms-2022.pdf",
         "titulo": "Edital do CFO · Prova no item 8 e exame físico no item 12",
         "ano": "2022"
       },
       {
         "titulo": "Decreto 16.804 de 24 de setembro · Ampliação de vagas do CFO",
-        "url": "https://blog-static.infra.grancursosonline.com.br/wp-content/uploads/2026/09/25085418/concurso-bombeiros-ms-amplicacao.pdf",
         "ano": "2026"
       },
       {
@@ -319,21 +315,19 @@
         }
       ]
     },
-    "enxoval": "Nos dois processos há teste de piscina. Verifique a vedação dos óculos antes da prova. As sugestões de manutenção de coturno e de alojamento dependem da lista do curso."
+    "enxoval": "Nos dois processos há teste de piscina. Verifique a vedação dos óculos antes da prova. As sugestões de manutenção de coturno e de alojamento dependem da lista do curso.",
+    "ano_referencia": "2026"
   },
   "PI": {
     "status_curto": "Soldado 2023 e CFO 2014",
     "resumo": "O NUCEPE organizou as duas seleções. Em 2023 foram 200 vagas de Soldado e 200 posições em cadastro de reserva. Para Oficial, os dados abaixo são do CFO de 2014. A tramitação de um novo concurso em 2026 não confirma banca nem índices físicos.",
-    "referencia_url": "https://dhg1h5j42swfq.cloudfront.net/2023/04/05144611/edital_01_2023_bombeiros2023_cbmepi.pdf",
     "referencia_label": "Edital 01/2023 · Curso de Formação de Soldados (2023)",
     "provas_anteriores": [
       {
-        "url": "https://dhg1h5j42swfq.cloudfront.net/2025/07/18184716/ultimo-edital-bombeiro-pi-2014.pdf",
         "titulo": "Edital 01/2014 · CFO no quadro 2 e adaptação no quadro 3",
         "ano": "2014"
       },
       {
-        "url": "https://dhg1h5j42swfq.cloudfront.net/2026/04/15122110/atualizacoes-cbmpi-oficial.pdf",
         "titulo": "Memorando do CEIB de 10 de abril sobre o concurso de Oficiais",
         "ano": "2026"
       }
@@ -422,7 +416,6 @@
     "referencia_label": "Comperve · Edital 01/2022 para Soldado, versão atualizada (2023)",
     "provas_anteriores": [
       {
-        "url": "https://arquivos.qconcursos.com/regulamento/arquivo/12593/cbm_rn_2018_aspirante-edital.pdf",
         "titulo": "Edital 002/2017 · Oficial Combatente e índices físicos do anexo II",
         "ano": "2017"
       },
@@ -511,6 +504,7 @@
         }
       ]
     },
-    "enxoval": "Na convocação de Soldado de 2024, o uniforme social de apresentação e a relação de itens a levar eram instruções separadas. Consulte o anexo da sua turma antes de comprar roupa de cama ou calçado."
+    "enxoval": "Na convocação de Soldado de 2024, o uniforme social de apresentação e a relação de itens a levar eram instruções separadas. Consulte o anexo da sua turma antes de comprar roupa de cama ou calçado.",
+    "ano_referencia": "2022"
   }
 }

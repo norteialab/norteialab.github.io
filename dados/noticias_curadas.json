@@ -2,8 +2,8 @@
   "nacional": [
     {
       "tag": "Lei Federal · 23/12/2026",
-      "titulo": "Sancionada a Lei Federal nº 15.598/2026: teto nacional de idade máxima passa a 35 anos para Praças e Oficiais (40 anos para Saúde/Especialidades) nos CBMs.",
-      "url": "https://www.planalto.gov.br/"
+      "titulo": "Promulgada a Lei nº 15.598/2026. Na data de publicação do edital, a idade máxima para ingresso é de 35 anos, ou 40 anos para oficiais médicos, de saúde ou de outras especializações previstas no estado ou no DF.",
+      "url": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
     }
   ],
   "estados": {
@@ -11,45 +11,40 @@
       {
         "tag": "Movimentação CBMSC",
         "titulo": "Editais 2026 (CFP Praças e CFO) seguem em acompanhamento institucional e judicial; acompanhe convocações e chamadas oficiais de turmas no portal do CBMSC.",
-        "url": "https://www.cbm.sc.gov.br/"
+        "url": "https://www.cbm.sc.gov.br/index.php/cidadao/concursos"
       }
     ],
     "SP": [
       {
         "tag": "Inscrições Abertas",
-        "titulo": "Edital DP-4/321/26 aberto com 2.000 vagas para Aluno-Soldado PMESP (Vunesp): inscrições até 07/01/2027 e prova em 28/02/2027.",
-        "url": "https://www.vunesp.com.br/"
+        "titulo": "Edital DP-4/321/26 aberto com 2.000 vagas para Aluno-Soldado PMESP (Vunesp): inscrições até 07/01/2027 e prova em 28/02/2027."
       },
       {
         "tag": "Autorizado",
-        "titulo": "Governo de SP autorizou novo concurso com 200 vagas para Aluno-Oficial (CFO — Academia do Barro Branco).",
-        "url": "https://concursos.policiamilitar.sp.gov.br/"
+        "titulo": "Governo de SP autorizou novo concurso com 200 vagas para Aluno-Oficial (CFO — Academia do Barro Branco)."
       }
     ],
     "MG": [
       {
         "tag": "Em Andamento",
-        "titulo": "Editais nº 09/2026 (CFO) e nº 10/2026 (CFSd — 342 vagas iniciais + ampliação autorizada, banca IDECAN) em fase de exames e convocações para turmas de 2027.",
-        "url": "https://www.bombeiros.mg.gov.br/"
+        "titulo": "Editais nº 09/2026 (CFO) e nº 10/2026 (CFSd — 342 vagas iniciais + ampliação autorizada, banca IDECAN) em fase de exames e convocações para turmas de 2027."
       }
     ],
     "RJ": [
       {
         "tag": "CFO 2027 Autorizado",
-        "titulo": "Autorizado novo concurso CBMERJ com 50 vagas para Cadete Bombeiro Militar (CFO/2027) em trâmite interno.",
-        "url": "https://www.cbmerj.rj.gov.br/cursos-e-concursos/"
+        "titulo": "Autorizado novo concurso CBMERJ com 50 vagas para Cadete Bombeiro Militar (CFO/2027) em trâmite interno."
       },
       {
         "tag": "SMTV Saúde",
-        "titulo": "Edital nº 01/2026 (Instituto AOCP) com 192 vagas imediatas para 1º Tenente BM Temporário Especialista.",
-        "url": "https://www.cbmerj.rj.gov.br/cursos-e-concursos/"
+        "titulo": "Edital nº 01/2026 (Instituto AOCP) com 192 vagas imediatas para 1º Tenente BM Temporário Especialista."
       }
     ],
     "DF": [
       {
         "tag": "Convocações DODF",
         "titulo": "Concurso CBMDF (356 vagas imediatas + CR, banca IDECAN) segue com convocações de fases e exames publicadas no DODF.",
-        "url": "https://www.cbm.df.gov.br/"
+        "url": "https://www.cbm.df.gov.br/lai/concursos/concurso-publico-2025/"
       }
     ],
     "AL": [
@@ -69,15 +64,13 @@
     "BA": [
       {
         "tag": "Acompanhamento",
-        "titulo": "Acompanhe editais e convocações de Soldado (CFSD) e Oficial (CFO) no portal oficial do CBMBA.",
-        "url": "https://www.ba.gov.br/bombeiros/"
+        "titulo": "Acompanhe editais e convocações de Soldado (CFSD) e Oficial (CFO) no portal oficial do CBMBA."
       }
     ],
     "ES": [
       {
         "tag": "Acompanhamento",
-        "titulo": "Acompanhe editais consolidados e convocações de Soldado e Oficial (CFO) no portal oficial do CBMES.",
-        "url": "https://cb.es.gov.br/"
+        "titulo": "Acompanhe editais consolidados e convocações de Soldado e Oficial (CFO) no portal oficial do CBMES."
       }
     ]
   }

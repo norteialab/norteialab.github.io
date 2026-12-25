@@ -122,19 +122,15 @@ def renderizar_enxoval(catalogo, uf):
 def renderizar_noticias_curadas(uf, estado, portal, radar_items, curadas=None):
     itens = []
     curadas = curadas or {}
-    # 0. Destaques curados específicos do estado + destaque nacional (ex.: Lei 15.598/2026 - 35 anos)
-    for n in curadas.get("estados", {}).get(uf, []):
-        itens.append(
-            f'          <li><span class="vivo-tag-radar">{escape(n["tag"])}</span> '
-            f'<a href="{escape(n["url"])}" target="_blank" rel="noopener noreferrer">{escape(n["titulo"])}</a></li>'
-        )
-    for n in curadas.get("nacional", []):
-        itens.append(
-            f'          <li><span class="vivo-tag-oficial">{escape(n["tag"])}</span> '
-            f'<a href="{escape(n["url"])}" target="_blank" rel="noopener noreferrer">{escape(n["titulo"])}</a></li>'
-        )
+    for classe, noticias in (("radar", curadas.get("estados", {}).get(uf, [])),
+                             ("oficial", curadas.get("nacional", []))):
+        for n in noticias:
+            titulo = escape(n["titulo"])
+            if n.get("url"):
+                titulo = f'<a href="{escape(n["url"])}" target="_blank" rel="noopener noreferrer">{titulo}</a>'
+            itens.append(f'          <li><span class="vivo-tag-{classe}">{escape(n["tag"])}</span> {titulo}</li>')
     # 1. Sempre prioriza a fonte oficial do edital / banca / CBM
-    ref_url = portal.get("referencia_url") or estado.get("link_oficial") or ""
+    ref_url = portal.get("referencia_url") or ""
     ref_label = portal.get("referencia_label") or f"Portal Oficial {estado['sigla']}"
     if ref_url and "jcconcursos" not in ref_url.lower():
         itens.append(
@@ -189,8 +185,12 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
           </tr>"""
         for teste in taf["testes"]
     )
+    referencia = escape(portal["referencia_label"])
+    if portal.get("referencia_url"):
+        referencia = f'<a href="{escape(portal["referencia_url"])}">{referencia}</a>'
     editais = "\n".join(
-        f'        <li><a href="{escape(prova["url"])}">{escape(prova["titulo"])}</a>'
+        '        <li>' + (f'<a href="{escape(prova["url"])}">{escape(prova["titulo"])}</a>'
+                         if prova.get("url") else escape(prova["titulo"])) +
         f' ({escape(prova["ano"])})</li>'
         for prova in portal["provas_anteriores"]
     )
@@ -420,7 +420,7 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
       </section>
       <section class="estado-secao" aria-labelledby="editais">
         <h2 id="editais">Editais e provas de referência</h2>
-        <p><a href="{escape(portal['referencia_url'])}">{escape(portal['referencia_label'])}</a></p>
+        <p>{referencia}</p>
         <ul>
 {editais}
         </ul>

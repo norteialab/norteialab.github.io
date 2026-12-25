@@ -14,21 +14,20 @@
         "titulo": "Edital nº 1/2026 retificado — Soldado e Oficial",
         "banca": "Cebraspe",
         "obs": "120 itens (50 Básicos + 70 Específicos) + Discursiva. Prova prevista: 24/01/2027.",
-        "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/3D5D1C0089076EA50FA0B3FDBADADD579AB5E8139D87C01235DE8AD0C0621566.html"
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/3D5D1C0089076EA50FA0B3FDBADADD579AB5E8139D87C01235DE8AD0C0621566.html",
+        "rotulo_fonte": "Edital oficial (HTML)"
       },
       {
         "ano": "2021",
-        "titulo": "Prova Anterior CBM-AL — Soldado Combatente",
+        "titulo": "Referência CBM-AL — Soldado Combatente",
         "banca": "Cebraspe",
-        "obs": "Excelente base para calibrar o nível de Física, Química, Biologia e Legislação BM-AL.",
-        "url": "https://www.cebraspe.org.br/concursos/CBM_AL_21"
+        "obs": "Excelente base para calibrar o nível de Física, Química, Biologia e Legislação BM-AL."
       },
       {
         "ano": "2021",
-        "titulo": "Prova Anterior CBM-AL — Oficial Combatente (CFO)",
+        "titulo": "Referência CBM-AL — Oficial Combatente (CFO)",
         "banca": "Cebraspe",
-        "obs": "Foco forte em Direito Administrativo, Constitucional e Discursiva de 30 linhas.",
-        "url": "https://www.cebraspe.org.br/concursos/CBM_AL_21"
+        "obs": "Foco forte em Direito Administrativo, Constitucional e Discursiva de 30 linhas."
       }
     ],
     "cargos": {
@@ -584,21 +583,22 @@
         "titulo": "Portaria nº 119/2026 — Comissão de Soldado",
         "banca": "Comissão estadual",
         "obs": "O ato designa a comissão organizadora.",
-        "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17582/185"
+        "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17582/185",
+        "rotulo_fonte": "Portaria oficial (PDF)"
       },
       {
         "ano": "2025",
         "titulo": "Edital nº 01/2025 — Soldado CBM-PR",
         "banca": "IBFC",
-        "obs": "A página de concursos reúne o edital retificado e os atos da seleção de 2025.",
-        "url": "https://www.bombeiros.pr.gov.br/Pagina/Concursos"
+        "obs": "Referência para o concurso de Soldado de 2025."
       },
       {
         "ano": "2025",
         "titulo": "Edital de abertura nº 01/2025 — Cadete Bombeiro Militar",
         "banca": "IBFC",
         "obs": "Referência para o Curso de Formação de Oficiais.",
-        "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-09/edital_de_abertura_-_concurso_publico_no_01-2025_-_cadete_cbmpr_-_retificado.pdf"
+        "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-09/edital_de_abertura_-_concurso_publico_no_01-2025_-_cadete_cbmpr_-_retificado.pdf",
+        "rotulo_fonte": "Edital oficial (PDF)"
       }
     ],
     "cargos": {
@@ -1115,14 +1115,14 @@
         "titulo": "Edital CFSD CBM-BA — Soldado Bombeiro Militar",
         "banca": "FCC",
         "obs": "Base principal para Português, RLM, História da Bahia, Igualdade Racial e Direitos.",
-        "url": "https://www.ba.gov.br/bombeiros/concursos/curso-de-formacao-de-soldado-cfsd-2022"
+        "url": "https://www.ba.gov.br/bombeiros/sites/site-cbmba/files/migracao_2024/arquivos/files/arquivos_concurso/2022-09/EDITAL%20DE%20ABERTURA%20DE%20INSCRI%C3%87%C3%95ES%20-%20SAEB.05.2022%2C%20DE%2027%20DE%20SETEMBRO%20DE%202022%20-TRANSCRI%C3%87%C3%83O%20DE%20DOE%20DE%2028.09.2022.pdf",
+        "rotulo_fonte": "Edital oficial (PDF)"
       },
       {
         "ano": "2024/2025",
         "titulo": "CFO 2024 — página da seleção de Oficial",
         "banca": "UNEB / CPS",
-        "obs": "Referência de Língua Estrangeira, Direitos (Penal Militar/Processual) e Discursiva.",
-        "url": "https://www.cfopmbm2024.uneb.br/"
+        "obs": "Referência de Língua Estrangeira, Direitos (Penal Militar/Processual) e Discursiva."
       }
     ],
     "cargos": {
@@ -1692,14 +1692,16 @@
         "titulo": "Edital CFSd CBM-ES — Soldado Combatente",
         "banca": "IDECAN",
         "obs": "Referência principal de matérias, redação e TAF (incl. natação no mar).",
-        "url": "https://cb.es.gov.br/cfsd2023"
+        "url": "https://cb.es.gov.br/media/RH/CFSd_2022/Edital_Abertura/EDITAL%20N%C2%BA%201%20-%20ABERTURA.pdf?v=1649700285000",
+        "rotulo_fonte": "Edital oficial (PDF)"
       },
       {
         "ano": "2026",
         "titulo": "Edital nº 001/2026 — Oficial Combatente",
         "banca": "IDECAN",
         "obs": "6 vagas imediatas e 400 em cadastro de reserva. O Anexo V descreve o exame físico.",
-        "url": "https://cb.es.gov.br/media/PDF%27s/CONCURSOS/CFO/EDITAL%20DE%20ABERTURA%20N%C2%BA%20001_2026%20-%20CFO%20CBMES.pdf"
+        "url": "https://cb.es.gov.br/media/PDF%27s/CONCURSOS/CFO/EDITAL%20DE%20ABERTURA%20N%C2%BA%20001_2026%20-%20CFO%20CBMES.pdf",
+        "rotulo_fonte": "Edital oficial (PDF)"
       }
     ],
     "cargos": {
@@ -2076,14 +2078,16 @@
         "titulo": "Curso de Formação de Soldados — Edital nº 10/2026",
         "banca": "IDECAN",
         "obs": "Edital, provas e atos do CFSd 2027.",
-        "url": "https://www.bombeiros.mg.gov.br/cfsd2027"
+        "url": "https://www.bombeiros.mg.gov.br/storage/files/303/EDITAL%2010%20de%202026_CFSD__2027.pdf",
+        "rotulo_fonte": "Edital oficial (PDF)"
       },
       {
         "ano": "2027",
         "titulo": "Curso de Formação de Oficiais — Edital nº 09/2026",
         "banca": "IDECAN",
         "obs": "Edital, provas e atos do CFO 2027.",
-        "url": "https://www.bombeiros.mg.gov.br/cfo2027"
+        "url": "https://www.bombeiros.mg.gov.br/storage/files/303/EDITAL%2009%20DE%202026_CFO_2027.pdf",
+        "rotulo_fonte": "Edital oficial (PDF)"
       }
     ],
     "cargos": {
@@ -2530,15 +2534,13 @@
         "ano": "2026",
         "titulo": "Avisos oficiais de seleções para o SMTV",
         "banca": "Instituto AOCP",
-        "obs": "Referência direta para vagas de praças/temporários e combate a incêndio.",
-        "url": "https://www.cbmerj.rj.gov.br/cursos-e-concursos/"
+        "obs": "Referência direta para vagas de praças/temporários e combate a incêndio."
       },
       {
         "ano": "2026",
         "titulo": "Edital CFO 2026 — DSEA/UERJ",
         "banca": "UERJ",
-        "obs": "Provas acadêmicas UERJ + etapas específicas do CBMERJ (TAF e Saúde).",
-        "url": "https://cbmerj.rj.gov.br/wp-content/uploads/2025/12/Edital-CFO-2026.pdf"
+        "obs": "Provas acadêmicas UERJ + etapas específicas do CBMERJ (TAF e Saúde)."
       }
     ],
     "cargos": {
@@ -2854,22 +2856,19 @@
         "ano": "2026/2027",
         "titulo": "Concurso Aluno-Soldado PM — VUNESP",
         "banca": "VUNESP",
-        "obs": "2.000 vagas para Aluno-Soldado PM. Confira o edital para as etapas de ingresso.",
-        "url": "https://www.vunesp.com.br/PMES2603"
+        "obs": "2.000 vagas para Aluno-Soldado PM. Confira o edital para as etapas de ingresso."
       },
       {
         "ano": "Referência",
         "titulo": "Ingresso como Soldado PM de 2ª Classe",
         "banca": "PMESP",
-        "obs": "Requisitos e atribuições do cargo.",
-        "url": "https://concursos.policiamilitar.sp.gov.br/ingresso-como-soldado-pm-de-2a-classe/"
+        "obs": "Requisitos e atribuições do cargo."
       },
       {
         "ano": "Referência",
         "titulo": "Ingresso como Aluno-Oficial PM — Barro Branco",
         "banca": "PMESP",
-        "obs": "Requisitos e etapas da carreira de Oficial.",
-        "url": "https://concursos.policiamilitar.sp.gov.br/ingresso-como-aluno-oficial-pm/"
+        "obs": "Requisitos e etapas da carreira de Oficial."
       }
     ],
     "cargos": {
@@ -3281,22 +3280,24 @@
     "descricao_hero": "Portal personalizado para o CBM-SC: separação real Soldado (CFP) x Oficial (CFO — CEBM), edital verticalizado com Primeiros Socorros e Proteção Contra Incêndio, simulador do TAF (6 provas incl. Apoio 4 Tempos e Cooper 12 min) e guia do CEBM.",
     "regra_eliminatoria": "TAF 6 Provas",
     "regra_eliminatoria_sub": "inclui Meio-Sugado + Cooper + Natação",
-    "referencia_url": "https://www.cbm.sc.gov.br/",
-    "referencia_label": "Portal oficial dos Bombeiros de Santa Catarina",
+    "referencia_url": "https://www.cbm.sc.gov.br/index.php/cidadao/concursos",
+    "referencia_label": "Concursos do CBMSC",
     "provas_anteriores": [
       {
         "ano": "2026",
         "titulo": "Edital nº 001/2026 — Formação de Praças",
         "banca": "IDIB",
         "obs": "Edital de abertura no Diário Oficial, com a tabela de índices no Anexo III.",
-        "url": "https://jcconcursos.com.br/media/uploads/anexos/concurso-corpo-bombeiros-santa-catarina-edital-1-2026-soldados.pdf"
+        "url": "https://portal.doe.sea.sc.gov.br/repositorio/2026/20260127/Jornal/22684.pdf#page=40",
+        "rotulo_fonte": "Edital oficial (PDF)"
       },
       {
         "ano": "2026",
         "titulo": "Edital nº 002/2026 — Formação de Oficiais",
         "banca": "IDIB",
         "obs": "Edital de abertura no Diário Oficial, com a tabela de índices no Anexo III.",
-        "url": "https://jcconcursos.com.br/media/uploads/anexos/concurso-corpo-bombeiros-santa-catarina-edital-2-2026-oficiais.pdf"
+        "url": "https://portal.doe.sea.sc.gov.br/repositorio/2026/20260127/Jornal/22684.pdf#page=58",
+        "rotulo_fonte": "Edital oficial (PDF)"
       }
     ],
     "cargos": {
@@ -3756,15 +3757,13 @@
         "ano": "2025",
         "titulo": "Editais e atos do concurso para Praça e Oficial",
         "banca": "IDECAN",
-        "obs": "A página oficial reúne os editais por cargo e as atualizações do concurso.",
-        "url": "https://www.cbm.df.gov.br/lai/concursos/concurso-publico-2025/"
+        "obs": "A página oficial reúne os editais por cargo e as atualizações do concurso."
       },
       {
         "ano": "2025",
         "titulo": "Comunicado oficial da abertura do concurso",
         "banca": "IDECAN",
-        "obs": "Concurso com seleções para diversos quadros e especialidades.",
-        "url": "https://www.cbm.df.gov.br/cbmdf-abre-edital-para-selecao-e-ingresso-de-candidatos-as-fileiras-da-corporacao/"
+        "obs": "Concurso com seleções para diversos quadros e especialidades."
       }
     ],
     "cargos": {
@@ -4184,28 +4183,32 @@
         "titulo": "Edital de Soldado revisado, com o exame físico no item 10.3",
         "banca": "Fundatec",
         "obs": "Requisitos de inclusão e seis exercícios físicos.",
-        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202508/21130423-973-01-edital-da-drh-n-sd-b-012025-abertura-das-inscricoes-rev-07-final-01.pdf"
+        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202508/21130423-973-01-edital-da-drh-n-sd-b-012025-abertura-das-inscricoes-rev-07-final-01.pdf",
+        "rotulo_fonte": "Edital oficial (PDF)"
       },
       {
         "ano": "2018",
         "titulo": "Edital de Capitão e ingresso no CSBM",
         "banca": "Fundação La Salle",
         "obs": "Consulte as cinco fases e o item 8.3 sobre o exame físico.",
-        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202207/08101513-edital-da-dresa-n-csbm-01-2018-capitao-qpm2-abertura-inscricoes.pdf"
+        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202207/08101513-edital-da-dresa-n-csbm-01-2018-capitao-qpm2-abertura-inscricoes.pdf",
+        "rotulo_fonte": "Edital oficial (PDF)"
       },
       {
         "ano": "2023",
         "titulo": "Enxoval do curso básico de formação",
         "banca": "ABM",
         "obs": "Referência para Soldado.",
-        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202307/11161427-enxoval-cbfbm-2023.pdf"
+        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202307/11161427-enxoval-cbfbm-2023.pdf",
+        "rotulo_fonte": "Enxoval oficial (PDF)"
       },
       {
         "ano": "2024",
         "titulo": "Enxoval básico do CSBM",
         "banca": "ABM",
         "obs": "Referência para Oficial.",
-        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202409/17171153-comunicado-n-csbm-01-2024-enxoval.pdf"
+        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202409/17171153-comunicado-n-csbm-01-2024-enxoval.pdf",
+        "rotulo_fonte": "Enxoval oficial (PDF)"
       }
     ],
     "cargos": {
@@ -4442,21 +4445,20 @@
         "titulo": "Edital de Soldado no Diário Oficial do Ceará",
         "banca": "CEV/UECE",
         "obs": "O item 12 apresenta os testes físicos.",
-        "url": "https://www.cev.uece.br/wp-content/uploads/2025/04/doe20250428p02.pdf"
+        "url": "https://www.cev.uece.br/wp-content/uploads/2025/04/doe20250428p02.pdf",
+        "rotulo_fonte": "Edital oficial (PDF)"
       },
       {
         "ano": "2025",
         "titulo": "Página do concurso de 2º Tenente no Instituto Consulpam",
         "banca": "Consulpam",
-        "obs": "Editais e acompanhamento da seleção do CFO.",
-        "url": "https://www.consulpam.com.br/index.php?acao=ver&id=714&menu=concursos"
+        "obs": "Editais e acompanhamento da seleção do CFO."
       },
       {
         "ano": "2025",
-        "titulo": "Edital de 2º Tenente publicado no Diário Oficial (cópia em PDF)",
+        "titulo": "2º Tenente — referência do Diário Oficial",
         "banca": "Consulpam",
-        "obs": "Veja o quadro do item 12.3.",
-        "url": "https://dhg1h5j42swfq.cloudfront.net/2025/08/28192051/edital-bombeiro-ce-2025.pdf"
+        "obs": "Veja o quadro do item 12.3."
       }
     ],
     "cargos": {
@@ -4680,7 +4682,8 @@
         "titulo": "Edital retificado de Soldado e Cadete, com as tabelas 12.1 a 12.5",
         "banca": "Instituto AOCP",
         "obs": "Confira os requisitos nos itens 3.3 e 3.4.",
-        "url": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/07/130123-Ed00422-Retificado-69a.pdf"
+        "url": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/07/130123-Ed00422-Retificado-69a.pdf",
+        "rotulo_fonte": "Edital oficial (PDF)"
       }
     ],
     "cargos": {
@@ -4875,14 +4878,16 @@
         "titulo": "Edital de abertura do Curso de Formação de Praças",
         "banca": "Cebraspe",
         "obs": "Consulte os itens 4, 8 e 12 e a retificação da remuneração.",
-        "url": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFP/arquivos/ED_1_CBM_PA_CFP_ABERTURA.PDF"
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFP/arquivos/ED_1_CBM_PA_CFP_ABERTURA.PDF",
+        "rotulo_fonte": "Edital oficial (PDF)"
       },
       {
         "ano": "2023",
         "titulo": "Edital de abertura do Curso de Formação de Oficiais",
         "banca": "Cebraspe",
         "obs": "Consulte as regras da redação e do teste físico.",
-        "url": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFO/arquivos/ED_1_CBM_PA_CFO_ABERTURA.PDF"
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFO/arquivos/ED_1_CBM_PA_CFO_ABERTURA.PDF",
+        "rotulo_fonte": "Edital oficial (PDF)"
       }
     ],
     "cargos": {
@@ -5051,14 +5056,16 @@
         "titulo": "Edital do CFO 2027 via ENEM 2026",
         "banca": "CBM-PB e Inep",
         "obs": "Confira os itens 18.3 e 20.4 para a média e o exame físico.",
-        "url": "https://bombeiros.pb.gov.br/wp-content/uploads/2026/11/EDITAL-CFO-2027.pdf"
+        "url": "https://bombeiros.pb.gov.br/wp-content/uploads/2026/11/EDITAL-CFO-2027.pdf",
+        "rotulo_fonte": "Edital oficial (PDF)"
       },
       {
         "ano": "2023",
         "titulo": "Edital de Soldado e índices específicos do CFSd de bombeiros",
         "banca": "IBFC",
         "obs": "O quadro dos bombeiros inclui natação.",
-        "url": "https://bombeiros.pb.gov.br/wp-content/uploads/2023/07/EDITAL-CFSD-2023.pdf"
+        "url": "https://bombeiros.pb.gov.br/wp-content/uploads/2023/07/EDITAL-CFSD-2023.pdf",
+        "rotulo_fonte": "Edital oficial (PDF)"
       }
     ],
     "cargos": {

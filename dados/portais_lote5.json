@@ -2,7 +2,6 @@
   "SE": {
     "status_curto": "Soldado e Cadete · IBFC 2018",
     "resumo": "Sergipe abriu 200 vagas de Soldado e 12 de Cadete em editais separados. A prova de Cadete incluiu língua estrangeira e redação. As vagas e os índices abaixo são históricos.",
-    "referencia_url": "https://www.acheconcursos.com.br/imagens/anexo/14521/edital-cbm-se-2018.pdf",
     "referencia_label": "Edital 02/2018 · Soldado Combatente, com tabelas do TAF no item 9",
     "provas_anteriores": [
       {
@@ -165,7 +164,8 @@
         "remuneracao": "R$ 7.180,34 no primeiro ano do CFO e R$ 12.468,18 como 2º Tenente na tabela do edital.",
         "requisitos": "A partir de 18 anos e até 35 anos, 11 meses e 29 dias na inscrição. Altura de 1,60 m para homens e 1,55 m para mulheres."
       }
-    }
+    },
+    "ano_referencia": "2022"
   },
   "TO": {
     "status_curto": "Aluno-Praça e Cadete · Cebraspe 2022",
@@ -247,7 +247,8 @@
         "remuneracao": "R$ 5.297,71 como Cadete I na edição de 2022.",
         "requisitos": "18 anos na inclusão e até 32 na inscrição, ressalvadas as exceções do edital. Altura de 1,63 m para homens e 1,60 m para mulheres."
       }
-    }
+    },
+    "ano_referencia": "2022"
   },
   "RO": {
     "status_curto": "Soldado de carreira 2014 e Oficial 2022",
@@ -336,21 +337,19 @@
         "enxoval_nota_cargo": "Use a relação do CFOBM para comprar fardamento. O curso do quadro complementar tem convocação própria.",
         "remuneracao": "R$ 7.932,89 como Aspirante após o CFOBM, segundo o edital."
       }
-    }
+    },
+    "ano_referencia": "2022"
   },
   "AC": {
     "status_curto": "Soldado 2022 e nova banca para Oficiais",
     "resumo": "O Acre contratou o IDECAN para a seleção de Oficiais Combatentes e de Saúde em 2026. Para estudar a prova anterior de combatente, consulte a edição de 2015. A seleção de Soldado de 2022 foi organizada pelo IBFC.",
-    "referencia_url": "https://arquivos.qconcursos.com/regulamento/arquivo/60108/cbm_ac_2022_edital_n_001_soldado-edital.pdf",
     "referencia_label": "SEPLAG · Edital de Soldado e retificações até o edital 004/2022",
     "provas_anteriores": [
       {
-        "url": "https://arquivos.qconcursos.com/regulamento/arquivo/4460/cbm_ac_2015-edital.pdf",
         "titulo": "Funcab · Edital histórico de Aluno Oficial",
         "ano": "2015"
       },
       {
-        "url": "https://folha.qconcursos.com/n/concursos-pm-ac-e-bombeiros-ac-banca-contratada-2026",
         "titulo": "Folha Dirigida · Contratação do IDECAN e perfis previstos",
         "ano": "2026"
       }
@@ -426,11 +425,9 @@
   "AP": {
     "status_curto": "Soldado 2022 e Oficial 2025 · FCC",
     "resumo": "No Amapá, a Fundação Carlos Chagas organizou dois concursos para cadastro de reserva. Foram 1.500 posições para Soldado e 180 para Oficial Combatente. A inclusão no cadastro depende da classificação e as convocações seguem atos do Estado.",
-    "referencia_url": "https://jcconcursos.com.br/media/uploads/anexos/concurso-bombeiros-ap-edital-2022.pdf",
     "referencia_label": "Edital de abertura de Soldado QPCBM de 2022",
     "provas_anteriores": [
       {
-        "url": "https://blog.grancursosonline.com.br/concurso-bombeiros-ap-oficial-edital-publicado-2025/",
         "titulo": "Oficial Combatente · Programa e requisitos do edital 01/2025",
         "ano": "2025"
       },
@@ -520,7 +517,6 @@
     "referencia_label": "Governo de Roraima · Abertura dos concursos de 2026",
     "provas_anteriores": [
       {
-        "url": "https://www.acheconcursos.com.br/concursos-roraima/concurso-bombeiros-cbm-rr-2026-300-vagas-91461",
         "titulo": "Editais 01 e 02, composição das provas e tabelas físicas",
         "ano": "2026"
       }

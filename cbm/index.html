@@ -305,8 +305,8 @@
     <section class="view" id="view-provas">
       <div class="page-head">
         <div>
-          <h2>📄 Editais &amp; Provas Anteriores Interativas</h2>
-          <p>Clique em qualquer prova abaixo para <strong>resolver questões no padrão daquela prova aqui mesmo no site</strong> — com explicação completa de por que a certa está certa e por que as erradas estão erradas!</p>
+          <h2>📄 Editais e simulados</h2>
+          <p>Os simulados usam questões do banco NorteiaLab. Os documentos oficiais disponíveis aparecem em links separados.</p>
         </div>
       </div>
       <div class="grid-2" id="provasGrid" style="margin-bottom:18px;"></div>
@@ -314,7 +314,7 @@
       <div id="provaInterativaBox" class="card" style="display:none;border-color:rgba(245,158,11,0.6);">
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
           <div>
-            <span class="pill pill-gold">MODO PROVA INTERATIVA NO SITE</span>
+            <span class="pill pill-gold">SIMULADO</span>
             <h3 id="provaAtivaTitulo" style="margin-top:6px;">Prova selecionada</h3>
           </div>
           <div style="display:flex;gap:8px;align-items:center;">
@@ -544,6 +544,7 @@
     const requestedUf = (params.get('uf') || 'AL').toUpperCase();
     let currentState = null;
     let portalData = null;
+    let documentosEstaduais = [];
     let fallbackEdital = null;
     let kiwifyData = null;
     let catalogData = null;
@@ -1340,12 +1341,27 @@
       drawPage();
     }
 
+    function fonteEspecifica(value) {
+      if (!URL.canParse(value)) return false;
+      const url = new URL(value);
+      return url.protocol === 'https:' && url.pathname !== '/' &&
+        !/(^|\.)google\.com(\.br)?$/.test(url.hostname);
+    }
+
     function renderProvas() {
       const grid = document.getElementById('provasGrid');
       grid.replaceChildren();
+      for (const doc of documentosEstaduais) {
+        if (!fonteEspecifica(doc.url)) continue;
+        const link = el('a', 'btn btn-outline btn-sm', `${doc.ano} · ${doc.titulo} (PDF) ↗`);
+        link.href = doc.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        grid.append(link);
+      }
       const provas = portalData?.provas_anteriores || [
-        { ano: 'Referência', titulo: `Prova Modelo — ${currentState.sigla} (Soldado)`, banca: currentState.banca || 'Padrão Nacional', obs: currentState.resumo || 'Resolva questões no padrão desta prova diretamente no portal.', url: fallbackEdital?.referencia || 'https://www.google.com/search?q=concurso+' + encodeURIComponent(currentState.sigla) },
-        { ano: 'Referência', titulo: `Prova Modelo — ${currentState.sigla} (Oficial CFO)`, banca: currentState.banca || 'Padrão Nacional', obs: 'Caderno interativo focado em Direitos, Exatas e Português no nível de Oficial.', url: fallbackEdital?.referencia || 'https://www.google.com/search?q=concurso+cfo+' + encodeURIComponent(currentState.sigla) }
+        { ano: 'Referência', titulo: `Prova Modelo — ${currentState.sigla} (Soldado)`, banca: currentState.banca || 'Padrão Nacional', obs: currentState.resumo || 'Resolva questões no padrão desta prova diretamente no portal.' },
+        { ano: 'Referência', titulo: `Prova Modelo — ${currentState.sigla} (Oficial CFO)`, banca: currentState.banca || 'Padrão Nacional', obs: 'Caderno interativo focado em Direitos, Exatas e Português no nível de Oficial.' }
       ];
 
       const openInteractiveExam = (p, examIdx) => {
@@ -1394,12 +1410,17 @@
         card.querySelector('p').style.cssText = 'font-size:0.86rem;color:var(--muted);margin-bottom:12px;';
         const actions = el('div');
         actions.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;';
-        const btnRun = el('button', 'btn btn-primary btn-sm', '▶️ Praticar questões no site');
+        const btnRun = el('button', 'btn btn-primary btn-sm', '▶️ Iniciar simulado');
         btnRun.type = 'button';
         btnRun.onclick = () => openInteractiveExam(p, idx);
-        const a = el('a', 'btn btn-outline btn-sm', 'PDF / Fonte Oficial ↗');
-        a.href = p.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-        actions.append(btnRun, a);
+        actions.append(btnRun);
+        if (p.rotulo_fonte && fonteEspecifica(p.url)) {
+          const a = el('a', 'btn btn-outline btn-sm', p.rotulo_fonte + ' ↗');
+          a.href = p.url;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          actions.append(a);
+        }
         card.append(actions);
         grid.append(card);
       });
@@ -2170,7 +2191,7 @@
           #sc-home [role=status], .sc-options {margin-top:12px}
           #sc-home [role=status], #sc-home strong {color:#fcd68f}
           .sc-options {display:flex;gap:7px;flex-wrap:wrap}
-          #sc-home a {display:block;color:inherit;text-decoration:none;border-top:1px solid var(--border);padding:10px 0}
+          #sc-home a, #sc-news > div {display:block;color:inherit;text-decoration:none;border-top:1px solid var(--border);padding:10px 0}
           #sc-quiz a {background:#dc2626;color:white;padding:12px;border-radius:8px;text-align:center;font-weight:700;margin-top:10px}
           #sc-home a:hover {text-decoration:underline}
           #sc-home strong {display:block}
@@ -2300,13 +2321,15 @@
       const news = document.getElementById('sc-news');
       fetch('../dados/noticias_curadas.json').then(r => r.json()).then(data => {
         for (const item of [...(data.estados?.[uf] || []), ...(data.nacional || [])]) {
-          if (!item.url.startsWith('https://')) continue;
-          const link = document.createElement('a');
-          link.href = item.url;
-          link.target = '_blank';
-          link.rel = 'noopener noreferrer';
+          const temFonte = fonteEspecifica(item.url);
+          const link = document.createElement(temFonte ? 'a' : 'div');
+          if (temFonte) {
+            link.href = item.url;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+          }
           const tag = document.createElement('strong');
-          tag.textContent = item.tag + ' ↗';
+          tag.textContent = item.tag + (temFonte ? ' ↗' : '');
           link.append(tag, item.titulo);
           news.append(link);
         }
@@ -2337,6 +2360,18 @@
       montarAlerta('simOptin', currentState.uf);
       document.getElementById('btnSimuladoGratis').dataset.uf = currentState.uf;
       portalData = portais[currentState.uf] || null;
+      if (!portalData) {
+        const lotes = await Promise.all(['portais_lote4', 'portais_lote5'].map(nome =>
+          fetch(`../dados/${nome}.json`).then(r => r.json()).catch(() => ({}))
+        ));
+        const lote = lotes.find(d => d[currentState.uf])?.[currentState.uf];
+        documentosEstaduais = [...(lote?.provas_anteriores || [])];
+        if (lote?.ano_referencia) {
+          documentosEstaduais.unshift({
+            ano: lote.ano_referencia, titulo: lote.referencia_label, url: lote.referencia_url
+          });
+        }
+      }
       fallbackEdital = editais[currentState.uf] || editais.BASE;
       kiwifyData = kiwify;
       catalogData = catalog;
