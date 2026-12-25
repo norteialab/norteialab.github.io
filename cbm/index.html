@@ -2117,7 +2117,8 @@
           });
 
           const img = el('img');
-          img.src = it.img;
+          img.src = it.img === 'https://img.olx.com.br/images/26/261675733824141.jpg'
+            ? '../img/enxoval/bizu_caderno_erros.svg' : it.img;
           img.alt = it.nome;
           img.loading = 'lazy';
           img.decoding = 'async';
@@ -2142,33 +2143,43 @@
       mountBox('vitrineSimulado', vitrinesCtx.simulado, 4, simCta);
     }
 
-    // Início Vivo CBM-SC
-    function renderInicioSC(state) {
+    // Início Vivo · frases do guia regional em ordem de saudação, cansaço e bisu.
+    const frasesRegionais = {
+      AL: ["Oxente, futuro bombeiro, bora treinar hoje?", "Hoje tá puxado, né? Descansa sem culpa — amanhã a gente volta arretado.", "Bisu arretado: esse tema cai direto na prova."],
+      PR: ["E daí, futuro bombeiro, bora estudar?", "Capaz que você vai se culpar por descansar hoje. Descansa — amanhã volta.", "Bisu daí: revisão de erro vale mais que questão nova."],
+      BA: ["Oxe, futuro bombeiro, bora nessa?", "Oxe, tá cansado hoje? Normal. Descansa sem culpa, amanhã é outro dia.", "Bisu massa: o TAF se treina toda semana, não no susto."],
+      ES: ["E aí, capixaba, bora pocar nesse estudo?", "Hoje não tá pocando, né? Descansa — amanhã você volta.", "Bisu pra pocar na prova: domine os mínimos por bloco."],
+      MG: ["Uai, futuro bombeiro, bora estudar um cadinho?", "Tá cansado, sô? Descansa um cadinho — constância ganha de intensidade.", "Bisu bão: esse trem cai direto, então revisa ele hoje."],
+      RJ: ["E aí, futuro bombeiro, bora? Tá ligado que o relógio tá correndo.", "Caraca, hoje tá sinistro de cansaço, né? Descansa sem culpa.", "Bisu sinistro: quem treina barra toda semana não sofre no TAF."],
+      SP: ["Fala aí, futuro bombeiro, bora deixar o estudo daora hoje?", "Hoje tá osso, meu. Descansa sem culpa — amanhã a gente retoma.", "Bisu daora: simulado cronometrado 1x por semana, sem falta."],
+      SC: ["E aí, futuro bombeiro, capaz que tu vai deixar pra amanhã, né?", "Tá cansado hoje, né? Descansa — amanhã tu volta e dá um banho.", "Bisu pra dar um banho na prova: conheça os mínimos do seu edital."],
+      DF: ["E aí, futuro bombeiro, bora nessa? Tá massa o ritmo de quem começou.", "Hoje tá puxado, né? Descansa sem culpa — amanhã volta pro trampo do estudo.", "Bisu massa: edital do DF se vence com revisão constante."],
+    };
+
+    function renderInicioVivo(state) {
+      const { uf, estado, sigla } = state;
       const hero = document.querySelector('#view-inicio .hero-banner');
       const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo' });
       const day = Date.parse(today.format(new Date())) / 86400000;
-      const regional = day % 3 === 0;
+      const regional = day % 3 === 0 ? frasesRegionais[uf] : null;
       const moods = {
         focado: ['Focado', 'Resolva cinco questões e anote o motivo de cada erro.', 'simulado'],
         ansioso: ['Ansioso', 'Escolha um único tópico do edital para estudar hoje.', 'edital'],
-        cansado: ['Cansado', regional ? 'Tá cansado hoje, né? Descansa — amanhã tu volta e dá um banho.' : 'Descanse hoje e deixe uma revisão curta planejada para amanhã.', 'cronograma'],
+        cansado: ['Cansado', regional?.[1] ?? 'Descanse hoje e deixe uma revisão curta planejada para amanhã.', 'cronograma'],
         desanimado: ['Desanimado', 'Revise só dois cartões. Cada resposta já conta.', 'flashcards']
       };
       const tips = [
         'Antes de responder, procure palavras como “exceto” e “incorreta” no enunciado.',
-        'Ao corrigir uma questão, explique por que a alternativa que você marcou estava errada.',
-        'Bisu pra dar um banho na prova: conheça os mínimos do seu edital.'
+        'Ao corrigir uma questão, explique por que a alternativa que você marcou estava errada.'
       ];
       const remaining = Date.parse(state.data_prova) / 86400000 - day;
       const countdown = remaining > 0 ? (remaining === 1 ? 'Falta 1 dia' : 'Faltam ' + remaining + ' dias') + ' para a prova'
         : remaining === 0 ? 'A prova é hoje' : 'Próxima prova sem data definida';
 
       hero.classList.add('sc-hero');
-      hero.querySelector('h1').textContent = regional
-        ? 'E aí, futuro bombeiro, capaz que tu vai deixar pra amanhã, né?'
-        : 'Vamos treinar para o CBM-SC?';
+      hero.querySelector('h1').textContent = regional?.[0] ?? `Vamos treinar para o ${sigla}?`;
       hero.querySelector('p').textContent = countdown;
-      hero.querySelector('.hero-badge').textContent = 'CBM-SC · Santa Catarina';
+      hero.querySelector('.hero-badge').textContent = `${sigla} · ${estado}`;
       hero.lastElementChild.insertAdjacentHTML('beforeend',
         '<button class="btn btn-outline" type="button" onclick="goView(\'enxoval\')">🎒 Enxoval</button>');
       hero.insertAdjacentHTML('afterbegin', `
@@ -2204,7 +2215,7 @@
             #sc-home .grid-2 {grid-template-columns:1fr;gap:0}
           }
         </style>
-        <div class="sc-art"><img src="./bandeira-sc.svg" alt="Bandeira de Santa Catarina"></div>`);
+        <div class="sc-art"><img src="./bandeira-${uf.toLowerCase()}.svg" alt="Bandeira · ${estado}"></div>`);
       hero.insertAdjacentHTML('afterend', `
         <div id="sc-home">
           <section class="card">
@@ -2216,7 +2227,7 @@
           <div class="grid-2">
             <section class="card">
               <h2>Desafio de 10 segundos</h2>
-              <p>Estilo IDIB · CBM-SC</p>
+              <p>${state.banca || portalData?.provas_anteriores?.[0]?.banca || 'Matemática'} · ${sigla}</p>
               <div id="sc-quiz" aria-live="polite"></div>
             </section>
             <section class="card">
@@ -2225,9 +2236,9 @@
             </section>
           </div>
           <section class="card">
-            <h2>Últimas notícias · Santa Catarina</h2>
+            <h2>Últimas notícias · ${estado}</h2>
             <div id="sc-news"></div>
-            <aside><strong>Bisu do dia</strong>${regional ? tips[2] : tips[day % 2]}</aside>
+            <aside><strong>Bisu do dia</strong>${regional?.[2] ?? tips[day % 2]}</aside>
           </section>
         </div>`);
 
@@ -2245,7 +2256,7 @@
         box.append(row);
       }
 
-      const moodKey = 'norteia_SC_humor';
+      const moodKey = `norteia_${uf}_humor`;
       function mission(key) {
         const [, task, view] = moods[key];
         document.querySelectorAll('#sc-home [data-mood]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mood === key));
@@ -2301,7 +2312,7 @@
 
       const news = document.getElementById('sc-news');
       fetch('../dados/noticias_curadas.json').then(r => r.json()).then(data => {
-        for (const item of [...(data.estados?.SC || []), ...(data.nacional || [])]) {
+        for (const item of [...(data.estados?.[uf] || []), ...(data.nacional || [])]) {
           if (!item.url.startsWith('https://')) continue;
           const link = document.createElement('a');
           link.href = item.url;
@@ -2368,7 +2379,7 @@
       document.getElementById('heroHeadline').textContent = `Concurso ${currentState.sigla} — Portal Preparatório`;
       document.getElementById('heroDesc').textContent = currentState.resumo;
 
-      if (currentState.uf === 'SC') renderInicioSC(currentState);
+      if (currentState.uf !== 'PE') renderInicioVivo(currentState);
 
       // KPI 1 (Countdown or Status)
       if (currentState.data_prova) {

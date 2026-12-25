@@ -214,6 +214,7 @@
           <a class="action" href="./protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">Ver protocolo TAF · R$ 19,90</a>
         </article>
       </div>
+      <a class="action" style="display:block;width:fit-content;margin:1.25rem auto .5rem;background:#ffd27b;color:#0b1220;text-align:center" href="./kits/">Ver o kit para o meu estado</a>
       <a class="kits-alert-link" href="#alertas-topo" data-event="navegacao" data-uf="BR" data-destination="alertas">Receber avisos de concursos do meu estado</a>
     </section>
 
@@ -311,9 +312,9 @@
         '.vagas': state.vagas ?? 'A confirmar', '.banca': state.banca ?? 'A confirmar'
       })) card.querySelector(selector).textContent = value;
       const link = card.querySelector('a');
-      link.href = state.url_externa ?? `./cbm/?uf=${state.uf}`;
+      link.href = state.uf === 'PE' ? 'https://norteialab.github.io/simulado-cbm-pe-2027/' : `./cbm/?uf=${state.uf}`;
       link.dataset.uf = state.uf;
-      link.dataset.destination = state.url_externa ? 'portal_pe' : 'portal_estadual';
+      link.dataset.destination = state.uf === 'PE' ? 'portal_pe' : 'portal_estadual';
       link.textContent = "Abrir Portal Completo (Praça & Oficial)";
       link.setAttribute('aria-label', `${link.textContent} — ${state.estado}`);
       link.classList.add("primary");
@@ -516,7 +517,7 @@
       }
     }
 
-    configurarAvisosEdital('topOptinForm', 'topOptinMsg', registrarOptinHome);
+    if (document.getElementById('topOptinForm')) configurarAvisosEdital('topOptinForm', 'topOptinMsg', registrarOptinHome);
   </script>
 </body>
 </html>
