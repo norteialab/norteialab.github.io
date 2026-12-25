@@ -270,6 +270,7 @@
           <button class="btn btn-outline btn-sm" type="button" id="btnRefazerSim">Refazer Simulado</button>
         </div>
       </div>
+      <div id="simKitStrip" class="no-print" style="margin:0 0 12px;padding:8px 12px;border-radius:8px;background:rgba(251,191,36,0.08);border:1px solid rgba(251,191,36,0.28);font-size:0.86rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;"></div>
       <div id="simAviso" class="card" style="border-left:4px solid var(--red);display:none;"></div>
       <section class="card sim-optin no-print" aria-labelledby="sim-optin-titulo">
         <h2 id="sim-optin-titulo">Receba alertas gratuitos do seu CBM</h2>
@@ -303,6 +304,7 @@
         </div>
       </div>
       <div id="simLista"></div>
+      <div id="simKitPosResultado" class="card no-print" style="margin-top:16px;border:1px solid rgba(251,191,36,0.45);background:linear-gradient(135deg,rgba(127,29,29,0.28),rgba(30,41,59,0.85));"></div>
       <div id="vitrineSimulado"></div>
       <div class="ad-slot" data-ad-slot="simulado-gratis-resultado">
         <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6024278761320561" data-ad-slot="1544688244" data-ad-format="auto" data-full-width-responsive="true"></ins>
@@ -1241,6 +1243,35 @@
     }
 
     function renderSimulado() {
+      const ufLow = currentState.uf.toLowerCase();
+      const temKit = Boolean(kiwifyData?.[currentState.uf]?.url_kit);
+      const strip = document.getElementById('simKitStrip');
+      const posCard = document.getElementById('simKitPosResultado');
+      if (strip) {
+        strip.innerHTML = temKit
+          ? `<span>📘 Prefere imprimir e treinar offline com gabarito comentado?</span><a href="../kit-cbm-${ufLow}/" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="pagina_venda" style="color:#fde68a;font-weight:800;text-decoration:none;">Ver Kit ${currentState.sigla} (R$ 47) →</a>`
+          : `<span>🏋️ Treinando para o ${currentState.sigla}? Garanta o preparo físico junto com o estudo:</span><a href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda" style="color:#fde68a;font-weight:800;text-decoration:none;">Protocolo TAF 12 Semanas (R$ 19,90) →</a>`;
+      }
+      if (posCard) {
+        posCard.innerHTML = temKit
+          ? `<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
+              <div>
+                <h3 style="margin:0 0 4px;color:#fde68a;">📘 Gostou do treino? Leve o Kit Completo ${currentState.sigla} em PDF</h3>
+                <p style="margin:0;font-size:0.9rem;color:#e2e8f0;">Simulados completos no padrão da banca, gabarito comentado, edital verticalizado, mapas mentais e redações modelo · Garantia de 7 dias via Kiwify.</p>
+              </div>
+              <a class="btn btn-gold" href="../kit-cbm-${ufLow}/" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="pagina_venda" style="white-space:nowrap;">Ver Kit ${currentState.sigla} · R$ 47 →</a>
+            </div>`
+          : `<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
+              <div>
+                <h3 style="margin:0 0 4px;color:#fde68a;">📘 Quer o Kit de Simulados em PDF do ${currentState.sigla}?</h3>
+                <p style="margin:0;font-size:0.9rem;color:#e2e8f0;">Ative o aviso gratuito acima para receber em primeira mão o lançamento do Kit ${currentState.sigla} — ou já comece seu treino físico hoje.</p>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <a class="btn btn-outline btn-sm" href="#simOptinEmail">Avisar quando lançar</a>
+                <a class="btn btn-gold btn-sm" href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">Protocolo TAF · R$ 19,90 →</a>
+              </div>
+            </div>`;
+      }
       const isCebraspe = currentState.uf === 'AL';
       const targetSize = getTargetExamSize();
       const aviso = document.getElementById('simAviso');
