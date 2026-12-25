@@ -1,0 +1,516 @@
+{
+  "MT": {
+    "status_curto": "Carreira militar · Editais 006 e 007/2022",
+    "resumo": "A UFMT organizou os dois concursos de carreira para cadastro de reserva. O edital de Oficial exigiu Direito e redação. As seleções de bombeiros temporários têm regras próprias.",
+    "referencia_url": "https://arquivos.qconcursos.com/regulamento/arquivo/60125/cbm_mt_2022_soldado_edital_n_006-edital.pdf",
+    "referencia_label": "Soldado · Edital 006/2022 da SEPLAG e da SESP (2022)",
+    "provas_anteriores": [
+      {
+        "url": "https://www.seplag.mt.gov.br/documents/d/asset-library-77332302/05012022-edital-n-0072022seplagsespmt-de-05-de-janeiro-de-2022-1",
+        "titulo": "Aluno a Oficial · Edital 007/2022 e anexos",
+        "ano": "2022"
+      },
+      {
+        "url": "https://www.bombeiros.mt.gov.br/documents/18620746/19096555/ITE%2B02%2BRegimento%2Binterno%2Bdo%2BCEIB.pdf/08d16864-08b6-5a03-2097-3e7e42917b3b#page=24",
+        "titulo": "Regimento do Centro de Ensino e Instrução de Bombeiros, item 26",
+        "ano": "2020"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado",
+        "vagas": "Cadastro de reserva pela UFMT, edital 006/2022.",
+        "escolaridade": "Graduação em qualquer área.",
+        "requisitos": "18 anos na inclusão e até 35 no encerramento das inscrições. Altura de 1,67 m para homens e 1,57 m para mulheres.",
+        "remuneracao": "R$ 3.313,38 durante o curso, em 2022.",
+        "estrutura_prova": "60 questões em 4h30. Foram 47 de conhecimentos básicos, quatro de legislação e nove de conhecimentos específicos. O corte da objetiva foi de 50% dos pontos.",
+        "etapas": "Exame médico e odontológico, testes físicos e de aptidão específica, avaliação psicológica, investigação documental e funcional e curso de formação.",
+        "disciplinas": [
+          "História e Geografia de Mato Grosso",
+          "Língua Portuguesa",
+          "Física",
+          "Matemática",
+          "Química",
+          "Ética e Filosofia",
+          "Legislação de interesse bombeiro militar e legislação básica",
+          "História e organização do CBMMT",
+          "Relações interpessoais",
+          "Informática",
+          "Gestão pública"
+        ],
+        "enxoval_nota_cargo": "Para a etapa física, o edital cita calção, bermuda ou legging, camiseta, meias e tênis. Para os 100 m na piscina, separe maiô ou sunga."
+      },
+      "oficial": {
+        "nome": "Oficial · Aluno a Oficial",
+        "vagas": "Cadastro de reserva pela UFMT, edital 007/2022.",
+        "escolaridade": "Bacharelado em Direito.",
+        "requisitos": "18 anos na matrícula e até 35 ao fim das inscrições. Altura de 1,67 m para homens e 1,57 m para mulheres.",
+        "remuneracao": "R$ 8.411,88 como aluno em 2022.",
+        "estrutura_prova": "Redação e 60 questões objetivas. Legislação ocupou oito questões e conhecimentos específicos, 14. As outras 38 foram de conhecimentos básicos.",
+        "etapas": "Exame médico e odontológico, testes físicos e de aptidão específica, avaliação psicológica, investigação documental e funcional e curso de formação.",
+        "disciplinas": [
+          "História e Geografia de Mato Grosso",
+          "Língua Portuguesa",
+          "Física",
+          "Matemática",
+          "Química",
+          "Ética e Filosofia",
+          "Legislação de interesse bombeiro militar e legislação básica",
+          "História e organização do CBMMT",
+          "Relações interpessoais",
+          "Informática",
+          "Gestão pública"
+        ],
+        "enxoval_nota_cargo": "Para o CFO, verifique no manual da turma o uniforme de instrução e a identificação de aluno a oficial antes de encomendar bordados. O CEIB adota o regulamento de uniformes do CBMMT."
+      }
+    },
+    "taf": {
+      "resumo": "Nos dois editais, a tabela abaixo mostra o limite para um ponto em cada exercício. É preciso pontuar em todos e somar pelo menos 15. A prova específica também exige aptidão no salto da plataforma de 3 m ou na alternativa prevista no anexo.",
+      "testes": [
+        {
+          "nome": "Corrida em 12 min",
+          "desc_m": "2.400 m",
+          "desc_f": "2.000 m"
+        },
+        {
+          "nome": "Barra fixa",
+          "desc_m": "4 repetições",
+          "desc_f": "11 s em suspensão"
+        },
+        {
+          "nome": "Remador",
+          "desc_m": "39 repetições",
+          "desc_f": "29 repetições"
+        },
+        {
+          "nome": "Meio sugado",
+          "desc_m": "12 repetições",
+          "desc_f": "9 repetições"
+        },
+        {
+          "nome": "Natação de 100 m",
+          "desc_m": "Até 2 min 30 s",
+          "desc_f": "Até 2 min 50 s"
+        },
+        {
+          "nome": "Aptidão específica",
+          "desc_m": "Salto de 3 m",
+          "desc_f": "Salto de 3 m"
+        }
+      ]
+    },
+    "enxoval": "O edital permite touca e óculos na natação. O material da piscina pode ser usado na preparação. Aguarde as orientações do CEIB para comprar fardamento e roupa de alojamento."
+  },
+  "MS": {
+    "status_curto": "CFSD e CFO · IDECAN 2022",
+    "resumo": "O IDECAN organizou os concursos para Soldado e Oficial. Os editais de 2022 abriram 250 e dez vagas, respectivamente. Em setembro de 2026, o Decreto 16.804 ampliou as vagas do CFO.",
+    "referencia_url": "https://dhg1h5j42swfq.cloudfront.net/2022/09/23084507/soldado-cbm-ms-2022.pdf",
+    "referencia_label": "Edital de Soldado · Prova no item 7 e exame físico no item 11 (2022)",
+    "provas_anteriores": [
+      {
+        "url": "https://dhg1h5j42swfq.cloudfront.net/2022/09/23084516/oficiais-cbm-ms-2022.pdf",
+        "titulo": "Edital do CFO · Prova no item 8 e exame físico no item 12",
+        "ano": "2022"
+      },
+      {
+        "titulo": "Decreto 16.804 de 24 de setembro · Ampliação de vagas do CFO",
+        "url": "https://blog-static.infra.grancursosonline.com.br/wp-content/uploads/2026/09/25085418/concurso-bombeiros-ms-amplicacao.pdf",
+        "ano": "2026"
+      },
+      {
+        "url": "https://www.bombeiros.ms.gov.br/wp-content/uploads/2021/06/MANUAL-DO-ALUNO-2021-ABM-CBMMS.pdf#page=45",
+        "titulo": "Academia de Bombeiros Militar · Manual do Aluno e enxoval",
+        "ano": "2021"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Aluno-Soldado",
+        "vagas": "250 vagas na abertura de 2022, pelo IDECAN.",
+        "escolaridade": "Ensino superior completo e CNH B ou superior.",
+        "requisitos": "Mínimo de 18 anos na matrícula e máximo de 30 no encerramento das inscrições, pela regra geral. Homens a partir de 1,65 m e mulheres de 1,60 m.",
+        "remuneracao": "R$ 2.252,25 na formação e R$ 5.005,00 como Soldado em 2022.",
+        "estrutura_prova": "80 questões valendo um ponto cada. Cada uma das oito disciplinas teve dez questões.",
+        "etapas": "Avaliação psicotécnica, exame de saúde, exame de capacidade física e investigação social.",
+        "disciplinas": [
+          "Português",
+          "Raciocínio lógico",
+          "Química",
+          "Física",
+          "Informática",
+          "Noções de Direito",
+          "História e Geografia de Mato Grosso do Sul",
+          "Legislação específica do CBMMS"
+        ],
+        "enxoval_nota_cargo": "O manual de 2021 indicava pelo menos duas camisetas vermelhas de meia manga. Verifique a grafia do nome de guerra e a identificação AL SD BM antes de bordar."
+      },
+      "oficial": {
+        "nome": "Oficial · Aluno-Oficial",
+        "vagas": "Dez vagas no edital de abertura de 2022, pelo IDECAN. O anexo do Decreto 16.804/2026 lista 18 vagas na ampliação do CFO.",
+        "escolaridade": "Bacharelado em Direito e CNH B ou superior.",
+        "requisitos": "Mínimo de 18 anos na matrícula e máximo de 30 no encerramento das inscrições, pela regra geral. Homens a partir de 1,65 m e mulheres de 1,60 m.",
+        "remuneracao": "R$ 4.826,75 no primeiro ano do CFO e R$ 5.430,10 no segundo, em valores de 2022.",
+        "estrutura_prova": "100 questões. Português e conhecimentos específicos tiveram 15 cada. Os sete blocos restantes valeram dez pontos cada.",
+        "etapas": "Avaliação psicotécnica, exame de saúde, exame de capacidade física e investigação social.",
+        "disciplinas": [
+          "Português",
+          "Direito Penal e Penal Militar",
+          "Processo Penal e Processo Penal Militar",
+          "Direito Administrativo",
+          "Direito Constitucional",
+          "Legislação do CBMMS",
+          "Química, Física, História e Geografia de MS",
+          "Raciocínio lógico",
+          "Informática"
+        ],
+        "enxoval_nota_cargo": "O manual da Academia distingue o agasalho do CFO. Verifique o modelo da turma e o padrão das listras e do brasão no short vermelho de educação física."
+      }
+    },
+    "taf": {
+      "resumo": "Os itens 11.3 do CFSD e 12.3 do CFO exigem o mínimo em cada exercício. Além da corrida de 2.400 m, há um percurso curto com transporte de carga.",
+      "testes": [
+        {
+          "nome": "Barra fixa",
+          "desc_m": "5 repetições",
+          "desc_f": "15 s em suspensão"
+        },
+        {
+          "nome": "Remador",
+          "desc_m": "45 repetições",
+          "desc_f": "35 repetições"
+        },
+        {
+          "nome": "Corrida de 2.400 m",
+          "desc_m": "Até 12 min",
+          "desc_f": "Até 15 min"
+        },
+        {
+          "nome": "Natação de 50 m",
+          "desc_m": "Até 1 min 20 s",
+          "desc_f": "Até 1 min 40 s"
+        },
+        {
+          "nome": "Apoio de frente ao solo",
+          "desc_m": "24 repetições",
+          "desc_f": "14 repetições"
+        },
+        {
+          "nome": "Escalada vertical de 12 m",
+          "desc_m": "Até 5 min",
+          "desc_f": "Até 5 min"
+        },
+        {
+          "nome": "50 m com carga",
+          "desc_m": "Até 50 s",
+          "desc_f": "Até 1 min"
+        }
+      ]
+    },
+    "enxoval": "Use o manual de 2021 como referência histórica. Na apresentação à Academia, fotos com uniforme e peças identificadas exigem atenção ao padrão de cada curso."
+  },
+  "MA": {
+    "status_curto": "Praças 2026 e CFO pelo PAES 2027",
+    "resumo": "O Cebraspe organizou a seleção de 800 praças, com 770 vagas de combate e 30 de música. Para Oficial, a UEMA ofereceu 25 vagas em São Luís pelo PAES 2027.",
+    "referencia_url": "https://cdn.cebraspe.org.br/concursos/CBM_MA_26/arquivos/481612751BE0D87E75BBACCCBDCE7A76E6141AF324F67C8FCC3F143D1FF554C3.pdf",
+    "referencia_label": "Cebraspe · Edital 1/2026 atualizado até a retificação 4, itens 7, 10 e 17",
+    "provas_anteriores": [
+      {
+        "url": "https://www.uema.br/wp-content/uploads/2026/06/Edital_n_158-2026-GR-UEMA_-_PAES_2027.pdf",
+        "titulo": "UEMA · Edital 158/2026, PAES 2027 e normas do CFO do CBMMA",
+        "ano": "2026"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Combatente e Especialista Músico",
+        "vagas": "770 combatentes e 30 músicos pelo Cebraspe em 2026.",
+        "escolaridade": "Ensino médio e CNH A ou B, no mínimo.",
+        "requisitos": "18 anos na matrícula e até 35 na data limite de inscrição. Alturas mínimas de 1,60 m para homens e 1,55 m para mulheres.",
+        "remuneracao": "R$ 6.149,08 para as duas especialidades no edital de 2026.",
+        "estrutura_prova": "Cinco horas para 100 questões de múltipla escolha com cinco alternativas. São 30 de conhecimentos gerais e 70 da especialidade escolhida.",
+        "etapas": "Saúde, TAF em dois dias, avaliação psicológica e investigação social. Músicos fazem também prova prática instrumental.",
+        "disciplinas": [
+          "Português e Inglês",
+          "História e Geografia do Maranhão",
+          "Raciocínio lógico",
+          "Combatente · Legislação institucional",
+          "Combatente · Primeiros socorros e combate a incêndio",
+          "Combatente · Segurança contra incêndio e pânico",
+          "Músico · Teoria da música"
+        ],
+        "enxoval_nota_cargo": "O item 10.5 cita sunga ou maiô de peça única para a piscina. Separe também tênis, meias e camiseta. Confira as restrições de roupa na entrada do local da prova antes de sair de casa."
+      },
+      "oficial": {
+        "nome": "Oficial · CFO do CBMMA",
+        "vagas": "25 vagas no segundo semestre de 2027, código 0110-4 do PAES da UEMA.",
+        "escolaridade": "Ensino médio concluído e CNH A ou B na matrícula.",
+        "requisitos": "Até 35 anos para civis no fim da inscrição. O item 4.3 dispensa militares do limite de idade. Consulte as normas biométricas do CFO.",
+        "remuneracao": "R$ 6.362,37 no primeiro ano e R$ 10.741,66 como aspirante, segundo o PAES 2027.",
+        "estrutura_prova": "60 questões de múltipla escolha e produção textual em etapa única. Confira no apêndice H a composição da prova e consulte a lista de obras literárias.",
+        "etapas": "Avaliação de deficiência e verificação de cotas quando aplicáveis, exames biométricos, médicos e odontológicos, TAF, psicotécnico, análise documental, formação e investigação social e funcional.",
+        "disciplinas": [
+          "Português, Literatura e língua estrangeira",
+          "Matemática",
+          "Física, Química e Biologia",
+          "História e Geografia",
+          "Filosofia e Sociologia",
+          "Produção textual"
+        ],
+        "enxoval_nota_cargo": "A diretriz do CFO admite óculos e touca na prova aquática de 50 m. Antes de personalizar o uniforme, confira a orientação da Academia de Bombeiros Militar para os cadetes."
+      }
+    },
+    "taf": {
+      "resumo": "Para Praça, os dois primeiros testes ocorrem no primeiro dia. Para Oficial, veja os valores de 20 pontos por teste para candidatos de até 23 anos. O CFO também exige 50% da pontuação total. As faixas de 24 a 28 e de 29 a 35 anos têm colunas próprias no anexo A da diretriz.",
+      "testes": [
+        {
+          "nome": "Praça · Meio sugado em 1 min",
+          "desc_m": "25 repetições",
+          "desc_f": "20 repetições"
+        },
+        {
+          "nome": "Praça · Natação",
+          "desc_m": "Completar 50 m",
+          "desc_f": "Completar 50 m"
+        },
+        {
+          "nome": "Praça · Barra",
+          "desc_m": "4 repetições",
+          "desc_f": "15 s em suspensão"
+        },
+        {
+          "nome": "Praça · Remador em 1 min",
+          "desc_m": "35 repetições",
+          "desc_f": "25 repetições"
+        },
+        {
+          "nome": "Praça · Corrida em 12 min",
+          "desc_m": "2.200 m",
+          "desc_f": "1.900 m"
+        },
+        {
+          "nome": "CFO · Flexões",
+          "desc_m": "14 repetições",
+          "desc_f": "12 repetições"
+        },
+        {
+          "nome": "CFO · Abdominal",
+          "desc_m": "22 repetições",
+          "desc_f": "20 repetições"
+        },
+        {
+          "nome": "CFO · Corrida de 2.400 m",
+          "desc_m": "13 min 30 s",
+          "desc_f": "14 min"
+        },
+        {
+          "nome": "CFO · Velocidade de 50 m",
+          "desc_m": "9,6 s",
+          "desc_f": "10,4 s"
+        },
+        {
+          "nome": "CFO · Natação de 50 m",
+          "desc_m": "1 min 15 s",
+          "desc_f": "1 min 20 s"
+        },
+        {
+          "nome": "CFO · Barra",
+          "desc_m": "4 repetições",
+          "desc_f": "22 s em suspensão"
+        }
+      ]
+    },
+    "enxoval": "Nos dois processos há teste de piscina. Verifique a vedação dos óculos antes da prova. As sugestões de manutenção de coturno e de alojamento dependem da lista do curso."
+  },
+  "PI": {
+    "status_curto": "Soldado 2023 e CFO 2014",
+    "resumo": "O NUCEPE organizou as duas seleções. Em 2023 foram 200 vagas de Soldado e 200 posições em cadastro de reserva. Para Oficial, os dados abaixo são do CFO de 2014. A tramitação de um novo concurso em 2026 não confirma banca nem índices físicos.",
+    "referencia_url": "https://dhg1h5j42swfq.cloudfront.net/2023/04/05144611/edital_01_2023_bombeiros2023_cbmepi.pdf",
+    "referencia_label": "Edital 01/2023 · Curso de Formação de Soldados (2023)",
+    "provas_anteriores": [
+      {
+        "url": "https://dhg1h5j42swfq.cloudfront.net/2025/07/18184716/ultimo-edital-bombeiro-pi-2014.pdf",
+        "titulo": "Edital 01/2014 · CFO no quadro 2 e adaptação no quadro 3",
+        "ano": "2014"
+      },
+      {
+        "url": "https://dhg1h5j42swfq.cloudfront.net/2026/04/15122110/atualizacoes-cbmpi-oficial.pdf",
+        "titulo": "Memorando do CEIB de 10 de abril sobre o concurso de Oficiais",
+        "ano": "2026"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado",
+        "vagas": "200 vagas e 200 posições de reserva no edital de 2023, pelo NUCEPE/UESPI.",
+        "escolaridade": "Ensino superior em qualquer área.",
+        "requisitos": "18 a 35 anos na inscrição. Alturas de 1,60 m para homens e 1,55 m para mulheres.",
+        "remuneracao": "R$ 3.817,73 para Soldado no edital de 2023.",
+        "estrutura_prova": "60 questões e texto dissertativo. As 20 questões de legislação e Direito valeram dois pontos cada. A objetiva exigiu 20 pontos em cada bloco e 48 no total.",
+        "etapas": "Exames médico e odontológico, aptidão física, exame psicológico e investigação social.",
+        "disciplinas": [
+          "Português",
+          "Raciocínio lógico e Matemática básica",
+          "Conhecimentos gerais",
+          "Conhecimentos regionais do Piauí",
+          "Informática",
+          "Legislação institucional",
+          "Noções de Direito"
+        ],
+        "enxoval_nota_cargo": "O item 20.12 prevê entrega da lista de enxoval no dia da matrícula institucional. Para o exame físico, o anexo orienta usar calção ou abrigo, camiseta e tênis."
+      },
+      "oficial": {
+        "nome": "Oficial · CFO",
+        "vagas": "Dez vagas no CFO pelo NUCEPE em 2014. As duas de Engenharia Civil pertenciam ao curso de adaptação.",
+        "escolaridade": "Licenciatura ou bacharelado em qualquer área no CFO.",
+        "requisitos": "21 a 30 anos na inscrição. Altura mínima de 1,60 m para homens e 1,55 m para mulheres.",
+        "remuneracao": "R$ 3.897,04 para Oficial em 2014.",
+        "estrutura_prova": "60 questões objetivas valendo 90 pontos. O edital exigiu pelo menos 15 em conhecimentos gerais, 30 em específicos e 54 na soma.",
+        "etapas": "Exames médico e odontológico, aptidão física, exame psicológico e investigação social.",
+        "disciplinas": [
+          "Português",
+          "Atualidades",
+          "Informática",
+          "Direito Constitucional",
+          "Direito Administrativo",
+          "Administração",
+          "Legislação institucional"
+        ],
+        "enxoval_nota_cargo": "O CFO de 2014 incluiu 25 m de natação. Para a preparação, separe roupa de banho e uma troca seca para a pista. Aguarde a orientação do CFO sobre o padrão do fardamento."
+      }
+    },
+    "taf": {
+      "resumo": "Em 2023, Soldado fez flexões, remador e corrida, além da aferição de estatura. A natação aparece no edital de Oficial de 2014. Os dois cargos tiveram o mesmo mínimo no remador.",
+      "testes": [
+        {
+          "nome": "Soldado · Flexões no solo",
+          "desc_m": "30 repetições",
+          "desc_f": "25 repetições"
+        },
+        {
+          "nome": "Ambos · Remador em 1 min",
+          "desc_m": "30 repetições",
+          "desc_f": "25 repetições"
+        },
+        {
+          "nome": "Soldado · Corrida em 12 min",
+          "desc_m": "2.400 m",
+          "desc_f": "1.800 m"
+        },
+        {
+          "nome": "CFO · Força de braços",
+          "desc_m": "3 na barra fixa",
+          "desc_f": "20 flexões no solo"
+        },
+        {
+          "nome": "CFO · Corrida em 12 min",
+          "desc_m": "2.400 m",
+          "desc_f": "1.700 m"
+        },
+        {
+          "nome": "CFO · Natação de 25 m",
+          "desc_m": "Até 2 min",
+          "desc_f": "Até 2 min 30 s"
+        }
+      ]
+    },
+    "enxoval": "Para o TAF de Soldado de 2023, não era necessário comprar material de natação. Reserve a compra dos itens de alojamento para depois da entrega da relação pelo CBMEPI."
+  },
+  "RN": {
+    "status_curto": "Soldado 2022 e Oficial Combatente 2017",
+    "resumo": "A Comperve/UFRN organizou o concurso para 102 soldados com provas em 2023. Para o quadro de Oficiais Combatentes, a referência é o edital do IDECAN de 2017. Os quadros de saúde e os processos internos têm regras próprias.",
+    "referencia_url": "https://comperve.ufrn.br/conteudo/concursos/bombeiros2023/documentos/edital_soldado_20230223.pdf",
+    "referencia_label": "Comperve · Edital 01/2022 para Soldado, versão atualizada (2023)",
+    "provas_anteriores": [
+      {
+        "url": "https://arquivos.qconcursos.com/regulamento/arquivo/12593/cbm_rn_2018_aspirante-edital.pdf",
+        "titulo": "Edital 002/2017 · Oficial Combatente e índices físicos do anexo II",
+        "ano": "2017"
+      },
+      {
+        "url": "https://webdisk.diariooficial.rn.gov.br/Jornal/12024-05-16.pdf#page=18",
+        "titulo": "Diário Oficial do RN de 16 de maio, página 18 · Apresentação dos alunos",
+        "ano": "2024"
+      }
+    ],
+    "cargos": {
+      "praca": {
+        "nome": "Praça · Soldado QPBM",
+        "vagas": "102 vagas no edital 01/2022, pela Comperve/UFRN.",
+        "escolaridade": "Bacharelado, licenciatura ou tecnólogo e CNH B ou superior.",
+        "requisitos": "21 a 35 anos em 31 de dezembro de 2022. Alturas de 1,60 m para homens e 1,55 m para mulheres.",
+        "remuneracao": "R$ 3.929,01 para Soldado a partir de dezembro de 2022.",
+        "estrutura_prova": "80 questões de cinco alternativas e redação. Português, Direito Constitucional e Ciências Exatas tiveram 20 questões cada. Biologia e conhecimentos gerais com atualidades tiveram dez cada.",
+        "etapas": "Exames médico e odontológico, aptidão física, exame psicológico e investigação social.",
+        "disciplinas": [
+          "Língua Portuguesa",
+          "Direito Constitucional",
+          "Ciências Exatas",
+          "Conhecimentos gerais e atualidades",
+          "Biologia",
+          "Redação expositiva ou argumentativa"
+        ],
+        "enxoval_nota_cargo": "O item 11.3 remete a lista à convocação. Em maio de 2024, a apresentação exigiu camisa social branca, gravata vermelha, cinto e sapato social preto. Confira também o padrão da calça ou saia."
+      },
+      "oficial": {
+        "nome": "Oficial · 2º Tenente Combatente",
+        "vagas": "12 vagas no edital 002/2017, pelo IDECAN.",
+        "escolaridade": "Ensino médio ou equivalente na edição de 2017.",
+        "requisitos": "19 a 30 anos em 31 de dezembro do ano da inscrição. Alturas mínimas de 1,65 m para homens e 1,60 m para mulheres.",
+        "remuneracao": "R$ 7.986,00 como 2º Tenente no edital de 2017.",
+        "estrutura_prova": "100 questões de quatro alternativas em cinco horas. Conhecimentos regionais e atualidades tiveram dez questões e as outras seis disciplinas, 15 cada.",
+        "etapas": "Exames médico e odontológico, aptidão física, exame psicológico e investigação social.",
+        "disciplinas": [
+          "Português",
+          "Matemática",
+          "Química",
+          "Física",
+          "Biologia",
+          "Conhecimentos regionais e atualidades",
+          "Normas do CBMRN"
+        ],
+        "enxoval_nota_cargo": "No primeiro dia de testes do CFO, organize o material de solo e piscina na mesma bolsa. Para a barra do segundo dia, o anexo II proíbe luvas de proteção. Verifique o uniforme de cadete na convocação do CFO."
+      }
+    },
+    "taf": {
+      "resumo": "Nos dois editais a corrida e a barra tiveram os mesmos índices. Soldado fez impulsão horizontal e nadou o dobro da distância do Oficial. No CFO também houve flexões de braços e abdominal supra.",
+      "testes": [
+        {
+          "nome": "Soldado · Impulsão horizontal",
+          "desc_m": "2 m",
+          "desc_f": "1,60 m"
+        },
+        {
+          "nome": "Ambos · Corrida em 12 min",
+          "desc_m": "2.500 m",
+          "desc_f": "2.000 m"
+        },
+        {
+          "nome": "Ambos · Barra fixa",
+          "desc_m": "4 repetições",
+          "desc_f": "13 s em suspensão"
+        },
+        {
+          "nome": "Soldado · Natação de 100 m",
+          "desc_m": "Até 120 s",
+          "desc_f": "Até 140 s"
+        },
+        {
+          "nome": "Oficial · Flexões em 1 min",
+          "desc_m": "23 repetições",
+          "desc_f": "14 repetições"
+        },
+        {
+          "nome": "Oficial · Abdominal supra",
+          "desc_m": "35 repetições",
+          "desc_f": "26 repetições"
+        },
+        {
+          "nome": "Oficial · Natação de 50 m",
+          "desc_m": "Até 50 s",
+          "desc_f": "Até 65 s"
+        }
+      ]
+    },
+    "enxoval": "Na convocação de Soldado de 2024, o uniforme social de apresentação e a relação de itens a levar eram instruções separadas. Consulte o anexo da sua turma antes de comprar roupa de cama ou calçado."
+  }
+}

@@ -117,7 +117,12 @@ def renderizar_enxoval(catalogo, uf):
     return "\n".join(cards)
 
 
-def renderizar_pagina(uf, estado, portal, kit, catalogo):
+def renderizar_pagina(uf, estado, portal, kit, catalogo, *, incluir_radar=False):
+    links_radar = ""
+    if incluir_radar:
+        links_radar = """
+      <a href="../#busca">Radar 27 Estados</a>
+      <a href="../bio/">Links do NorteiaLab</a>"""
     sigla = escape(estado["sigla"])
     nome = escape(estado["estado"])
     titulo = f"Concurso {sigla}: Edital, TAF, Simulados e Enxoval | NorteiaLab"
@@ -276,9 +281,9 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo):
   <main>
     <section class="hero sub-hero estado-hero" aria-labelledby="concurso">
       <div class="wrap hero-content">
-        <p class="edition">{nome} · {escape(estado['status_curto'])}</p>
+        <p class="edition">{nome} · {escape(portal.get('status_curto', estado['status_curto']))}</p>
         <h1 id="concurso">Concurso {sigla} — Edital, Simulados, TAF e Enxoval</h1>
-        <p class="hero-detail">{escape(estado['resumo'])}</p>
+        <p class="hero-detail">{escape(portal.get('resumo', estado['resumo']))}</p>
         <div class="hero-actions">
           <a class="action primary" href="../cbm/?uf={uf}" data-event="navegacao" data-uf="{uf}" data-destination="portal">Abrir o Portal Interativo Completo</a>
           <a class="action" href="../cbm/?uf={uf}&amp;view=simulado" data-event="clique_simulado_gratis" data-uf="{uf}" data-destination="simulado">Fazer simulado grátis</a>
@@ -362,7 +367,7 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo):
     </div>
   </main>
   <footer class="site-footer">
-    <nav class="wrap estado-rodape" aria-label="Informações legais">
+    <nav class="wrap estado-rodape" aria-label="Informações legais">{links_radar}
       <a href="../sobre.html">Sobre</a>
       <a href="../politica-de-privacidade.html">Privacidade</a>
       <a href="../termos-de-uso.html">Termos</a>
@@ -383,14 +388,16 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo):
 
 def main():
     portais = carregar("portais_estaduais.json")
+    lote4 = carregar("portais_lote4.json")
+    portais.update(lote4)
     estados = {estado["uf"]: estado for estado in carregar("cbms_brasil.json")}
     kits = carregar("kiwify_links.json")
     catalogo = json.loads((ROOT / "enxoval_afiliados.json").read_text(encoding="utf-8"))
     paginas = {
         ROOT / f"cbm-{uf.lower()}" / "index.html": renderizar_pagina(
-            uf, estados[uf], portais[uf], kits.get(uf), catalogo
+            uf, estados[uf], portais[uf], kits.get(uf), catalogo, incluir_radar=uf in lote4
         )
-        for uf in ESTADOS
+        for uf in (*ESTADOS, *lote4)
     }
     for arquivo, conteudo in paginas.items():
         arquivo.parent.mkdir(exist_ok=True)
