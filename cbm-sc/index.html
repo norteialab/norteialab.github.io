@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Gerado por scripts/gerar_paginas_estados_seo.py -->
+<!-- Piloto CBM-SC personalizado manualmente -->
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
@@ -18,10 +18,66 @@
   <link rel="stylesheet" href="../estilo.css">
   <link rel="stylesheet" href="../monetizacao.css">
   <style>
-    .estado-hero h1 { max-width: 27ch; }
-    .estado-hero .hero-detail { max-width: 60ch; }
-    .estado-hero .action.primary { background: var(--amber); border-color: var(--amber); color: var(--bg); }
-    .estado-hero .action.primary:hover { background: #ffc363; }
+    :root {
+      --bg:#0b1220; --surface:#101b30; --panel:#142139; --line:#304361;
+      --amber:#fbbf24; --green-text:var(--amber); --muted:#b5c4da; --red:#cc2530;
+    }
+    body::before {
+      content:""; position:fixed; inset:0; z-index:-1; opacity:.05;
+      background:url("../img/mascote_oficial.png") center 75% / 580px auto no-repeat;
+    }
+    .wrap { max-width:960px }
+    .header-content { font-size:.87rem; font-weight:700 }
+    .header-content a { text-decoration:none }
+    .brand { font-size:1.05rem }
+    main > * + * { margin-top:1.1rem }
+    .panel-box { padding:clamp(1rem,2vw,1.6rem); border-radius:18px; background:#131f35ed }
+    h2, b, #prova { color:var(--amber) }
+    h2 { font-size:1.4rem; text-transform:none; letter-spacing:0; font-family:inherit }
+    h1 { font-size:clamp(1.85rem,5vw,3.5rem); letter-spacing:-.025em; line-height:1.15; margin:.45rem 0 }
+    .intro { display:grid; grid-template-columns:30% 1fr; align-items:center; gap:1.6rem; background:linear-gradient(110deg,#061022,#172944) }
+    .intro > div { margin:0 }
+    .intro img, #animo img { object-fit:cover; object-position:center bottom; border-radius:50%; aspect-ratio:1.15; width:100% }
+    .stamp { display:inline-block; font-size:.8rem; background:var(--red); padding:.25rem .75rem; border-radius:2rem }
+    #prova { font-weight:700 }
+    .fala { padding:.8rem 1rem; border-left:4px solid var(--amber); background:#20304b; border-radius:10px; margin-top:1rem }
+    small { display:block; color:var(--muted); margin-top:.7rem }
+    .action,.merchant,main button,#diag label,.editais li {
+      background:var(--bg); border:1px solid var(--line); border-radius:10px; color:var(--text);
+      padding:.7rem; font:700 .91rem/1.35 system-ui; letter-spacing:0; text-transform:none;
+    }
+    .action.primary { background:var(--red); border-color:var(--red) }
+    .dupla,.editais,#animo,#quiz,#diag { display:grid; gap:.7rem }
+    .dupla,.editais,#quiz { grid-template-columns:repeat(2,minmax(0,1fr)) }
+    #animo { grid-template-columns:repeat(4,1fr) }
+    #animo img { display:block; width:84px; margin:0 auto .5rem }
+    #animo button { display:flex; flex-direction:column; align-items:center }
+    #animo button:nth-child(3) img { transform:rotate(-12deg) }
+    #animo button:nth-child(even) img { transform:scaleX(-1) }
+    main button:hover,#diag label:hover,main button[aria-pressed=true] { border-color:var(--amber); background:#253656 }
+    @media (prefers-reduced-motion:no-preference) {
+      #animo img { transition:translate .2s }
+      #animo [aria-pressed=true] img { translate:0 -6px }
+    }
+    #diag label { cursor:pointer }
+    #diag input { accent-color:var(--amber) }
+    #missao,#prioridade,#feedback { color:#ffda82; font-size:.95rem }
+    #quiz .certa { border-color:#49de9b; color:#86efac }
+    #quiz .erro { border-color:#ff7781; color:#ffabb2 }
+    .noticias a { display:block; border-top:1px solid var(--line); padding-top:.75rem; color:var(--text); text-underline-offset:3px }
+    .noticias time { display:inline-block; margin-right:.8rem; color:var(--amber) }
+    .editais { list-style:none; padding:0 }
+    .estado-conteudo { max-width:none; padding:1rem 0 3rem }
+    @media(max-width:720px) {
+      .dupla,.editais { grid-template-columns:1fr }
+      .intro { display:block; text-align:center }
+      .intro img { width:118px }
+      .intro .hero-actions { justify-content:center }
+      .intro .action { flex:auto; font-size:.84rem }
+      #animo { grid-template-columns:repeat(2,1fr) }
+      #animo img { width:62px }
+      .header-content { gap:.3rem; font-size:.79rem }
+    }
     .estado-secao + .estado-secao { margin-top: 2.25rem; }
     .estado-secao > :is(p, ul, .estado-cargos, table) { margin-block: .8rem; }
     .estado-cargos { display: grid; gap: .8rem; }
@@ -66,46 +122,83 @@
   <meta name="google-adsense-account" content="ca-pub-6024278761320561">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6024278761320561" crossorigin="anonymous"></script>
 </head>
-<body class="estado-com-oferta">
-  <header class="site-header">
-    <div class="wrap header-content">
-      <a class="brand" href="../">Norteia<span>Lab</span></a>
-      <a class="header-link" href="../">Radar nacional</a>
-    </div>
+<body>
+  <header class="wrap header-content">
+    <a href="../">← Radar dos 27 Estados</a>
+    <span class="brand">Norteia<span>Lab</span></span>
   </header>
-  <main>
-    <section class="hero sub-hero estado-hero" aria-labelledby="concurso">
-      <div class="wrap hero-content">
-        <p class="edition">Santa Catarina · Editais de 2026 como referência</p>
-        <h1 id="concurso">Concurso CBM-SC — Edital, Simulados, TAF e Enxoval</h1>
-        <p class="hero-detail">Os editais de abertura de 2026 ofereceram 100 vagas para Soldado e 10 para Oficial. Consulte os avisos oficiais para as alterações posteriores.</p>
+  <main class="wrap">
+    <section class="intro panel-box" aria-labelledby="concurso">
+      <img src="../img/mascote_oficial.png" alt="Capacete do NorteiaLab acenando" fetchpriority="high">
+      <div>
+        <strong class="stamp">Editais de 2026 · Banca IDIB</strong>
+        <h1 id="concurso">Concurso CBM-SC</h1>
+        <p id="prova">Prova de 2027 sem data oficial definida</p>
+        <p class="fala">Eu te ajudo a escolher por onde começar hoje. <span id="frase"></span></p>
         <div class="hero-actions">
-          <a class="action primary" href="../cbm/?uf=SC" data-event="navegacao" data-uf="SC" data-destination="portal">Abrir o Portal Interativo Completo</a>
-          <a class="action" href="../cbm/?uf=SC&amp;view=simulado" data-event="clique_simulado_gratis" data-uf="SC" data-destination="simulado">Fazer simulado grátis</a>
+          <a class="action primary" href="../cbm/?uf=SC&amp;view=simulado" data-event="clique_simulado_gratis" data-uf="SC" data-destination="simulado">Simulado Grátis</a>
+          <a class="action" href="../calculadora-taf/">Calculadora de TAF</a>
+          <a class="action" href="#alertas-titulo">Alerta CBM-SC</a>
         </div>
+        <small>Atualizado pelo radar · <time datetime="2026-12-25">25/12/2026</time></small>
       </div>
     </section>
-    <div class="wrap estado-conteudo oferta-area" style="padding-block: 1.55rem 3.5rem">
-      <aside class="oferta-lateral" aria-label="Material de preparação">
-        <a class="oferta-link" href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">Protocolo TAF <span>R$ 19,90</span></a>
-      </aside>
-      <section class="estado-secao panel-box estado-alertas" aria-labelledby="alertas-titulo">
-        <h2 id="alertas-titulo">Receba Alertas Grátis do CBM-SC</h2>
-        <p id="alertas-descricao" class="muted">Receba por e-mail novidades sobre banca, edital, retificações e simulados. Avisaremos também quando o Kit PDF do CBM-SC for lançado.</p>
-        <form id="estadoOptinForm" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST" aria-describedby="alertas-descricao">
-          <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="uf_cargo" value="CBM-SC">
-          <input type="hidden" name="origem" value="Pagina SEO CBM-SC">
-          <input name="email" type="email" autocomplete="email" required aria-label="Seu e-mail" placeholder="Seu e-mail">
-          <button type="submit" class="action primary">Quero avisos grátis</button>
-        </form>
-        <p id="estadoOptinMsg" role="status"></p>
+    <section class="panel-box">
+      <h2>Como você está se sentindo hoje?</h2>
+      <div id="animo">
+        <button aria-pressed="false"><img src="../img/mascote_oficial.png" alt="">Vibrando 🔥</button>
+        <button aria-pressed="false"><img src="../img/mascote_oficial.png" alt="">No foco 💪</button>
+        <button aria-pressed="false"><img src="../img/mascote_oficial.png" alt="">Cansado 😮‍💨</button>
+        <button aria-pressed="false"><img src="../img/mascote_oficial.png" alt="">Quero desistir mas tenho contas a pagar 😅</button>
+      </div>
+      <p id="missao" role="status">Escolha seu ânimo para receber a missão de hoje.</p>
+    </section>
+    <div class="dupla">
+      <section class="panel-box">
+        <h2>Desafio de 10 segundos</h2>
+        <small>Matemática · Questão autoral no estilo IDIB</small>
+        <p>Uma viatura leva 4.000 litros de água. Após o uso de 35% do volume inicial, quantos litros restam?</p>
+        <div id="quiz">
+          <button>A) 1.400</button><button>B) 2.400</button><button>C) 2.600</button><button>D) 3.000</button><button>E) 3.650</button>
+        </div>
+        <p id="feedback" role="status"></p>
       </section>
+      <section class="panel-box">
+        <h2>Diagnóstico em 3 cliques</h2>
+        <p>Marque o que já faz parte da sua preparação.</p>
+        <div id="diag">
+          <label><input type="checkbox"> Já li o edital</label>
+          <label><input type="checkbox"> Já fiz simulado</label>
+          <label><input type="checkbox"> Já treino TAF</label>
+        </div>
+        <p id="prioridade" role="status"></p>
+      </section>
+    </div>
+    <section class="panel-box noticias">
+      <h2>Últimas notícias do CBM-SC</h2>
+      <small>Seleção do radar · Datas dos eventos de 2026</small>
+      <a href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/ano-historico-para-o-cbmsc-milhares-de-candidatos-concorrem-a-vagas-na-corporacao"><time datetime="2026-03-29">29/03/2026</time> Dia das provas escritas para soldados e oficiais, segundo o CBMSC.</a>
+      <a href="https://documentoscbmsc.cbm.sc.gov.br/uploads/3712de7b8c7021a30ed428fd9c0dbd72.pdf"><time datetime="2026-02-10">10/02/2026</time> Errata nº 2 do CFO especifica texto dissertativo-argumentativo de 20 a 30 linhas.</a>
+      <a href="https://cbm.sc.gov.br/index.php/blog-de-noticias/com-salarios-de-ate-r-21-mil-corpo-de-bombeiros-de-santa-catarina-abre-inscricoes-para-concurso-nesta-quarta"><time datetime="2026-01-28">28/01/2026</time> Abertura das inscrições para os cursos de formação de praças e oficiais.</a>
+    </section>
+    <aside class="panel-box fala">
+      <h2>Bisu do dia</h2>
+      <p id="bisu"></p>
+    </aside>
+    <section class="panel-box">
+      <h2>O que ninguém te conta sobre o CBM-SC</h2>
+      <p><b>Banca.</b> A IDIB organizou a seleção de 2026. Confira a banca no próximo edital antes de escolher simulados.</p>
+      <p><b>Corte da redação.</b> Para Soldado, o item 6.3.20 do edital de abertura previa correção até a 800ª posição, incluindo empates no limite.</p>
+      <p><b>TAF.</b> Nos 50 m de corrida e de natação vale o tempo máximo. Na corrida de 12 minutos vale a distância mínima.</p>
+      <p><b>Enxoval.</b> Confira a nota de matrícula da turma antes de personalizar peças com o nome de guerra.</p>
+    </section>
+    <div class="estado-conteudo">
       <section class="estado-secao" aria-labelledby="editais">
         <h2 id="editais">Editais e provas de referência</h2>
+        <p>Os editais de abertura de 2026 ofereceram 100 vagas para Soldado e 10 para Oficial. Consulte os avisos oficiais para as alterações posteriores.</p>
+          <a class="action primary" href="../cbm/?uf=SC" data-event="navegacao" data-uf="SC" data-destination="portal">Abrir o Portal Interativo Completo</a>
         <p><a href="https://www.cbm.sc.gov.br/">Portal oficial dos Bombeiros de Santa Catarina</a></p>
-        <ul>
+        <ul class="editais">
         <li><a href="https://jcconcursos.com.br/media/uploads/anexos/concurso-corpo-bombeiros-santa-catarina-edital-1-2026-soldados.pdf">Edital nº 001/2026 — Formação de Praças</a> (2026)</li>
         <li><a href="https://jcconcursos.com.br/media/uploads/anexos/concurso-corpo-bombeiros-santa-catarina-edital-2-2026-oficiais.pdf">Edital nº 002/2026 — Formação de Oficiais</a> (2026)</li>
         </ul>
@@ -273,6 +366,19 @@
         </div>
         <p><a class="action" href="../cbm/?uf=SC&amp;view=enxoval">Abrir checklist completo de enxoval</a></p>
       </section>
+      <section class="estado-secao panel-box estado-alertas" aria-labelledby="alertas-titulo">
+        <h2 id="alertas-titulo">Receba Alertas Grátis do CBM-SC</h2>
+        <p id="alertas-descricao" class="muted">Receba por e-mail novidades sobre banca, edital, retificações e simulados. Avisaremos também quando o Kit PDF do CBM-SC for lançado.</p>
+        <form id="estadoOptinForm" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST" aria-describedby="alertas-descricao">
+          <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="uf_cargo" value="CBM-SC">
+          <input type="hidden" name="origem" value="Pagina SEO CBM-SC">
+          <input name="email" type="email" autocomplete="email" required aria-label="Seu e-mail" placeholder="Seu e-mail">
+          <button type="submit" class="action primary">Quero avisos grátis</button>
+        </form>
+        <p id="estadoOptinMsg" role="status"></p>
+      </section>
       <section class="estado-secao estado-ofertas" aria-labelledby="materiais">
         <h2 id="materiais">Materiais de preparação</h2>
         <div class="product-grid kits-grid">
@@ -283,6 +389,7 @@
           </article>
           <article class="product panel-box">
             <h3>Protocolo TAF Nacional</h3>
+        <a class="oferta-link" href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">Protocolo TAF <span>R$ 19,90</span></a>
             <ul>
             <li>Periodização de treino em 12 semanas</li>
             <li>Índices masculinos e femininos por CBM</li>
@@ -294,10 +401,6 @@
           </article>
         </div>
       </section>
-      <nav class="hero-actions" aria-label="Comprar materiais ou receber o alerta estadual">
-        <a class="action" href="#estadoOptinForm">Avise-me quando sair o kit do meu estado</a>
-        <a class="action" href="https://pay.kiwify.com.br/ytpZkHP" rel="sponsored" data-event="clique_kiwify_taf" data-uf="BR" data-destination="kiwify">Comprar protocolo TAF · R$ 19,90</a>
-      </nav>
       <div class="ad-slot" data-ad-slot="estado-sc-fim">
         <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6024278761320561" data-ad-slot="1544688244" data-ad-format="auto" data-full-width-responsive="true"></ins>
         <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -312,12 +415,89 @@
       <a href="mailto:contato.norteialab@gmail.com">Contato</a>
     </nav>
   </footer>
-  <aside class="oferta-mobile radar-barra" aria-label="Radar e preparação">
-<a class="oferta-link" href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">Protocolo TAF <span>• R$ 19,90</span></a>
-  </aside>
   <script src="../avisos-edital.js"></script>
   <script>
     configurarAvisosEdital('estadoOptinForm', 'estadoOptinMsg');
+    const porId = id => document.getElementById(id);
+    const missoes = [
+      'Faça 15 questões com cronômetro e explique por escrito dois erros.',
+      'Reserve 25 minutos para uma disciplina e resolva cinco questões sem consulta.',
+      'Releia uma questão que errou e anote a regra em uma frase. Depois, descanse.',
+      'Vamos pelo menor passo possível. Resolva o desafio abaixo e deixe uma questão separada para amanhã.'
+    ];
+    const botoes = [...document.querySelectorAll('#animo button')];
+    function escolher(i) {
+      botoes.forEach((botao, n) => botao.setAttribute('aria-pressed', n === i));
+      porId('missao').textContent = 'Missão de hoje · ' + missoes[i];
+    }
+    botoes.forEach((botao, i) => botao.onclick = () => {
+      escolher(i);
+      try { localStorage.setItem('cbm-sc.animo', hoje + '/' + i); } catch {}
+    });
+
+    const alternativas = [...document.querySelectorAll('#quiz button')];
+    alternativas.forEach((botao, i) => botao.onclick = () => {
+      alternativas.forEach((opcao, n) => opcao.className = n === 2 ? 'certa' : n === i ? 'erro' : '');
+      porId('feedback').textContent = (i === 2 ? 'Acertou! ' : 'A correta é C. ') +
+        'Restam 65% da água. Multiplique 4.000 por 0,65 para chegar a 2.600 litros.';
+    });
+
+    function diagnostico() {
+      const [edital, simulado, taf] = [...document.querySelectorAll('#diag input')].map(c => c.checked);
+      porId('prioridade').textContent = 'Prioridade de hoje · ' + (
+        !edital ? 'Abra o edital do seu cargo e anote os requisitos e as etapas eliminatórias.' :
+        !simulado ? 'Faça o simulado grátis e registre os dois assuntos com mais erros.' :
+        !taf ? 'Compare seus tempos e repetições com a tabela do TAF e identifique o maior déficit.' :
+        'Refaça cinco questões erradas do último simulado e registre o motivo de cada erro.');
+    }
+    porId('diag').onchange = diagnostico;
+    diagnostico();
+
+    const frases = [
+      'Que tal começar com uma questão?',
+      'Se o tempo está curto, vamos revisar um erro juntos.',
+      'Hoje você pode escolher uma matéria e dar o primeiro passo.',
+      'Abra seu caderno de erros. Qual deles você já sabe explicar?'
+    ];
+    const bisus = [
+      'Na Constituição, o art. 144, § 5º atribui aos bombeiros militares a execução de atividades de defesa civil, além das atribuições previstas em lei.',
+      'No TAF de 2026, o abdominal remador e o meio-sugado têm o mesmo limite de 60 segundos, mas exigem números diferentes de repetições.',
+      'Para o CFO, a errata nº 2 de 2026 pede argumentação. Ao revisar a redação, sublinhe a tese e o argumento que a sustenta.',
+      'Na corrida de 12 minutos, 2.400 m equivalem a seis voltas em uma pista de 400 m. Para 2.000 m, conte cinco voltas.'
+    ];
+    const calendario = new Intl.DateTimeFormat('sv-SE', {timeZone:'America/Sao_Paulo'});
+    let hoje, prova;
+    function atualizar() {
+      const data = calendario.format(new Date());
+      if (hoje !== data) {
+        hoje = data;
+        const dia = (Date.parse(data) - Date.parse(data.slice(0,4) + '-01-01')) / 86400000;
+        porId('frase').textContent = frases[dia % frases.length];
+        porId('bisu').textContent = bisus[dia % bisus.length];
+        botoes.forEach(b => b.setAttribute('aria-pressed', false));
+        porId('missao').textContent = 'Escolha seu ânimo para receber a missão de hoje.';
+        try {
+          botoes.forEach((_, i) => {
+            if (localStorage.getItem('cbm-sc.animo') === hoje + '/' + i) escolher(i);
+          });
+        } catch {}
+      }
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(prova) || !Number.isFinite(Date.parse(prova)) ||
+          new Date(prova).toISOString().slice(0,10) !== prova) return;
+      const dias = (Date.parse(prova) - Date.parse(hoje)) / 86400000;
+      const rotulo = prova.split('-').reverse().join('/');
+      porId('prova').textContent = dias < 0 ? 'Data de prova já passou · ' + rotulo :
+        dias === 0 ? 'A prova é hoje!' : (dias === 1 ? 'Falta 1 dia' : 'Faltam ' + dias + ' dias') + ' para a prova de ' + rotulo;
+    }
+    atualizar();
+    setInterval(atualizar, 60000);
+    fetch('../dados/cbms_brasil.json')
+      .then(res => res.json())
+      .then(estados => {
+        prova = estados.find(estado => estado.uf === 'SC')?.data_prova;
+        atualizar();
+      })
+      .catch(() => { /* Mantém a informação editorial em caso de falha de rede. */ });
   </script>
 </body>
 </html>
