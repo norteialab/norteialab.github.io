@@ -119,8 +119,20 @@ def renderizar_enxoval(catalogo, uf):
     return "\n".join(cards)
 
 
-def renderizar_noticias_curadas(uf, estado, portal, radar_items):
+def renderizar_noticias_curadas(uf, estado, portal, radar_items, curadas=None):
     itens = []
+    curadas = curadas or {}
+    # 0. Destaques curados específicos do estado + destaque nacional (ex.: Lei 15.598/2026 - 35 anos)
+    for n in curadas.get("estados", {}).get(uf, []):
+        itens.append(
+            f'          <li><span class="vivo-tag-radar">{escape(n["tag"])}</span> '
+            f'<a href="{escape(n["url"])}" target="_blank" rel="noopener noreferrer">{escape(n["titulo"])}</a></li>'
+        )
+    for n in curadas.get("nacional", []):
+        itens.append(
+            f'          <li><span class="vivo-tag-oficial">{escape(n["tag"])}</span> '
+            f'<a href="{escape(n["url"])}" target="_blank" rel="noopener noreferrer">{escape(n["titulo"])}</a></li>'
+        )
     # 1. Sempre prioriza a fonte oficial do edital / banca / CBM
     ref_url = portal.get("referencia_url") or estado.get("link_oficial") or ""
     ref_label = portal.get("referencia_label") or f"Portal Oficial {estado['sigla']}"
@@ -149,7 +161,7 @@ def renderizar_noticias_curadas(uf, estado, portal, radar_items):
     return "\n".join(itens)
 
 
-def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), *, incluir_radar=False):
+def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas=None, *, incluir_radar=False):
     links_radar = ""
     if incluir_radar:
         links_radar = """
@@ -382,7 +394,7 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), *, incl
         <h2 id="noticias-titulo">Últimas notícias curadas e fontes oficiais ({sigla})</h2>
         <p class="muted">Links oficiais de edital, banca e monitoramento diário do radar NorteiaLab:</p>
         <ul class="vivo-noticias">
-{renderizar_noticias_curadas(uf, estado, portal, radar_items)}
+{renderizar_noticias_curadas(uf, estado, portal, radar_items, curadas)}
         </ul>
       </section>
       <section class="estado-secao panel-box bisu-card" aria-labelledby="bisu-titulo">
@@ -500,9 +512,11 @@ def main():
     radar_path = ROOT / "dados" / "radar_vistos.json"
     radar_raw = json.loads(radar_path.read_text(encoding="utf-8")) if radar_path.exists() else {}
     radar_items = radar_raw.get("itens", []) if isinstance(radar_raw, dict) else (radar_raw if isinstance(radar_raw, list) else [])
+    curadas_path = ROOT / "dados" / "noticias_curadas.json"
+    curadas = json.loads(curadas_path.read_text(encoding="utf-8")) if curadas_path.exists() else {}
     paginas = {
         ROOT / f"cbm-{uf.lower()}" / "index.html": renderizar_pagina(
-            uf, estados[uf], portais[uf], kits.get(uf), catalogo, radar_items, incluir_radar=uf in com_radar
+            uf, estados[uf], portais[uf], kits.get(uf), catalogo, radar_items, curadas, incluir_radar=uf in com_radar
         )
         for uf in (*ESTADOS, *com_radar)
     }
