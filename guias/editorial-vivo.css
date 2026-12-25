@@ -1,0 +1,200 @@
+:root {
+  --noite: #0b1220;
+  --sinal: #dc2626;
+  --ouro: #fbbf24;
+  --linha: #d6deea;
+  --recuo: clamp(18px, 3vw, 42px);
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: #eef2f7;
+  color: #26364c;
+  font: 17px/1.65 system-ui, sans-serif;
+}
+a { color: #a91d21; text-underline-offset: 3px }
+a:hover { text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid #2684ff; outline-offset: 3px }
+header, footer { background: var(--noite); color: white }
+header { border-bottom: 4px solid var(--sinal) }
+.nav-wrap, main, .breadcrumb { width: min(94%,1240px); margin: auto }
+.nav-wrap, .brand, nav { display: flex; align-items: center }
+.nav-wrap { justify-content: space-between; padding: 12px 0 }
+.brand { gap: 10px; font-size: 23px; font-weight: 850; letter-spacing: -1px }
+.brand img { width: 44px; border-radius: 50% }
+nav { gap: 24px; font-size: 15px; font-weight: 650 }
+header a, .estado a, .btn, .relacionados a { color: inherit; text-decoration: none }
+nav a:nth-child(3), header a:hover, footer a, .alerta-cbm a { color: var(--ouro) }
+.breadcrumb { padding: 16px 0; font-size: 14px; color: #485973 }
+.breadcrumb a { color: inherit }
+main {
+  display: grid;
+  grid-template-columns: minmax(0,7fr) minmax(310px,3fr);
+  gap: 26px;
+  align-items: start;
+  margin-bottom: 40px;
+}
+article, .estado {
+  min-width: 0;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 6px 24px #0b122011;
+}
+article { padding: 0 var(--recuo) 20px }
+.hero {
+  margin-inline: calc(-1 * var(--recuo));
+  padding: 38px var(--recuo);
+  border-radius: 16px 16px 0 0;
+  color: white;
+  background: linear-gradient(90deg,var(--noite) 8%,#0b1220ed 36%,#0b122000 86%),
+    url(../img/hero_militar_tatico.jpg) right 60% / cover no-repeat;
+}
+.hero span {
+  display: inline-block;
+  padding: 5px 10px;
+  background: var(--sinal);
+  font: 800 13px/1.5 system-ui;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  border-radius: 4px;
+}
+h1 {
+  max-width: 65%;
+  margin: 18px 0;
+  font-size: clamp(34px,3.35vw,48px);
+  letter-spacing: -.045em;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+.hero small { color: #ffdc81; font-weight: 650 }
+h2, h3 { color: var(--noite); line-height: 1.23; letter-spacing: -.025em }
+h2 { margin: 34px 0 12px; font-size: clamp(23px,2vw,30px) }
+h3 { margin: 24px 0 8px }
+p { margin: 12px 0 }
+ul { padding-left: 22px; margin-bottom: 0 }
+li + li { margin-top: 7px }
+li::marker { color: var(--sinal) }
+.resumo {
+  background: #fff7de;
+  padding: 20px;
+  margin: 28px 0;
+  border-left: 5px solid var(--ouro);
+  border-radius: 0 10px 10px 0;
+  font-size: 16px;
+}
+.resumo h2 { margin: 0; font-size: 21px }
+.resumo p { margin-bottom: 0 }
+.meta { font-size: 14px; color: #4d607b }
+.tabela-rolavel { overflow-x: auto }
+table { border-collapse: collapse; width: 100%; font-size: 15px }
+th, td { padding: 10px; text-align: left }
+th { background: var(--noite); color: white }
+tr:nth-child(odd) { background: #eef2f7 }
+.ad-slot { grid-column: 1/-1; min-width: 0; max-width: 100% }
+
+/* Portal estadual e oferta */
+.estado {
+  position: sticky;
+  top: 16px;
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  font-size: 16px;
+}
+.mascote {
+  display: flex;
+  align-items: center;
+  background: #020716;
+  padding-right: 16px;
+}
+.mascote img { width: 44%; height: 196px; object-fit: cover; object-position: bottom }
+.mascote p {
+  position: relative;
+  padding: 13px;
+  border-radius: 14px;
+  background: white;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.mascote p::before {
+  content: "";
+  position: absolute;
+  left: -11px;
+  top: 50%;
+  border: 6px solid transparent;
+  border-right-color: white;
+}
+.mascote strong { display: block; color: #ba1f22; font-size: 17px }
+.portal, .kit { padding: 22px }
+.portal label { font-weight: 750 }
+.portal select, .estado a {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font: inherit;
+}
+.portal select { background: white; color: var(--noite); border: 1px solid #98a9be; margin-top: 6px }
+.estado a { margin-top: 14px; font-weight: 750; text-align: center }
+.portal a { background: #eaf0f8; color: var(--noite) }
+.portal a:hover { background: #d6deea }
+.kit { background: var(--noite); border-top: 4px solid var(--ouro); color: white }
+.kit strong { font-size: 26px; letter-spacing: -.03em }
+.kit div { display: flex; align-items: center; justify-content: space-between; font-size: 19px }
+.kit b { color: var(--ouro); font-size: 25px }
+.kit a { background: var(--sinal) }
+.kit a:hover { background: #b91c1c }
+
+/* Acervo */
+.grid-guias, .relacionados div { display: grid; gap: 14px; grid-template-columns: repeat(2,minmax(0,1fr)) }
+.relacionados div { grid-template-columns: repeat(3,1fr); margin: 18px 0 30px }
+.relacionados a, .guia-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px;
+  border: 1px solid var(--linha);
+  border-radius: 10px;
+  color: var(--noite);
+  font-size: 15px;
+}
+.relacionados a { font-weight: 750; background: #f3f6fb }
+.relacionados a::after { content: "→"; color: var(--sinal); font-size: 22px }
+.guia-item { position: relative }
+.guia-item:first-child { grid-column: 1/-1; border-left: 5px solid var(--sinal) }
+.guia-item h3 { margin: 0; font-size: 20px }
+.guia-item:first-child h3 { font-size: 26px; margin-top: 6px }
+.btn, .guia-item strong { color: #b91c1c; font-weight: 750 }
+.btn::after { content: ""; position: absolute; inset: 0 }
+.guia-item:hover, .relacionados a:hover { border-color: var(--sinal) }
+footer { text-align: center; font-size: 14px; padding: 30px 5% }
+.footer-links { display: flex; justify-content: center; gap: 10px 20px; flex-wrap: wrap; margin-bottom: 14px }
+
+.atalho { display: none }
+@media (max-width: 940px) {
+  .atalho { display: inline; color: var(--ouro) }
+  main { grid-template-columns: minmax(0,1fr) }
+  .estado { position: static; max-height: none }
+  .mascote img { max-width: 170px }
+  .hero { background-position: center,center 60% }
+}
+@media (max-width: 640px) {
+  nav a:last-child { display: none }
+  body { font-size: 16px }
+  .nav-wrap { flex-wrap: wrap; gap: 8px }
+  .brand { font-size: 18px; gap: 6px }
+  .brand img { width: 32px }
+  nav { gap: 12px; font-size: 13px }
+  nav a:nth-child(3) { display: none }
+  .breadcrumb { font-size: 12px; padding: 12px 0 }
+  .hero {
+    padding-block: 24px;
+    background: linear-gradient(90deg,#0b1220 0%,#0b1220cd 54%,#0b12202b),
+      url(../img/hero_militar_tatico.jpg) 76% center / cover;
+  }
+  h1 { max-width: 91%; font-size: 31px }
+  .hero small { font-size: 12px }
+  .resumo { margin: 18px 0; padding: 14px; font-size: 15px }
+  .resumo h2 { font-size: 18px }
+  .grid-guias, .relacionados div { grid-template-columns: minmax(0,1fr) }
+  .relacionados a { flex-direction: row; align-items: center; padding: 10px 16px }
+}
