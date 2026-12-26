@@ -1,0 +1,100 @@
+:root {
+  --noite: #0b1220;
+  --sinal: #dc2626;
+  --ouro: #fbbf24;
+  --linha: #243454;
+  --painel: #111827;
+  --cartao: #131d31;
+  --texto: #e2e8f0;
+  --secundario: #94a3b8;
+  color-scheme: dark;
+  --recuo: clamp(18px, 3vw, 42px);
+}
+.leitura { display: none }
+@media screen and (min-width: 1280px) {
+  .leitura {
+    display: block;
+    position: sticky;
+    top: 24px;
+    max-height: calc(100dvh - 48px);
+    overflow: auto;
+    padding: 12px 5px;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .leitura strong { color: var(--texto); font-size: 17px }
+  .leitura nav { display: block; margin: 14px 0 18px }
+  .leitura a, .leitura button {
+    display: block;
+    text-decoration: none;
+    color: var(--secundario);
+    padding: 9px 10px;
+    border-left: 3px solid var(--linha);
+  }
+  .leitura a[aria-current] { color: var(--ouro); border-color: var(--ouro); background: var(--cartao) }
+  .leitura > a, .leitura button {
+    width: 100%;
+    background: transparent;
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    margin-top: 8px;
+    font: inherit;
+    font-weight: 650;
+    text-align: center;
+    cursor: pointer;
+    color: var(--texto);
+  }
+  .leitura a:hover, .leitura button:hover { color: var(--ouro); background: var(--cartao) }
+}
+
+.compartilhar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.compartilhar :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 10px;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  background: var(--noite);
+  color: var(--texto);
+  font: 650 13px/1.25 system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+.compartilhar :is(a, button):hover { border-color: var(--ouro) }
+.compartilhar output { flex-basis: 100%; font-size: 14px; color: white }
+.compartilhar output:empty { display: none }
+
+.playlists {
+  margin: 20px 0;
+  font: 14px/1.4 system-ui, sans-serif;
+}
+.playlists strong { display: block; margin-bottom: 8px; font-size: 17px }
+.playlists details { border-top: 1px solid var(--linha) }
+.playlists summary {
+  padding: 9px 0;
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--texto);
+}
+.playlists summary::marker, .playlists summary:hover { color: var(--ouro) }
+.playlists a {
+  display: block;
+  padding: 6px 9px;
+  border-left: 3px solid var(--linha);
+  color: var(--secundario);
+  text-decoration: none;
+}
+.playlists a:hover, .playlists [aria-current] {
+  color: var(--ouro);
+  border-color: var(--ouro);
+  background: var(--cartao);
+}
+@media (width < 1280px) {
+  .playlists summary, .playlists a { padding-block: 12px }
+}

@@ -35,7 +35,13 @@
   blockquote { border-left: 4px solid #F59E0B; background: #0F172A; margin: 18px 0; padding: 14px 18px; border-radius: 0 10px 10px 0; font-style: italic; color: #F8FAFC; }
   footer { background: #0F172A; border-top: 1px solid #1E293B; padding: 26px 20px; text-align: center; font-size: 0.85rem; color: #94A3B8; }
   .footer-links { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin-bottom: 10px; }
+  @media (min-width: 1280px) {
+    .coluna-leitura { position: absolute; right: 100%; top: 0; bottom: 0; width: 190px; }
+    .coluna-leitura .leitura { top: 80px; max-height: calc(100dvh - 100px); }
+    h2 { scroll-margin-top: 80px; }
+  }
 </style>
+  <link rel="stylesheet" href="./leitura.css">
   <link rel="stylesheet" href="./responsivo.css">
   <link rel="stylesheet" href="../monetizacao.css">
   <link rel="stylesheet" href="./parceiros.css">
@@ -47,6 +53,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Por que o Militarismo Continua Essencial nos Dias Atuais? Uma Reflexão para Futuros Bombeiros", "description": "Uma reflexão profunda sobre o valor da hierarquia, disciplina, espírito de corpo e liderança militar nos dias atuais para quem sonha em vestir a farda de Bombeiro.", "author": {"@type": "Organization", "name": "Norteia Lab"}, "publisher": {"@type": "Organization", "name": "Norteia Lab", "logo": {"@type": "ImageObject", "url": "https://norteialab.github.io/img/logo_norteialab.jpg"}}, "datePublished": "2026-12-21", "dateModified": "2026-12-21", "mainEntityOfPage": "https://norteialab.github.io/guias/reflexao-militarismo-dias-atuais.html"}</script>
   <meta name="google-adsense-account" content="ca-pub-6024278761320561">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6024278761320561" crossorigin="anonymous"></script>
+  <script defer src="./compartilhar.js?v=20261226e"></script>
+  <script defer src="./playlists.js"></script>
 </head>
 <body>
 <header>
@@ -68,6 +76,17 @@
   <aside class="oferta-lateral" aria-label="Material de preparação">
     <a class="oferta-link" href="../protocolo-taf/">Protocolo TAF <span>R$ 19,90</span></a>
   </aside>
+  <div class="coluna-leitura">
+    <aside class="leitura">
+      <strong>Neste artigo</strong>
+      <nav aria-label="Neste artigo">
+        <a href="#secao-1">Emergências</a>
+        <a href="#secao-2">Disciplina</a>
+        <a href="#secao-3">Espírito de corpo</a>
+        <a href="#secao-4">Liderança</a>
+      </nav>
+    </aside>
+  </div>
   <article class="card">
     
      <div class="breadcrumb"><a href="../index.html">Início</a> › <a href="index.html">Guias</a> › Reflexão sobre o Militarismo</div>
@@ -79,20 +98,20 @@
        “Disciplina não é sobre obedecer sem pensar; é sobre manter a calma, a técnica e o foco quando tudo ao redor está em caos.”
      </blockquote>
 
-     <h2>1. Em uma emergência real, não há tempo para improviso</h2>
+     <h2 id="secao-1">1. Em uma emergência real, não há tempo para improviso</h2>
      <p>Quando ocorre um incêndio estrutural, um desabamento, uma enchente severa ou um resgate em altura, segundos decidem quem volta para casa. É exatamente nesses momentos extremos que a estrutura militar mostra sua razão de existir: <strong>cadeia de comando clara, protocolos treinados até a exaustão e confiança absoluta no companheiro ao lado</strong>. A hierarquia não existe para diminuir ninguém — ela existe para que, sob pressão extrema, cada integrante da guarnição saiba exatamente qual é a sua missão.</p>
 
-     <h2>2. O antídoto contra a era da distração</h2>
+     <h2 id="secao-2">2. O antídoto contra a era da distração</h2>
      <p>Para o jovem concurseiro de hoje, o treinamento militar oferece algo cada vez mais raro: <strong>domínio sobre si mesmo</strong>. Acordar cedo, cuidar da própria farda, cumprir o treino físico mesmo sem vontade, estudar quando todos estão descansando e honrar a palavra empenhada constroem uma solidez mental que nenhuma tecnologia substitui.</p>
 
      <div class="ad-slot" data-ad-slot="guia-reflexao-militarismo-dias-atuais-meio">
        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6024278761320561" data-ad-slot="1544688244" data-ad-format="auto" data-full-width-responsive="true"></ins>
        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
      </div>
-     <h2>3. Espírito de Corpo: ninguém fica para trás</h2>
+     <h2 id="secao-3">3. Espírito de Corpo: ninguém fica para trás</h2>
      <p>Em um mundo cada vez mais individualista, a caserna ensina que a vitória individual não vale nada se a equipe falhar. No Curso de Formação, você aprende na prática que <strong>o ritmo da tropa é guiado pelo cuidado com quem está ao lado</strong>. Essa fraternidade — o famoso <em>Espírito de Corpo</em> — é o que transforma um grupo de desconhecidos em uma guarnição capaz de entrar onde todos estão correndo para sair.</p>
 
-     <h2>4. Liderança pelo exemplo</h2>
+     <h2 id="secao-4">4. Liderança pelo exemplo</h2>
      <p>O verdadeiro militarismo moderno não se sustenta no grito, mas no <strong>exemplo</strong>. O comandante respeitado é o primeiro a chegar, o último a descansar e o mais técnico na hora da decisão difícil. Se você está estudando para vestir a farda do Corpo de Bombeiros, saiba que não está apenas buscando estabilidade financeira: você está escolhendo uma escola de caráter a serviço da vida.</p>
 
   </article>
