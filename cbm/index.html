@@ -2000,7 +2000,16 @@
             img.alt = it.nome; img.loading = 'lazy';
 
             const body = el('div', 'enx-body');
-            body.append(el('div', 'enx-title', `${String(seq).padStart(2, '0')}. ${it.nome}`));
+            const titleEl = el('div', 'enx-title', `${String(seq).padStart(2, '0')}. ${it.nome}`);
+            const ufsEnxovalOficial = new Set(['BA','CE','DF','ES','MG','MS','PA','PR','RJ','RN','RS','SC','SE']);
+            const itensObrigatoriosCore = new Set(['enx_tenis','enx_coturno','enx_meias','enx_camiseta','enx_calcao','enx_toalha','enx_cadeado','enx_lanterna','enx_caderneta','enx_graxa','enx_mochila','enx_relogio','enx_garrafa']);
+            const isObrig = ufsEnxovalOficial.has(currentState.uf) && (Boolean(std.overrides?.[it.id]) || itensObrigatoriosCore.has(it.id));
+            if (isObrig) {
+              const badgeObrig = el('span', 'pill pill-green', '✓ Item obrigatório no último enxoval');
+              badgeObrig.style.cssText = 'margin-left:8px;font-size:0.7rem;padding:2px 7px;vertical-align:middle;';
+              titleEl.append(badgeObrig);
+            }
+            body.append(titleEl);
             if (it.verificar_modelo) {
               body.append(el('div', 'enx-verify', '*verificar modelo específico do edital'));
             }
