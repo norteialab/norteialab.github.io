@@ -1,0 +1,332 @@
+{
+  "SC": [
+    {
+      "ano": 2026,
+      "banca": "IDIB",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://cbm.sc.gov.br/index.php/blog-de-noticias/com-salarios-de-ate-r-21-mil-corpo-de-bombeiros-de-santa-catarina-abre-inscricoes-para-concurso-nesta-quarta"
+    },
+    {
+      "ano": 2022,
+      "banca": "Instituto Consulplan",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://www.cbm.sc.gov.br/index.php/blog-de-noticias/cbmsc-lanca-editais-de-concurso-publico-para-os-cursos-de-formacao-de-pracas-e-de-oficiais"
+    },
+    {
+      "ano": 2017,
+      "banca": "Objetiva Concursos",
+      "cargos": ["Praça"],
+      "fonte": "https://www.objetivas.com.br/arquivos/2017/09/msjy2FMXHn_edital.pdf#page=3"
+    },
+    {
+      "ano": 2015,
+      "banca": "Consulplan",
+      "cargos": ["Oficial"],
+      "fonte": "https://jcconcursos.com.br/media/uploads/anexos/2015/sc_corpo_de_bombeiros_ed_1807.pdf#page=3"
+    },
+    {
+      "ano": 2013,
+      "banca": "Objetiva Concursos",
+      "cargos": ["Oficial"],
+      "fonte": "https://www.pciconcursos.com.br/noticias/corpo-de-bombeiros-militar-sc-retifica-concurso-001-2013"
+    },
+    {
+      "ano": 2010,
+      "banca": "MS Concursos",
+      "cargos": ["Praça"],
+      "fonte": "https://www.pciconcursos.com.br/noticias/70-vagas-para-curso-de-formacao-de-soldado-do-corpo-de-bombeiros-sc"
+    }
+  ],
+  "PE": [
+    {
+      "ano": 2023,
+      "banca": "Instituto AOCP",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://cartadeservicos.saude.pe.gov.br/governo-do-estado-antecipa-divulgacao-do-edital-do-concurso-da-policia-militar-e-bombeiro-militar/"
+    },
+    {
+      "ano": 2018,
+      "banca": "IAUPE",
+      "cargos": ["Oficial"],
+      "fonte": "https://www.upenet.com.br/concluido/2018/18_cfo/Arquivos/Edital%20CFO%202018%20em%2006.06.18.pdf#page=1"
+    },
+    {
+      "ano": 2017,
+      "banca": "IAUPE",
+      "cargos": ["Praça"],
+      "fonte": "https://www.upenet.com.br/concluido/2017/17_Bombeiro_PM_17/arquivos/Edital.pdf#page=2"
+    }
+  ],
+  "AL": [
+    {
+      "ano": 2026,
+      "banca": "Cebraspe",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/3D5D1C0089076EA50FA0B3FDBADADD579AB5E8139D87C01235DE8AD0C0621566.html"
+    },
+    {
+      "ano": 2021,
+      "banca": "Cebraspe",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://www.cebraspe.org.br/cbmal-divulga-concurso-com-170-oportunidades/"
+    },
+    {
+      "ano": 2017,
+      "banca": "Cebraspe",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://cdn.cebraspe.org.br/concursos/CBM_AL_17_COMBATENTE/arquivos/ED_1_2017_CBM_AL_17_COMBATENTE_ABERTURA.PDF#page=1"
+    }
+  ],
+  "MG": [
+    {
+      "ano": 2026,
+      "banca": "IDECAN",
+      "cargos": ["Praça"],
+      "fonte": "https://www.bombeiros.mg.gov.br/storage/files/303/EDITAL%2010%20de%202026_CFSD__2027.pdf#page=5"
+    },
+    {
+      "ano": 2026,
+      "banca": "IDECAN",
+      "cargos": ["Oficial"],
+      "fonte": "https://www.bombeiros.mg.gov.br/storage/files/303/EDITAL%2009%20DE%202026_CFO_2027.pdf#page=4"
+    },
+    {
+      "ano": 2024,
+      "banca": "IDECAN",
+      "cargos": ["Praça"],
+      "fonte": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2045%20e%20Ato%2014920.pdf#page=2"
+    },
+    {
+      "ano": 2024,
+      "banca": "IDECAN",
+      "cargos": ["Oficial"],
+      "fonte": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/EDITAL%20CFO%2022_05.pdf#page=4"
+    },
+    {
+      "ano": 2022,
+      "banca": "IBGP",
+      "cargos": ["Praça"],
+      "fonte": "https://bombeiros.mg.gov.br/storage/files/302/Ato%2020589.pdf#page=2"
+    },
+    {
+      "ano": 2022,
+      "banca": "IBGP",
+      "cargos": ["Oficial"],
+      "fonte": "https://bombeiros.mg.gov.br/storage/files/302/EDITAL%20CFO%202023%2006%20setembro.pdf#page=3"
+    }
+  ],
+  "SP": [
+    {
+      "ano": 2025,
+      "banca": "Vunesp",
+      "cargos": ["Praça"],
+      "fonte": "https://portaldenoticias.policiamilitar.sp.gov.br/publicado-edital-para-concurso-de-soldado-da-policia-militar-do-estado-de-sao-paulo/"
+    },
+    {
+      "ano": 2023,
+      "banca": "Vunesp",
+      "cargos": ["Praça"],
+      "fonte": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2023/10/Edital_DP_3_321_23_Sd_PM_2_Cl.pdf#page=5"
+    }
+  ],
+  "RJ": [
+    {
+      "ano": 2024,
+      "banca": "FGV",
+      "cargos": ["Oficial"],
+      "fonte": "https://conhecimento.fgv.br/concursos/cbmerj23"
+    },
+    {
+      "ano": 2023,
+      "banca": "IUDS",
+      "cargos": ["Praça"],
+      "fonte": "https://www.cbmerj.rj.gov.br/wp-content/uploads/2023/08/Edital_das_800_Vagas_Pracas-1.pdf#page=4"
+    },
+    {
+      "ano": 2022,
+      "banca": "FGV",
+      "cargos": ["Oficial"],
+      "fonte": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_1_cbmerj.pdf#page=1"
+    }
+  ],
+  "BA": [
+    {
+      "ano": 2024,
+      "banca": "UNEB",
+      "cargos": ["Oficial"],
+      "fonte": "https://www.ba.gov.br/comunicacao/2024/11/noticias/governo-do-estado-anuncia-concurso-para-oficiais-da-policia-militar-e-corpo-de-bombeiros"
+    },
+    {
+      "ano": 2022,
+      "banca": "FCC",
+      "cargos": ["Praça"],
+      "fonte": "https://www.ba.gov.br/administracao/noticia/2024-02/7433/governo-prorroga-prazo-de-inscricao-do-concurso-para-soldado-da-pm-e-bombeiros"
+    },
+    {
+      "ano": 2019,
+      "banca": "IBFC",
+      "cargos": ["Praça"],
+      "fonte": "https://www.ba.gov.br/bombeiros/noticias/o-governo-da-bahia-publicou-nesta-quarta-feira-16-no-diario-oficial-do-estado-doe-edital"
+    }
+  ],
+  "PR": [
+    {
+      "ano": 2025,
+      "banca": "IBFC",
+      "cargos": ["Praça"],
+      "fonte": "https://www.bombeiros.pr.gov.br/Pagina/Concursos"
+    },
+    {
+      "ano": 2025,
+      "banca": "Instituto AOCP",
+      "cargos": ["Oficial"],
+      "fonte": "https://www.bombeiros.pr.gov.br/Pagina/Concursos"
+    },
+    {
+      "ano": 2023,
+      "banca": "NC-UFPR",
+      "cargos": ["Oficial"],
+      "fonte": "https://servicos.nc.ufpr.br/PortalNC/obterDocumento?pub=6191#page=1"
+    },
+    {
+      "ano": 2020,
+      "banca": "NC-UFPR",
+      "cargos": ["Praça"],
+      "fonte": "https://servicos.nc.ufpr.br/PortalNC/obterDocumento?pub=2210"
+    }
+  ],
+  "RS": [
+    {
+      "ano": 2025,
+      "banca": "Fundatec",
+      "cargos": ["Praça"],
+      "fonte": "https://www.bombeiros.rs.gov.br/upload/arquivos/202508/21130423-973-01-edital-da-drh-n-sd-b-012025-abertura-das-inscricoes-rev-07-final-01.pdf#page=1"
+    },
+    {
+      "ano": 2017,
+      "banca": "Fundatec",
+      "cargos": ["Praça"],
+      "fonte": "https://www.bombeiros.rs.gov.br/upload/arquivos/202207/08095313-edital-da-dresa-n-sd-b-01-2017-abertura-das-inscricoes.pdf#page=4"
+    }
+  ],
+  "ES": [
+    {
+      "ano": 2026,
+      "banca": "IDECAN",
+      "cargos": ["Oficial"],
+      "fonte": "https://cb.es.gov.br/Media/CBMES/PDF%27s/CONCURSOS/CFO/EDITAL%20DE%20ABERTURA%20N%C2%BA%20001_2026%20-%20CFO%20CBMES.pdf#page=2"
+    },
+    {
+      "ano": 2022,
+      "banca": "IDECAN",
+      "cargos": ["Praça"],
+      "fonte": "https://sesp.es.gov.br/Noticia/governo-do-estado-abre-inscricoes-do-concurso-do-corpo-de-bombeiros-militar"
+    },
+    {
+      "ano": 2018,
+      "banca": "Instituto AOCP",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://cb.es.gov.br/Noticia/governo-do-estado-divulga-editais-para-concursos-do-corpo-de-bombeiros-militar-do-estado-do-espirito-santo"
+    }
+  ],
+  "DF": [
+    {
+      "ano": 2025,
+      "banca": "IDECAN",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://www.cbm.df.gov.br/cbmdf-abre-edital-para-selecao-e-ingresso-de-candidatos-as-fileiras-da-corporacao/"
+    },
+    {
+      "ano": 2016,
+      "banca": "IDECAN",
+      "cargos": ["Praça"],
+      "fonte": "https://www.cbm.df.gov.br/downloads/edocman/file_59ea084bf108b_01%20-%20Edital%20001%20-%20Abertura%20Consolidado%2001%2007%2016.pdf#page=1"
+    },
+    {
+      "ano": 2016,
+      "banca": "IDECAN",
+      "cargos": ["Oficial"],
+      "fonte": "https://www.cbm.df.gov.br/downloads/edocman/37%20-%20Resultado%20definitivo%20prova%20discursiva%2002%2006%2017.pdf#page=17"
+    },
+    {
+      "ano": 2011,
+      "banca": "CESPE/UnB",
+      "cargos": ["Praça"],
+      "fonte": "https://www.cespe.unb.br/concursos/cbmdfcombatente2011/arquivos/ED_18_2011_CBM_DF___CFP_COMBATENTE___CONVOCAO_2.PDF#page=3"
+    },
+    {
+      "ano": 2011,
+      "banca": "CESPE/UnB",
+      "cargos": ["Oficial"],
+      "fonte": "https://www.cespe.unb.br/concursos/cbmdfcfo2011/arquivos/ED_17_2011_CBM_DF___CFO.PDF#page=1"
+    }
+  ],
+  "CE": [
+    {
+      "ano": 2025,
+      "banca": "CEV/UECE",
+      "cargos": ["Praça"],
+      "fonte": "https://www.cev.uece.br/wp-content/uploads/2025/04/doe20250428p02.pdf#page=1"
+    },
+    {
+      "ano": 2025,
+      "banca": "Instituto Consulpam",
+      "cargos": ["Oficial"],
+      "fonte": "https://www.ce.gov.br/2025/08/28/governo-do-ceara-anuncia-concurso-publico-com-50-vagas-para-oficiais-do-corpo-de-bombeiros-militar/"
+    },
+    {
+      "ano": 2013,
+      "banca": "CESPE/UnB",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://www.ce.gov.br/casacivil/2013/11/19/governo-publica-edital-de-concurso-para-oficiais-dos-bombeiros-e-pm-e-soldados-dos-bombeiros-2/"
+    }
+  ],
+  "GO": [
+    {
+      "ano": 2022,
+      "banca": "Instituto AOCP",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://agencia.go.gov.br/governo-de-goias-oferece-quase-6-mil-vagas-em-concursos-publicos/"
+    },
+    {
+      "ano": 2016,
+      "banca": "Funrio",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2016/09/edital-de-abertura-cc0.pdf#page=1"
+    }
+  ],
+  "PA": [
+    {
+      "ano": 2023,
+      "banca": "Cebraspe",
+      "cargos": ["Praça"],
+      "fonte": "https://www.cebraspe.org.br/corpo-de-bombeiros-militar-do-para-recebe-inscricoes-em-selecao-para-pracas/"
+    },
+    {
+      "ano": 2023,
+      "banca": "Cebraspe",
+      "cargos": ["Oficial"],
+      "fonte": "https://www.cebraspe.org.br/corpo-de-bombeiros-militar-do-para-recebe-inscricoes-em-selecao-para-oficiais/"
+    },
+    {
+      "ano": 2022,
+      "banca": "Instituto AOCP",
+      "cargos": ["Praça"],
+      "fonte": "https://www.bombeiros.pa.gov.br/wp-content/uploads/2022/04/EDITAL-CFP-2022-BOMBEIRO-MILITAR-PARA.pdf#page=1"
+    }
+  ],
+  "AM": [
+    {
+      "ano": 2021,
+      "banca": "FGV",
+      "cargos": ["Praça", "Oficial"],
+      "fonte": "https://conhecimento.fgv.br/concursos/cbmam21"
+    },
+    {
+      "ano": 2009,
+      "banca": "CETAM/COPEC",
+      "cargos": ["Praça"],
+      "fonte": "https://jcconcursos.uol.com.br/noticia/concursos/edital-bombeiros-amazonas-cetam-2009-20839"
+    }
+  ]
+}

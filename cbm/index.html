@@ -44,6 +44,10 @@
     .kit-catalog svg, .kit-catalog span { color: var(--gold); }
     .kit-catalog span { font-size: .86rem; font-weight: 700; }
     .kit-catalog:hover, .kit-catalog:focus-visible { border-color: var(--gold); }
+    #historicoConcursos [hidden] { display:none }
+    #intervalos { display:flex; flex-wrap:wrap; gap:10px; margin:12px 0 }
+    #intervalos > div { flex:1 1 140px; padding:10px; border-left:3px solid var(--blue); background:var(--bg) }
+    #intervalos strong { display:block; font-size:1.1rem }
     #historicoConcursos table { width:100%; border-collapse:collapse; margin:10px 0; font-size:.84rem; text-align:left; line-height:1.4 }
     #historicoConcursos :is(th,td) { padding:7px 10px 7px 0; border-bottom:1px solid var(--border) }
     #historicoConcursos thead, #historicoConcursos footer { color:var(--muted); font-size:.78rem }
@@ -357,6 +361,17 @@
       </div>
       <section class="card" id="historicoConcursos">
         <h3 id="tituloHistorico"></h3>
+        <div id="linhaHistorico" hidden>
+          <p id="notaIngresso" hidden>Em SP, os concursos abaixo são da PM. O ingresso nos Bombeiros depende de <a href="https://concursos.policiamilitar.sp.gov.br/faq-items/15-existe-concurso-publico-para-ingressar-diretamente-no-corpo-de-bombeiros/">movimentação interna</a>.</p>
+          <p>Intervalo médio histórico por cargo</p>
+          <div id="intervalos"></div>
+          <small>O cálculo usa os anos de publicação dos editais listados. A série pode ter lacunas e não prevê a próxima abertura.</small>
+          <table aria-labelledby="tituloHistorico">
+            <thead><tr><th scope="col">Ano</th><th scope="col">Banca</th><th scope="col">Cargo</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <small>Selecione o ano para consultar a fonte.</small>
+        </div>
         <table aria-labelledby="tituloHistorico">
           <thead><tr>
             <th scope="col">Cargo</th><th scope="col">Último edital localizado</th>
@@ -594,6 +609,7 @@
     let currentState = null;
     let portalData = null;
     let documentosEstaduais;
+    let edicoesEstaduais;
     let fallbackEdital = null;
     let kiwifyData = null;
     let catalogData = null;
@@ -1443,7 +1459,50 @@
     function renderHistoricoConcursos() {
       const { uf, grupo, status_curto } = currentState;
       document.getElementById('tituloHistorico').textContent = 'Histórico de Concursos & Periodicidade — CBM-' + uf;
-      const table = document.querySelector('#historicoConcursos table');
+      const linha = document.getElementById('linhaHistorico');
+      const table = document.querySelector('#historicoConcursos > table');
+      table.hidden = Boolean(edicoesEstaduais?.length);
+      linha.hidden = !table.hidden;
+      if (table.hidden) {
+        document.getElementById('notaIngresso').hidden = uf !== 'SP';
+        const edicoes = [...edicoesEstaduais].sort((a, b) => b.ano - a.ano);
+        const intervalos = document.getElementById('intervalos');
+        intervalos.replaceChildren();
+        for (const cargo of ['Praça', 'Oficial']) {
+          const anos = [...new Set(edicoes.filter(e => e.cargos.includes(cargo)).map(e => e.ano))];
+          if (!anos.length) continue;
+          const resumo = el('div', '', cargo);
+          if (anos.length > 1) {
+            const media = (anos[0] - anos.at(-1)) / (anos.length - 1);
+            const valor = media.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+            resumo.append(el('strong', '', valor + (media === 1 ? ' ano' : ' anos')));
+            resumo.append(el('small', '', anos.length + ' edições'));
+          } else {
+            resumo.append(el('strong', '', 'Apenas 1 edição'));
+          }
+          intervalos.append(resumo);
+        }
+
+        const timeline = linha.querySelector('table');
+        const body = timeline.tBodies[0];
+        body.replaceChildren();
+        for (const { ano, banca, cargos, fonte } of edicoes) {
+          const link = el('a', '', ano);
+          link.href = fonte;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.setAttribute('aria-label', 'Fonte de ' + ano + ' · ' + cargos.join(' e '));
+          const row = body.insertRow();
+          for (const value of [link, banca, cargos.join(' e ')]) {
+            const cell = row.insertCell();
+            cell.dataset.label = timeline.tHead.rows[0].cells[cell.cellIndex].textContent;
+            cell.append(value);
+          }
+        }
+        return;
+      }
+
+      // Mantém o resumo anterior nas UFs ainda sem série documentada.
       const body = table.tBodies[0];
       body.replaceChildren();
 
@@ -2578,7 +2637,7 @@
     }
 
     async function init() {
-      const [states, portais, editais, kiwify, catalog, qEstaduais, mapasJson, fcJson, bancoJson, cmJson, vitCtxJson, documentos] = await Promise.all([
+      const [states, portais, editais, kiwify, catalog, qEstaduais, mapasJson, fcJson, bancoJson, cmJson, vitCtxJson, documentos, historicos] = await Promise.all([
         fetch('../dados/cbms_brasil.json').then(r => r.json()),
         fetch('../dados/portais_estaduais.json').then(r => r.json()).catch(() => ({})),
         fetch('../dados/editais_prioritarios.json').then(r => r.json()).catch(() => ({})),
@@ -2590,10 +2649,12 @@
         fetch('../dados/banco_questoes_nacional.json').then(r => r.json()).catch(() => ({ cebraspe_120: [], multipla_escolha: [] })),
         fetch('../dados/charlie_mike.json').then(r => r.json()).catch(() => ({ videos: [] })),
         fetch('../dados/vitrines_contextuais.json').then(r => r.json()).catch(() => null),
-        fetch('../dados/documentos_cbm.json').then(r => r.json()).catch(() => null)
+        fetch('../dados/documentos_cbm.json').then(r => r.json()).catch(() => null),
+        fetch('../dados/historico_concursos.json').then(r => r.json()).catch(() => ({}))
       ]);
 
       currentState = states.find(s => s.uf === requestedUf) || states.find(s => s.uf === 'AL');
+      edicoesEstaduais = historicos[currentState.uf];
       // Apenas documentos conferidos por UF e carreira na BASE_MESTRA.
       documentosEstaduais = documentos && (documentos[currentState.uf] || {});
       const { praca, oficial } = documentosEstaduais || {};
