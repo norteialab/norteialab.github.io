@@ -247,6 +247,17 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
         f'data-uf="{uf_oferta}" data-destination="pagina_venda">'
     )
 
+    selo = portal.get("status_curto", estado["status_curto"])
+    status = estado["status_curto"]
+    data_prova = estado.get("data_prova") or estado.get("prova_data")
+    complemento = "" if status.strip().casefold() == selo.strip().casefold() else status
+    contagem = ""
+    if complemento or data_prova:
+        contagem = (
+            f'\n          <span class="vivo-contagem" id="vivoContagem" '
+            f'data-prova="{escape(data_prova or "")}">{escape(complemento)}</span>'
+        )
+
     return f"""<!doctype html>
 <!-- Gerado por scripts/gerar_paginas_estados_seo.py -->
 <html lang="pt-BR">
@@ -308,6 +319,7 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
     .estado-rodape {{ display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }}
     .vivo-meta {{ display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .85rem; margin-bottom: .65rem; font-size: .85rem; }}
     .vivo-selo {{ display: inline-block; padding: .2rem .65rem; border-radius: 999px; background: #991b1b; color: #fff; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: .75rem; }}
+    .vivo-contagem:empty {{ display: none; }}
     .vivo-contagem {{ display: inline-block; padding: .2rem .65rem; border-radius: 999px; background: rgba(251,191,36,.16); border: 1px solid #fbbf24; color: #fde68a; font-weight: 700; }}
     .vivo-atualizado {{ color: var(--muted); font-size: .82rem; }}
     .vivo-frase {{ margin: .5rem 0 .9rem; font-style: italic; color: #e2e8f0; border-left: 3px solid #fbbf24; padding-left: .75rem; max-width: 58ch; }}
@@ -350,8 +362,7 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
     <section class="hero sub-hero estado-hero" aria-labelledby="concurso">
       <div class="wrap hero-content">
         <div class="vivo-meta">
-          <span class="vivo-selo">{escape(portal.get('status_curto', estado['status_curto']))}</span>
-          <span class="vivo-contagem" id="vivoContagem" data-prova="{escape(estado.get('prova_data') or '')}">{escape(estado.get('status_curto', 'Acompanhamento ativo'))}</span>
+          <span class="vivo-selo">{escape(selo)}</span>{contagem}
           <span class="vivo-atualizado">Atualizado em {DATA_ATUALIZACAO}</span>
         </div>
         <h1 id="concurso">Concurso {sigla} — Edital, Simulados, TAF e Enxoval</h1>

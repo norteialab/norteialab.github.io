@@ -2522,11 +2522,13 @@
       document.getElementById('brandTitle').textContent = currentState.sigla;
       document.getElementById('brandSub').textContent = portalData?.subtitulo_barra || `${currentState.estado} · NorteiaLab`;
       document.getElementById('mobileTitle').textContent = `${currentState.sigla} • NorteiaLab`;
-      document.getElementById('heroBadge').textContent = portalData?.badge_hero || `${currentState.estado.toUpperCase()} • ${currentState.status_curto.toUpperCase()}`;
-      document.getElementById('heroHeadline').textContent = `Concurso ${currentState.sigla} — Portal Preparatório`;
-      document.getElementById('heroDesc').textContent = currentState.resumo;
-
-      if (currentState.uf !== 'PE') renderInicioVivo(currentState);
+      if (currentState.uf === 'PE') {
+        document.getElementById('heroBadge').textContent = portalData?.badge_hero || `${currentState.estado.toUpperCase()} • ${currentState.status_curto.toUpperCase()}`;
+        document.getElementById('heroHeadline').textContent = `Concurso ${currentState.sigla} — Portal Preparatório`;
+        document.getElementById('heroDesc').textContent = currentState.resumo;
+      } else {
+        renderInicioVivo(currentState);
+      }
 
       // KPI 1 (Countdown or Status)
       if (currentState.data_prova) {

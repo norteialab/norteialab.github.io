@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kits PDF por estado · CBM | NorteiaLab</title>
+  <meta name="description" content="Escolha seu kit de simulados para o Corpo de Bombeiros Militar nos 27 estados. Praça (Soldado) ou Oficial (CFO) por R$ 47 cada, com garantia de 7 dias.">
+  <link rel="icon" href="../img/logo_norteialab.jpg">
   <link rel="canonical" href="https://norteialab.github.io/kits/">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script defer src="../analytics.js"></script>
@@ -12,44 +14,111 @@
     body { margin:0; background:#0b1220; color:#f8fafc; font:16px/1.5 system-ui,sans-serif; color-scheme:dark }
     main,nav { width:min(1120px,91%); margin:auto }
     nav,header { display:flex; align-items:center; gap:16px }
-    nav { justify-content:space-between; padding:20px 0; border-bottom:1px solid #29354a }
+    nav { justify-content:space-between; padding:20px 0; border-bottom:1px solid #1e293b }
     nav strong { font-size:1.25rem; letter-spacing:-.04em }
-    span,small { color:#ffce73 }
+    span,small { color:#f59e0b }
     a { color:inherit; text-underline-offset:4px }
     main { padding:clamp(32px,5vw,64px) 0 }
     small { font-weight:800; letter-spacing:.12em }
-    main>small { border-left:4px solid #ef4444; padding-left:10px }
-    h1 { margin:8px 0; font-size:clamp(2rem,5vw,3.4rem); line-height:1.1; letter-spacing:-.045em }
+    .intro { display:grid; grid-template-columns:1.2fr 1fr; gap:5%; align-items:center; margin-bottom:40px }
+    .intro p { margin:0 }
+    .cargo { padding-left:14px; border-left:4px solid #dc2626; margin-top:18px }
+    .cargo:last-child { border-color:#f59e0b }
+    .conteudo { padding:24px; background:#111b2e; border:1px solid #1e293b; border-radius:14px }
+    ul { padding-left:20px; color:#cbd5e1; margin:14px 0 }
+    li { margin:6px 0 }
+    li::marker,.conteudo strong { color:#f59e0b }
+    .conteudo strong { display:block; border-top:1px solid #334155; padding-top:14px }
+    .filtro { display:flex; align-items:center; justify-content:space-between; gap:12px }
+    .filtro h2,footer h2 { font-size:1.55rem }
+    footer { max-width:800px; margin:48px auto 0 }
+    details { border-bottom:1px solid #334155 }
+    summary { cursor:pointer; padding:16px 0; font-weight:700 }
+    summary::marker { color:#f59e0b }
+    @media(max-width:800px) {
+      .intro,.filtro { display:grid; grid-template-columns:1fr; gap:20px }
+      .intro { margin-bottom:26px }
+      .conteudo { padding:16px }
+      .filtro { gap:10px }
+    }
+    h1 { text-wrap:balance; margin:8px 0; font-size:clamp(2rem,5vw,3.4rem); line-height:1.1; letter-spacing:-.045em }
     p { color:#bfccde; margin:10px 0 20px }
-    input { width:min(100%,520px); font:inherit; padding:14px; background:#141f33; border:1px solid #536681; border-radius:10px }
-    :focus-visible { outline:3px solid #ffce73; outline-offset:3px }
+    input { width:min(100%,520px); font:inherit; padding:14px; background:#111b2e; border:1px solid #536681; border-radius:10px }
+    :focus-visible { outline:3px solid #f59e0b; outline-offset:3px }
     #lista { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr)); gap:18px }
     article[hidden] { display:none }
-    article { display:flex; flex-direction:column; padding:22px; background:linear-gradient(145deg,#18273e,#101a2c); border:1px solid #304058; border-radius:16px }
+    article { display:flex; flex-direction:column; padding:22px; background:#111b2e; border:1px solid #1e293b; border-radius:16px }
     img { width:62px; height:46px; object-fit:contain }
     h2 { margin:0; font-size:1.2rem; line-height:1.25 }
     article p,article a,#total { font-size:.91rem }
     article a { text-align:center; font-weight:700 }
-    .kit { margin:auto 0 15px; padding:12px 6px; background:#be2831; border-radius:9px; text-decoration:none }
-    .aviso { background:#283750; color:#ffda94 }
-    .kit:hover { filter:brightness(1.18) }
+    .kit { margin:0 0 10px; padding:12px 6px; background:#dc2626; border-radius:9px; text-decoration:none }
+    .praca { margin-top:auto }
+    .oficial { background:#f59e0b; color:#0b1220 }
+    .portal { padding:6px; color:#cbd5e1 }
+    .kit:hover { filter:brightness(.92) }
   </style>
 </head>
 <body>
   <nav><strong>Norteia<span>Lab</span></strong><a href="../">← Voltar ao Hub</a></nav>
   <main>
-    <small>CBM · RETA FINAL</small>
-    <h1>Kits PDF por estado</h1>
-    <p>Escolha seu estado para comprar o kit na Kiwify ou acessar o portal gratuito de estudos.</p>
-    <input type="search" id="busca" placeholder="Buscar por estado ou UF" aria-label="Buscar por estado ou UF" disabled>
+    <div class="intro">
+      <div>
+        <h1>Kits de simulados para o CBM</h1>
+        <p>Escolha o cargo do seu concurso. Cada kit em PDF custa <strong>R$ 47</strong> e é vendido separadamente.</p>
+        <div class="cargo">
+          <h2>Kit Praça (Soldado)</h2>
+          <p>Para quem vai prestar a prova de ingresso como Soldado.</p>
+        </div>
+        <div class="cargo">
+          <h2>Kit Oficial (CFO)</h2>
+          <p>Para quem vai disputar uma vaga no Curso de Formação de Oficiais.</p>
+        </div>
+      </div>
+      <section class="conteudo">
+        <h2>O que vem nos PDFs</h2>
+        <ul>
+          <li>6 simulados progressivos nos níveis fácil, médio e difícil</li>
+          <li>Gabarito comentado e cartões-resposta preenchíveis</li>
+          <li>Folha de desempenho para acompanhar seus acertos</li>
+          <li>Raio-X oficial do concurso</li>
+          <li>9 mapas mentais e 27 mnemônicos para revisão</li>
+        </ul>
+        <strong>Garantia de 7 dias</strong>
+      </section>
+    </div>
+    <div class="filtro">
+      <h2>Escolha seu estado</h2>
+      <input type="search" id="busca" placeholder="Buscar por estado ou UF" aria-label="Buscar por estado ou UF" disabled>
+    </div>
     <p id="total" role="status">Carregando kits…</p>
     <div id="lista"></div>
+    <footer>
+      <h2>Perguntas frequentes</h2>
+      <details>
+        <summary>Como recebo os PDFs?</summary>
+        <p>Assim que o pagamento é aprovado, a Kiwify libera o acesso imediato e envia as instruções para o e-mail usado na compra.</p>
+      </details>
+      <details>
+        <summary>Como funciona a garantia de 7 dias?</summary>
+        <p>Você pode solicitar o reembolso pela Kiwify em até 7 dias após a compra.</p>
+      </details>
+      <details>
+        <summary>O kit será atualizado quando sair um novo edital?</summary>
+        <p>A compra inclui a edição anunciada. Não há garantia de atualização automática. Confira o novo edital no portal do seu estado para identificar mudanças no conteúdo da prova.</p>
+      </details>
+      <details>
+        <summary>Qual é a diferença entre Praça e Oficial?</summary>
+        <p>O Kit Praça prepara para a seleção de Soldado. O Kit Oficial é voltado ao CFO. Confira o cargo no edital antes de comprar, pois cada kit custa R$ 47.</p>
+      </details>
+    </footer>
   </main>
   <template id="card">
     <article>
       <header><img alt=""><div><small></small><h2></h2></div></header>
       <p></p>
-      <a class="kit"></a>
+      <a class="kit praca">Comprar Kit Praça · R$ 47</a>
+      <a class="kit oficial">Comprar Kit Oficial (CFO) · R$ 47</a>
       <a class="portal"></a>
     </article>
   </template>
@@ -82,18 +151,8 @@
         card.querySelector('h2').textContent = estado;
         const referencia = banca || portais[uf]?.provas_anteriores?.[0]?.banca || 'A confirmar';
         card.querySelector('p').textContent = 'Banca de referência · ' + referencia;
-        const url = kits[uf]?.url_kit;
-        const kit = card.querySelector('.kit');
-        if (!url) throw new Error('Checkout indisponível');
-        kit.href = url;
-        kit.textContent = 'Kit com 6 simulados · R$ 47';
-        const urlCfo = kits[uf]?.url_kit_cfo?.trim();
-        if (urlCfo) {
-          const oficial = kit.cloneNode(false);
-          oficial.href = urlCfo;
-          oficial.textContent = 'Kit Oficial (CFO) · R$ 47';
-          kit.after(oficial);
-        }
+        card.querySelector('.praca').href = kits[uf].url_kit;
+        card.querySelector('.oficial').href = kits[uf].url_kit_cfo;
         const portal = card.querySelector('.portal');
         portal.href = uf === 'PE' ? 'https://norteialab.github.io/simulado-cbm-pe-2027/' : `../cbm/?uf=${uf}`;
         portal.textContent = `Abrir portal ${sigla} →`;
