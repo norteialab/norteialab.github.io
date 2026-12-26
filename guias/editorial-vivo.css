@@ -268,3 +268,31 @@ footer { text-align: center; font-size: 14px; padding: 30px 5% }
   }
   .leitura a:hover, .leitura button:hover { color: var(--ouro); background: var(--cartao) }
 }
+
+.kw-gold { color: #f59e0b }
+.kw-red { color: #f87171 }
+.kw-green { color: #4ade80 }
+.kw-blue { color: #38bdf8 }
+
+.compartilhar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.compartilhar :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 10px;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  background: var(--noite);
+  color: var(--texto);
+  font: 650 13px/1.25 system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+.compartilhar :is(a, button):hover { border-color: var(--ouro) }
+.compartilhar output { flex-basis: 100%; font-size: 14px; color: white }
+.compartilhar output:empty { display: none }

@@ -337,13 +337,14 @@
       <div class="page-head">
         <div>
           <h2>📄 Editais e provas anteriores</h2>
-          <p>Os simulados usam questões do banco NorteiaLab. Os documentos oficiais disponíveis aparecem em links separados.</p>
+          <p>Abra o caderno da banca e marque as respostas no cartão abaixo. A aba Simulado reúne questões autorais.</p>
         </div>
         <a class="btn btn-outline" href="../guias/editais-e-provas-anteriores-bombeiro-militar.html#provas">Resolver provas anteriores de outros estados</a>
       </div>
       <div class="grid-2" id="provasGrid" style="margin-bottom:18px;"></div>
 
-      <div class="card" id="cartaoProva">
+      <div id="leitorProva" style="margin-bottom:18px"></div>
+      <div class="card" id="cartaoProva" hidden>
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
           <div>
             <h3>Cartão-Resposta Interativo (para usar com o PDF oficial)</h3>
@@ -1384,6 +1385,10 @@
     }
 
     function renderProvas() {
+      const leitor = document.getElementById('leitorProva');
+      const anterior = leitor.querySelector('iframe');
+      if (anterior?.src.startsWith('blob:')) URL.revokeObjectURL(anterior.src);
+      leitor.replaceChildren();
       const grid = document.getElementById('provasGrid');
       grid.replaceChildren();
       const uf = currentState.uf;
@@ -1404,7 +1409,56 @@
       actions.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin-top:12px';
       if (prova) {
         card.append(el('p', '', prova.titulo));
-        actions.append(fonte(prova, 'Abrir fonte oficial'));
+        const fazer = fonte(prova, 'Fazer a prova passada');
+        fazer.className = 'btn btn-primary btn-sm';
+        actions.append(fazer);
+
+        function exibirPDF(url) {
+          const antigo = leitor.querySelector('iframe');
+          if (antigo?.src.startsWith('blob:')) URL.revokeObjectURL(antigo.src);
+          const frame = el('iframe');
+          frame.title = prova.titulo;
+          frame.style.cssText = 'width:100%;height:65vh;border:0';
+          frame.src = url;
+          const fechar = el('button', 'btn btn-outline btn-sm', 'Fechar caderno');
+          fechar.type = 'button';
+          fechar.onclick = () => {
+            if (url.startsWith('blob:')) URL.revokeObjectURL(url);
+            leitor.replaceChildren();
+            fazer.focus();
+          };
+          leitor.replaceChildren(fechar, frame);
+          fechar.focus();
+          leitor.scrollIntoView({ block: 'center' });
+        }
+
+        // As demais fontes restringem a incorporação ou exigem escolher uma versão.
+        if (navigator.pdfViewerEnabled && ['RN', 'SE'].includes(uf)) {
+          fazer.textContent = 'Fazer a prova passada';
+          fazer.onclick = event => {
+            event.preventDefault();
+            exibirPDF(prova.url);
+          };
+          actions.append(fonte(prova, 'Abrir em nova aba'));
+        } else {
+          card.append(el('p', '', uf === 'CE'
+            ? 'Escolha a versão da prova objetiva na página da banca que abrirá em nova aba.'
+            : 'O caderno abre em nova aba. Seu cartão permanece aqui.'));
+          if (navigator.pdfViewerEnabled) {
+            const arquivo = el('input');
+            arquivo.type = 'file';
+            arquivo.accept = 'application/pdf';
+            arquivo.style.maxWidth = '100%';
+            arquivo.onchange = () => {
+              const pdf = arquivo.files[0];
+              if (pdf?.type === 'application/pdf') exibirPDF(URL.createObjectURL(pdf));
+              arquivo.value = '';
+            };
+            const rotulo = el('label', '', 'Ler o PDF baixado aqui ');
+            rotulo.append(arquivo);
+            actions.append(rotulo);
+          }
+        }
       } else if (!documentosEstaduais) {
         card.append(el('p', '', 'Não foi possível carregar os documentos. Consulte o guia nacional ou tente novamente.'));
       } else if (documentosEstaduais[outro]?.prova) {
@@ -1414,11 +1468,8 @@
         trocar.onclick = () => document.querySelector('.cargo-btn[data-cargo="' + outro + '"]').click();
         actions.append(trocar);
       } else {
-        card.append(el('p', '', 'Prova anterior oficial ainda em curadoria para este estado — treine agora no Simulado Interativo ou resolva provas de outros estados'));
+        card.append(el('p', '', 'Prova oficial em curadoria. Consulte as provas de outros estados no guia nacional.'));
       }
-      const sim = el('a', 'btn btn-primary btn-sm', 'Treinar no Simulado Interativo');
-      sim.href = uf === 'PE' ? '../simulado-cbm-pe-2027/' : `?uf=${uf}&view=simulado&cargo=${currentCargo}`;
-      actions.append(sim);
       card.append(actions);
       grid.append(card);
 
@@ -2419,9 +2470,11 @@
       // Apenas documentos conferidos por UF e carreira na BASE_MESTRA.
       documentosEstaduais = documentos && (documentos[currentState.uf] || {});
       const { praca, oficial } = documentosEstaduais || {};
-      const abrirOficial = params.get('view') === 'provas' && !praca?.prova && (oficial?.prova || !praca && oficial);
-      const cargoInicial = params.get('cargo') || localStorage.getItem(`norteia_cargo_${currentState.uf}`) ||
-        (abrirOficial ? 'oficial' : 'praca');
+      let cargoInicial = params.get('cargo') || localStorage.getItem(`norteia_cargo_${currentState.uf}`) || 'praca';
+      if (params.get('view') === 'provas' && !params.has('cargo') && !documentosEstaduais?.[cargoInicial]?.prova) {
+        if (praca?.prova) cargoInicial = 'praca';
+        else if (oficial?.prova || (!praca && oficial)) cargoInicial = 'oficial';
+      }
       currentCargo = cargoInicial === 'oficial' ? 'oficial' : 'praca';
       montarAlerta('simOptin', currentState.uf);
       document.getElementById('btnSimuladoGratis').dataset.uf = currentState.uf;
