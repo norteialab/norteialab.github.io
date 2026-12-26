@@ -1386,8 +1386,6 @@
 
     function renderProvas() {
       const leitor = document.getElementById('leitorProva');
-      const anterior = leitor.querySelector('iframe');
-      if (anterior?.src.startsWith('blob:')) URL.revokeObjectURL(anterior.src);
       leitor.replaceChildren();
       const grid = document.getElementById('provasGrid');
       grid.replaceChildren();
@@ -1409,56 +1407,37 @@
       actions.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin-top:12px';
       if (prova) {
         card.append(el('p', '', prova.titulo));
-        const fazer = fonte(prova, 'Fazer a prova passada');
-        fazer.className = 'btn btn-primary btn-sm';
+        const fazer = el('button', 'btn btn-primary btn-sm', 'Fazer a prova passada');
+        fazer.type = 'button';
         actions.append(fazer);
-
-        function exibirPDF(url) {
-          const antigo = leitor.querySelector('iframe');
-          if (antigo?.src.startsWith('blob:')) URL.revokeObjectURL(antigo.src);
+        fazer.onclick = () => {
           const frame = el('iframe');
           frame.title = prova.titulo;
-          frame.style.cssText = 'width:100%;height:65vh;border:0';
-          frame.src = url;
+          frame.style.cssText = 'display:block;width:100%;height:65vh;border:0;margin-top:10px';
+          // CE publica uma página de versões. Algumas bancas bloqueiam o PDF em iframe.
+          const paginaBanca = uf === 'CE';
+          if (paginaBanca || (navigator.pdfViewerEnabled && ['RN', 'SE'].includes(uf))) {
+            frame.src = prova.url;
+          } else {
+            const pdf = prova.url.split('#')[0];
+            frame.src = 'https://docs.google.com/gview?embedded=true&url=' + encodeURIComponent(pdf);
+          }
           const fechar = el('button', 'btn btn-outline btn-sm', 'Fechar caderno');
           fechar.type = 'button';
           fechar.onclick = () => {
-            if (url.startsWith('blob:')) URL.revokeObjectURL(url);
             leitor.replaceChildren();
             fazer.focus();
           };
-          leitor.replaceChildren(fechar, frame);
+          const abrir = fonte(prova, paginaBanca ? 'Abrir banca em nova aba' : 'Abrir PDF em nova aba');
+          abrir.className = '';
+          abrir.style.cssText = 'font-size:.85rem;color:inherit;text-decoration:underline';
+          const controles = el('div');
+          controles.style.cssText = 'display:flex;align-items:center;flex-wrap:wrap;gap:12px';
+          controles.append(fechar, abrir);
+          leitor.replaceChildren(controles, frame);
           fechar.focus();
           leitor.scrollIntoView({ block: 'center' });
-        }
-
-        // As demais fontes restringem a incorporação ou exigem escolher uma versão.
-        if (navigator.pdfViewerEnabled && ['RN', 'SE'].includes(uf)) {
-          fazer.textContent = 'Fazer a prova passada';
-          fazer.onclick = event => {
-            event.preventDefault();
-            exibirPDF(prova.url);
-          };
-          actions.append(fonte(prova, 'Abrir em nova aba'));
-        } else {
-          card.append(el('p', '', uf === 'CE'
-            ? 'Escolha a versão da prova objetiva na página da banca que abrirá em nova aba.'
-            : 'O caderno abre em nova aba. Seu cartão permanece aqui.'));
-          if (navigator.pdfViewerEnabled) {
-            const arquivo = el('input');
-            arquivo.type = 'file';
-            arquivo.accept = 'application/pdf';
-            arquivo.style.maxWidth = '100%';
-            arquivo.onchange = () => {
-              const pdf = arquivo.files[0];
-              if (pdf?.type === 'application/pdf') exibirPDF(URL.createObjectURL(pdf));
-              arquivo.value = '';
-            };
-            const rotulo = el('label', '', 'Ler o PDF baixado aqui ');
-            rotulo.append(arquivo);
-            actions.append(rotulo);
-          }
-        }
+        };
       } else if (!documentosEstaduais) {
         card.append(el('p', '', 'Não foi possível carregar os documentos. Consulte o guia nacional ou tente novamente.'));
       } else if (documentosEstaduais[outro]?.prova) {
