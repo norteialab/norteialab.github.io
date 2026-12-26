@@ -274,7 +274,9 @@ footer { text-align: center; font-size: 14px; padding: 30px 5% }
 .mascote-titulo-tema{width:76px;height:76px;border-radius:16px;object-fit:contain;background:transparent;border:none;box-shadow:none;flex-shrink:0}
 @media(max-width:640px){.titulo-tema-wrap{gap:12px}.mascote-titulo-tema{width:58px;height:58px;border-radius:12px}}
 
+.card-mascote-thumb{width:52px;height:52px;top:14px;right:10px}}
+
 /* Mascote tematico proporcional dentro dos cards de guias/index.html */
-article:has(> .card-mascote-thumb){position:relative;padding-right:86px}
-.card-mascote-thumb{position:absolute;top:16px;right:14px;width:64px;height:64px;object-fit:contain;pointer-events:none;opacity:.95}
-@media(max-width:640px){article:has(> .card-mascote-thumb){padding-right:72px}.card-mascote-thumb{width:52px;height:52px;top:14px;right:10px}}
+.guia-card-head{display:flex;align-items:flex-start;gap:14px}
+.card-mascote-thumb{width:68px;height:68px;object-fit:contain;flex-shrink:0;margin-top:2px}
+@media(max-width:640px){.guia-card-head{gap:10px}.card-mascote-thumb{width:54px;height:54px}}
