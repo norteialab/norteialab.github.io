@@ -90,6 +90,14 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
 .acoes-uf a:first-child{background:var(--ouro);color:var(--noite)}
 .acoes-uf a:hover{text-decoration:underline}
 th:has(.acoes-uf){width:40%}
+#historico-uf{max-height:min(58vh,32rem);border:1px solid var(--linha);border-radius:10px}
+#historico-uf table{margin:0;line-height:1.4;border-collapse:separate;border-spacing:0}
+#historico-uf thead th{position:sticky;top:0;z-index:1;border-bottom:1px solid var(--linha)}
+#historico-uf tr th:first-child{white-space:nowrap;position:sticky;left:0;color:var(--ouro)}
+#historico-uf thead th:first-child{z-index:2}
+.dica-historico{display:none}
+@media(max-width:700px){.dica-historico{display:block;margin-bottom:6px}}
+#historico-uf strong{display:inline-block;border:1px solid currentColor;border-radius:8px;padding:2px 7px;font-size:.9em}
 </style>
 </head>
 <body>
@@ -116,6 +124,7 @@ th:has(.acoes-uf){width:40%}
       <a href="#resumo">Resumo</a>
       <a href="#provas">Provas aplicadas</a>
       <a href="#editais">Editais</a>
+      <a href="#historico">Histórico por UF</a>
       <a href="#treino">Como treinar</a>
       <a href="#diagnostico">Diagnóstico</a>
       <a href="#revisao">Plano de 7 dias</a>
@@ -190,6 +199,45 @@ th:has(.acoes-uf){width:40%}
 <tr><th scope="row">SP · São Paulo<span class="acoes-uf"><a href="../cbm/?uf=SP&amp;view=provas">Editais e provas</a><a href="../cbm/?uf=SP&amp;view=simulado">Simulado</a></span></th><td><a href="https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/10.2.-Minuta-do-Edital-no-DP-4.321.26_-versao-final-.pdf#page=1" target="_blank" rel="noopener noreferrer">DP 4/321/26 · Vunesp ↗</a></td><td>—</td></tr>
 <tr><th scope="row">TO · Tocantins<span class="acoes-uf"><a href="../cbm/?uf=TO&amp;view=provas">Fazer a prova</a></span></th><td><a href="https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/ED_1_2022_CBM_TO_ABERTURA.PDF" target="_blank" rel="noopener noreferrer">2022 · Cebraspe ↗</a></td><td><a href="https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/ED_1_2022_CBM_TO_ABERTURA.PDF" target="_blank" rel="noopener noreferrer">2022 · Cebraspe ↗</a></td></tr>
 </tbody></table></div>
+    <h2 id="historico">Histórico de Concursos e Periodicidade por Estado</h2>
+    <p>O quadro reúne o último edital de carreira localizado por UF e as novidades por cargo até <strong class="kw-blue">26/12/2026</strong>. Os intervalos em <strong class="kw-gold">dourado</strong> comparam o ano da seleção com 2026 e não indicam um ciclo fixo.</p>
+    <small class="dica-historico">Deslize a tabela para os lados para ver os selos.</small>
+    <div id="historico-uf" class="tabela-rolavel" tabindex="0" role="region" aria-labelledby="historico">
+      <table class="comparar" aria-labelledby="historico">
+        <thead><tr><th scope="col">UF</th><th scope="col">Último edital / ano localizado</th><th scope="col">Status atual</th><th scope="col">Cenário de periodicidade</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">AC</th><td>Soldado 2022</td><td>IDECAN definida para Oficial</td><td><strong class="kw-blue">Banca definida</strong></td></tr>
+          <tr><th scope="row">AL</th><td>1/2026</td><td>Provas previstas para 24/01/2027</td><td><strong class="kw-green">Edital publicado</strong></td></tr>
+          <tr><th scope="row">AM</th><td>1/2021</td><td>Sem novo edital localizado</td><td><strong class="kw-gold">5 anos desde 2021</strong></td></tr>
+          <tr><th scope="row">AP</th><td>Oficial 01/2025</td><td>Sem novo edital localizado</td><td><strong class="kw-gold">1 ano desde 2025</strong></td></tr>
+          <tr><th scope="row">BA</th><td>Soldado 05/2022</td><td>600 vagas de Soldado e 60 de Oficial anunciadas</td><td><strong class="kw-blue">Anúncio de vagas</strong></td></tr>
+          <tr><th scope="row">CE</th><td>Soldado 001/2025</td><td>Seleções de Soldado e 2º Tenente em 2025</td><td><strong class="kw-gold">1 ano desde 2025</strong></td></tr>
+          <tr><th scope="row">DF</th><td>Oficial 01/2025</td><td>Resultados e convocações em acompanhamento</td><td><strong class="kw-blue">Concurso de 2025</strong></td></tr>
+          <tr><th scope="row">ES</th><td>Oficial 001/2026</td><td>Crédito suplementar para Soldado</td><td><strong class="kw-blue">Em preparação</strong></td></tr>
+          <tr><th scope="row">GO</th><td>004/2022</td><td>Soldado e Cadete como referência</td><td><strong class="kw-gold">4 anos desde 2022</strong></td></tr>
+          <tr><th scope="row">MA</th><td>1 e 158/2026</td><td>Exames e TAF de Praça</td><td><strong class="kw-green">Em andamento</strong></td></tr>
+          <tr><th scope="row">MG</th><td>09 e 10/2026</td><td>Formação de Soldado e Oficial em 2027</td><td><strong class="kw-green">Em andamento</strong></td></tr>
+          <tr><th scope="row">MS</th><td>2022*</td><td>Validade prorrogada e previsão na LOA</td><td><strong class="kw-blue">Previsão orçamentária</strong></td></tr>
+          <tr><th scope="row">MT</th><td>Oficial 007/2022</td><td>Previsão no projeto de lei orçamentária</td><td><strong class="kw-blue">Em proposta</strong></td></tr>
+          <tr><th scope="row">PA</th><td>CFP e CFO 2023</td><td>Editais de Praça e Oficial como referência</td><td><strong class="kw-gold">3 anos desde 2023</strong></td></tr>
+          <tr><th scope="row">PB</th><td>Oficial 0001/2026</td><td>Inscrições do CFO 2027 encerradas em 11/12/2026</td><td><strong class="kw-green">Edital publicado</strong></td></tr>
+          <tr><th scope="row">PE</th><td>Setembro de 2026</td><td>Prova prevista para 28/02/2027</td><td><strong class="kw-green">Edital publicado</strong></td></tr>
+          <tr><th scope="row">PI</th><td>Soldado 01/2023</td><td>Comissão para Oficial</td><td><strong class="kw-blue">Comissão formada</strong></td></tr>
+          <tr><th scope="row">PR</th><td>01/2025</td><td>Comissão para Soldado pela Portaria 119/2026</td><td><strong class="kw-blue">Comissão formada</strong></td></tr>
+          <tr><th scope="row">RJ</th><td>CFO 2026</td><td>CFO 2027 autorizado para 50 vagas</td><td><strong class="kw-blue">Autorizado</strong></td></tr>
+          <tr><th scope="row">RN</th><td>Soldado 01/2022</td><td>Previsão na LOA e no PPA</td><td><strong class="kw-blue">Previsão orçamentária</strong></td></tr>
+          <tr><th scope="row">RO</th><td>Oficial 4/2022</td><td>Sem novo edital localizado</td><td><strong class="kw-gold">4 anos desde 2022</strong></td></tr>
+          <tr><th scope="row">RR</th><td>2026*</td><td>Exames e TAF após a prova de setembro</td><td><strong class="kw-green">Em andamento</strong></td></tr>
+          <tr><th scope="row">RS</th><td>Soldado 2025</td><td>Seleção da Fundatec como referência</td><td><strong class="kw-gold">1 ano desde 2025</strong></td></tr>
+          <tr><th scope="row">SC</th><td>001 e 002/2026</td><td>Editais de Soldado e Oficial como referência</td><td><strong class="kw-gold">Seleção de 2026</strong></td></tr>
+          <tr><th scope="row">SE</th><td>2018*</td><td>Sem novo edital localizado</td><td><strong class="kw-gold">8 anos desde 2018</strong></td></tr>
+          <tr><th scope="row">SP</th><td>PM DP 4/321/26</td><td>Aluno-Soldado PM até 07/01/2027</td><td><strong class="kw-green">Inscrições abertas</strong></td></tr>
+          <tr><th scope="row">TO</th><td>2022</td><td>Sem novo edital localizado</td><td><strong class="kw-gold">4 anos desde 2022</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><small>* Ano da seleção sem a íntegra do edital de abertura no acervo.</small></p>
+    <p>Cada novo concurso depende de <strong class="kw-gold">decisão orçamentária</strong> do governo estadual ou distrital.</p>
     <h2>Antes de começar, monte um par de arquivos confiável</h2>
 <p>Copie da capa a UF, o cargo, a banca e o número do edital. Inclua a cor ou o tipo no nome do arquivo. Guarde a folha em branco separada das respostas.</p>
 <p>Na página da organizadora, procure o <strong class="kw-blue">gabarito definitivo</strong> e compare os cabeçalhos. Anote as anulações e confira como a banca atribuiu os pontos. Deixe pendente qualquer questão sem resposta confirmada.</p>
