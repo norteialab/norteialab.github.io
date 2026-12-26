@@ -122,27 +122,32 @@
   "PI": {
     "titulo_kit": "Kit completo CBM-PI",
     "preco_kit": "R$ 47",
-    "url_kit": "https://pay.kiwify.com.br/LTRsYZC"
+    "url_kit": "https://pay.kiwify.com.br/LTRsYZC",
+    "url_kit_cfo": "https://pay.kiwify.com.br/fUkRuVC"
   },
   "RN": {
     "titulo_kit": "Kit completo CBM-RN",
     "preco_kit": "R$ 47",
-    "url_kit": "https://pay.kiwify.com.br/G5xvFoh"
+    "url_kit": "https://pay.kiwify.com.br/G5xvFoh",
+    "url_kit_cfo": "https://pay.kiwify.com.br/l8Rioji"
   },
   "SE": {
     "titulo_kit": "Kit completo CBM-SE",
     "preco_kit": "R$ 47",
-    "url_kit": "https://pay.kiwify.com.br/NgNaZ2N"
+    "url_kit": "https://pay.kiwify.com.br/NgNaZ2N",
+    "url_kit_cfo": "https://pay.kiwify.com.br/7LFeuhj"
   },
   "AM": {
     "titulo_kit": "Kit completo CBM-AM",
     "preco_kit": "R$ 47",
-    "url_kit": "https://pay.kiwify.com.br/57sJadr"
+    "url_kit": "https://pay.kiwify.com.br/57sJadr",
+    "url_kit_cfo": "https://pay.kiwify.com.br/Noky2sN"
   },
   "TO": {
     "titulo_kit": "Kit completo CBM-TO",
     "preco_kit": "R$ 47",
-    "url_kit": "https://pay.kiwify.com.br/3K6UUm4"
+    "url_kit": "https://pay.kiwify.com.br/3K6UUm4",
+    "url_kit_cfo": "https://pay.kiwify.com.br/bQKVq1S"
   },
   "RO": {
     "titulo_kit": "Kit completo CBM-RO",
