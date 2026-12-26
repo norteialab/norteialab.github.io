@@ -230,3 +230,13 @@ footer { text-align: center; font-size: 14px; padding: 30px 5% }
 .kw-red { color: #f87171 }
 .kw-green { color: #4ade80 }
 .kw-blue { color: #38bdf8 }
+
+/* Cards visuais de produtos afiliados com imagem clicável */
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:18px 0 22px}
+.prod-card{display:flex;flex-direction:column;background:var(--cartao);border:1px solid var(--linha);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--texto);transition:transform .16s ease,border-color .16s ease}
+.prod-card:hover{transform:translateY(-2px);border-color:var(--ouro)}
+.prod-card img{width:100%;height:170px;object-fit:contain;background:#fff;padding:10px;display:block}
+.prod-card .prod-info{padding:12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.prod-card .prod-tag{font-size:.74rem;font-weight:700;color:var(--ouro);text-transform:uppercase;letter-spacing:.03em}
+.prod-card .prod-nome{font-size:.94rem;font-weight:700;line-height:1.3;color:#fff}
+.prod-card .prod-cta{margin-top:auto;display:inline-block;padding:8px 10px;border-radius:8px;background:#16a34a;color:#052e16;font-weight:800;font-size:.82rem;text-align:center}
