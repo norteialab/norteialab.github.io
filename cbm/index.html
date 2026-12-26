@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NorteiaLab — Portal Preparatório Estadual CBM</title>
   <meta name="description" content="Portal preparatório completo no padrão NorteiaLab: Praça e Oficial, Edital Verticalizado 24h/7d/30d, Simulado, Mapas Mentais, Redação, TAF e Enxoval Tático." />
-  <link rel="canonical" href="https://norteialab.github.io/cbm/">
+  <link rel="canonical" href="https://norteialab.com.br/cbm/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="NorteiaLab — Portal Preparatório Estadual CBM">
   <meta property="og:description" content="Portal preparatório completo no padrão NorteiaLab: Praça e Oficial, Edital Verticalizado 24h/7d/30d, Simulado, Mapas Mentais, Redação, TAF e Enxoval Tático.">
-  <meta property="og:url" content="https://norteialab.github.io/cbm/">
-  <meta property="og:image" content="https://norteialab.github.io/img/hero_militar_tatico.jpg">
+  <meta property="og:url" content="https://norteialab.com.br/cbm/">
+  <meta property="og:image" content="https://norteialab.com.br/img/hero_militar_tatico.jpg">
   <meta name="theme-color" content="#0c0e13" />
   <link rel="icon" type="image/jpeg" href="../img/logo_norteialab.jpg" />
   <link rel="apple-touch-icon" href="../img/logo_norteialab.jpg" />
@@ -848,7 +848,7 @@
         document.getElementById('kpiEditalVal').textContent = `${pct}%`;
         document.getElementById('kpiEditalSub').textContent = `${d} de ${t} metas diárias marcadas`;
         document.getElementById('btnShareEdital').onclick = () => shareWhatsApp(
-          `🔥 Já concluí ${pct}% (${d}/${t} metas diárias) do Edital Verticalizado do ${currentState.sigla} (${getCargoConfig().nome}) no NorteiaLab!\n\nOrganize o seu grátis: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
+          `🔥 Já concluí ${pct}% (${d}/${t} metas diárias) do Edital Verticalizado do ${currentState.sigla} (${getCargoConfig().nome}) no NorteiaLab!\n\nOrganize o seu grátis: https://norteialab.com.br/cbm/?uf=${currentState.uf}`
         );
       };
 
@@ -1160,7 +1160,7 @@
         }
       };
       document.getElementById('btnShareCronWa').onclick = () => {
-        const link = `https://norteialab.github.io/cbm/?uf=${currentState.uf}&cargo=${currentCargo}&view=cronograma`;
+        const link = `https://norteialab.com.br/cbm/?uf=${currentState.uf}&cargo=${currentCargo}&view=cronograma`;
         shareWhatsApp([
           `*Cronograma CBM-${currentState.uf} · ${cargoLabels[currentCargo]}*`,
           `Início em ${startDate.toLocaleDateString('pt-BR')} · ${horas}h/dia · ${diasSem} dias por semana`,
@@ -1376,7 +1376,7 @@
           : `Acertos: ${acertos} / ${respondidas}`;
         document.getElementById('kpiAcertosVal').textContent = `${acertos} / ${respondidas}`;
         document.getElementById('btnShareSim').onclick = () => shareWhatsApp(
-          `🎯 Meu placar no Simulado ${currentState.sigla} (${getCargoConfig().nome}) no NorteiaLab: ${isCebraspe ? `Nota líquida ${liq} (${acertos}C / ${erros}E)` : `${acertos} acertos em ${respondidas} questões`}!\n\nTreine grátis: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
+          `🎯 Meu placar no Simulado ${currentState.sigla} (${getCargoConfig().nome}) no NorteiaLab: ${isCebraspe ? `Nota líquida ${liq} (${acertos}C / ${erros}E)` : `${acertos} acertos em ${respondidas} questões`}!\n\nTreine grátis: https://norteialab.com.br/cbm/?uf=${currentState.uf}`
         );
       };
       updatePlacar();
@@ -1685,7 +1685,7 @@
       const ul = document.getElementById('redCriterios');
       ul.replaceChildren(...red.criterios.map(c => el('li', '', c)));
       document.getElementById('btnShareRed').onclick = () => shareWhatsApp(
-        `✍️ Estou treinando na Oficina de Redação do ${currentState.sigla} no NorteiaLab!\n\nAcesse grátis: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
+        `✍️ Estou treinando na Oficina de Redação do ${currentState.sigla} no NorteiaLab!\n\nAcesse grátis: https://norteialab.com.br/cbm/?uf=${currentState.uf}`
       );
 
       const grid = document.getElementById('redTemasGrid');
@@ -1783,7 +1783,7 @@
         if (filled === 0) h.textContent = 'Preencha suas marcas abaixo para calcular seu resultado';
         else h.textContent = `Metas atingidas em ${metas} de ${taf.testes.length} exercícios de referência.`;
         document.getElementById('btnShareTaf').onclick = () => shareWhatsApp(
-          `🏃 Meu diagnóstico no Simulador TAF do ${currentState.sigla} (${sexo === 'M' ? 'Masculino' : 'Feminino'}): alcancei ${metas} de ${taf.testes.length} metas de treino.\n\nSimule o seu grátis: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
+          `🏃 Meu diagnóstico no Simulador TAF do ${currentState.sigla} (${sexo === 'M' ? 'Masculino' : 'Feminino'}): alcancei ${metas} de ${taf.testes.length} metas de treino.\n\nSimule o seu grátis: https://norteialab.com.br/cbm/?uf=${currentState.uf}`
         );
       };
 
@@ -2760,7 +2760,7 @@
       document.getElementById('motivTitulo').textContent = motiv.t;
       document.getElementById('motivTexto').textContent = motiv.p;
       document.getElementById('btnShareMotiv').onclick = () => shareWhatsApp(
-        `🔥 "${motiv.t}"\n${motiv.p}\n\nEstou me preparando para o ${currentState.sigla} no NorteiaLab: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
+        `🔥 "${motiv.t}"\n${motiv.p}\n\nEstou me preparando para o ${currentState.sigla} no NorteiaLab: https://norteialab.com.br/cbm/?uf=${currentState.uf}`
       );
 
       for (const button of document.querySelectorAll('.cargo-btn[data-cargo]')) {

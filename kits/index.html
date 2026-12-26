@@ -6,7 +6,7 @@
   <title>Kits PDF por estado · CBM | NorteiaLab</title>
   <meta name="description" content="Escolha seu kit de simulados para o Corpo de Bombeiros Militar nos 27 estados. Praça (Soldado) ou Oficial (CFO) por R$ 47 cada, com garantia de 7 dias.">
   <link rel="icon" href="../img/logo_norteialab.jpg">
-  <link rel="canonical" href="https://norteialab.github.io/kits/">
+  <link rel="canonical" href="https://norteialab.com.br/kits/">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script defer src="../analytics.js"></script>
   <style>
@@ -165,7 +165,7 @@
         card.querySelector('.praca').href = kits[uf].url_kit;
         card.querySelector('.oficial').href = kits[uf].url_kit_cfo;
         const portal = card.querySelector('.portal');
-        portal.href = uf === 'PE' ? 'https://norteialab.github.io/simulado-cbm-pe-2027/' : `../cbm/?uf=${uf}`;
+        portal.href = uf === 'PE' ? 'https://norteialab.com.br/simulado-cbm-pe-2027/' : `../cbm/?uf=${uf}`;
         portal.textContent = `Abrir portal ${sigla} →`;
         lista.append(card);
       }
