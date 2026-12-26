@@ -610,6 +610,7 @@
     let portalData = null;
     let documentosEstaduais;
     let edicoesEstaduais;
+    let enxovalObrigatorioData = {};
     let fallbackEdital = null;
     let kiwifyData = null;
     let catalogData = null;
@@ -2001,9 +2002,9 @@
 
             const body = el('div', 'enx-body');
             const titleEl = el('div', 'enx-title', `${String(seq).padStart(2, '0')}. ${it.nome}`);
-            const ufsEnxovalOficial = new Set(['BA','CE','DF','ES','MG','MS','PA','PR','RJ','RN','RS','SC','SE']);
-            const itensObrigatoriosCore = new Set(['enx_tenis','enx_coturno','enx_meias','enx_camiseta','enx_calcao','enx_toalha','enx_cadeado','enx_lanterna','enx_caderneta','enx_graxa','enx_mochila','enx_relogio','enx_garrafa']);
-            const isObrig = ufsEnxovalOficial.has(currentState.uf) && (Boolean(std.overrides?.[it.id]) || itensObrigatoriosCore.has(it.id));
+            const cargoEnx = currentCargo === 'oficial' ? 'oficial' : 'praca';
+            const listaObrigUf = enxovalObrigatorioData?.[currentState.uf]?.[cargoEnx] || [];
+            const isObrig = Array.isArray(listaObrigUf) && listaObrigUf.includes(it.id);
             if (isObrig) {
               const badgeObrig = el('span', 'pill pill-green', '✓ Item obrigatório no último enxoval');
               badgeObrig.style.cssText = 'margin-left:8px;font-size:0.7rem;padding:2px 7px;vertical-align:middle;';
@@ -2648,7 +2649,7 @@
     }
 
     async function init() {
-      const [states, portais, editais, kiwify, catalog, qEstaduais, mapasJson, fcJson, bancoJson, cmJson, vitCtxJson, documentos, historicos] = await Promise.all([
+      const [states, portais, editais, kiwify, catalog, qEstaduais, mapasJson, fcJson, bancoJson, cmJson, vitCtxJson, documentos, historicos, enxObrigJson] = await Promise.all([
         fetch('../dados/cbms_brasil.json').then(r => r.json()),
         fetch('../dados/portais_estaduais.json').then(r => r.json()).catch(() => ({})),
         fetch('../dados/editais_prioritarios.json').then(r => r.json()).catch(() => ({})),
@@ -2661,11 +2662,13 @@
         fetch('../dados/charlie_mike.json').then(r => r.json()).catch(() => ({ videos: [] })),
         fetch('../dados/vitrines_contextuais.json').then(r => r.json()).catch(() => null),
         fetch('../dados/documentos_cbm.json').then(r => r.json()).catch(() => null),
-        fetch('../dados/historico_concursos.json').then(r => r.json()).catch(() => ({}))
+        fetch('../dados/historico_concursos.json').then(r => r.json()).catch(() => ({})),
+        fetch('../dados/enxoval_obrigatorio.json').then(r => r.json()).catch(() => ({}))
       ]);
 
       currentState = states.find(s => s.uf === requestedUf) || states.find(s => s.uf === 'AL');
       edicoesEstaduais = historicos[currentState.uf];
+      enxovalObrigatorioData = enxObrigJson || {};
       // Apenas documentos conferidos por UF e carreira na BASE_MESTRA.
       documentosEstaduais = documentos && (documentos[currentState.uf] || {});
       const { praca, oficial } = documentosEstaduais || {};
