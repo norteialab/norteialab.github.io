@@ -2233,6 +2233,25 @@
         <a class="btn btn-secondary" href="../assets/Amostra_Gratis_Kit_Bombeiro_NorteiaLab_2027.pdf" target="_blank" rel="noopener noreferrer"
            data-destination="amostra_pdf" data-event="clique_amostra_pdf" data-uf="${currentState.uf}" style="margin-top:8px;width:100%;justify-content:center;">📄 Baixar Amostra Gratuita em PDF (8 páginas)</a>
       `;
+      const redCard = el('article', 'card');
+      redCard.innerHTML = `
+        <span class="pill pill-gold">27 ESTADOS · PRAÇA E OFICIAL</span>
+        <h3>✍️ Kit Redação Coringa · 2027</h3>
+        <p>Domine a discursiva na banca do seu estado com 46 páginas direto ao ponto para impressão.</p>
+        <ul>
+          <li>Critérios reais das 7 bancas (Cebraspe, FGV, AOCP, IBFC, IDIB, IDECAN e Vunesp)</li>
+          <li>Estrutura em 4 parágrafos + 30 repertórios constitucionais e legais</li>
+          <li>Coletânea comentada de 12 CBMs (temas reais + padrões)</li>
+          <li>15 temas inéditos + 5 redações completas comentadas</li>
+          <li>2 folhas definitivas de 30 linhas + checklist de revisão</li>
+        </ul>
+        <div class="kit-price">
+          <strong>${mat.preco_redacao || 'R$ 19'}</strong>
+          <span class="pill pill-gold">✓ Garantia de 7 dias</span>
+        </div>
+        <a class="btn btn-gold" href="${mat.url_redacao || 'https://pay.kiwify.com.br/UKExGSj'}" target="_blank" rel="sponsored noopener noreferrer"
+           data-destination="kiwify_redacao" data-event="clique_kiwify_redacao" data-uf="${currentState.uf}">Garantir Kit Redação · R$ 19</a>
+      `;
       const catalog = el('a', 'card kit-catalog');
       catalog.href = '../kits/';
       catalog.innerHTML = `
@@ -2244,7 +2263,7 @@
         <span>Abrir catálogo →</span>
       `;
       grid.classList.add('kit-layout');
-      grid.append(card, catalog);
+      grid.append(card, redCard, catalog);
     }
 
     function renderKit() {
