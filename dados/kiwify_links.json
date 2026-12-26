@@ -14,7 +14,8 @@
     "url_kit": "https://pay.kiwify.com.br/sMCjaav",
     "titulo_redacao": "Redação CBM-BA",
     "preco_redacao": "R$ 19",
-    "url_redacao": "https://pay.kiwify.com.br/DA38tQc"
+    "url_redacao": "https://pay.kiwify.com.br/DA38tQc",
+    "url_kit_cfo": "https://pay.kiwify.com.br/FUqyaiR"
   },
   "ES": {
     "titulo_kit": "Kit completo CBM-ES",
@@ -22,7 +23,8 @@
     "url_kit": "https://pay.kiwify.com.br/MUQLHpE",
     "titulo_redacao": "Redação CBM-ES",
     "preco_redacao": "R$ 19",
-    "url_redacao": "https://pay.kiwify.com.br/oLmBaUo"
+    "url_redacao": "https://pay.kiwify.com.br/oLmBaUo",
+    "url_kit_cfo": "https://pay.kiwify.com.br/9P3DGFG"
   },
   "PR": {
     "titulo_kit": "Kit completo CBM-PR",
@@ -30,7 +32,8 @@
     "url_kit": "https://pay.kiwify.com.br/P9gcIxP",
     "titulo_redacao": "Redação CBM-PR",
     "preco_redacao": "R$ 19",
-    "url_redacao": "https://pay.kiwify.com.br/f4hr0Sq"
+    "url_redacao": "https://pay.kiwify.com.br/f4hr0Sq",
+    "url_kit_cfo": "https://pay.kiwify.com.br/LvHgEyz"
   },
   "PE": {
     "titulo_kit": "Kit completo CBM-PE",
@@ -65,17 +68,20 @@
   "DF": {
     "titulo_kit": "Kit completo CBM-DF",
     "preco_kit": "R$ 47",
-    "url_kit": "https://pay.kiwify.com.br/CbYlGVH"
+    "url_kit": "https://pay.kiwify.com.br/CbYlGVH",
+    "url_kit_cfo": "https://pay.kiwify.com.br/sKZXo7t"
   },
   "RS": {
     "titulo_kit": "Kit completo CBM-RS",
     "preco_kit": "R$ 47",
-    "url_kit": "https://pay.kiwify.com.br/cJNbIBJ"
+    "url_kit": "https://pay.kiwify.com.br/cJNbIBJ",
+    "url_kit_cfo": "https://pay.kiwify.com.br/knycbnE"
   },
   "CE": {
     "titulo_kit": "Kit completo CBM-CE",
     "preco_kit": "R$ 47",
-    "url_kit": "https://pay.kiwify.com.br/NMXRmFH"
+    "url_kit": "https://pay.kiwify.com.br/NMXRmFH",
+    "url_kit_cfo": "https://pay.kiwify.com.br/fBMp59m"
   },
   "GO": {
     "titulo_kit": "Kit completo CBM-GO",
