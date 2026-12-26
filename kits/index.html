@@ -87,7 +87,13 @@
         if (!url) throw new Error('Checkout indisponível');
         kit.href = url;
         kit.textContent = 'Kit com 6 simulados · R$ 47';
-        kit.classList.toggle('aviso', !url);
+        const urlCfo = kits[uf]?.url_kit_cfo?.trim();
+        if (urlCfo) {
+          const oficial = kit.cloneNode(false);
+          oficial.href = urlCfo;
+          oficial.textContent = 'Kit Oficial (CFO) · R$ 47';
+          kit.after(oficial);
+        }
         const portal = card.querySelector('.portal');
         portal.href = uf === 'PE' ? 'https://norteialab.github.io/simulado-cbm-pe-2027/' : `../cbm/?uf=${uf}`;
         portal.textContent = `Abrir portal ${sigla} →`;

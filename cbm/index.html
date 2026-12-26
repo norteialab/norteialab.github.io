@@ -703,6 +703,8 @@
       renderInicioDisciplinas(cfg.disciplinas);
       renderEdital(cfg.disciplinas);
       renderCronograma(cfg.disciplinas);
+      renderKit();
+      renderContextualVitrines();
       renderSimulado();
       renderProvas();
       renderTaf();
@@ -1239,23 +1241,25 @@
     }
 
     function renderSimulado() {
-      const checkout = kiwifyData?.[currentState.uf]?.url_kit;
+      const mat = getKitAtivo();
+      const checkout = mat?.url_kit;
+      const nomeKit = mat?.cfo ? mat.titulo_kit : `Kit ${currentState.sigla}`;
       const temKit = Boolean(checkout);
       const strip = document.getElementById('simKitStrip');
       const posCard = document.getElementById('simKitPosResultado');
       if (strip) {
         strip.innerHTML = temKit
-          ? `<span>📘 Prefere imprimir 6 simulados e treinar offline com gabarito comentado?</span><a href="${checkout}" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="kiwify" style="color:#fde68a;font-weight:800;text-decoration:none;">Ver Kit ${currentState.sigla} (R$ 47) →</a>`
+          ? `<span>📘 Prefere imprimir 6 simulados${mat.cfo ? ' progressivos' : ''} e treinar offline com gabarito comentado?</span><a href="${checkout}" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="kiwify" style="color:#fde68a;font-weight:800;text-decoration:none;">Ver ${nomeKit} (R$ 47) →</a>`
           : `<span>🏋️ Treinando para o ${currentState.sigla}? Garanta o preparo físico junto com o estudo:</span><a href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda" style="color:#fde68a;font-weight:800;text-decoration:none;">Protocolo TAF 12 Semanas (R$ 19,90) →</a>`;
       }
       if (posCard) {
         posCard.innerHTML = temKit
           ? `<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
               <div>
-                <h3 style="margin:0 0 4px;color:#fde68a;">📘 Gostou do treino? Leve o Kit Completo ${currentState.sigla} em PDF</h3>
-                <p style="margin:0;font-size:0.9rem;color:#e2e8f0;">6 simulados completos no padrão da banca, gabarito comentado, edital verticalizado, mapas mentais e redações modelo · Garantia de 7 dias via Kiwify.</p>
+                <h3 style="margin:0 0 4px;color:#fde68a;">📘 Gostou do treino? Leve o ${mat.cfo ? nomeKit : `Kit Completo ${currentState.sigla}`} em PDF</h3>
+                <p style="margin:0;font-size:0.9rem;color:#e2e8f0;">6 simulados ${mat.cfo ? 'progressivos' : 'completos'} no padrão da banca, gabarito comentado, edital verticalizado, mapas mentais e redações modelo · Garantia de 7 dias via Kiwify.</p>
               </div>
-              <a class="btn btn-gold" href="${checkout}" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="kiwify" style="white-space:nowrap;">Ver Kit ${currentState.sigla} · R$ 47 →</a>
+              <a class="btn btn-gold" href="${checkout}" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="kiwify" style="white-space:nowrap;">Ver ${nomeKit} · R$ 47 →</a>
             </div>`
           : '';
       }
@@ -2025,8 +2029,28 @@
       });
     }
 
-    function renderKit() {
+    function getKitAtivo() {
       const mat = kiwifyData?.[currentState.uf];
+      const url = currentCargo === 'oficial' && mat?.url_kit_cfo?.trim();
+      if (!url) return mat;
+      return {
+        ...mat,
+        cfo: true,
+        titulo_kit: `Kit completo CFO CBM-${currentState.uf}`,
+        preco_kit: 'R$ 47',
+        url_kit: url
+      };
+    }
+
+    function atualizarLinkDesafio(link, mat) {
+      link.href = mat.url_kit;
+      link.textContent = mat.cfo || link.dataset.acertou === 'true'
+        ? `Ver o Kit ${mat.cfo ? 'CFO ' : ''}CBM-${currentState.uf} · R$ 47`
+        : 'Treinar com o Kit · R$ 47';
+    }
+
+    function renderKit() {
+      const mat = getKitAtivo();
       const grid = document.getElementById('kitGrid');
       const navCta = document.getElementById('navCtaKit');
       grid.replaceChildren();
@@ -2036,16 +2060,18 @@
         grid.textContent = 'Não foi possível carregar os materiais. Recarregue a página.';
         return;
       }
-      navCta.textContent = `📘 Kit 6 Simulados (${mat.preco_kit})`;
+      const desafio = document.querySelector('#sc-quiz a');
+      if (desafio) atualizarLinkDesafio(desafio, mat);
+      navCta.textContent = `📘 ${mat.cfo ? 'Kit CFO' : 'Kit 6 Simulados'} (${mat.preco_kit})`;
 
       const c1 = el('div', 'card');
       c1.style.borderColor = 'rgba(245,158,11,0.6)';
       c1.innerHTML = `
-        <span class="pill pill-gold">6 SIMULADOS COMPLETOS · PADRÃO DA BANCA</span>
+        <span class="pill pill-gold">6 SIMULADOS ${mat.cfo ? 'PROGRESSIVOS' : 'COMPLETOS'} · PADRÃO DA BANCA</span>
         <h2 style="margin:10px 0 6px;color:#fff;">${mat.titulo_kit}</h2>
-        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">6 simulados completos em PDF com gabarito comentado e folha de desempenho.</p>
+        <p style="font-size:0.88rem;color:#d1d5db;margin-bottom:12px;">6 simulados ${mat.cfo ? 'progressivos' : 'completos'} em PDF com gabarito comentado e folha de desempenho.</p>
         <div style="font-size:1.7rem;font-weight:900;color:var(--gold);margin-bottom:14px;">${mat.preco_kit}</div>
-        <a class="btn btn-gold" style="width:100%;" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-destination="kiwify" data-event="clique_kiwify" data-uf="${currentState.uf}">Garantir Kit 6 Simulados via Kiwify ↗</a>
+        <a class="btn btn-gold" style="width:100%;" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-destination="kiwify" data-event="clique_kiwify" data-uf="${currentState.uf}">Garantir Kit ${mat.cfo ? 'CFO' : '6 Simulados'} via Kiwify ↗</a>
       `;
 
       grid.append(c1);
@@ -2186,11 +2212,11 @@
       mountBox('vitrineRedacao', vitrinesCtx.redacao, 4);
 
       let simCta = null;
-      const mat = kiwifyData?.[currentState.uf];
+      const mat = getKitAtivo();
       if (mat) {
         simCta = el('div');
         simCta.style.cssText = 'margin:10px 0 4px;padding:10px 12px;border-radius:10px;background:var(--gold-soft);border:1px solid rgba(245,158,11,0.45);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;';
-        simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 6 Simulados Completos no padrão da banca + modelos de redação?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}" data-destination="kiwify">Garantir Kit PDF ↗</a>`;
+        simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 6 simulados ${mat.cfo ? 'progressivos' : 'completos'} no padrão da banca + modelos de redação?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}" data-destination="kiwify">Garantir Kit ${mat.cfo ? 'CFO ' : ''}PDF ↗</a>`;
       }
       mountBox('vitrineSimulado', vitrinesCtx.simulado, 4, simCta);
     }
@@ -2342,16 +2368,16 @@
           clearInterval(interval);
           const result = index === 2 ? 'Acertou!' : index < 0 ? 'Tempo esgotado.' : 'Quase!';
           choices(quiz, result + ' A resposta é 24. Para calcular 15% de 160, some 10% (16) e 5% (8).', ['Tentar de novo'], challenge);
-          const checkout = kiwifyData?.[uf]?.url_kit;
-          if (!checkout) return;
+          const mat = getKitAtivo();
+          if (!mat?.url_kit) return;
           const copy = document.createElement('p');
           copy.textContent = index === 2
             ? 'Mandou bem. No Kit são 6 simulados completos nesse padrão, com folha de desempenho pra ver onde reprovaria hoje.'
             : 'Essa derruba muita gente. É esse tipo de pegadinha que os 6 simulados treinam.';
           const link = document.createElement('a');
-          link.href = checkout;
+          link.dataset.acertou = String(index === 2);
           link.rel = 'sponsored';
-          link.textContent = index === 2 ? `Ver o Kit CBM-${uf} · R$ 47` : 'Treinar com o Kit · R$ 47';
+          atualizarLinkDesafio(link, mat);
           quiz.append(copy, link);
         }
         choices(quiz, 'Uma turma tem 160 alunos. Se 15% faltaram, quantos alunos faltaram?', ['16','20','24','32','40'], finish);
@@ -2513,10 +2539,8 @@
       renderMapas();
       renderRedacao();
       renderEnxoval();
-      renderContextualVitrines();
       renderFlashcards();
       renderCharlieMike();
-      renderKit();
       renderLocalProgress();
       const view = params.get('view');
       if (view && document.getElementById(`view-${view}`)?.classList.contains('view')) goView(view);
