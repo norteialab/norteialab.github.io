@@ -4,6 +4,7 @@
       ['calendario-concursos-bombeiros-2027', 'Calendário 2027'],
       ['editais-e-provas-anteriores-bombeiro-militar', 'Editais e provas anteriores'],
       ['edital-verticalizado-bombeiros-como-usar', 'Edital verticalizado'],
+      ['criterios-redacao-bancas-bombeiros', 'Redação: critérios por banca'],
       ['notas-de-corte-cbm', 'Notas de corte'],
       ['comparativo-cfo-bombeiros-estados', 'CFO por estado'],
     ]],
