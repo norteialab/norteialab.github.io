@@ -1,509 +1,964 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="google-site-verification" content="uWxk3cpP_YM-2XQfhc2vI9htbdYatS9kh4-r4s3-BRc" />
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Acompanhe concursos de Bombeiros Militares nas 27 UFs. Consulte editais, vagas, bancas, TAF e guias estaduais.">
-  <meta name="theme-color" content="#0b0d0c">
-  <title>Concursos de Bombeiros Militares 2027 | NorteiaLab</title>
-  <link rel="canonical" href="https://norteialab.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Concursos de Bombeiros Militares 2027 | NorteiaLab">
-  <meta property="og:description" content="Acompanhe concursos de Bombeiros Militares nas 27 UFs. Consulte editais, vagas, bancas, TAF e guias estaduais.">
-  <meta property="og:url" content="https://norteialab.github.io/">
-  <meta property="og:image" content="https://norteialab.github.io/img/hero_militar_tatico.jpg">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "NorteiaLab",
-    "alternateName": ["Norteia Lab", "Norteia Bombeiros", "Radar Nacional dos 27 CBMs"],
-    "url": "https://norteialab.github.io/",
-    "description": "Radar Nacional dos 27 Corpos de Bombeiros Militares: editais verticalizados Praça e Oficial, simulados comentados, TAF e enxoval tático."
-  }
-  </script>
-  <link rel="icon" type="image/jpeg" href="./img/logo_norteialab.jpg">
-  <link rel="apple-touch-icon" href="./img/logo_norteialab.jpg">
-  <link rel="preload" as="image" href="./img/hero_militar_tatico.jpg" fetchpriority="high">
-  <link rel="stylesheet" href="./estilo.css?v=20261223-2">
-  <style>
-    .header-content { flex-wrap: wrap; gap: 0 1rem; }
-    .home-header-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; }
-    .kits-grid .product { position: relative; }
-    .kits-grid .action::after { content: ""; position: absolute; inset: 0; }
-    .kits-grid ul { margin-block: 0 .25rem; padding-inline-start: 1.25rem; font-size: .9rem; }
-    .kits-grid li + li { margin-top: .2rem; }
-    .vitrine-disclosure {
-      margin: .5rem 0 1rem;
-      padding: .65rem .85rem;
-      border-inline-start: 3px solid var(--green);
-      background: var(--surface);
-      font-size: .9rem;
-    }
-    #vitrine-grid .product img, .vitrine-image-fallback { height: 12rem; }
-    .vitrine-image-fallback { display: grid; place-items: center; background: var(--surface); }
-    #vitrine-grid .merchants { margin-top: auto; }
-    #vitrine-grid .merchant { flex-direction: column; gap: .15rem; }
-    #vitrine-grid .merchant small { font: .75rem Inter, system-ui, sans-serif; color: var(--muted); }
-    #vitrine-grid .merchant[aria-disabled=true] { color: var(--muted); border-color: var(--line); }
-    .vitrine-mais { display: flex; justify-content: center; margin-top: 1rem; }
-    .alertas-topo { background: var(--surface); border-bottom: 1px solid var(--line); padding-block: 1rem; }
-  </style>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
-  <script src="./analytics.js" defer></script>
-  <meta name="google-adsense-account" content="ca-pub-6024278761320561">
-
-  <link rel="stylesheet" href="alertas.css">
-<style>
-    button.metric { cursor:pointer; color:inherit; align-items:stretch; }
-    .metric span { color:var(--muted); font-size:.9rem; }
-    button.metric:is(:hover,:focus-visible) { outline:2px solid var(--accent); }
-    [data-group], #resultado { scroll-margin-top:6rem; }
-  </style>
-</head>
-<body>
-  <header class="site-header">
-    <div class="wrap header-content">
-      <a class="brand" href="./" data-event="navegacao" data-uf="BR" data-destination="radar" style="display:inline-flex;align-items:center;gap:10px"><img src="./img/logo_norteialab.jpg" alt="NorteiaLab" width="32" height="32" style="border-radius:50%;object-fit:cover">Norteia<span>Lab</span></a>
-      <div class="home-header-links">
-        <a class="header-link" href="./guias/" data-event="navegacao" data-uf="BR" data-destination="blog">📚 Blog &amp; Guias</a>
-        <a class="header-link" href="#vitrine" data-event="navegacao" data-uf="BR" data-destination="vitrine">Vitrine Enxoval</a>
-        <a class="header-link" href="#busca" data-event="navegacao" data-uf="BR" data-destination="busca">Buscar concurso</a>
-      </div>
-    </div>
-  </header>
-  <section class="hero radar-hero" aria-labelledby="titulo">
-    <div class="wrap hero-content">
-      <p class="edition">Panorama de dezembro de 2026</p>
-      <p class="hero-slogan">DISCIPLINA. CONSTÂNCIA. APROVAÇÃO.</p>
-      <h1 id="titulo">Concursos de Bombeiros Militares 2027: radar de editais, TAF e simulados</h1>
-      <p class="hero-detail">Acompanhe as 27 UFs e encontre guias de preparação e enxoval por estado.</p>
-      <div class="hero-actions">
-        <a class="action primary" href="#busca" data-event="navegacao" data-uf="BR" data-destination="busca">Ver meu estado</a>
-        <a class="action" href="#alertas-topo" data-event="navegacao" data-uf="BR" data-destination="alertas">Receber alertas grátis</a>
-      </div>
-      <p class="hero-motto">PREPARO DIÁRIO • FOCO NA MISSÃO • RUMO A 2027</p>
-      <div class="metrics">
-        <button class="metric" type="button" disabled><span>Editais publicados</span><strong data-count="edital_publicado">4</strong></button>
-        <button class="metric" type="button" disabled><span>Autorizados / comissão</span><strong data-count="autorizado_comissao">5</strong></button>
-        <button class="metric" type="button" disabled><span>Fase TAF e etapas seguintes</span><strong data-count="prova_feita_taf">6</strong></button>
-        <button class="metric" type="button" disabled><span>Total de UFs monitoradas</span><strong data-count="total">27</strong></button>
-      </div>
-    </div>
-  </section>
-  <section id="alertas-topo" class="alertas-topo" aria-label="Alertas grátis por estado">
-    <div class="wrap">
-      <div id="topOptin"></div>
-    </div>
-  </section>
-  <main class="wrap">
-    <p class="notice">Confirme datas, vagas, requisitos e etapas no edital oficial. Para o enxoval, consulte a Nota de Matrícula oficial antes de comprar.</p>
-    <section class="filters" aria-label="Filtros do radar">
-      <div class="search-field">
-        <label for="busca">Busque por estado, sigla ou banca</label>
-        <input id="busca" type="search" placeholder="Ex.: Alagoas, CBM-AL ou Cebraspe" autocomplete="off" disabled>
-      </div>
-      <div class="regions" role="group" aria-label="Filtrar por região">
-        <button class="chip" type="button" data-region="" aria-pressed="true" disabled>Todos</button>
-        <button class="chip" type="button" data-region="Nordeste" aria-pressed="false" disabled>Nordeste</button>
-        <button class="chip" type="button" data-region="Sudeste" aria-pressed="false" disabled>Sudeste</button>
-        <button class="chip" type="button" data-region="Sul" aria-pressed="false" disabled>Sul</button>
-        <button class="chip" type="button" data-region="Centro-Oeste" aria-pressed="false" disabled>Centro-Oeste</button>
-        <button class="chip" type="button" data-region="Norte" aria-pressed="false" disabled>Norte</button>
-      </div>
-    </section>
-    <p class="results" id="resultado" role="status">Carregando concursos…</p>
-    <noscript><p>Ative o JavaScript para consultar o radar e os guias estaduais.</p></noscript>
-    <section class="group" data-group="edital_publicado" hidden>
-      <h2>Concursos com Edital Publicado</h2>
-      <div class="cards"></div>
-    </section>
-
-    <section id="kits" class="group" aria-labelledby="kits-titulo">
-      <h2 id="kits-titulo">Kits de Reta Final &amp; Protocolo TAF (PDFs Prontos)</h2>
-      <p class="kits-criterio">Selo editorial definido pelo calendário de provas.</p>
-      <div class="product-grid kits-grid">
-        <article class="product panel-box">
-          <h3>Kit completo CBM-AL</h3>
-          <span class="kit-destaque">MAIS PROCURADO</span>
-          <ul>
-            <li>6 simulados completos no padrão da banca</li>
-            <li>Gabarito comentado</li>
-            <li>Edital verticalizado e mapas mentais ilustrados</li>
-            <li>Temas e modelos de redação</li>
-            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
-          </ul>
-          <a class="action" href="https://pay.kiwify.com.br/rMceUGe" rel="sponsored" data-event="clique_card_kit" data-uf="AL" data-destination="kiwify">Ver kit CBM-AL · R$ 47</a>
-        </article>
-        <article class="product panel-box">
-          <h3>Kit completo CBM-PR</h3>
-          <ul>
-            <li>6 simulados completos no padrão da banca</li>
-            <li>Gabarito comentado</li>
-            <li>Edital verticalizado e mapas mentais ilustrados</li>
-            <li>Temas e modelos de redação</li>
-            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
-          </ul>
-          <a class="action" href="https://pay.kiwify.com.br/P9gcIxP" rel="sponsored" data-event="clique_card_kit" data-uf="PR" data-destination="kiwify">Ver guia CBM-PR · R$ 47</a>
-        </article>
-        <article class="product panel-box">
-          <h3>Kit completo CBM-BA</h3>
-          <ul>
-            <li>6 simulados completos no padrão da banca</li>
-            <li>Gabarito comentado</li>
-            <li>Edital verticalizado e mapas mentais ilustrados</li>
-            <li>Temas e modelos de redação</li>
-            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
-          </ul>
-          <a class="action" href="https://pay.kiwify.com.br/sMCjaav" rel="sponsored" data-event="clique_card_kit" data-uf="BA" data-destination="kiwify">Ver guia CBM-BA · R$ 47</a>
-        </article>
-        <article class="product panel-box">
-          <h3>Kit completo CBM-ES</h3>
-          <ul>
-            <li>6 simulados completos no padrão da banca</li>
-            <li>Gabarito comentado</li>
-            <li>Edital verticalizado e mapas mentais ilustrados</li>
-            <li>Temas e modelos de redação</li>
-            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
-          </ul>
-          <a class="action" href="https://pay.kiwify.com.br/MUQLHpE" rel="sponsored" data-event="clique_card_kit" data-uf="ES" data-destination="kiwify">Ver guia CBM-ES · R$ 47</a>
-        </article>
-        <article class="product panel-box">
-          <h3>Kit completo CBM-PE 2027</h3>
-          <ul>
-            <li>6 simulados completos no padrão da banca</li>
-            <li>Edital verticalizado e mapas mentais ilustrados</li>
-            <li>Temas e modelos de redação</li>
-            <li>Entrega imediata e garantia de 7 dias via Kiwify</li>
-          </ul>
-          <a class="action" href="https://pay.kiwify.com.br/QK5oruR" rel="sponsored" data-event="clique_card_kit" data-uf="PE" data-destination="kiwify">Ver kit CBM-PE · R$ 47</a>
-        </article>
-        <article class="product panel-box">
-          <h3>Protocolo TAF Nacional</h3>
-          <ul>
-            <li>Periodização de treino em 12 semanas</li>
-            <li>Índices masculinos e femininos por CBM</li>
-            <li>Treinos de barra, corrida, natação e abdominal</li>
-            <li>Prevenção de lesões e planilha imprimível</li>
-            <li>Entrega imediata + garantia de 7 dias via Kiwify</li>
-          </ul>
-          <a href="/calculadora-taf/" data-event="navegacao" data-uf="BR" data-destination="calculadora_taf">Simular meu TAF grátis</a>
-          <a class="action" href="./protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">Ver protocolo TAF · R$ 19,90</a>
-        </article>
-      </div>
-      <a class="action" style="display:block;width:fit-content;margin:1.25rem auto .5rem;background:#ffd27b;color:#0b1220;text-align:center" href="./kits/">Ver o kit para o meu estado</a>
-      <a class="kits-alert-link" href="#alertas-topo" data-event="navegacao" data-uf="BR" data-destination="alertas">Receber avisos de concursos do meu estado</a>
-    </section>
-
-    <section class="group" data-group="autorizado_comissao" hidden>
-      <h2>Autorizados, Comissão Formada ou Banca Definida</h2>
-      <div class="cards"></div>
-    </section>
-    <section class="group" data-group="prova_feita_taf" hidden>
-      <h2>Prova Objetiva Já Feita (Foco TAF, Exames &amp; Enxoval)</h2>
-      <div class="cards"></div>
-    </section>
-    <section class="group" data-group="previsto_sem_edital" hidden>
-      <h2>Previstos no Orçamento / Sem Edital Publicado</h2>
-      <div class="cards"></div>
-    </section>
-
-    <section id="vitrine" class="group" aria-labelledby="vitrine-titulo" hidden>
-      <h2 id="vitrine-titulo">Vitrine Tática — Enxoval &amp; TAF (Todos os Estados)</h2>
-      <p class="muted">Equipamentos para TAF, curso de formação e instrução de campo.</p>
-      <p class="vitrine-disclosure">Como Associado da Amazon e parceiro afiliado, o NorteiaLab recebe comissão por compras qualificadas feitas pelos links da vitrine.</p>
-      <div class="regions" id="vitrine-filtros" role="group" aria-label="Filtrar categoria da vitrine" style="margin-bottom:16px"></div>
-      <div class="product-grid" id="vitrine-grid"></div>
-      <div class="vitrine-mais">
-        <button class="chip" id="vitrine-ver-todos" type="button" aria-controls="vitrine-grid" hidden></button>
-      </div>
-    </section>
-
-  </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <div style="display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:8px;font-weight:700;">
-        <a href="guias/index.html" style="color:#f87171;text-decoration:none;">📚 Guias &amp; Artigos CBM</a>
-        <a href="./sobre.html" style="color:#cbd5e1;text-decoration:none;">Sobre</a>
-        <a href="./politica-de-privacidade.html" style="color:#cbd5e1;text-decoration:none;">Política de Privacidade</a>
-        <a href="./termos-de-uso.html" style="color:#cbd5e1;text-decoration:none;">Termos de Uso</a>
-        <a href="mailto:contato.norteialab@gmail.com" style="color:#cbd5e1;text-decoration:none;">Contato</a>
-      </div>
-      <div>NorteiaLab · Radar editorial de concursos · Como Associado da Amazon e parceiro afiliado, o NorteiaLab recebe comissão por compras qualificadas.</div>
-    </div>
-  </footer>
-
-  <template id="card">
-    <article class="state-card">
-      <div class="card-meta"><span class="sigla"></span><span class="badge"></span></div>
-      <h3></h3>
-      <dl><dt>Vagas</dt><dd class="vagas"></dd><dt>Banca</dt><dd class="banca"></dd></dl>
-      <p class="countdown" hidden></p>
-      <a class="action" data-event="navegacao"></a>
-    </article>
-  </template>
-
-  <script src="./avisos-edital.js?v=3"></script>
-  <script>
-    const search = document.querySelector('#busca');
-    const results = document.querySelector('#resultado');
-    const chips = [...document.querySelectorAll('[data-region]')];
-    const sections = [...document.querySelectorAll('[data-group]')];
-    const stateCard = document.querySelector('#card');
-    const normalize = (value) => (value ?? '').normalize('NFD').replace(/\p{Diacritic}/gu, '')
-      .toLowerCase().replace(/[^a-z0-9]/g, '');
-    let region = '';
-    let indexedCards = [];
-
-    function tick() {
-      const now = Date.now();
-      const day = Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo' }).format(now);
-      document.querySelectorAll('[data-exam]').forEach((label) => {
-        const date = label.dataset.exam;
-        const display = date.split('-').reverse().join('/');
-        const total = Math.max(0, Math.floor((Date.parse(date + 'T00:00:00-03:00') - now) / 1000));
-        const remaining = date < day ? 'Data já transcorrida' : date === day ? 'Data prevista para hoje'
-          : `Faltam ${Math.floor(total / 86400)}d ${Math.floor(total / 3600) % 24}h ${Math.floor(total / 60) % 60}min ${total % 60}s`;
-        label.textContent = `Prova prevista para ${display} · ${remaining}`;
-      });
-    }
-
-    function applyFilters() {
-      const term = normalize(search.value);
-      const exact = indexedCards.find(({state}) => normalize(state.uf) === term.replace(/^cbm/, ''));
-      document.querySelector('#kits').hidden = Boolean(term || region);
-      let count = 0;
-      for (const { card, state, terms } of indexedCards) {
-        const visible = exact ? state === exact.state : (!region || state.regiao === region) && terms.some((text) => text.includes(term));
-        card.hidden = !visible;
-        count += Number(visible);
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="google-site-verification"
+      content="uWxk3cpP_YM-2XQfhc2vI9htbdYatS9kh4-r4s3-BRc"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Acompanhe concursos de Bombeiros Militares nas 27 UFs. Consulte editais, vagas, bancas, TAF e guias estaduais."
+    />
+    <meta name="theme-color" content="#0b1220" />
+    <title>Concursos de Bombeiros Militares 2027 | NorteiaLab</title>
+    <link rel="canonical" href="https://norteialab.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Concursos de Bombeiros Militares 2027 | NorteiaLab"
+    />
+    <meta
+      property="og:description"
+      content="Acompanhe concursos de Bombeiros Militares nas 27 UFs. Consulte editais, vagas, bancas, TAF e guias estaduais."
+    />
+    <meta property="og:url" content="https://norteialab.github.io/" />
+    <meta
+      property="og:image"
+      content="https://norteialab.github.io/img/hero_militar_tatico.jpg"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "NorteiaLab",
+        "alternateName": [
+          "Norteia Lab",
+          "Norteia Bombeiros",
+          "Radar Nacional dos 27 CBMs"
+        ],
+        "url": "https://norteialab.github.io/",
+        "description": "Radar Nacional dos 27 Corpos de Bombeiros Militares: editais verticalizados Praça e Oficial, simulados comentados, TAF e enxoval tático."
       }
-      for (const section of sections) section.hidden = !section.querySelector('.state-card:not([hidden])');
-      results.textContent = count ? `${count} ${count === 1 ? 'concurso no radar' : 'concursos no radar'}`
-        : 'Nenhum resultado. Experimente outro termo ou selecione o filtro Todos.';
-    }
-
-
-    function mountCard(state, section) {
-      const card = stateCard.content.firstElementChild.cloneNode(true);
-      for (const [selector, value] of Object.entries({
-        '.sigla': state.sigla, '.badge': state.status_curto, h3: state.estado,
-        '.vagas': state.vagas ?? 'A confirmar', '.banca': state.banca ?? 'A confirmar'
-      })) card.querySelector(selector).textContent = value;
-      const link = card.querySelector('a');
-      link.href = state.uf === 'PE' ? 'https://norteialab.github.io/simulado-cbm-pe-2027/' : `./cbm/?uf=${state.uf}`;
-      link.dataset.uf = state.uf;
-      link.dataset.destination = state.uf === 'PE' ? 'portal_pe' : 'portal_estadual';
-      link.textContent = "Abrir Portal Completo (Praça & Oficial)";
-      link.setAttribute('aria-label', `${link.textContent} — ${state.estado}`);
-      link.classList.add("primary");
-      if (state.data_prova && state.grupo === 'edital_publicado') {
-        const countdown = card.querySelector('.countdown');
-        countdown.dataset.exam = state.data_prova;
-        countdown.hidden = false;
+    </script>
+    <link rel="icon" type="image/jpeg" href="./img/logo_norteialab.jpg" />
+    <link rel="apple-touch-icon" href="./img/logo_norteialab.jpg" />
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"
+    ></script>
+    <script src="./analytics.js" defer></script>
+    <link rel="stylesheet" href="./alertas.css" />
+    <style>
+      * {
+        box-sizing: border-box;
       }
-      section.querySelector('.cards').append(card);
-      return { card, state, terms: [state.estado, state.uf, state.sigla, state.banca].map(normalize) };
-    }
-
-    function destacarKit(states) {
-      const selo = document.querySelector('.kit-destaque');
-      const links = [...document.querySelectorAll('#kits a[data-event="clique_card_kit"]')];
-      const kits = new Map(links.filter((link) => link.dataset.uf !== 'BR')
-        .map((link) => [link.dataset.uf, link.closest('.product')]));
-      const hoje = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Sao_Paulo' }).format(new Date());
-      let escolhido = 'AL';
-      let dataMaisProxima = '';
-      for (const { uf, data_prova: data } of states) {
-        if (kits.has(uf) && /^\d{4}-\d{2}-\d{2}$/.test(data) && data > hoje &&
-            (!dataMaisProxima || data < dataMaisProxima)) {
-          escolhido = uf;
-          dataMaisProxima = data;
+      body {
+        margin: 0;
+        background: #0b1220;
+        color: #f7f9ff;
+        font:
+          16px/1.5 Arial,
+          sans-serif;
+        --panel: #131d31;
+        --line: #2c3b55;
+        --gold: #fbbf24;
+        --red: #dc2626;
+        color-scheme: dark;
+      }
+      main,
+      header,
+      footer {
+        width: min(1160px, 92%);
+        margin: auto;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      header,
+      nav,
+      .row,
+      .state,
+      .search {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      header {
+        padding: 19px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      nav {
+        font-size: 14px;
+        font-weight: bold;
+        gap: 30px;
+      }
+      nav a:hover,
+      .arrow,
+      small {
+        color: var(--gold);
+      }
+      header strong {
+        font-size: 23px;
+        letter-spacing: -1px;
+        display: flex;
+        align-items: center;
+      }
+      .hero {
+        position: relative;
+        isolation: isolate;
+        padding: 54px 0 46px;
+        overflow: hidden;
+        background: radial-gradient(
+          ellipse 36% 78% at 77% 66%,
+          #82302473,
+          transparent
+        );
+      }
+      .hero:before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -2;
+        background: repeating-radial-gradient(
+          circle at 76% 60%,
+          transparent 0 43px,
+          #ffca6529 44px,
+          transparent 45px 58px
+        );
+        mask-image: linear-gradient(
+          90deg,
+          transparent 43%,
+          black 76%,
+          transparent
+        );
+      }
+      .hero img {
+        position: absolute;
+        bottom: -5%;
+        right: 5%;
+        height: 122%;
+        mask-image: radial-gradient(
+          ellipse 51% 58% at 50% 60%,
+          black 69%,
+          transparent 99%
+        );
+        z-index: -1;
+        object-fit: contain;
+      }
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(46px, 5.2vw, 76px);
+        letter-spacing: -0.055em;
+        line-height: 1.02;
+        margin: 13px 0 18px;
+      }
+      small {
+        font-size: 14px;
+        font-weight: bold;
+      }
+      p,
+      footer {
+        color: #b8c6dc;
+      }
+      .hero p {
+        max-width: 510px;
+        font-size: 18px;
+      }
+      .search {
+        margin-top: 26px;
+        max-width: 510px;
+        padding: 6px 6px 6px 17px;
+        border-radius: 12px;
+        border: 1px solid #536483;
+        background: var(--panel);
+        gap: 10px;
+      }
+      input,
+      select,
+      button,
+      .cta {
+        font: inherit;
+        border-radius: 8px;
+        border: 1px solid #43526b;
+        padding: 12px 14px;
+        background: #0b1220;
+        color: white;
+        min-width: 0;
+      }
+      .search input {
+        flex: 1;
+        padding: 9px 0;
+        background: transparent;
+        border: 0;
+      }
+      input::placeholder {
+        color: #afbed3;
+      }
+      button,
+      .cta {
+        cursor: pointer;
+        font-weight: bold;
+      }
+      .cta {
+        display: inline-block;
+        background: var(--red);
+        border: 0;
+        padding: 13px 22px;
+        text-align: center;
+      }
+      .cta:hover {
+        background: #b91c1c;
+      }
+      #stats,
+      #states,
+      .bottom {
+        display: grid;
+        gap: 14px;
+        grid-template-columns: repeat(4, 1fr);
+      }
+      #stats {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 0;
+        border-radius: 14px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+      }
+      #stats button {
+        border: 0;
+        border-radius: 0;
+        background: var(--panel);
+        text-align: left;
+        padding: 18px 22px;
+        font-size: 14px;
+        color: #d6deee;
+        box-shadow: inset 1px 0 var(--line);
+      }
+      #stats b {
+        display: block;
+        font-size: 31px;
+        line-height: 1.2;
+        color: white;
+        font-variant-numeric: tabular-nums;
+      }
+      #stats button[aria-pressed="true"],
+      #stats button:hover {
+        box-shadow: inset 0 -3px var(--gold);
+        background: #202e47;
+      }
+      #stats button[aria-pressed="true"] b {
+        color: var(--gold);
+      }
+      .row {
+        margin: 42px 0 20px;
+      }
+      h2 {
+        font-size: 30px;
+        letter-spacing: -1px;
+        line-height: 1.2;
+      }
+      .row button {
+        font-size: 14px;
+        color: var(--gold);
+      }
+      .state,
+      .box {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 13px;
+        padding: 19px;
+      }
+      .state {
+        gap: 13px;
+      }
+      .state:hover {
+        border-color: var(--gold);
+        background: #1a2942;
+      }
+      .state img {
+        width: 45px;
+        height: 32px;
+        border-radius: 4px;
+        object-fit: cover;
+      }
+      .state div {
+        flex: 1;
+      }
+      .state span {
+        display: block;
+        color: #afbed3;
+        font-size: 13px;
+        margin-top: 4px;
+      }
+      .state b {
+        letter-spacing: -0.3px;
+      }
+      .arrow {
+        font-size: 21px;
+      }
+      .bottom {
+        grid-template-columns: 1fr 1fr;
+        margin: 54px 0 30px;
+      }
+      .box {
+        padding: 32px;
+      }
+      .box p {
+        margin: 12px 0 20px;
+      }
+      .box label {
+        display: block;
+        margin-bottom: 13px;
+        font-size: 14px;
+        font-weight: bold;
+      }
+      .box select,
+      .box input {
+        display: block;
+        width: 100%;
+        margin-top: 6px;
+        font-weight: 400;
+        font-size: 16px;
+      }
+      .box .cta {
+        width: 100%;
+      }
+      #kits {
+        border-top: 3px solid var(--gold);
+        background: linear-gradient(140deg, #263854, var(--panel) 70%);
+      }
+      #kits ul {
+        padding-left: 20px;
+        color: #dae4f7;
+        margin: 24px 0;
+        line-height: 2;
+      }
+      li::marker {
+        color: var(--gold);
+      }
+      footer {
+        font-size: 13px;
+        padding: 0 0 30px;
+      }
+      output {
+        display: block;
+        margin-top: 12px;
+        color: var(--gold);
+        font-size: 14px;
+      }
+      @media (max-width: 1000px) {
+        #states {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .hero img {
+          right: -3%;
+          height: 100%;
+        }
+        .hero p,
+        .search {
+          max-width: 54%;
+        }
+        #stats button {
+          padding: 16px 10px;
         }
       }
-      kits.get(escolhido).querySelector('h3').after(selo);
-    }
+      @media (max-width: 760px) {
+        nav {
+          gap: 13px;
+          font-size: 13px;
+        }
+        nav a:first-child {
+          display: none;
+        }
+        header strong {
+          font-size: 19px;
+        }
+        .hero {
+          padding: 32px 0 22px;
+        }
+        .hero img {
+          height: auto;
+          width: 42%;
+          top: 12px;
+          right: -3%;
+          mask-image: radial-gradient(
+            ellipse 50% 45% at 50% 53%,
+            black 68%,
+            transparent
+          );
+        }
+        h1 {
+          font-size: clamp(31px, 8vw, 49px);
+          margin: 10px 0 24px;
+        }
+        .hero p,
+        .search {
+          max-width: none;
+          font-size: 15px;
+        }
+        .hero p {
+          position: relative;
+          background: linear-gradient(transparent, #0b1220 35%);
+          padding-top: 10px;
+        }
+        .search {
+          margin-top: 16px;
+        }
+        .search .cta {
+          padding: 12px;
+        }
+        .hero small {
+          font-size: 12px;
+        }
+        #stats {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        #stats button {
+          padding: 12px 14px;
+          font-size: 13px;
+        }
+        #stats b {
+          font-size: 24px;
+        }
+        #stats button:first-child {
+          grid-column: span 2;
+          display: flex;
+          align-items: center;
+          gap: 10px;
+        }
+        .bottom {
+          grid-template-columns: 1fr;
+        }
+        #states {
+          grid-template-columns: 1fr 1fr;
+          gap: 9px;
+        }
+        .state {
+          padding: 13px;
+          align-items: start;
+          flex-direction: column;
+          position: relative;
+          gap: 9px;
+        }
+        .arrow {
+          position: absolute;
+          right: 12px;
+          top: 10px;
+        }
+        .state img {
+          width: 38px;
+          height: 27px;
+        }
+        .box {
+          padding: 20px;
+        }
+        .row {
+          margin: 29px 0 16px;
+        }
+        h2 {
+          font-size: 23px;
+        }
+        .row button {
+          padding: 9px;
+        }
+        .hero:before {
+          background-position: top right;
+        }
+      }
 
-    async function loadRadar() {
-      const response = await fetch('./dados/cbms_brasil.json');
-      if (!response.ok) throw new Error('Falha ao carregar o radar');
-      const states = await response.json();
-      destacarKit(states);
-      for (const section of sections) {
-        const group = section.dataset.group;
-        const entries = states.filter((state) => state.grupo === group);
-        const counter = document.querySelector(`[data-count="${group}"]`);
-        if (counter) counter.textContent = entries.length;
-        indexedCards.push(...entries.map((state) => mountCard(state, section)));
+      header {
+        padding: 12px 0;
       }
-      document.querySelector('[data-count="total"]').textContent = states.length;
-      for (const button of document.querySelectorAll('.metric')) {
-        button.disabled = false;
-        button.onclick = () => {
-          search.value = '';
-          chips[0].click();
-          const group = button.querySelector('strong').dataset.count;
-          const target = group === 'total' ? results : document.querySelector(`[data-group="${group}"]`);
-          target.tabIndex = -1;
-          target.focus({preventScroll:true});
-          target.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
-        };
+      header strong {
+        gap: 8px;
       }
-      search.disabled = false;
-      search.addEventListener('input', applyFilters);
-      for (const chip of chips) {
-        chip.disabled = false;
-        chip.addEventListener('click', () => {
-          region = chip.dataset.region;
-          for (const other of chips) other.setAttribute('aria-pressed', String(other === chip));
-          applyFilters();
+      header strong img {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        object-fit: cover;
+        transform: scale(1.52);
+        filter: brightness(1.65);
+        mix-blend-mode: screen;
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        padding-bottom: 38px;
+      }
+      #kits,
+      #alertas,
+      aside {
+        margin-top: 32px;
+      }
+      aside {
+        padding: 20px;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: #101a2c;
+        align-self: start;
+      }
+      aside h2 {
+        font-size: 19px;
+        letter-spacing: -0.55px;
+        margin-bottom: 6px;
+      }
+      aside a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 14px;
+        line-height: 1.4;
+        padding: 15px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      aside a:hover {
+        color: var(--gold);
+        text-decoration: underline;
+      }
+      aside .more {
+        color: var(--gold);
+        font-weight: bold;
+        border: none;
+        padding-bottom: 0;
+      }
+      .state {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-content: start;
+        gap: 10px;
+        padding: 16px;
+        font-size: 15px;
+        line-height: 1.35;
+      }
+      .state img {
+        object-fit: contain;
+        border-radius: 0;
+        width: 40px;
+        height: 29px;
+      }
+      .state span {
+        color: #fbc64e;
+      }
+      .info {
+        grid-column: 1/-1;
+        border-top: 1px solid var(--line);
+        padding-top: 4px;
+        color: #e1e8f4;
+        font-size: 14px;
+      }
+      .info span {
+        color: #aebfd8;
+        font-size: 12px;
+        margin: 7px 0 2px;
+      }
+      :focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 3px;
+      }
+      @media (min-width: 1280px) {
+        main,
+        header,
+        footer {
+          width: min(1512px, 95%);
+        }
+        main {
+          grid-template-columns: 220px minmax(0, 1fr) 240px;
+          column-gap: clamp(20px, 2vw, 34px);
+        }
+        main > * {
+          grid-column: 2;
+        }
+        aside {
+          position: sticky;
+          top: 20px;
+          grid-row: 1/6;
+          max-height: calc(100vh - 40px);
+          overflow: auto;
+          padding: 17px;
+        }
+        #blog {
+          grid-column: 1;
+        }
+        #shop {
+          grid-column: 3;
+        }
+        #states {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        #stats button {
+          padding: 16px 12px;
+          font-size: 13px;
+        }
+        .hero {
+          padding: 38px 0 32px;
+        }
+        .hero img {
+          right: 0;
+          height: 112%;
+        }
+        .hero p,
+        .search {
+          max-width: 56%;
+        }
+        h1 {
+          font-size: clamp(48px, 4.3vw, 66px);
+        }
+      }
+      @media (max-width: 760px) {
+        .state {
+          grid-template-columns: 1fr;
+          gap: 8px;
+          padding: 12px;
+          overflow-wrap: anywhere;
+        }
+        .state img {
+          width: 42px;
+          height: 30px;
+        }
+        .info {
+          font-size: 13px;
+        }
+        .state span {
+          font-size: 12px;
+        }
+        .row {
+          gap: 6px;
+        }
+        .row button {
+          white-space: nowrap;
+        }
+        header {
+          gap: 6px;
+        }
+        header strong img {
+          width: 35px;
+          height: 35px;
+        }
+      }
+
+      #shop {
+        display: grid;
+        gap: 14px;
+      }
+      #shop h2 {
+        margin: 0;
+      }
+      #shop a {
+        padding: 10px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--panel);
+        gap: 10px;
+        font-size: 13px;
+      }
+      #shop a:hover {
+        border-color: var(--gold);
+        text-decoration: none;
+      }
+      #shop img {
+        width: 56px;
+        height: 56px;
+        object-fit: contain;
+        background: white;
+        border-radius: 7px;
+        flex: none;
+      }
+      #shop b {
+        display: block;
+        color: var(--gold);
+        margin-top: 7px;
+        font-size: 12px;
+      }
+      #shop .more {
+        background: var(--gold);
+        color: #101a2c;
+        justify-content: center;
+        text-align: center;
+        padding: 12px 4px;
+      }
+      #shop .more:hover {
+        background: #ffd578;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        padding-top: 20px;
+      }
+      footer a {
+        display: inline-block;
+        margin: 0 16px 12px 0;
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong>
+        <img src="./img/mascote_oficial.png" alt="" />
+        NorteiaLab
+      </strong>
+      <nav>
+        <a href="#portais">Portais estaduais</a>
+        <a href="#kits">Kits</a>
+        <a href="#alertas">Alertas</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <img
+          src="./img/mascote_oficial.png"
+          alt="Mascote oficial do NorteiaLab"
+        />
+        <small>Concursos de bombeiro militar</small>
+        <h1>
+          Seu preparo
+          <br />
+          começa aqui.
+        </h1>
+        <p>
+          Encontre o edital do seu estado, monte seu cronograma e treine para a
+          prova e o TAF.
+        </p>
+        <form id="find" class="search">
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#fbbf24"
+            stroke-width="2"
+          >
+            <circle cx="10" cy="10" r="7" />
+            <path d="M15 15L22 22" />
+          </svg>
+          <input
+            type="search"
+            id="query"
+            aria-label="Buscar por UF ou estado"
+            placeholder="UF ou nome do estado"
+          />
+          <button class="cta">Buscar</button>
+        </form>
+      </section>
+      <div id="stats" aria-label="Filtrar por etapa"></div>
+      <section id="portais">
+        <div class="row">
+          <h2 id="count" aria-live="polite"></h2>
+          <button id="clear">Ver todos</button>
+        </div>
+        <div id="states"></div>
+      </section>
+
+      <section class="box" id="kits">
+        <small>Material em PDF</small>
+        <h2>
+          Kits de preparação
+          <span id="price"></span>
+        </h2>
+        <p>Leve o estudo para o papel e revise mesmo sem internet.</p>
+        <ul>
+          <li>6 simulados com gabarito comentado</li>
+          <li>Edital verticalizado e mapas mentais</li>
+          <li>Redações modelo</li>
+        </ul>
+
+        <label>
+          Estado do concurso
+          <select id="kit"></select>
+        </label>
+        <a class="cta" id="product" href="./kits/">
+          Ver o kit para o meu estado
+        </a>
+      </section>
+      <aside id="blog">
+        <h2>📰 Últimas do Blog</h2>
+        <a href="./guias/lei-15598-idade-35-anos-bombeiro-militar.html">
+          Lei dos 35 anos para ingresso no Corpo de Bombeiros
+        </a>
+        <a href="./guias/altura-idade-cbm.html">
+          Altura, idade, CNH e escolaridade nos CBMs
+        </a>
+        <a href="./guias/investigacao-social-cbm.html">
+          Investigação Social no Corpo de Bombeiros: O Que Reprova de Verdade?
+        </a>
+        <a href="./guias/como-passar-no-taf.html">
+          Como Passar no TAF de Bombeiro Militar Sem Reprovar nos Detalhes
+        </a>
+        <a href="./guias/notas-de-corte-cbm.html">
+          Notas de Corte nos Concursos de Bombeiros: Quanto Preciso Acertar?
+        </a>
+        <a class="more" href="./guias/">Ver todos os 23 guias →</a>
+      </aside>
+
+      <aside id="shop">
+        <h2>🎒 Destaques do Enxoval &amp; TAF</h2>
+        <a
+          class="more"
+          rel="sponsored noopener"
+          target="_blank"
+          href="https://www.amazon.com.br/shop/tudoprolarofi"
+        >
+          Ver Loja Amazon completa →
+        </a>
+      </aside>
+      <section id="alertas"></section>
+    </main>
+    <footer>
+      <a href="./guias/">Guias e artigos</a>
+      <a href="./sobre.html">Sobre</a>
+      <a href="./politica-de-privacidade.html">Política de Privacidade</a>
+      <a href="./termos-de-uso.html">Termos de Uso</a>
+      <p>
+        NorteiaLab · Portal independente. Confirme as informações no edital da
+        corporação.
+      </p>
+      <p>
+        Podemos receber comissão por compras feitas pelos links de afiliados.
+        Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas.
+      </p>
+    </footer>
+    <script src="./avisos-edital.js?v=3"></script>
+    <script>
+      montarAlerta("alertas");
+      const region = document.querySelector("#alertas select");
+      async function readData(path) {
+        const response = await fetch(path);
+        if (!response.ok) throw new Error(path);
+        return response.json();
+      }
+      readData("./enxoval_afiliados.json")
+        .then(({ destaques_lateral }) => {
+          const more = document.querySelector("#shop .more");
+          for (const item of destaques_lateral.slice(0, 3)) {
+            if (!item.url_amazon && !item.url_ml) continue;
+            const link = document.createElement("a");
+            link.href = item.url_amazon || item.url_ml;
+            link.rel = "sponsored noopener";
+            link.target = "_blank";
+            const img = new Image();
+            img.alt = "";
+            img.src = item.img;
+            const name = document.createElement("span");
+            name.textContent = item.nome;
+            const action = document.createElement("b");
+            action.textContent = item.url_amazon
+              ? "Ver na Amazon →"
+              : "Ver no Mercado Livre →";
+            name.append(action);
+            link.append(img, name);
+            more.before(link);
+          }
+        })
+        .catch(
+          () =>
+            (document.querySelector("#shop h2").textContent = "Loja Amazon"),
+        );
+      const groups = {
+        "": "Todos os portais",
+        edital_publicado: "Edital publicado",
+        autorizado_comissao: "Autorizado ou em comissão",
+        prova_feita_taf: "Pós-prova e TAF",
+        previsto_sem_edital: "Previsão de concurso",
+      };
+      const $ = (id) => document.getElementById(id),
+        norm = (s) =>
+          s
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .trim()
+            .toLowerCase();
+
+      let kits = {};
+      function selectKit() {
+        const kit = kits[$("kit").value];
+        $("price").textContent = kit?.preco_kit ? `· ${$("kit").value} · ${kit.preco_kit}` : "";
+      }
+      readData("./dados/kiwify_links.json")
+        .then((data) => {
+          kits = data;
+          selectKit();
+        })
+        .catch(() => selectKit());
+      readData("./dados/cbms_brasil.json")
+        .then((data) => {
+          let group = "";
+          for (const x of [...data].sort((a, b) =>
+            a.estado.localeCompare(b.estado, "pt-BR"),
+          )) {
+            $("kit").add(new Option(x.estado + " · " + x.uf, x.uf));
+          }
+          $("kit").onchange = selectKit;
+          selectKit();
+          function show() {
+            const q = norm($("query").value);
+            const list = data.filter(
+              (x) =>
+                (!group || group === x.grupo) &&
+                (!q ||
+                  (q.length === 2
+                    ? x.uf.toLowerCase() === q
+                    : norm(x.estado) === q)),
+            );
+            $("count").textContent =
+              list.length === 0
+                ? "Nenhum estado encontrado"
+                : list.length === 1
+                  ? "1 portal encontrado"
+                  : list.length + " portais estaduais";
+            $("states").innerHTML = list
+              .map(
+                (x) =>
+                  `<a class="state" data-uf="${x.uf}" href="${x.uf === "PE" ? "https://norteialab.github.io/simulado-cbm-pe-2027/" : "./cbm/?uf=" + x.uf}"><img alt="Bandeira de ${x.uf}" src="./cbm/bandeira-${x.uf.toLowerCase()}.svg"><div><b>${x.estado} · ${x.uf}</b><span>${x.status_curto}</span></div><div class="arrow" style="flex:none">↗</div><div class="info"><span>Banca de referência</span>${x.banca || "Não informada"}<span>${x.vagas ? "Vagas" : "Resumo"}</span>${x.vagas || x.resumo}</div></a>`,
+              )
+              .join("");
+            if (list.length === 1) {
+              $("kit").value = region.value = list[0].uf;
+              selectKit();
+            }
+            for (const b of $("stats").children)
+              b.setAttribute("aria-pressed", b.value === group);
+          }
+          function filter(g) {
+            group = g;
+            $("query").value = "";
+            show();
+            $("portais").scrollIntoView();
+          }
+          for (const [key, label] of Object.entries(groups)) {
+            const btn = document.createElement("button");
+            btn.value = key;
+            btn.innerHTML =
+              "<b>" +
+              data.filter((x) => !key || x.grupo === key).length +
+              "</b>" +
+              label;
+            btn.onclick = () => filter(key);
+            $("stats").append(btn);
+          }
+          $("clear").onclick = () => filter("");
+          $("query").oninput = () => {
+            group = "";
+            show();
+          };
+          $("find").onsubmit = (e) => {
+            e.preventDefault();
+            show();
+            $("portais").scrollIntoView();
+          };
+
+          show();
+        })
+        .catch(() => {
+          $("count").textContent =
+            "Não foi possível carregar os portais. Recarregue a página.";
         });
-      }
-      applyFilters();
-      tick();
-      setInterval(tick, 1000);
-    }
-
-    loadRadar().catch(() => {
-      results.textContent = 'O radar está indisponível. Recarregue a página para tentar novamente.';
-    });
-
-    function createEl(tag, className, text) {
-      const node = document.createElement(tag);
-      if (className) node.className = className;
-      if (text !== undefined) node.textContent = text;
-      return node;
-    }
-
-    function vitrineMerchants(item, affiliateConfig) {
-      const query = encodeURIComponent(item.busca_eco ?? item.busca ?? item.nome);
-      const amazonTag = affiliateConfig.amazon_tag;
-      const amazonSearch = `https://www.amazon.com.br/s?k=${query}${amazonTag ? `&tag=${encodeURIComponent(amazonTag)}` : ''}`;
-      const shopeeSearch = `https://shopee.com.br/search?keyword=${query}`;
-      const shopeeId = affiliateConfig.shopee_aff_id;
-      const shopee = shopeeId
-        ? `https://shope.ee/an_redir?origin_link=${encodeURIComponent(shopeeSearch)}&affiliate_id=${encodeURIComponent(shopeeId)}&sub_id=norteialab`
-        : shopeeSearch;
-      const linkSet = [
-        ['Mercado Livre', item.url_ml_eco || item.url_ml],
-        ['Amazon', item.url_amazon || amazonSearch],
-        ['Shopee', item.url_shopee || shopee]
-      ];
-      const container = createEl('div', 'merchants');
-      for (const [name, url] of linkSet) {
-        const destination = URL.canParse(url) ? new URL(url) : null;
-        if (destination?.protocol !== 'https:') {
-          const unavailable = createEl('span', 'merchant', name);
-          unavailable.setAttribute('aria-disabled', 'true');
-          unavailable.append(createEl('small', '', 'Sem link'));
-          container.append(unavailable);
-          continue;
-        }
-        const link = createEl('a', 'merchant', name);
-        const isSearch = destination.hostname.startsWith('lista.mercadolivre.')
-          || (destination.pathname === '/s' && destination.searchParams.has('k'))
-          || destination.pathname === '/search'
-          || destination.searchParams.get('origin_link')?.startsWith('https://shopee.com.br/search?');
-        const isShowcase = destination.hostname === 'meli.la' || destination.pathname.startsWith('/social/');
-        const linkType = isShowcase ? 'Vitrine' : isSearch ? 'Busca' : '';
-        if (linkType) link.append(createEl('small', '', linkType));
-        link.href = url;
-        link.target = '_blank';
-        link.rel = 'sponsored noopener noreferrer';
-        Object.assign(link.dataset, { event: 'clique_afiliado', uf: 'BR', destination: name, item: item.id, tier: 'vitrine' });
-        link.setAttribute('aria-label', `${name}${linkType ? ` (${linkType.toLowerCase()})` : ''} — ${item.nome}`);
-        container.append(link);
-      }
-      return container;
-    }
-
-    async function loadVitrine() {
-      const response = await fetch('./enxoval_afiliados.json');
-      if (!response.ok) return;
-      const catalog = await response.json();
-      const vitrine = document.querySelector('#vitrine');
-      const filtros = document.querySelector('#vitrine-filtros');
-      const grid = document.querySelector('#vitrine-grid');
-      const verTodos = document.querySelector('#vitrine-ver-todos');
-      const groups = [
-        { id: 'destaques', label: 'Destaques', itens: catalog.destaques_lateral ?? [] },
-        ...(catalog.categorias ?? []).map((cat, idx) => ({
-          id: `cat_${idx}`,
-          label: cat.nome.replace(/^\d+\.\s*/, '').split('(')[0].trim(),
-          itens: cat.itens ?? []
-        }))
-      ].filter((g) => g.itens.length > 0);
-
-      const orderedItems = groups.flatMap((group) => group.itens);
-      const byId = new Map(orderedItems.map((item) => [item.id, item]));
-      const featuredIds = [
-        'enx_tenis', 'enx_oculos', 'enx_relogio', 'enx_barra',
-        'enx_coturno', 'enx_mochila', 'enx_lanterna', 'enx_cadeado'
-      ];
-      const allItems = [...new Set([...featuredIds, ...byId.keys()])]
-        .map((id) => byId.get(id)).filter(Boolean);
-      const preview = { id: 'inicio', label: 'Seleção inicial', itens: allItems.slice(0, 8) };
-      groups.unshift(preview);
-      groups.push({ id: 'todos', itens: allItems });
-      verTodos.textContent = `Ver todos os ${allItems.length} itens do Enxoval`;
-
-      function renderGroup(id) {
-        for (const btn of filtros.querySelectorAll('button')) {
-          btn.setAttribute('aria-pressed', String(btn.dataset.cat === id));
-        }
-        const group = groups.find((g) => g.id === id);
-        verTodos.hidden = group.itens.length === allItems.length;
-        grid.replaceChildren();
-        for (const item of group.itens) {
-          const card = createEl('article', 'product panel-box');
-          const img = createEl('img');
-          img.alt = item.nome;
-          img.loading = 'lazy';
-          img.decoding = 'async';
-          img.addEventListener('error', () => {
-            img.replaceWith(createEl('p', 'vitrine-image-fallback muted', 'Imagem indisponível'));
-          }, { once: true });
-          img.src = item.img;
-          card.append(img, createEl('h3', '', item.nome), createEl('p', 'muted', item.motivo_vitrine ?? item.obs));
-          if (item.verificar_modelo) {
-            const note = createEl('p', '', '*verificar modelo específico do edital');
-            note.style.cssText = 'font-size:0.78rem;color:#fcd34d;font-style:italic;margin:2px 0 6px';
-            card.append(note);
-          }
-          card.append(vitrineMerchants(item, catalog.afiliados_config ?? {}));
-          if (item.o_que_observar?.length) {
-            const details = createEl('details', 'buy-guide');
-            const list = createEl('ul');
-            list.append(...item.o_que_observar.map((pt) => createEl('li', '', pt)));
-            details.append(createEl('summary', '', 'O que observar ao comprar?'), list);
-            card.append(details);
-          }
-          grid.append(card);
-        }
-      }
-
-      for (const group of groups.filter((group) => group.id !== 'todos')) {
-        const btn = createEl('button', 'chip', `${group.label} (${group.itens.length})`);
-        btn.type = 'button';
-        btn.dataset.cat = group.id;
-        btn.addEventListener('click', () => renderGroup(group.id));
-        filtros.append(btn);
-      }
-      verTodos.addEventListener('click', () => {
-        const fromPreview = filtros.querySelector('[aria-pressed="true"]')?.dataset.cat === preview.id;
-        renderGroup('todos');
-        const card = grid.children[fromPreview ? preview.itens.length : 0];
-        card.tabIndex = -1;
-        card.focus();
-      });
-      renderGroup(preview.id);
-      vitrine.hidden = false;
-    }
-
-    loadVitrine().catch(() => {});
-
-    montarAlerta('topOptin');
-  </script>
-</body>
+    </script>
+  </body>
 </html>
