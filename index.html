@@ -581,6 +581,58 @@
         color: var(--gold);
         font-weight: bold;
       }
+      #historico { margin-top: 44px; }
+      #historico a { color: var(--gold); text-decoration: underline; }
+      #historico small { display: block; margin-top: 10px; color: #cbd5e1; }
+      .historico-scroll {
+        margin-top: 16px;
+        max-height: 360px;
+        overflow: auto;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+      }
+      #historico table {
+        width: 100%;
+        border-spacing: 0;
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+      }
+      #historico :is(th, td) {
+        padding: 10px;
+        border-bottom: 1px solid var(--line);
+      }
+      #historico tbody th { white-space: nowrap; }
+      #historico h2 { text-wrap: balance; }
+      #historico thead th {
+        position: sticky;
+        top: 0;
+        background: var(--panel);
+      }
+      #historico tbody tr:hover { background: var(--panel); }
+      #historico strong {
+        display: inline-block;
+        padding: 3px 8px;
+        border-radius: 8px;
+        background: #19304b;
+        color: #bae6fd;
+        font-size: 13px;
+      }
+      #historico .intervalo { color: #fcd34d; background: #372914; }
+      @media (max-width: 600px) {
+        #historico thead { position: absolute; clip-path: inset(50%); width: 1px; overflow: hidden; }
+        #historico tbody tr {
+          display: grid;
+          grid-template-columns: 46px 1fr;
+          padding: 10px 0;
+          border-bottom: 1px solid var(--line);
+        }
+        #historico tbody th { grid-row: 1 / span 3; }
+        #historico :is(th, td) { border: 0; padding: 3px 10px; }
+        #historico td:nth-child(2)::before { content: "Edital no acervo · "; color: #94a3b8; }
+        #historico td:nth-child(3)::before { content: "Status · "; color: #94a3b8; }
+      }
       @media (min-width: 1280px) {
         main {
           display: grid;
@@ -593,7 +645,7 @@
           min-width: 0;
         }
         aside {
-          grid-row: 1 / span 4;
+          grid-row: 1 / span 5;
           margin-top: 0;
           gap: 8px;
           min-width: 0;
@@ -780,6 +832,28 @@
         <div id="states"></div>
       </section>
 
+      <section id="historico">
+        <h2 id="titulo-historico">Histórico de Concursos &amp; Periodicidade (27 Estados)</h2>
+        <div class="historico-scroll" tabindex="0" role="region" aria-labelledby="titulo-historico">
+          <table aria-labelledby="titulo-historico">
+            <thead>
+              <tr>
+                <th scope="col">UF</th>
+                <th scope="col">Último edital localizado no acervo</th>
+                <th scope="col">Status atual</th>
+                <th scope="col">Cenário de periodicidade</th>
+              </tr>
+            </thead>
+            <tbody id="historico-ufs">
+              <tr><td colspan="4">Carregando histórico…</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <small>Novos concursos dependem de decisão orçamentária estadual ou distrital.
+          <a href="./guias/editais-e-provas-anteriores-bombeiro-militar.html#historico">Guia completo</a>
+        </small>
+      </section>
+
       <section class="box" id="kits">
         <div>
           <small>Material em PDF</small>
@@ -912,7 +986,67 @@
           selectKit();
         })
         .catch(() => selectKit());
-      readData("./dados/cbms_brasil.json")
+      function portalUrl(state) {
+        return state.url_externa || "./cbm/?uf=" + state.uf;
+      }
+
+      function latestNotice(records) {
+        const notices = [];
+        for (const record of Object.values(records || {})) {
+          const title = record.edital?.titulo?.split("·")[0].trim();
+          if (!title) continue;
+          // Alguns editais usam ano abreviado, como DP 4/321/26.
+          const fullYear = title.match(/\b(?:19|20)\d{2}\b/)?.[0];
+          const shortYear = title.match(/\/(\d{2})$/)?.[1];
+          const year = fullYear || (shortYear && "20" + shortYear);
+          if (year) notices.push({ title, year: Number(year) });
+        }
+        if (!notices.length) return { label: "Sem edital datado" };
+        const year = Math.max(...notices.map((item) => item.year));
+        const titles = notices.filter((item) => item.year === year).map((item) => item.title);
+        return { year, label: [...new Set(titles)].join(" e ") };
+      }
+
+      const radar = readData("./dados/cbms_brasil.json");
+      Promise.all([radar, readData("./dados/documentos_cbm.json")])
+        .then(([states, documents]) => {
+          const rows = document.createDocumentFragment();
+          const currentYear = new Date().getFullYear();
+          for (const state of [...states].sort((a, b) => a.uf.localeCompare(b.uf))) {
+            const { year, label } = latestNotice(documents[state.uf]);
+            const row = document.createElement("tr");
+            const header = document.createElement("th");
+            header.scope = "row";
+            const link = document.createElement("a");
+            link.href = portalUrl(state);
+            link.textContent = state.uf;
+            link.title = state.estado;
+            header.append(link);
+            row.append(header);
+            row.insertCell().textContent = label;
+            row.insertCell().textContent = state.status_curto;
+            const badge = document.createElement("strong");
+            const elapsed = currentYear - year;
+            if (state.grupo === "previsto_sem_edital" && Number.isFinite(year) && elapsed > 0) {
+              badge.className = "intervalo";
+              badge.textContent = elapsed + (elapsed === 1 ? " ano" : " anos") + " desde " + year;
+            } else {
+              badge.textContent = {
+                edital_publicado: "Edital publicado",
+                autorizado_comissao: "Em preparação",
+                prova_feita_taf: "Pós-prova",
+              }[state.grupo] || "Sem ciclo definido";
+            }
+            row.insertCell().append(badge);
+            rows.append(row);
+          }
+          $("historico-ufs").replaceChildren(rows);
+        })
+        .catch(() => {
+          $("historico-ufs").querySelector("td").textContent = "Histórico indisponível. Consulte o guia completo.";
+        });
+
+      radar
         .then((data) => {
           let group = "";
           for (const x of [...data].sort((a, b) =>
@@ -941,7 +1075,7 @@
             $("states").innerHTML = list
               .map(
                 (x) =>
-                  `<a class="state" data-uf="${x.uf}" href="${x.uf === "PE" ? "https://norteialab.github.io/simulado-cbm-pe-2027/" : "./cbm/?uf=" + x.uf}"><img alt="Bandeira de ${x.uf}" src="./cbm/bandeira-${x.uf.toLowerCase()}.svg"><div><b>${x.estado} · ${x.uf}</b><span>${x.status_curto}</span></div><div class="arrow" style="flex:none">↗</div><div class="info"><span>Banca de referência</span>${x.banca || "Não informada"}<span>${x.vagas ? "Vagas" : "Resumo"}</span>${x.vagas || x.resumo}</div></a>`,
+                  `<a class="state" data-uf="${x.uf}" href="${portalUrl(x)}"><img alt="Bandeira de ${x.uf}" src="./cbm/bandeira-${x.uf.toLowerCase()}.svg"><div><b>${x.estado} · ${x.uf}</b><span>${x.status_curto}</span></div><div class="arrow" style="flex:none">↗</div><div class="info"><span>Banca de referência</span>${x.banca || "Não informada"}<span>${x.vagas ? "Vagas" : "Resumo"}</span>${x.vagas || x.resumo}</div></a>`,
               )
               .join("");
             if (list.length === 1) {
