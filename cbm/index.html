@@ -22,6 +22,29 @@
   <meta name="google-adsense-account" content="ca-pub-6024278761320561">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6024278761320561" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="../alertas.css">
+  <style>
+    .kit-sc { align-items: start; gap: 20px; }
+    @media (min-width: 960px) {
+      .kit-sc { grid-template-columns: minmax(0, 1fr) minmax(210px, 27%); }
+    }
+    @media (max-width: 959px) {
+      .kit-sc { grid-template-columns: 1fr; }
+    }
+    .kit-sc .card { margin: 0; padding: clamp(18px, 2vw, 30px); background: #0b1220; }
+    .kit-sc article { border-color: #854d0e; border-top: 4px solid var(--gold); }
+    .kit-sc h3 { font-size: clamp(1.45rem, 2vw, 2rem); line-height: 1.2; margin: 12px 0 8px; }
+    .kit-sc p, .kit-sc ul { color: #cbd5e1; font-size: .94rem; }
+    .kit-sc ul { list-style: none; display: grid; gap: 8px; padding: 18px 0; margin: 18px 0; border-block: 1px solid #293549; }
+    .kit-sc li { display: flex; gap: 10px; }
+    .kit-sc li::before { content: "✓"; color: var(--gold); font-weight: 900; }
+    .kit-price { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 14px; }
+    .kit-price strong { font-size: 2rem; color: var(--gold); line-height: 1.2; }
+    .kit-sc .btn { width: 100%; min-height: 54px; font-size: 1rem; text-align: center; }
+    .kit-catalog { display: grid; gap: 14px; color: white; text-decoration: none; font-size: 1.1rem; line-height: 1.35; }
+    .kit-catalog svg, .kit-catalog span { color: var(--gold); }
+    .kit-catalog span { font-size: .86rem; font-weight: 700; }
+    .kit-catalog:hover, .kit-catalog:focus-visible { border-color: var(--gold); }
+  </style>
 </head>
 <body>
   <!-- MOBILE TOPBAR -->
@@ -234,6 +257,7 @@
         </div>
         <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
           <button class="btn btn-primary btn-sm" id="btnGerarCron" type="button">⚡ Gerar Cronograma Agora</button>
+          <button class="btn btn-outline btn-sm" id="btnCopyCronTxt" type="button">📋 Copiar cronograma (TXT)</button>
           <button class="btn btn-gold btn-sm" id="btnExportCronTxt" type="button">📥 Baixar Cronograma (.txt)</button>
           <button class="btn btn-outline btn-sm" id="btnPrintCron" type="button">🖨️ Imprimir / Salvar PDF</button>
           <button class="btn btn-green btn-sm" id="btnShareCronWa" type="button">📤 Compartilhar no WhatsApp</button>
@@ -1077,32 +1101,23 @@
       document.getElementById('btnGerarCron').onclick = () => renderCronograma(disciplinas);
       document.getElementById('btnPrintCron').onclick = () => window.print();
       document.getElementById('btnExportCronTxt').onclick = download;
-      document.getElementById('btnShareCronWa').onclick = async () => {
-        if (encodeURIComponent(currentCronText).length <= 1800) {
-          shareWhatsApp(currentCronText);
-          return;
-        }
-        const file = new File([currentCronText], filename, { type: 'text/plain' });
-        const files = [file];
-        if (navigator.canShare?.({ files })) {
-          try {
-            await navigator.share({ files, title: 'Cronograma Científico NorteiaLab' });
-            return;
-          } catch (error) {
-            if (error.name === 'AbortError') return;
-          }
-        }
-        download();
-        const instructions = `Anexe ao WhatsApp o arquivo baixado (${filename}) para enviar o cronograma completo.`;
+      document.getElementById('btnCopyCronTxt').onclick = async () => {
         const status = document.getElementById('cronCompartilhamento');
-        status.replaceChildren(instructions + ' ');
-        const link = el('a', '', 'Abrir WhatsApp');
-        link.href = 'https://wa.me/?text=' + encodeURIComponent(
-          `Cronograma NorteiaLab — ${currentState.sigla} (${getCargoConfig().nome}). ${coverage}.`
-        );
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-        status.append(link);
+        try {
+          await navigator.clipboard.writeText(currentCronText);
+          status.textContent = 'Cronograma completo copiado.';
+        } catch {
+          status.textContent = 'O navegador bloqueou a cópia. Você pode baixar o TXT pelo botão acima.';
+        }
+      };
+      document.getElementById('btnShareCronWa').onclick = () => {
+        const link = `https://norteialab.github.io/cbm/?uf=${currentState.uf}&cargo=${currentCargo}&view=cronograma`;
+        shareWhatsApp([
+          `*Cronograma CBM-${currentState.uf} · ${cargoLabels[currentCargo]}*`,
+          `Início em ${startDate.toLocaleDateString('pt-BR')} · ${horas}h/dia · ${diasSem} dias por semana`,
+          `${day} dias de estudo · ${day * horas}h no total`,
+          `Monte o seu no NorteiaLab: ${link}`
+        ].join('\n'));
       };
     }
 
@@ -2031,8 +2046,9 @@
 
     function getKitAtivo() {
       const mat = kiwifyData?.[currentState.uf];
-      const url = currentCargo === 'oficial' && mat?.url_kit_cfo?.trim();
-      if (!url) return mat;
+      if (currentCargo !== 'oficial') return mat?.url_kit?.trim() ? mat : null;
+      const url = mat?.url_kit_cfo?.trim();
+      if (!url) return null;
       return {
         ...mat,
         cfo: true,
@@ -2049,19 +2065,66 @@
         : 'Treinar com o Kit · R$ 47';
     }
 
+    function renderKitSC(grid, mat) {
+      const cargo = mat.cfo ? 'Oficial (CFO)' : 'Praça (Soldado)';
+      const card = el('article', 'card');
+      card.innerHTML = `
+        <span class="pill pill-gold">CBM-SC · PDF PARA IMPRESSÃO</span>
+        <h3>Kit Completo · ${cargo}</h3>
+        <p>Treine no tempo da prova, descubra onde perde pontos e use os comentários de cada questão para decidir o que revisar na próxima semana.</p>
+        <ul>
+          <li>6 simulados progressivos nos níveis fácil, médio e difícil</li>
+          <li>Gabarito comentado item a item</li>
+          <li>6 cartões-resposta preenchíveis</li>
+          <li>Folha de desempenho para acompanhar sua evolução</li>
+          <li>Raio-X oficial da banca</li>
+          <li>9 mapas mentais coloridos</li>
+          <li>27 mnemônicos para memorizar conceitos</li>
+          <li>Plano semanal de estudos</li>
+          <li>Guia de redação</li>
+        </ul>
+        <div class="kit-price">
+          <strong>${mat.preco_kit}</strong>
+          <span class="pill pill-gold">✓ Garantia de 7 dias</span>
+        </div>
+        <a class="btn btn-primary" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer"
+           data-destination="kiwify" data-event="clique_kiwify" data-uf="SC">Comprar Kit ${mat.cfo ? 'Oficial' : 'Praça'} na Kiwify ↗</a>
+      `;
+      const catalog = el('a', 'card kit-catalog');
+      catalog.href = '../kits/';
+      catalog.innerHTML = `
+        <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        </svg>
+        <strong>Ver Kits de todos os 27 estados</strong>
+        <span>Abrir catálogo →</span>
+      `;
+      grid.classList.add('kit-sc');
+      grid.append(card, catalog);
+    }
+
     function renderKit() {
       const mat = getKitAtivo();
       const grid = document.getElementById('kitGrid');
       const navCta = document.getElementById('navCtaKit');
       grid.replaceChildren();
       document.getElementById('kitTitulo').textContent = `Materiais de preparação — ${currentState.sigla}`;
+      const desafio = document.querySelector('#sc-quiz a');
+      if (desafio) {
+        if (mat) atualizarLinkDesafio(desafio, mat);
+        else desafio.remove();
+      }
+      navCta.style.display = mat ? '' : 'none';
       if (!mat) {
-        navCta.style.display = 'none';
-        grid.textContent = 'Não foi possível carregar os materiais. Recarregue a página.';
+        grid.textContent = `Kit de ${cargoLabels[currentCargo]} indisponível para este estado.`;
         return;
       }
-      const desafio = document.querySelector('#sc-quiz a');
-      if (desafio) atualizarLinkDesafio(desafio, mat);
+      if (currentState.uf === 'SC') {
+        navCta.textContent = `📘 Kit ${mat.cfo ? 'Oficial' : 'Praça'} · ${mat.preco_kit}`;
+        renderKitSC(grid, mat);
+        return;
+      }
       navCta.textContent = `📘 ${mat.cfo ? 'Kit CFO' : 'Kit 6 Simulados'} (${mat.preco_kit})`;
 
       const c1 = el('div', 'card');
