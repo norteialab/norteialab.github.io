@@ -117,8 +117,8 @@
     <article>
       <header><img alt=""><div><small></small><h2></h2></div></header>
       <p></p>
-      <a class="kit praca">Kit Praça · 6 simulados</a>
-      <a class="kit oficial">Kit Oficial (CFO) · R$ 47</a>
+      <a class="kit praca">Kit Praça · 6 simulados · R$ 47</a>
+      <a class="kit oficial">Kit Oficial (CFO) · 6 simulados · R$ 47</a>
       <a class="portal"></a>
     </article>
   </template>
@@ -149,8 +149,8 @@
         img.alt = `Bandeira · ${estado}`;
         card.querySelector('small').textContent = sigla;
         card.querySelector('h2').textContent = estado;
-        const referencia = banca || portais[uf]?.provas_anteriores?.[0]?.banca || 'A confirmar';
-        card.querySelector('p').textContent = 'Banca de referência · ' + referencia;
+        const referencia = banca || 'A confirmar no edital';
+        card.querySelector('p').textContent = 'Banca · ' + referencia;
         card.querySelector('.praca').href = kits[uf].url_kit;
         card.querySelector('.oficial').href = kits[uf].url_kit_cfo;
         const portal = card.querySelector('.portal');
