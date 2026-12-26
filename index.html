@@ -575,13 +575,14 @@
         font-size: 18px;
         white-space: nowrap;
       }
-      .checkin {
-        display: inline-block;
-        margin-top: 16px;
+      #historico { margin-top: 14px; }
+      #historico summary {
+        cursor: pointer;
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
         color: var(--gold);
-        font-weight: bold;
       }
-      #historico { margin-top: 44px; }
       #historico a { color: var(--gold); text-decoration: underline; }
       #historico small { display: block; margin-top: 10px; color: #cbd5e1; }
       .historico-scroll {
@@ -604,7 +605,7 @@
         border-bottom: 1px solid var(--line);
       }
       #historico tbody th { white-space: nowrap; }
-      #historico h2 { text-wrap: balance; }
+      #historico h2 { display: inline; font-size: 16px; letter-spacing: normal; }
       #historico thead th {
         position: sticky;
         top: 0;
@@ -820,38 +821,40 @@
           />
           <button class="cta">Buscar</button>
         </form>
-        <a href="./checkin-story.html" class="checkin">Check-in &amp; Story 9:16</a>
       </section>
-      <section id="portais">
+      <section id="radar">
         <h2>Radar das 27 UFs</h2>
         <div id="stats" aria-label="Filtrar por etapa"></div>
+      </section>
+      <section id="historico">
+        <details>
+          <summary><h2 id="titulo-historico">Histórico de Concursos &amp; Periodicidade</h2></summary>
+          <div class="historico-scroll" tabindex="0" role="region" aria-labelledby="titulo-historico">
+            <table aria-labelledby="titulo-historico">
+              <thead>
+                <tr>
+                  <th scope="col">UF</th>
+                  <th scope="col">Último edital localizado no acervo</th>
+                  <th scope="col">Status atual</th>
+                  <th scope="col">Cenário de periodicidade</th>
+                </tr>
+              </thead>
+              <tbody id="historico-ufs">
+                <tr><td colspan="4">Carregando histórico…</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <small>Novos concursos dependem de decisão orçamentária estadual ou distrital.
+            <a href="./guias/editais-e-provas-anteriores-bombeiro-militar.html#historico">Guia completo</a>
+          </small>
+        </details>
+      </section>
+      <section id="portais">
         <div class="row">
           <p id="count" aria-live="polite"></p>
           <button id="clear">Ver todos</button>
         </div>
         <div id="states"></div>
-      </section>
-
-      <section id="historico">
-        <h2 id="titulo-historico">Histórico de Concursos &amp; Periodicidade (27 Estados)</h2>
-        <div class="historico-scroll" tabindex="0" role="region" aria-labelledby="titulo-historico">
-          <table aria-labelledby="titulo-historico">
-            <thead>
-              <tr>
-                <th scope="col">UF</th>
-                <th scope="col">Último edital localizado no acervo</th>
-                <th scope="col">Status atual</th>
-                <th scope="col">Cenário de periodicidade</th>
-              </tr>
-            </thead>
-            <tbody id="historico-ufs">
-              <tr><td colspan="4">Carregando histórico…</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <small>Novos concursos dependem de decisão orçamentária estadual ou distrital.
-          <a href="./guias/editais-e-provas-anteriores-bombeiro-militar.html#historico">Guia completo</a>
-        </small>
       </section>
 
       <section class="box" id="kits">
