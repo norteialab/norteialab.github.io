@@ -577,12 +577,23 @@
       }
       #historico { margin-top: 14px; }
       #historico summary {
+        display: flex;
+        align-items: center;
+        gap: 12px;
         cursor: pointer;
-        padding: 10px 12px;
-        border: 1px solid var(--line);
+        padding: 16px;
         border-radius: 12px;
-        color: var(--gold);
+        background: var(--gold);
+        color: #0b1220;
       }
+      #historico summary::-webkit-details-marker { display: none; }
+      #historico summary:hover { background: #fbbf24; }
+      #historico summary::after {
+        content: "▾";
+        margin-left: auto;
+        font-size: 22px;
+      }
+      #historico details[open] summary::after { transform: rotate(180deg); }
       #historico a { color: var(--gold); text-decoration: underline; }
       #historico small { display: block; margin-top: 10px; color: #cbd5e1; }
       .historico-scroll {
@@ -605,7 +616,7 @@
         border-bottom: 1px solid var(--line);
       }
       #historico tbody th { white-space: nowrap; }
-      #historico h2 { display: inline; font-size: 16px; letter-spacing: normal; }
+      #historico h2 { margin: 0; color: inherit; font-size: 17px; letter-spacing: normal; }
       #historico thead th {
         position: sticky;
         top: 0;
@@ -759,16 +770,6 @@
         text-align: center;
         padding: 12px 4px;
       }
-      #shop .compare {
-        grid-column: 1 / -1;
-        justify-content: center;
-        text-align: center;
-        color: var(--gold);
-        background: transparent;
-        border: 0;
-        text-decoration: underline;
-        text-underline-offset: 3px;
-      }
       #shop .more:hover {
         text-decoration: underline;
       }
@@ -838,7 +839,10 @@
       </section>
       <section id="historico">
         <details>
-          <summary><h2 id="titulo-historico">Histórico de Concursos &amp; Periodicidade</h2></summary>
+          <summary>
+            <span aria-hidden="true">📅</span>
+            <h2 id="titulo-historico">Ver Histórico de Concursos &amp; Periodicidade (27 Estados)</h2>
+          </summary>
           <div class="historico-scroll" tabindex="0" role="region" aria-labelledby="titulo-historico">
             <table aria-labelledby="titulo-historico">
               <thead>
@@ -925,11 +929,8 @@
 
       <aside id="shop">
         <h2>Vitrine Tática · Enxoval e TAF</h2>
-        <a class="more" href="./guias/o-que-comprar-hoje-enxoval-bombeiro.html">
-          Ver guia completo do enxoval →
-        </a>
-        <a class="compare" href="./guias/comparativo-enxovais-bombeiro-por-estado.html">
-          Comparar enxoval por estado →
+        <a class="more" href="./guias/comparativo-enxovais-bombeiro-por-estado.html">
+          Ver enxoval do meu estado →
         </a>
       </aside>
     </main>
@@ -949,9 +950,15 @@
         if (!response.ok) throw new Error(path);
         return response.json();
       }
+      const shopLink = document.querySelector("#shop .more");
+      const comparisonUrl = shopLink.getAttribute("href");
+      function updateShop(uf) {
+        shopLink.textContent = uf ? `Ver enxoval do CBM-${uf} →` : "Ver enxoval do meu estado →";
+        shopLink.href = uf ? `./cbm/?uf=${uf}&view=enxoval` : comparisonUrl;
+      }
+      region.addEventListener("change", () => updateShop(region.value));
       readData("./enxoval_afiliados.json")
         .then(({ destaques_lateral }) => {
-          const more = document.querySelector("#shop .more");
           for (const item of destaques_lateral.slice(0, 3)) {
             if (!item.url_amazon && !item.url_ml) continue;
             const link = document.createElement("a");
@@ -969,7 +976,7 @@
               : "Ver no Mercado Livre\u00a0→";
             name.append(action);
             link.append(img, name);
-            more.before(link);
+            shopLink.before(link);
           }
         })
         .catch(
@@ -1070,7 +1077,10 @@
           )) {
             $("kit").add(new Option(x.estado + " · " + x.uf, x.uf));
           }
-          $("kit").onchange = selectKit;
+          $("kit").onchange = () => {
+            selectKit();
+            updateShop($("kit").value);
+          };
           selectKit();
           function show() {
             const q = norm($("query").value);
@@ -1094,6 +1104,7 @@
                   `<a class="state" data-uf="${x.uf}" href="${portalUrl(x)}"><img alt="Bandeira de ${x.uf}" src="./cbm/bandeira-${x.uf.toLowerCase()}.svg"><div><b>${x.estado} · ${x.uf}</b><span>${x.status_curto}</span></div><div class="arrow" style="flex:none">↗</div><div class="info"><span>Banca de referência</span>${x.banca || "Não informada"}<span>${x.vagas ? "Vagas" : "Resumo"}</span>${x.vagas || x.resumo}</div></a>`,
               )
               .join("");
+            updateShop(list.length === 1 ? list[0].uf : "");
             if (list.length === 1) {
               $("kit").value = region.value = list[0].uf;
               selectKit();
