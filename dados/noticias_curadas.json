@@ -56,9 +56,16 @@
     ],
     "PR": [
       {
-        "tag": "Acompanhamento",
-        "titulo": "Acompanhe editais, chamadas de Cadete e Soldado diretamente no portal oficial de Concursos do CBMPR.",
+        "tag": "Comissão Formada · 16/12/2026",
+        "titulo": "Portaria DP nº 119/2026 (DOE-PR de 16/12/2026) instituiu a comissão organizadora de 14 membros para o novo concurso de Soldado BM (autorização governamental de março/2026; expectativa de edital em 2027).",
         "url": "https://www.bombeiros.pr.gov.br/Pagina/Concursos"
+      }
+    ],
+    "AM": [
+      {
+        "tag": "Validade até 13/01/2027",
+        "titulo": "Concurso CBMAM (Edital 01/2021 — FGV) segue com validade prorrogada até 13/01/2027 e convocações de cadastro de reserva. Acompanhe comunicados oficiais no portal do CBMAM.",
+        "url": "https://www.cbm.am.gov.br"
       }
     ],
     "BA": [
