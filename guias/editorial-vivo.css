@@ -2,30 +2,36 @@
   --noite: #0b1220;
   --sinal: #dc2626;
   --ouro: #fbbf24;
-  --linha: #d6deea;
+  --linha: #243454;
+  --painel: #111827;
+  --cartao: #131d31;
+  --texto: #e2e8f0;
+  --secundario: #94a3b8;
+  color-scheme: dark;
   --recuo: clamp(18px, 3vw, 42px);
 }
 * { box-sizing: border-box }
 body {
   margin: 0;
-  background: #eef2f7;
-  color: #26364c;
+  background: var(--noite);
+  color: var(--texto);
   font: 17px/1.65 system-ui, sans-serif;
 }
-a { color: #a91d21; text-underline-offset: 3px }
+a { color: var(--ouro); text-underline-offset: 3px }
 a:hover { text-decoration-thickness: 2px }
 :focus-visible { outline: 3px solid #2684ff; outline-offset: 3px }
 header, footer { background: var(--noite); color: white }
 header { border-bottom: 4px solid var(--sinal) }
 .nav-wrap, main, .breadcrumb { width: min(94%,1240px); margin: auto }
 .nav-wrap, .brand, nav { display: flex; align-items: center }
-.nav-wrap { justify-content: space-between; padding: 12px 0 }
-.brand { gap: 10px; font-size: 23px; font-weight: 850; letter-spacing: -1px }
+.nav-wrap { gap: 24px; padding: 12px 0 }
+.voltar { padding: 8px 14px; border: 1px solid var(--linha); border-radius: 8px; font-size: 15px; font-weight: 700 }
+.brand { margin-right: auto; gap: 10px; font-size: 23px; font-weight: 850; letter-spacing: -1px }
 .brand img { width: 44px; border-radius: 50% }
 nav { gap: 24px; font-size: 15px; font-weight: 650 }
 header a, .estado a, .btn, .relacionados a { color: inherit; text-decoration: none }
-header nav a:nth-child(3), header a:hover, footer a, .alerta-cbm a { color: var(--ouro) }
-.breadcrumb { padding: 16px 0; font-size: 14px; color: #485973 }
+header [aria-current], header a:hover, footer a, .alerta-cbm a { color: var(--ouro) }
+.breadcrumb { padding: 16px 0; font-size: 14px; color: var(--secundario) }
 .breadcrumb a { color: inherit }
 main {
   display: grid;
@@ -37,8 +43,9 @@ main {
 article, .estado {
   min-width: 0;
   border-radius: 16px;
-  background: white;
-  box-shadow: 0 6px 24px #0b122011;
+  background: var(--painel);
+  border: 1px solid var(--linha);
+  overflow-wrap: anywhere;
 }
 article { padding: 0 var(--recuo) 20px }
 .hero {
@@ -46,7 +53,7 @@ article { padding: 0 var(--recuo) 20px }
   padding: 38px var(--recuo);
   border-radius: 16px 16px 0 0;
   color: white;
-  background: linear-gradient(90deg,var(--noite) 8%,#0b1220ed 36%,#0b122000 86%),
+  background: linear-gradient(90deg,var(--noite) 8%,#0b1220ed 36%,#0b122099 65%,#0b12201a 92%),
     url(../img/hero_militar_tatico.jpg) right 60% / cover no-repeat;
 }
 .hero span {
@@ -66,16 +73,16 @@ h1 {
   line-height: 1.06;
   text-wrap: balance;
 }
-.hero small { color: #ffdc81; font-weight: 650 }
-h2, h3 { color: var(--noite); line-height: 1.23; letter-spacing: -.025em }
+.hero small { display: block; max-width: 65%; color: #ffdc81; font-weight: 650 }
+h2, h3 { color: var(--texto); line-height: 1.23; letter-spacing: -.025em }
 h2 { margin: 34px 0 12px; font-size: clamp(23px,2vw,30px) }
 h3 { margin: 24px 0 8px }
 p { margin: 12px 0 }
 ul { padding-left: 22px; margin-bottom: 0 }
 li + li { margin-top: 7px }
-li::marker { color: var(--sinal) }
+li::marker { color: var(--ouro) }
 .resumo {
-  background: #fff7de;
+  background: var(--cartao);
   padding: 20px;
   margin: 28px 0;
   border-left: 5px solid var(--ouro);
@@ -84,13 +91,14 @@ li::marker { color: var(--sinal) }
 }
 .resumo h2 { margin: 0; font-size: 21px }
 .resumo p { margin-bottom: 0 }
-.meta { font-size: 14px; color: #4d607b }
+.meta { font-size: 14px; color: var(--secundario) }
 .tabela-rolavel { overflow-x: auto }
 table { border-collapse: collapse; width: 100%; font-size: 15px }
 th, td { padding: 10px; text-align: left }
 th { background: var(--noite); color: white }
-tr:nth-child(odd) { background: #eef2f7 }
+tr:nth-child(odd) { background: var(--noite) }
 .ad-slot { grid-column: 1/-1; min-width: 0; max-width: 100% }
+.ad-slot:has(ins[data-ad-status="unfilled"]) { display: none }
 
 /* Portal estadual e oferta */
 .estado {
@@ -106,12 +114,13 @@ tr:nth-child(odd) { background: #eef2f7 }
   background: #020716;
   padding-right: 16px;
 }
-.mascote img { width: 44%; height: 196px; object-fit: cover; object-position: bottom }
+.mascote img { flex: none; width: 44%; height: 196px; object-fit: cover; object-position: bottom }
 .mascote p {
+  min-width: 0;
   position: relative;
   padding: 13px;
   border-radius: 14px;
-  background: white;
+  background: var(--cartao);
   font-size: 14px;
   line-height: 1.4;
 }
@@ -121,9 +130,9 @@ tr:nth-child(odd) { background: #eef2f7 }
   left: -11px;
   top: 50%;
   border: 6px solid transparent;
-  border-right-color: white;
+  border-right-color: var(--cartao);
 }
-.mascote strong { display: block; color: #ba1f22; font-size: 17px }
+.mascote strong { display: block; color: var(--ouro); font-size: 17px }
 .portal, .kit { padding: 22px }
 .portal label { font-weight: 750 }
 .portal select, .estado a {
@@ -133,10 +142,10 @@ tr:nth-child(odd) { background: #eef2f7 }
   border-radius: 8px;
   font: inherit;
 }
-.portal select { background: white; color: var(--noite); border: 1px solid #98a9be; margin-top: 6px }
+.portal select { background: var(--cartao); color: var(--texto); border: 1px solid #516684; margin-top: 6px }
 .estado a { margin-top: 14px; font-weight: 750; text-align: center }
-.portal a { background: #eaf0f8; color: var(--noite) }
-.portal a:hover { background: #d6deea }
+.portal a { background: var(--linha); color: var(--texto) }
+.portal a:hover { background: #334766 }
 .kit { background: var(--noite); border-top: 4px solid var(--ouro); color: white }
 .kit strong { font-size: 26px; letter-spacing: -.03em }
 .kit div { display: flex; align-items: center; justify-content: space-between; font-size: 19px }
@@ -146,7 +155,7 @@ tr:nth-child(odd) { background: #eef2f7 }
 
 /* Acervo */
 .grid-guias, .relacionados div { display: grid; gap: 14px; grid-template-columns: repeat(2,minmax(0,1fr)) }
-.relacionados div { grid-template-columns: repeat(3,1fr); margin: 18px 0 30px }
+.relacionados div { grid-template-columns: repeat(3,minmax(0,1fr)); margin: 18px 0 30px }
 .relacionados a, .guia-item {
   display: flex;
   flex-direction: column;
@@ -154,18 +163,18 @@ tr:nth-child(odd) { background: #eef2f7 }
   padding: 18px;
   border: 1px solid var(--linha);
   border-radius: 10px;
-  color: var(--noite);
+  color: var(--texto);
   font-size: 15px;
 }
-.relacionados a { font-weight: 750; background: #f3f6fb }
-.relacionados a::after { content: "→"; color: var(--sinal); font-size: 22px }
-.guia-item { position: relative }
+.relacionados a { font-weight: 750; background: var(--cartao) }
+.relacionados a::after { content: "→"; color: var(--ouro); font-size: 22px }
+.guia-item { position: relative; background: var(--cartao) }
 .guia-item:first-child { grid-column: 1/-1; border-left: 5px solid var(--sinal) }
 .guia-item h3 { margin: 0; font-size: 20px }
 .guia-item:first-child h3 { font-size: 26px; margin-top: 6px }
-.btn, .guia-item strong { color: #b91c1c; font-weight: 750 }
+.btn, .guia-item strong { color: var(--ouro); font-weight: 750 }
 .btn::after { content: ""; position: absolute; inset: 0 }
-.guia-item:hover, .relacionados a:hover { border-color: var(--sinal) }
+.guia-item:hover, .relacionados a:hover { border-color: var(--ouro) }
 footer { text-align: center; font-size: 14px; padding: 30px 5% }
 .footer-links { display: flex; justify-content: center; gap: 10px 20px; flex-wrap: wrap; margin-bottom: 14px }
 
@@ -178,21 +187,23 @@ footer { text-align: center; font-size: 14px; padding: 30px 5% }
   .hero { background-position: center,center 60% }
 }
 @media (max-width: 640px) {
-  nav a:last-child { display: none }
+  th, td { padding: 8px 5px; font-size: 14px }
   body { font-size: 16px }
-  .nav-wrap { flex-wrap: wrap; gap: 8px }
+  .nav-wrap { flex-wrap: wrap; gap: 4px; padding: 8px 0 4px }
   .brand { font-size: 18px; gap: 6px }
   .brand img { width: 32px }
-  nav { gap: 12px; font-size: 13px }
-  nav a:nth-child(3) { display: none }
+  nav { font-size: 14px }
+  header nav { order: 1; width: 100%; justify-content: space-between; gap: 6px }
+  .voltar { font-size: 13px; padding: 7px 9px }
+  .nav-wrap a { display: flex; align-items: center; min-height: 40px }
   .breadcrumb { font-size: 12px; padding: 12px 0 }
   .hero {
     padding-block: 24px;
-    background: linear-gradient(90deg,#0b1220 0%,#0b1220cd 54%,#0b12202b),
+    background: linear-gradient(90deg,#0b1220 0%,#0b1220cd 54%,#0b122091),
       url(../img/hero_militar_tatico.jpg) 76% center / cover;
   }
-  h1 { max-width: 91%; font-size: 31px }
-  .hero small { font-size: 12px }
+  h1 { max-width: 100%; font-size: 31px }
+  .hero small { max-width: 100%; font-size: 12px }
   .resumo { margin: 18px 0; padding: 14px; font-size: 15px }
   .resumo h2 { font-size: 18px }
   .grid-guias, .relacionados div { grid-template-columns: minmax(0,1fr) }
@@ -202,7 +213,7 @@ footer { text-align: center; font-size: 14px; padding: 30px 5% }
 .guia-item time {
   display: block;
   margin-top: 8px;
-  color: #4d607b;
+  color: var(--secundario);
   font-size: 14px;
 }
 .leitura, .progresso { display: none }
@@ -233,27 +244,27 @@ footer { text-align: center; font-size: 14px; padding: 30px 5% }
     font-size: 14px;
     line-height: 1.4;
   }
-  .leitura strong { color: var(--noite); font-size: 17px }
+  .leitura strong { color: var(--texto); font-size: 17px }
   .leitura nav { display: block; margin: 14px 0 18px }
   .leitura a, .leitura button {
     display: block;
     text-decoration: none;
-    color: #485973;
+    color: var(--secundario);
     padding: 9px 10px;
     border-left: 3px solid var(--linha);
   }
-  .leitura a[aria-current] { color: #a91d21; border-color: var(--sinal); background: #fff }
+  .leitura a[aria-current] { color: var(--ouro); border-color: var(--ouro); background: var(--cartao) }
   .leitura > a, .leitura button {
     width: 100%;
     background: transparent;
-    border: 1px solid #bccada;
+    border: 1px solid var(--linha);
     border-radius: 8px;
     margin-top: 8px;
     font: inherit;
     font-weight: 650;
     text-align: center;
     cursor: pointer;
-    color: var(--noite);
+    color: var(--texto);
   }
-  .leitura a:hover, .leitura button:hover { color: #a91d21; background: white }
+  .leitura a:hover, .leitura button:hover { color: var(--ouro); background: var(--cartao) }
 }
