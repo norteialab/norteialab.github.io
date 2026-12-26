@@ -2352,6 +2352,9 @@
           #sc-home button:is(:hover,:focus-visible,[aria-pressed=true]) {border-color:var(--gold);color:#ffe29a;background:#38291b}
           #sc-home .sc-moods button {padding:6px 0;display:flex;align-items:center;justify-content:center;gap:6px}
           .sc-moods img {width:68px;border-radius:50%}
+          #sc-checkin {margin-top:12px;color:#a7f3d0;font-size:.88rem}
+          #sc-home #sc-story {width:fit-content;max-width:100%;margin-top:8px;padding:12px 16px;border:0;border-radius:10px;background:linear-gradient(110deg,#ffd782,#ffab52);color:#271605;text-align:center;font-weight:700}
+          #sc-home #sc-story:hover {filter:brightness(1.08)}
           #sc-home [role=status], .sc-options {margin-top:12px}
           #sc-home [role=status], #sc-home strong {color:#fcd68f}
           .sc-options {display:flex;gap:7px;flex-wrap:wrap}
@@ -2380,6 +2383,11 @@
             <h2>Como você está se sentindo hoje?</h2>
             <div class="sc-moods">${Object.entries(moods).map(([key,[label]]) =>
               `<button type="button" data-mood="${key}" aria-pressed="false"><img alt="" src="../img/mascotes/mascote_${key}.jpg">${label}</button>`).join('')}</div>
+            ${uf === 'SC' ? `
+              <div id="sc-checkin" hidden>
+                <div role="status" id="sc-badge"></div>
+                <a id="sc-story">🔥 Gerar meu Story 9:16 de hoje</a>
+              </div>` : ''}
             <div role="status" id="sc-mission">Escolha um mascote para receber sua missão do dia.</div>
           </section>
           <div class="grid-2">
@@ -2418,6 +2426,39 @@
       hero.insertAdjacentHTML('afterend', '<section id="inicioOptin" class="no-print"></section>');
       montarAlerta('inicioOptin', uf);
 
+      function storyCheckin(key, register) {
+        if (uf !== 'SC') return;
+        const panel = document.getElementById('sc-checkin');
+        const badge = document.getElementById('sc-badge');
+        const storyMood = { focado: 'focado', ansioso: 'constante', cansado: 'cansado', desanimado: 'na-raca' };
+        document.getElementById('sc-story').href = '../checkin-story.html?uf=SC&mood=' + storyMood[key];
+
+        // Mesmo calendário local, histórico e divisas de checkin-story.html.
+        const date = new Intl.DateTimeFormat('sv-SE').format(new Date());
+        const storageKey = 'norteia_story_days';
+        let history;
+        try {
+          history = JSON.parse(localStorage.getItem(storageKey) || '[]');
+        } catch { history = []; }
+        const days = new Set(Array.isArray(history) ? history.filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)) : []);
+        if (!days.has(date)) {
+          if (!register) return;
+          days.add(date);
+          try {
+            localStorage.setItem(storageKey, JSON.stringify([...days]));
+          } catch {
+            panel.hidden = false;
+            badge.textContent = 'Ative o armazenamento do navegador para registrar o check-in.';
+            return;
+          }
+        }
+        const ranks = [[1,'Soldado'],[7,'Cabo'],[15,'Sargento'],[30,'Subtenente'],
+          [50,'Tenente'],[75,'Capitão'],[110,'Major'],[150,'Coronel']];
+        const [, rank] = ranks.filter(([min]) => days.size >= min).pop();
+        panel.hidden = false;
+        badge.textContent = `✅ Check-in de hoje registrado · Dia ${days.size} · Divisa: ${rank}`;
+      }
+
       function mission(key) {
         const [, task, view] = moods[key];
         document.querySelectorAll('#sc-home [data-mood]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mood === key));
@@ -2426,12 +2467,18 @@
       document.querySelectorAll('#sc-home [data-mood]').forEach(b => {
         b.onclick = () => {
           mission(b.dataset.mood);
-          localStorage.setItem(moodKey, JSON.stringify({ day, key: b.dataset.mood }));
+          storyCheckin(b.dataset.mood, true);
+          try {
+            localStorage.setItem(moodKey, JSON.stringify({ day: Date.parse(today.format(new Date())) / 86400000, key: b.dataset.mood }));
+          } catch { /* A missão continua disponível sem armazenamento. */ }
         };
       });
       try {
         const saved = JSON.parse(localStorage.getItem(moodKey));
-        if (saved?.day === day && Object.hasOwn(moods, saved.key)) mission(saved.key);
+        if (saved?.day === day && Object.hasOwn(moods, saved.key)) {
+          mission(saved.key);
+          storyCheckin(saved.key, false);
+        }
       } catch { /* Ignora registro inválido. */ }
 
       const quiz = document.getElementById('sc-quiz');

@@ -143,7 +143,9 @@ const quotes = [
 ];
 const moods = [...$('moods').children];
 const themes = [...$('themes').children];
-let mood = 0, variant = new Date().getDate() % 2, theme = 0;
+const moodKeys = ['focado', 'constante', 'cansado', 'na-raca', 'cafe'];
+let mood = Math.max(0, moodKeys.indexOf(params.get('mood')));
+let variant = new Date().getDate() % 2, theme = 0;
 const pictures = new Map();
 function picture(index) {
   if (!pictures.has(index)) {
