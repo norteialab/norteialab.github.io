@@ -93,7 +93,7 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
         body: mlData
       }).catch(() => {});
     } catch {}
-    exibirMensagem('✅ Cadastro confirmado! Você já está na lista de alertas.');
+    exibirMensagem('✅ Cadastro confirmado! Confira sua caixa de entrada (ou spam) para ver seu simulado grátis.');
     const foguete = document.createElement('span');
     foguete.className = 'alerta-foguete';
     foguete.setAttribute('aria-hidden', 'true');
