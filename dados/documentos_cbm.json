@@ -12,13 +12,65 @@
       "edital": {
         "titulo": "1/2026 · Cebraspe",
         "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/3D5D1C0089076EA50FA0B3FDBADADD579AB5E8139D87C01235DE8AD0C0621566.html"
-      }
+      },
+      "prova": {
+        "titulo": "Aspirante a oficial – Cebraspe 2021",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_21/arquivos/595_CBMAL_001_MATRIZ.PDF",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_21/arquivos/GAB_DEFINITIVO_MATRIZ_595_CBMAL_001_PAG_8.PDF"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "Oficial combatente – Conhecimentos básicos – Cebraspe 2017",
+          "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_17_COMBATENTE/arquivos/340_CBMAL_CB1_01.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_17_COMBATENTE/arquivos/Gab_Definitivo_340_CBMAL_CB1_01.PDF"
+          }
+        },
+        {
+          "titulo": "Oficial combatente – Conhecimentos específicos – Cebraspe 2017",
+          "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_17_COMBATENTE/arquivos/340_CBMAL_001_01.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_17_COMBATENTE/arquivos/Gab_Definitivo_340_CBMAL_001_01.PDF"
+          }
+        }
+      ]
     },
     "praca": {
       "edital": {
         "titulo": "1/2026 · Cebraspe",
         "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/3D5D1C0089076EA50FA0B3FDBADADD579AB5E8139D87C01235DE8AD0C0621566.html"
-      }
+      },
+      "prova": {
+        "titulo": "Soldado – Cebraspe 2021",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_21/arquivos/595_CBMAL_002_MATRIZ.PDF",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_21/arquivos/GAB_DEFINITIVO_MATRIZ_595_CBMAL_002_PAG_7.PDF"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "Soldado combatente – Conhecimentos básicos – Cebraspe 2017",
+          "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_17_COMBATENTE/arquivos/340_CBMAL_CB2_01.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_17_COMBATENTE/arquivos/Gab_Definitivo_340_CBMAL_CB2_01.PDF"
+          }
+        },
+        {
+          "titulo": "Soldado combatente – Conhecimentos específicos – Cebraspe 2017",
+          "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_17_COMBATENTE/arquivos/340_CBMAL_002_01.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_17_COMBATENTE/arquivos/Gab_Definitivo_340_CBMAL_002_01.PDF"
+          }
+        }
+      ]
     }
   },
   "AM": {
@@ -72,6 +124,24 @@
       "edital": {
         "titulo": "01/2025 · IDECAN",
         "url": "https://www.cbm.df.gov.br/lai/download/edital-cfo-2025/?tmstv=1755317954#page=2"
+      },
+      "prova": {
+        "titulo": "Oficial combatente – Tipo I – CESPE/UnB 2011",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBMDFCFO2011/arquivos/CFOBM11_001_01.pdf",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://cdn.cebraspe.org.br/concursos/CBMDFCFO2011/arquivos/Gab_Definitivo_CFOBM11_001_01.PDF"
+        }
+      }
+    },
+    "praca": {
+      "prova": {
+        "titulo": "Soldado combatente – Tipo I – CESPE/UnB 2011",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBMDFCOMBATENTE2011/arquivos/QBMG0111_001_01.pdf",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://cdn.cebraspe.org.br/concursos/CBMDFCOMBATENTE2011/arquivos/Gab_Definitivo_QBMG0111_001_01.PDF"
+        }
       }
     }
   },
@@ -80,13 +150,49 @@
       "edital": {
         "titulo": "001/2026 · IDECAN",
         "url": "https://cb.es.gov.br/media/PDF%27s/CONCURSOS/CFO/EDITAL%20DE%20ABERTURA%20N%C2%BA%20001_2026%20-%20CFO%20CBMES.pdf"
-      }
+      },
+      "prova": {
+        "titulo": "IDECAN 2026, CFO, tipo A",
+        "url": "https://cb.es.gov.br/media/RH/CFO_2025/PROVAS/20.04.2026%20-%20PROVA%20TIPO%20A.pdf?v=1776700566000",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://cb.es.gov.br/media/RH/CFO_2025/PROVAS/GABARITO%20DEFINITIVO%20PROVAS%20A-B.pdf?v=1778512651000"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "IDECAN 2026, CFO, tipo B",
+          "url": "https://cb.es.gov.br/media/RH/CFO_2025/PROVAS/20.04.2026%20-%20PROVA%20TIPO%20B.pdf?v=1776700566000",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://cb.es.gov.br/media/RH/CFO_2025/PROVAS/GABARITO%20DEFINITIVO%20PROVAS%20A-B.pdf?v=1778512651000"
+          }
+        }
+      ]
     },
     "praca": {
       "edital": {
         "titulo": "001/2022 · IDECAN",
         "url": "https://cb.es.gov.br/media/RH/CFSd_2022/Edital_Abertura/EDITAL%20N%C2%BA%201%20-%20ABERTURA.pdf?v=1649700285000"
-      }
+      },
+      "prova": {
+        "titulo": "IDECAN 2022, Soldado, tipo A · gabarito preliminar",
+        "url": "https://cb.es.gov.br/media/RH/CFSd_2022/Provas/PROVA%20-%20TIPO%20A.pdf?v=1657049152000",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://cb.es.gov.br/media/RH/CFSd_2022/Convoca%C3%A7%C3%B5es/GABARITO%20PRELIMINAR%20OFICIAL%20DA%20PROVA%20OBJETIVA%20TIPO%20A.pdf?v=1657048142000"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "IDECAN 2022, Soldado, tipo B · gabarito preliminar",
+          "url": "https://cb.es.gov.br/media/RH/CFSd_2022/Provas/PROVA%20-%20TIPO%20B.pdf?v=1657049155000",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://cb.es.gov.br/media/RH/CFSd_2022/Convoca%C3%A7%C3%B5es/GABARITO%20PRELIMINAR%20OFICIAL%20DA%20PROVA%20OBJETIVA%20TIPO%20B-1.pdf?v=1657048196000"
+          }
+        }
+      ]
     }
   },
   "GO": {
@@ -112,7 +218,25 @@
       "edital": {
         "titulo": "158/2026 · UEMA, PAES 2027",
         "url": "https://www.uema.br/wp-content/uploads/2026/06/Edital_n_158-2026-GR-UEMA_-_PAES_2027.pdf"
-      }
+      },
+      "prova": {
+        "titulo": "UEMA, PAES 2022, acesso ao CFO · gabarito retificado",
+        "url": "https://www.paes.uema.br/wp-content/uploads/2022/05/PROVA-PAES-2022-EDITAL-N.%C2%BA-04_2022_-GR-UEMA-22_05_2022.pdf",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://www.uema.br/wp-content/uploads/2022/06/RETIFICACAO-DO-GAB_DEFINITIVO-EDITAL-No-04_2022_GR_UEMA-_-PAES-2022_220602_161550.pdf"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "UEMA, PAES 2021, 1º dia, acesso ao CFO",
+          "url": "https://www.paes.uema.br/wp-content/uploads/2021/07/1-PROVA-PAES-2021-DIA-04_07_2021.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.paes.uema.br/wp-content/uploads/2021/07/1-GAB_DEFINITIVO-PAES-2021-PROVA-DIA-04_07_2021.pdf"
+          }
+        }
+      ]
     },
     "praca": {
       "edital": {
@@ -126,13 +250,257 @@
       "edital": {
         "titulo": "09/2026 · IDECAN",
         "url": "https://www.bombeiros.mg.gov.br/storage/files/303/EDITAL%2009%20DE%202026_CFO_2027.pdf"
-      }
+      },
+      "prova": {
+        "titulo": "IDECAN 2024, CFO 2025, A",
+        "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/100-CADETE-BM%20-%20TIPO%20A.pdf",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2046%20e%20Ato%2015223.pdf"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "IBGP 2023, CFO, A",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/501A%20-501B%20-%20CADETE%20-%20A%20FINAL.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2023/Anexo%20_B_%20-%20Ato%20n.%203180_23%20Gabarito%20Definitivo.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep, CFO 2022, A",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/QUEST%C3%95ES%20CFo-PROVA%20A.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/303/16612%20ANEXO%20B.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep, CFO 2021, A",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/prova%20cfo%20a.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/303/ANEXO%20B%20ATO%202334.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep 2021, Oficial de Saúde, Otorrinolaringologia",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/prova%20otorrino.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/gabaritos%20qos.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep 2021, Oficial de Saúde, Psiquiatria",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/prova%20psiq.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/gabaritos%20qos.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep 2021, Oficial de Saúde, Fisioterapia",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/prova%20fisio.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/gabaritos%20qos.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep 2021, Oficial de Saúde, Clínica médica",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/prova%20clinica%20med.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/gabaritos%20qos.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep 2021, Oficial de Saúde, Pneumologia",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/prova%20pneum.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/gabaritos%20qos.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep 2021, Oficial de Saúde, Cirurgia de tórax",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/prova%20cirurg.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/gabaritos%20qos.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep 2021, Oficial de Saúde, Medicina de emergência",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/prova%20med%20emerg.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/gabaritos%20qos.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep, CFO 2011",
+          "url": "https://www.bombeiros.mg.gov.br/images/stories/drh/drhpdf/provacfo2011.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/images/stories/drh/drhpdf/gabaritocfo2011.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep, CFO 2004",
+          "url": "https://www.bombeiros.mg.gov.br/images/stories/drh/drhpdf/provacfo2004.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/images/stories/drh/drhpdf/gabaritocfo2004.pdf"
+          }
+        }
+      ]
     },
     "praca": {
       "edital": {
         "titulo": "10/2026 · IDECAN",
         "url": "https://www.bombeiros.mg.gov.br/storage/files/303/EDITAL%2010%20de%202026_CFSD__2027.pdf"
-      }
+      },
+      "prova": {
+        "titulo": "IDECAN 2024, CFSd 2025, Combatente, A",
+        "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/100-SOLDADO-BOMBEIRO-MILITAR-(CFSD-BM)-1-MATRIZ.pdf",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Combatente, B",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/100-SOLDADO-BOMBEIRO-MILITAR-(CFSD-BM)-2-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Combatente, C",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/100-SOLDADO-BOMBEIRO-MILITAR-(CFSD-BM)-3-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Motor a diesel, A",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/101-SOLDADO-BOMBEIRO-ESPECIALISTA-MOTOMECANIZACAO-MECANICO-M-1-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Motor a diesel, B",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/101-SOLDADO-BOMBEIRO-ESPECIALISTA-MOTOMECANIZACAO-MECANICO-M-2-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Aeronave, A",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/102-SOLDADO-BOMBEIRO-ESPECIALISTA-MOTOMECANIZACAO-MECANICO-A-1-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Aeronave, B",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/102-SOLDADO-BOMBEIRO-ESPECIALISTA-MOTOMECANIZACAO-MECANICO-A-2-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Desenvolvedor, A",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/103-SOLDADO-BOMBEIRO-ESPECIALISTA-COMUNICACOES-DESENVOLVEDOR-1-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Desenvolvedor, B",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/103-SOLDADO-BOMBEIRO-ESPECIALISTA-COMUNICACOES-DESENVOLVEDOR-2-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Telecomunicações, A",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/104-SOLDADO-BOMBEIRO-ESPECIALISTA-COMUNICACOES-TECNICO-EM-TE-1-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Telecomunicações, B",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/104-SOLDADO-BOMBEIRO-ESPECIALISTA-COMUNICACOES-TECNICO-EM-TE-2-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Músico (trompete), A",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/105-SOLDADO-BOMBEIRO-ESPECIALISTA-MUSICO-TROMPETE-1-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IDECAN 2024, CFSd 2025, Músico (trompete), B",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/Provas%20e%20Gabaritos/105-SOLDADO-BOMBEIRO-ESPECIALISTA-MUSICO-TROMPETE-2-MATRIZ.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2024/Aviso%2054%20e%20Ato%2016266.pdf"
+          }
+        },
+        {
+          "titulo": "IBGP 2023, CFSd, A",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2023/301A-301B%20-%20SOLDADO%202%C2%AA%20CLASSE%20F-M%20-%20T.%20-%20A.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/302/2023/Anexo%20B%20-%202065%20CFSd.pdf"
+          }
+        },
+        {
+          "titulo": "Fundep, CFSd 2022, A",
+          "url": "https://www.bombeiros.mg.gov.br/storage/files/303/QUESTO%CC%83ES%20CFSd-PROVA%20A.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/storage/files/303/17787%20ANEXO%20B.pdf"
+          }
+        },
+        {
+          "titulo": "Fumarc, CFSd 2009",
+          "url": "https://www.bombeiros.mg.gov.br/images/stories/drh/SRS/CFSd_2009/prova%20cfsd%202009.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/images/stories/drh/SRS/CFSd_2009/gabarito%20cfsd%202009.pdf"
+          }
+        },
+        {
+          "titulo": "IGETEC, CFSd 2008",
+          "url": "https://www.bombeiros.mg.gov.br/images/stories/drh/SRS/CFSd_08/prova%20cfsd%202008.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.bombeiros.mg.gov.br/images/stories/drh/SRS/CFSd_08/gabarito%20cfsd%202008.pdf"
+          }
+        }
+      ]
     }
   },
   "MT": {
@@ -140,6 +508,24 @@
       "edital": {
         "titulo": "007/2022 · UFMT",
         "url": "https://www.seplag.mt.gov.br/documents/d/asset-library-77332302/05012022-edital-n-0072022seplagsespmt-de-05-de-janeiro-de-2022-1"
+      },
+      "prova": {
+        "titulo": "Aluno a oficial – UFMT 2022 – Gabarito preliminar (anuladas 10, 31 e 35)",
+        "url": "https://www.concursos.ufmt.br/Portal/Concursos/CBM2022/02.%20ALUNO_A_OFICIAL%20CBM.pdf",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://www.concursos.ufmt.br/Portal/Concursos/CBM2022/02.%20gab%20ALUNO_A_OFICIAL%20CBM.pdf"
+        }
+      }
+    },
+    "praca": {
+      "prova": {
+        "titulo": "Aluno a soldado – UFMT 2022 – Gabarito preliminar (anuladas 9, 38 e 54)",
+        "url": "https://www.concursos.ufmt.br/Portal/Concursos/CBM2022/01.%20ALUNO_A_SOLDADO%20CBM.pdf",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://www.concursos.ufmt.br/Portal/Concursos/CBM2022/01.%20gab%20ALUNO_A_SOLDADO%20CBM.pdf"
+        }
       }
     }
   },
@@ -180,13 +566,57 @@
       "edital": {
         "titulo": "2023 · Instituto AOCP",
         "url": "https://www.sds.pe.gov.br/images/media/1699750414_211%20BGSDS%20DE%2011NOV2023.pdf#page=39"
-      }
+      },
+      "prova": {
+        "titulo": "Oficial CBMPE — IAUPE 2018 — caderno G, inglês",
+        "url": "https://www.upenet.com.br/concluido/2018/18_cfo/Provas_Gab/CFO%20BOMBEIRO%20CADERNO%20G%20ING.pdf",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://www.upenet.com.br/concluido/2018/18_cfo/Provas_Gab/280818_GABARITO%20BOMBEIROS%20DEFINITIVO.pdf"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "Oficial CBMPE — IAUPE 2018 — caderno I, espanhol",
+          "url": "https://www.upenet.com.br/concluido/2018/18_cfo/Provas_Gab/CFO%20BOMBEIRO%20CADERNO%20I%20ESP.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.upenet.com.br/concluido/2018/18_cfo/Provas_Gab/280818_GABARITO%20BOMBEIROS%20DEFINITIVO.pdf"
+          }
+        },
+        {
+          "titulo": "CFOA CBMPE — seleção interna de oficiais da administração — IAUPE 2023",
+          "url": "https://www.upenet.com.br/concursos/23_CEFOA_BM/Provas_E_Gabaritos/CADERNOCFOABM.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.upenet.com.br/concursos/23_CEFOA_BM/Provas_E_Gabaritos/230317_REPUB_GAB_DEFINITCFOA%20BM_2023.pdf"
+          }
+        }
+      ]
     },
     "praca": {
       "edital": {
         "titulo": "2023 · Instituto AOCP",
         "url": "https://www.sds.pe.gov.br/images/media/1699750414_211%20BGSDS%20DE%2011NOV2023.pdf#page=39"
-      }
+      },
+      "prova": {
+        "titulo": "Praça CBMPE — IAUPE 2017 — manhã, amarelo",
+        "url": "https://www.upenet.com.br/concluido/2017/17_Bombeiro_PM_17/Provas_Gab/CADERNO%20DE%20PROVA%20AMARELO%20MANHA.pdf",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://www.upenet.com.br/concluido/2017/17_Bombeiro_PM_17/Provas_Gab/190617_GABARITOS%20DEFINITIVOS%20MANHA.pdf"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "Praça CBMPE — IAUPE 2017 — tarde, amarelo",
+          "url": "https://www.upenet.com.br/concluido/2017/17_Bombeiro_PM_17/Provas_Gab/CADERNO%20DE%20PROVA%20AMARELO%20TARDE.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://www.upenet.com.br/concluido/2017/17_Bombeiro_PM_17/Provas_Gab/190617_GABARITOS%20DEFINITIVOS%20TARDE.pdf"
+          }
+        }
+      ]
     }
   },
   "PI": {
@@ -206,12 +636,62 @@
       "edital": {
         "titulo": "01/2025 · Instituto AOCP",
         "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-09/edital_de_abertura_-_concurso_publico_no_01-2025_-_cadete_cbmpr_-_retificado.pdf#page=3"
-      }
+      },
+      "prova": {
+        "titulo": "Cadete BM – NC-UFPR PS 2024 – Conhecimentos Gerais (respostas assinaladas)",
+        "url": "https://servicos.nc.ufpr.br/documentos/ps2024/provas/Geral.pdf",
+        "gabarito": {
+          "titulo": "Respostas no caderno",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2024/provas/Geral.pdf"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "Cadete BM – NC-UFPR PS 2023 – Conhecimentos Gerais (respostas assinaladas)",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf",
+          "gabarito": {
+            "titulo": "Respostas no caderno",
+            "url": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/Geral.pdf"
+          }
+        },
+        {
+          "titulo": "Cadete BM – NC-UFPR PS 2022 – Conhecimentos Gerais (respostas assinaladas) · provisório",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+          "gabarito": {
+            "titulo": "Respostas no caderno",
+            "url": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf"
+          }
+        },
+        {
+          "titulo": "Cadete BM – NC-UFPR PS 2021 – Conhecimentos Gerais e Produção de Textos, inglês (respostas assinaladas)",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_ingles.pdf",
+          "gabarito": {
+            "titulo": "Respostas no caderno",
+            "url": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_ingles.pdf"
+          }
+        },
+        {
+          "titulo": "Cadete BM – NC-UFPR PS 2020 – Conhecimentos Gerais (respostas assinaladas) · provisório",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas1fase/ps2020_conhecimentos_gerais.pdf",
+          "gabarito": {
+            "titulo": "Respostas no caderno",
+            "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas1fase/ps2020_conhecimentos_gerais.pdf"
+          }
+        }
+      ]
     },
     "praca": {
       "edital": {
         "titulo": "01/2025 · IBFC",
         "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-10/Edital%20n%C2%BA%2001%20-%20CBMPR%20-%20Retificado%20%2805%29.pdf#page=2"
+      },
+      "prova": {
+        "titulo": "Soldado PM/BM – NC-UFPR 2021 (A, respostas assinaladas)",
+        "url": "https://servicos.nc.ufpr.br/documentos/pmpr2020/provas/definitivo/601.pdf",
+        "gabarito": {
+          "titulo": "Respostas no caderno",
+          "url": "https://servicos.nc.ufpr.br/documentos/pmpr2020/provas/definitivo/601.pdf"
+        }
       }
     }
   },
@@ -220,7 +700,73 @@
       "edital": {
         "titulo": "CFO 2026 · UERJ",
         "url": "https://www.cbmerj.rj.gov.br/wp-content/uploads/2025/12/Edital-CFO-2026.pdf#page=3"
-      }
+      },
+      "prova": {
+        "titulo": "FGV 2024, Cadete, tipo 1",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cadete-bmcnm100-tipo-1.pdf",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cbmerj2024_gabarito_definitivo.pdf"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "FGV 2024, Cadete, tipo 2",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cadete-bmcnm100-tipo-2.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cbmerj2024_gabarito_definitivo.pdf"
+          }
+        },
+        {
+          "titulo": "FGV 2024, Cadete, tipo 3",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cadete-bmcnm100-tipo-3.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cbmerj2024_gabarito_definitivo.pdf"
+          }
+        },
+        {
+          "titulo": "FGV 2024, Cadete, tipo 4",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cadete-bmcnm100-tipo-4.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cbmerj2024_gabarito_definitivo.pdf"
+          }
+        },
+        {
+          "titulo": "FGV 2022, Cadete, tipo 1",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cadete_bm_do_1o_ano_do_curso_de_formacao_de_oficiaiscnm001_tipo_1_8461654891.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cbmerj2022_gabarito_definitivo_1.pdf"
+          }
+        },
+        {
+          "titulo": "FGV 2022, Cadete, tipo 2",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cadete_bm_do_1o_ano_do_curso_de_formacao_de_oficiaiscnm001_tipo_2_8461654891.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cbmerj2022_gabarito_definitivo_1.pdf"
+          }
+        },
+        {
+          "titulo": "FGV 2022, Cadete, tipo 3",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cadete_bm_do_1o_ano_do_curso_de_formacao_de_oficiaiscnm001_tipo_3_8461654891.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cbmerj2022_gabarito_definitivo_1.pdf"
+          }
+        },
+        {
+          "titulo": "FGV 2022, Cadete, tipo 4",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cadete_bm_do_1o_ano_do_curso_de_formacao_de_oficiaiscnm001_tipo_4_8461654891.pdf",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cbmerj2022_gabarito_definitivo_1.pdf"
+          }
+        }
+      ]
     }
   },
   "RN": {
@@ -240,12 +786,42 @@
       "edital": {
         "titulo": "4/2022 · Cebraspe",
         "url": "https://cdn.cebraspe.org.br/concursos/cbm_ro_22/arquivos/ED_1_2022_CBM_RO_ABT.PDF"
-      }
+      },
+      "prova": {
+        "titulo": "Oficial combatente – Cebraspe 2022",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_RO_22/arquivos/734_CBM_RO_OFICIAL_001_01.PDF",
+        "gabarito": {
+          "titulo": "Gabarito",
+          "url": "https://cdn.cebraspe.org.br/concursos/CBM_RO_22/arquivos/GAB_DEFINITIVO_734_CBM_RO_OFICIAL_001_01.PDF"
+        }
+      },
+      "outrasProvas": [
+        {
+          "titulo": "Oficial complementar – Engenheiro civil – Cebraspe 2022",
+          "url": "https://cdn.cebraspe.org.br/concursos/CBM_RO_22/arquivos/734_CBM_RO_OFICIAL_002_01.PDF",
+          "gabarito": {
+            "titulo": "Gabarito",
+            "url": "https://cdn.cebraspe.org.br/concursos/CBM_RO_22/arquivos/GAB_DEFINITIVO_734_CBM_RO_OFICIAL_002_01.PDF"
+          }
+        }
+      ]
     },
     "praca": {
       "edital": {
         "titulo": "061/2014 · Funcab",
         "url": "https://rondonia.ro.gov.br/wp-content/uploads/2014/05/061-Abertura-de-Concurso-Publico-Bombeiro-Militar-Soldado-e-Oficiais.pdf"
+      }
+    }
+  },
+  "RR": {
+    "praca": {
+      "prova": {
+        "titulo": "Formação de sargentos (seleção interna) – UERR 2022 – Gabarito em DOCX",
+        "url": "https://cpc.uerr.edu.br/wpadmin/wp-content/uploads/2022/07/cADERNOpROVA.pdf",
+        "gabarito": {
+          "titulo": "Página do gabarito oficial (DOCX)",
+          "url": "https://cpc.uerr.edu.br/post/9107/"
+        }
       }
     }
   },
