@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check-in &amp; Story 9:16 | NorteiaLab</title>
+<link rel="icon" href="./img/logo_norteialab.jpg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1220;color:#f4f7fc;font:16px/1.5 system-ui,sans-serif;color-scheme:dark}
+header,main{width:min(940px,90%);margin:auto}
+header,.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+header{padding:18px 0;border-bottom:1px solid #293951}
+a{color:inherit;text-decoration:none}
+header strong{font-size:21px;letter-spacing:-1px}
+strong,legend,output,a:hover{color:#ffca58}
+main{display:grid;grid-template-columns:1fr min(39%,355px);gap:8%;align-items:center;padding:34px 0}
+h1{font-size:clamp(34px,4vw,52px);line-height:1.06;letter-spacing:-.05em;margin:0 0 14px}
+p,small,label{color:#b6c6dc}
+p{margin:8px 0 16px}
+button,select,input{border:1px solid #384961;background:#142137;color:inherit;border-radius:10px;font:inherit;padding:10px 13px;min-height:46px}
+button,select{cursor:pointer}
+button{font-weight:650;font-size:15px}
+button:hover,button[aria-pressed=true]{border-color:#ffca58;color:#ffda89;background:#312921}
+button:disabled{opacity:.6;cursor:default}
+.primary,.primary:hover{background:#ffca58;color:#101827;border-color:#ffca58}
+#check{width:100%}
+fieldset{padding:0;margin:21px 0 0;border:0;min-width:0}
+legend{padding:0;margin-bottom:9px;font-weight:700}
+#moods{display:flex;flex-wrap:wrap;gap:7px}
+#swap{padding:0;background:none;border:none;color:#ffca58;text-decoration:underline;text-underline-offset:4px}
+#themes button{flex:1;padding:58px 2px 7px;background:linear-gradient(transparent 28%,#071020 95%),var(--photo) center 79%/cover;font-size:14px;text-shadow:0 1px 4px black}
+#themes button[aria-pressed=true]{outline:2px solid #ffca58}
+label{font-size:14px;flex:1;min-width:0}
+input,select{display:block;margin-top:5px;width:100%;font-size:16px;padding:8px}
+canvas{width:100%;height:auto;display:block;border-radius:17px;box-shadow:0 12px 45px #0006;border:1px solid #354562}
+.actions{margin-top:16px}
+.actions button{flex:auto}
+#status{font-size:14px;text-align:center;min-height:22px;margin:6px 0}
+@media(max-width:780px){
+ main{display:block;max-width:500px;padding:24px 0}
+ aside{max-width:355px;margin:24px auto 0}
+ button{padding:9px 10px}
+ .row{gap:7px}
+}
+</style>
+</head>
+<body>
+<header><strong>NorteiaLab</strong><a href="./">← Voltar ao início</a></header>
+<main>
+<section>
+<h1>Check-in &amp; Story 9:16</h1>
+<p id="progress" aria-live="polite"></p>
+<button class="primary" id="check">Registrar check-in de hoje</button>
+<fieldset>
+<legend>Como foi o treino?</legend>
+<div id="moods">
+<button>🔥 Focado</button><button>🙂 Constante</button><button>😵 Cansado</button>
+<button>😤 Na raça</button><button>☕ À base de café</button>
+</div>
+<button id="swap">Trocar frase</button>
+</fieldset>
+<fieldset style="margin-top:5px">
+<legend>Fundo do Story</legend>
+<div id="themes" class="row">
+<button data-bg="enfrentador">Enfrentador</button>
+<button data-bg="divertido">Divertido</button>
+<button data-bg="sobrio">Sóbrio</button>
+</div>
+</fieldset>
+<fieldset>
+<legend>Dados do treino <small>· opcionais</small></legend>
+<div class="row">
+<label>UF<select id="uf"><option value="">—</option></select></label>
+<label>Acertos<input id="score" type="number" min="0" inputmode="numeric"></label>
+<label>Questões<input id="total" type="number" min="1" inputmode="numeric"></label>
+<label>Edital (%)<input id="edital" type="number" min="0" max="100" inputmode="numeric"></label>
+</div>
+</fieldset>
+</section>
+<aside>
+<canvas id="story" width="1080" height="1920" role="img"></canvas>
+<div class="row actions">
+<button id="share" class="primary" disabled>Compartilhar</button>
+<button id="download" disabled>Baixar PNG</button>
+</div>
+<p id="status" role="status"></p>
+</aside>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const params = new URLSearchParams(location.search);
+const states = 'AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO'.split(' ');
+function read(key) {
+  try { return localStorage.getItem('norteia_story_' + key) || ''; }
+  catch { return ''; }
+}
+function save(key, value) {
+  try { localStorage.setItem('norteia_story_' + key, value); return true; }
+  catch { return false; }
+}
+states.forEach(uf => $('uf').add(new Option(uf, uf)));
+const requested = params.get('uf')?.toUpperCase();
+$('uf').value = states.includes(requested) ? requested : read('uf');
+const fields = ['score','total','edital'];
+function prefix() {
+  const uf = $('uf').value;
+  return uf + '_' + (read('cargo_' + uf) || 'praca') + '_';
+}
+function populate(query) {
+  for (const key of fields) {
+    $(key).value = query?.get(key) ?? read(prefix() + key);
+  }
+}
+populate(params);
+$('uf').onchange = () => { populate(); render(); };
+fields.forEach(key => $(key).oninput = () => render());
+
+const ranks = [[1,'Soldado'],[7,'Cabo'],[15,'Sargento'],[30,'Subtenente'],
+  [50,'Tenente'],[75,'Capitão'],[110,'Major'],[150,'Coronel']];
+function today() {
+  const d = new Date();
+  return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+}
+function historyDays() {
+  let days;
+  try { days = JSON.parse(read('days') || '[]'); } catch {}
+  return new Set(Array.isArray(days) ? days.filter(day => /^\d{4}-\d{2}-\d{2}$/.test(day)) : []);
+}
+$('check').onclick = () => {
+  const days = historyDays();
+  days.add(today());
+  if (save('days', JSON.stringify([...days]))) render();
+  else $('progress').textContent = 'Ative o armazenamento do navegador para registrar o check-in.';
+};
+const quotes = [
+  ['Uma questão por vez.\nOlho na vaga.', 'Celular no silencioso.\nMeta em alto e bom som.'],
+  ['Todo dia um pouco.\nHoje fiz minha parte.', 'De página em página,\no edital encolhe.'],
+  ['Bateria em 2%.\nTreino feito.', 'O sono veio forte.\nEu vim também.'],
+  ['Hoje foi na raça.\nAmanhã tem mais.', 'Errei, revisei,\nvoltei pra luta.'],
+  ['Meu sangue hoje\né café passado.', 'Mais um gole.\nMais uma questão.']
+];
+const moods = [...$('moods').children];
+const themes = [...$('themes').children];
+let mood = 0, variant = new Date().getDate() % 2, theme = 0;
+const pictures = new Map();
+function picture(index) {
+  if (!pictures.has(index)) {
+    const img = new Image();
+    img.src = themes[index].dataset.src;
+    pictures.set(index, img.decode().then(() => img).catch(() => null));
+  }
+  return pictures.get(index);
+}
+themes.forEach((button,i) => {
+  button.dataset.src = './assets/bg-' + button.dataset.bg + '.jpg';
+  button.style.setProperty('--photo', 'url(' + button.dataset.src + ')');
+  button.onclick = () => { theme = i; render(); };
+});
+moods.forEach((button,i) => {
+  button.onclick = () => { mood = i; render(); };
+});
+$('swap').onclick = () => { variant = (variant+1) % quotes[mood].length; render(); };
+
+const canvas = $('story');
+const ctx = canvas.getContext('2d');
+const gold = '#ffca58';
+function line(text,y,size,color='#fff',weight=700) {
+  ctx.fillStyle = color;
+  ctx.font = weight + ' ' + size + 'px Arial, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText(text,540,y,930);
+}
+let version = 0, file, renderedDay;
+async function render() {
+  const ticket = ++version;
+  file = null;
+  $('share').disabled = $('download').disabled = true;
+  $('status').textContent = '';
+  moods.forEach((b,i) => b.setAttribute('aria-pressed', i === mood));
+  themes.forEach((b,i) => b.setAttribute('aria-pressed', i === theme));
+  const days = historyDays();
+  renderedDay = today();
+  const done = days.has(renderedDay);
+  $('check').disabled = done;
+  $('check').textContent = done ? '✓ Check-in de hoje registrado' : 'Registrar check-in de hoje';
+  const next = ranks.findIndex(([min]) => days.size < min);
+  const level = next < 0 ? ranks.length : next;
+  const rank = level ? ranks[level-1][1] + ' · ' + days.size + (days.size === 1 ? ' dia' : ' dias') : '';
+  $('progress').textContent = rank ? rank + (next < 0 ? ' · Divisa máxima' : ' · ' + ranks[next][1] + ' aos ' + ranks[next][0] + ' dias') :
+    'Primeiro check-in vale a divisa de Soldado. Conte um dia de treino por data neste navegador.';
+  const uf = $('uf').value;
+  const score = $('score').value, total = $('total').value, edital = $('edital').value;
+  const invalid = fields.some(key => !$(key).validity.valid) || !!score !== !!total || +score > +total;
+  const metrics = [];
+  if (!invalid) {
+    save('uf',uf);
+    fields.forEach(key => save(prefix()+key,$(key).value));
+    if (total) metrics.push(score + '/' + total + ' acertos');
+    if (edital) metrics.push(edital + '% do edital');
+  }
+  const img = await picture(theme);
+  if (ticket !== version) return;
+  ctx.fillStyle = '#0b1220';
+  ctx.fillRect(0,0,1080,1920);
+  if (img) ctx.drawImage(img,0,0,1080,1920);
+  const shade = ctx.createLinearGradient(0,0,0,1920);
+  shade.addColorStop(0,'#0b122066');
+  shade.addColorStop(.48,img ? '#0b122000' : '#203959');
+  shade.addColorStop(.76,'#0b122000');
+  shade.addColorStop(.86,'#050b18e6');
+  shade.addColorStop(1,'#050b18');
+  ctx.fillStyle = shade;
+  ctx.fillRect(0,0,1080,1920);
+  const title = 'NorteiaLab' + (uf ? '  /  CBM-' + uf : '');
+  const phrase = quotes[mood][variant].split('\n');
+  const label = moods[mood].textContent;
+  line(title,310,48,gold);
+  line(label,452,62);
+  phrase.forEach((part,i) => line(part,612+i*104,92));
+  line(metrics.join('  •  '),850,56,gold);
+  if (rank) {
+    ctx.fillStyle = gold;
+    for (let i=0;i<level;i++) ctx.fillRect(540-level*22+i*44,925,34,12);
+    line(rank,1008,49);
+  }
+  line('simulado grátis • norteialab.github.io',1640,45);
+  canvas.setAttribute('aria-label',[title,label,...phrase,...metrics,rank].join(' '));
+  if (invalid) {
+    $('status').textContent = 'Confira acertos e questões juntos e use um percentual de 0 a 100.';
+    return;
+  }
+  canvas.toBlob(blob => {
+    if (ticket !== version) return;
+    if (!blob?.size) {
+      $('status').textContent = 'Falha ao criar o PNG. Troque o fundo e tente novamente.';
+      return;
+    }
+    file = new File([blob],'NorteiaLab-story.png',{type:'image/png'});
+    $('share').disabled = $('download').disabled = false;
+  },'image/png');
+}
+function download(png) {
+  const link = document.createElement('a');
+  const url = URL.createObjectURL(png);
+  link.href = url;
+  link.download = png.name;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url),60000);
+}
+$('download').onclick = () => download(file);
+$('share').onclick = async () => {
+  const png = file;
+  const files = [png];
+  try {
+    if (navigator.canShare?.({files}) && navigator.share) {
+      await navigator.share({files});
+      return;
+    }
+  } catch (error) {
+    if (error.name === 'AbortError') return;
+  }
+  download(png);
+  $('status').textContent = 'Compartilhamento indisponível. Download iniciado.';
+};
+window.addEventListener('storage', e => { if (e.key === 'norteia_story_days') render(); });
+setInterval(() => { if (today() !== renderedDay) render(); },30000);
+render();
+</script>
+</body>
+</html>

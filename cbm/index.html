@@ -192,6 +192,7 @@
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button class="btn btn-green btn-sm" type="button" id="btnShareEdital">📤 Compartilhar Progresso</button>
+          <a class="btn btn-gold btn-sm no-print" id="storyEdital">Gerar Story 9:16 do Resultado</a>
           <button class="btn btn-outline btn-sm" type="button" id="btnEditalReset">Limpar marcações</button>
         </div>
       </div>
@@ -296,6 +297,7 @@
           <span class="pill pill-gold" id="simTimer">⏱️ 00:00</span>
           <span class="pill pill-green" id="simPlacar">Acertos: 0 / 0</span>
           <button class="btn btn-green btn-sm" type="button" id="btnShareSim">📤 Compartilhar Placar</button>
+          <a class="btn btn-gold btn-sm no-print" id="storySim">Gerar Story 9:16 do Resultado</a>
           <button class="btn btn-outline btn-sm" type="button" id="btnRefazerSim">Refazer Simulado</button>
         </div>
       </div>
@@ -773,6 +775,19 @@
       window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
     }
 
+    function updateStory(id, metrics) {
+      const uf = currentState.uf;
+      const link = document.getElementById(id);
+      link.style.display = metrics.total === 0 ? 'none' : '';
+      if (metrics.total === 0) return;
+      link.href = '../checkin-story.html?' + new URLSearchParams({ uf, ...metrics });
+      localStorage.setItem('norteia_story_uf', uf);
+      localStorage.setItem('norteia_story_cargo_' + uf, currentCargo);
+      for (const [key, value] of Object.entries(metrics)) {
+        localStorage.setItem(`norteia_story_${uf}_${currentCargo}_${key}`, value);
+      }
+    }
+
     function renderEdital(disciplinas) {
       const storeKey = `norteia_edital_${currentState.uf}_${currentCargo}`;
       const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
@@ -796,6 +811,7 @@
           }
         }
         const pct = t ? Math.round((d / t) * 100) : 0;
+        updateStory('storyEdital', { edital: pct });
         document.getElementById('badgeEdital').textContent = `${pct}%`;
         document.getElementById('kpiEditalVal').textContent = `${pct}%`;
         document.getElementById('kpiEditalSub').textContent = `${d} de ${t} metas diárias marcadas`;
@@ -1259,13 +1275,13 @@
     function renderSimulado() {
       const mat = getKitAtivo();
       const checkout = mat?.url_kit;
-      const nomeKit = mat?.cfo ? mat.titulo_kit : `Kit ${currentState.sigla}`;
+      const nomeKit = mat?.cfo ? 'Kit Oficial (CFO)' : 'Kit Praça';
       const temKit = Boolean(checkout);
       const strip = document.getElementById('simKitStrip');
       const posCard = document.getElementById('simKitPosResultado');
       if (strip) {
         strip.innerHTML = temKit
-          ? `<span>📘 Prefere imprimir 6 simulados${mat.cfo ? ' progressivos' : ''} e treinar offline com gabarito comentado?</span><a href="${checkout}" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="kiwify" style="color:#fde68a;font-weight:800;text-decoration:none;">Ver ${nomeKit} (R$ 47) →</a>`
+          ? `<span>📘 Prefere imprimir 6 simulados${mat.cfo ? ' progressivos' : ''} e treinar offline com gabarito comentado?</span><a href="${checkout}" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="kiwify" style="color:#fde68a;font-weight:800;text-decoration:none;">${nomeKit} · 6 simulados</a>`
           : `<span>🏋️ Treinando para o ${currentState.sigla}? Garanta o preparo físico junto com o estudo:</span><a href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda" style="color:#fde68a;font-weight:800;text-decoration:none;">Protocolo TAF 12 Semanas (R$ 19,90) →</a>`;
       }
       if (posCard) {
@@ -1275,7 +1291,7 @@
                 <h3 style="margin:0 0 4px;color:#fde68a;">📘 Gostou do treino? Leve o ${mat.cfo ? nomeKit : `Kit Completo ${currentState.sigla}`} em PDF</h3>
                 <p style="margin:0;font-size:0.9rem;color:#e2e8f0;">6 simulados ${mat.cfo ? 'progressivos' : 'completos'} no padrão da banca, gabarito comentado, edital verticalizado, mapas mentais e redações modelo · Garantia de 7 dias via Kiwify.</p>
               </div>
-              <a class="btn btn-gold" href="${checkout}" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="kiwify" style="white-space:nowrap;">Ver ${nomeKit} · R$ 47 →</a>
+              <a class="btn btn-gold" href="${checkout}" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="kiwify" style="white-space:nowrap;">${nomeKit} · 6 simulados</a>
             </div>`
           : '';
       }
@@ -1321,6 +1337,7 @@
       let acertos = 0, erros = 0, respondidas = 0;
       simPage = 0; simShowAll = false;
       const updatePlacar = () => {
+        updateStory('storySim', { score: acertos, total: respondidas });
         const liq = isCebraspe ? (acertos - erros) : acertos;
         document.getElementById('simPlacar').textContent = isCebraspe
           ? `Líquida: ${liq} (${acertos}C / ${erros}E)`
@@ -2061,9 +2078,7 @@
 
     function atualizarLinkDesafio(link, mat) {
       link.href = mat.url_kit;
-      link.textContent = mat.cfo || link.dataset.acertou === 'true'
-        ? `Ver o Kit ${mat.cfo ? 'CFO ' : ''}CBM-${currentState.uf} · R$ 47`
-        : 'Treinar com o Kit · R$ 47';
+      link.textContent = mat.cfo ? 'Kit Oficial (CFO) · R$ 47' : 'Kit Praça · 6 simulados';
     }
 
     function renderKitCards(grid, mat) {
@@ -2089,7 +2104,7 @@
           <span class="pill pill-gold">✓ Garantia de 7 dias</span>
         </div>
         <a class="btn btn-primary" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer"
-           data-destination="kiwify" data-event="clique_kiwify" data-uf="${currentState.uf}">Comprar Kit ${mat.cfo ? 'Oficial' : 'Praça'} na Kiwify ↗</a>
+           data-destination="kiwify" data-event="clique_kiwify" data-uf="${currentState.uf}">Kit ${mat.cfo ? 'Oficial (CFO)' : 'Praça'} · 6 simulados</a>
       `;
       const catalog = el('a', 'card kit-catalog');
       catalog.href = '../kits/';
@@ -2121,7 +2136,7 @@
         grid.textContent = `Kit de ${cargoLabels[currentCargo]} indisponível para este estado.`;
         return;
       }
-      navCta.textContent = `📘 Kit ${mat.cfo ? 'Oficial' : 'Praça'} · ${mat.preco_kit}`;
+      navCta.textContent = `📘 Kit ${mat.cfo ? 'Oficial (CFO) · R$ 47' : 'Praça · 6 simulados'}`;
       renderKitCards(grid, mat);
     }
 
@@ -2253,7 +2268,7 @@
       if (mat) {
         simCta = el('div');
         simCta.style.cssText = 'margin:10px 0 4px;padding:10px 12px;border-radius:10px;background:var(--gold-soft);border:1px solid rgba(245,158,11,0.45);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;';
-        simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 6 simulados ${mat.cfo ? 'progressivos' : 'completos'} no padrão da banca + modelos de redação?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}" data-destination="kiwify">Garantir Kit ${mat.cfo ? 'CFO ' : ''}PDF ↗</a>`;
+        simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 6 simulados ${mat.cfo ? 'progressivos' : 'completos'} no padrão da banca + modelos de redação?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}" data-destination="kiwify">Kit ${mat.cfo ? 'Oficial (CFO)' : 'Praça'} · 6 simulados</a>`;
       }
       mountBox('vitrineSimulado', vitrinesCtx.simulado, 4, simCta);
     }
