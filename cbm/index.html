@@ -44,6 +44,20 @@
     .kit-catalog svg, .kit-catalog span { color: var(--gold); }
     .kit-catalog span { font-size: .86rem; font-weight: 700; }
     .kit-catalog:hover, .kit-catalog:focus-visible { border-color: var(--gold); }
+    #historicoConcursos table { width:100%; border-collapse:collapse; margin:10px 0; font-size:.84rem; text-align:left; line-height:1.4 }
+    #historicoConcursos :is(th,td) { padding:7px 10px 7px 0; border-bottom:1px solid var(--border) }
+    #historicoConcursos thead, #historicoConcursos footer { color:var(--muted); font-size:.78rem }
+    #historicoConcursos .pill { white-space:normal; border-radius:6px; text-transform:none; letter-spacing:normal }
+    #historicoConcursos footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px }
+    #historicoConcursos a { color:var(--blue); text-underline-offset:3px }
+    @media (max-width:760px) {
+      #historicoConcursos thead { position:absolute; clip-path:inset(50%); width:1px; overflow:hidden }
+      #historicoConcursos :is(table,tbody) { display:block }
+      #historicoConcursos tr { display:grid; gap:5px; padding:9px 0; border-bottom:1px solid var(--border) }
+      #historicoConcursos :is(th,td) { border:0; padding:0 }
+      #historicoConcursos td { display:grid; grid-template-columns:38% 1fr; align-items:center; gap:8px; justify-items:start }
+      #historicoConcursos td::before { content:attr(data-label); color:var(--muted); font-size:.76rem }
+    }
   </style>
 </head>
 <body>
@@ -341,6 +355,20 @@
         </div>
         <a class="btn btn-outline" href="../guias/editais-e-provas-anteriores-bombeiro-militar.html#provas">Resolver provas anteriores de outros estados</a>
       </div>
+      <section class="card" id="historicoConcursos">
+        <h3 id="tituloHistorico"></h3>
+        <table aria-labelledby="tituloHistorico">
+          <thead><tr>
+            <th scope="col">Cargo</th><th scope="col">Último edital localizado</th>
+            <th scope="col">Status atual</th><th scope="col">Cenário de periodicidade</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+        <footer>
+          <span>A abertura depende do orçamento estadual.</span>
+          <a href="../guias/editais-e-provas-anteriores-bombeiro-militar.html#historico">Ver comparativo nacional das 27 UFs</a>
+        </footer>
+      </section>
       <div class="grid-2" id="provasGrid" style="margin-bottom:18px;"></div>
 
       <div id="leitorProva" style="margin-bottom:18px"></div>
@@ -1384,7 +1412,53 @@
         !/(^|\.)google\.com(\.br)?$/.test(url.hostname);
     }
 
+    function renderHistoricoConcursos() {
+      const { uf, grupo, status_curto } = currentState;
+      document.getElementById('tituloHistorico').textContent = 'Histórico de Concursos & Periodicidade — CBM-' + uf;
+      const table = document.querySelector('#historicoConcursos table');
+      const body = table.tBodies[0];
+      body.replaceChildren();
+
+      // O grupo estadual pode descrever apenas uma carreira ou uma seleção temporária.
+      const cargoDoStatus = { PB: 'oficial', AC: 'oficial', PI: 'oficial', ES: 'praca', PR: 'praca', MA: 'praca', RJ: 'temporario' };
+      for (const [cargo, nome] of [['praca', 'Praça'], ['oficial', 'Oficial']]) {
+        const titulo = documentosEstaduais?.[cargo]?.edital?.titulo;
+        const aplica = !cargoDoStatus[uf] || cargoDoStatus[uf] === cargo;
+        let status = aplica ? status_curto : 'Sem novo edital localizado';
+        let selo = 'Intervalo histórico em atenção (sem confirmação oficial)';
+        let cor = 'gold';
+        const ano = titulo?.match(/\b20\d{2}\b/)?.[0];
+        const idade = new Date().getFullYear() - Number(ano);
+        const cfoAutorizado = cargo === 'oficial' && currentState.resumo?.includes('CFO 2027 tem autorização');
+        if (grupo === 'edital_publicado' && aplica) {
+          selo = 'Edital aberto';
+          cor = 'green';
+        } else if ((grupo === 'autorizado_comissao' && aplica) || cfoAutorizado) {
+          if (cfoAutorizado) status = 'CFO 2027 autorizado';
+          selo = 'Autorizado / comissão';
+          cor = 'blue';
+        } else if ((grupo === 'prova_feita_taf' && aplica) || (idade >= 0 && idade <= 1)) {
+          selo = 'Recém-realizado';
+          cor = 'blue';
+        } else if (!titulo) {
+          selo = 'Sem histórico localizado';
+          cor = '';
+        }
+
+        const row = body.insertRow();
+        const header = el('th', '', nome);
+        header.scope = 'row';
+        row.append(header);
+        for (const value of [titulo || 'Não localizado', status, el('span', cor ? 'pill pill-' + cor : '', selo)]) {
+          const cell = row.insertCell();
+          cell.dataset.label = table.tHead.rows[0].cells[cell.cellIndex].textContent;
+          cell.append(value);
+        }
+      }
+    }
+
     function renderProvas() {
+      renderHistoricoConcursos();
       const leitor = document.getElementById('leitorProva');
       leitor.replaceChildren();
       const grid = document.getElementById('provasGrid');
