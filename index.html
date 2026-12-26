@@ -70,7 +70,7 @@
       main,
       header,
       footer {
-        width: min(1160px, 92%);
+        width: min(1400px, 94%);
         margin: auto;
       }
       a {
@@ -379,9 +379,10 @@
         }
         .hero img {
           height: auto;
-          width: 42%;
-          top: 12px;
-          right: -3%;
+          width: 36%;
+          top: 42px;
+          right: 0;
+          max-height: 105px;
           mask-image: radial-gradient(
             ellipse 50% 45% at 50% 53%,
             black 68%,
@@ -428,24 +429,8 @@
           gap: 10px;
         }
         #states {
-          grid-template-columns: 1fr 1fr;
+          grid-template-columns: 1fr;
           gap: 9px;
-        }
-        .state {
-          padding: 13px;
-          align-items: start;
-          flex-direction: column;
-          position: relative;
-          gap: 9px;
-        }
-        .arrow {
-          position: absolute;
-          right: 12px;
-          top: 10px;
-        }
-        .state img {
-          width: 38px;
-          height: 27px;
         }
         .box {
           padding: 20px;
@@ -564,7 +549,7 @@
         font-weight: bold;
       }
       #alertas.alerta-cbm {
-        margin: 0;
+        margin: 32px 0 0;
         background: var(--panel);
         border-color: var(--line);
       }
@@ -590,11 +575,57 @@
         font-size: 18px;
         white-space: nowrap;
       }
-      @media (min-width: 761px) {
+      .checkin {
+        display: inline-block;
+        margin-top: 16px;
+        color: var(--gold);
+        font-weight: bold;
+      }
+      @media (min-width: 1280px) {
+        main {
+          display: grid;
+          grid-template-columns: 1fr minmax(0, 2.4fr) 1fr;
+          column-gap: 24px;
+          padding-top: 28px;
+        }
+        main > section {
+          grid-column: 2;
+          min-width: 0;
+        }
+        aside {
+          grid-row: 1 / span 4;
+          margin-top: 0;
+          gap: 8px;
+          min-width: 0;
+          padding: 18px;
+        }
+        #blog { grid-column: 1; }
+        #shop { grid-column: 3; }
+        aside h2 { font-size: 22px; }
+        .hero { padding: 0 0 28px; }
+        .hero img {
+          top: -16px;
+          right: 0;
+          height: 245px;
+        }
+        h1 { font-size: 50px; }
+        .hero p { max-width: 65%; font-size: 16px; }
+        .search {
+          max-width: none;
+          margin-top: 20px;
+          border-color: var(--gold);
+        }
+        #stats button { padding: 12px 10px; font-size: 13px; }
+        #states { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        #kits { padding: 20px; }
+      }
+      @media (min-width: 761px) and (max-width: 1279px) {
         aside {
           grid-template-columns: repeat(3, minmax(0, 1fr));
           column-gap: 28px;
         }
+      }
+      @media (min-width: 761px) {
         #kits {
           display: grid;
           grid-template-columns: 1.4fr 1fr;
@@ -604,7 +635,7 @@
       }
       @media (max-width: 760px) {
         .state {
-          grid-template-columns: 1fr;
+          grid-template-columns: auto minmax(0, 1fr) auto;
           gap: 8px;
           padding: 12px;
           overflow-wrap: anywhere;
@@ -632,8 +663,16 @@
           width: 35px;
           height: 35px;
         }
+        .search { padding-left: 8px; gap: 6px; }
+        #kits > div + div { margin-top: 18px; }
+        #alertas form { display: grid; grid-template-columns: minmax(0, 1fr); }
+        #alertas select { width: 100%; }
       }
-
+      @media (max-width: 360px) {
+        .search svg { display: none; }
+        .search .cta { padding-inline: 8px; }
+        h1 { font-size: 28px; }
+      }
       #shop a {
         padding: 10px;
         border: 1px solid var(--line);
@@ -729,7 +768,7 @@
           />
           <button class="cta">Buscar</button>
         </form>
-        <a href="./checkin-story.html" style="display:inline-block;margin-top:16px;color:#fbbf24;font-weight:700">Check-in &amp; Story 9:16</a>
+        <a href="./checkin-story.html" class="checkin">Check-in &amp; Story 9:16</a>
       </section>
       <section id="portais">
         <h2>Radar das 27 UFs</h2>
@@ -790,16 +829,15 @@
           <time datetime="2026-12-26">26/12/2026</time>
           Guia de barra fixa no TAF de bombeiros
         </a>
-        <a href="./guias/lei-15598-idade-35-anos-bombeiro-militar.html">
-          <time datetime="2026-12-25">25/12/2026</time>
-          Lei dos 35 anos para ingresso no Corpo de Bombeiros
+        <a href="./guias/edital-verticalizado-bombeiros-como-usar.html">
+          <time datetime="2026-12-26">26/12/2026</time>
+          Como usar o edital verticalizado para estudar
         </a>
         <a class="more" href="./guias/">Ver todos os guias →</a>
       </aside>
 
       <aside id="shop">
-        <h2>Vitrine Amazon · Enxoval e TAF</h2>
-        <p>Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas.</p>
+        <h2>Vitrine Tática · Enxoval e TAF</h2>
         <a
           class="more"
           rel="sponsored noopener"
@@ -819,9 +857,8 @@
         NorteiaLab · Portal independente. Confirme as informações no edital da
         corporação.
       </p>
-      <p>
-        Podemos receber comissão por compras feitas pelos links de afiliados.
-      </p>
+      <p>Podemos receber comissão por compras feitas pelos links de afiliados.</p>
+      <p>Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas.</p>
     </footer>
     <script src="./avisos-edital.js?v=3"></script>
     <script>
@@ -848,8 +885,8 @@
             name.textContent = item.nome;
             const action = document.createElement("b");
             action.textContent = item.url_amazon
-              ? "Ver na Amazon →"
-              : "Ver no Mercado Livre →";
+              ? "Ver na Amazon\u00a0→"
+              : "Ver no Mercado Livre\u00a0→";
             name.append(action);
             link.append(img, name);
             more.before(link);
