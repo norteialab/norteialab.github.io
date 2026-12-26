@@ -70,6 +70,21 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
   <link rel="stylesheet" href="./editorial-vivo.css?v=20261225c">
+<style>
+article .abertura{font-size:1.14em;color:white;border-left:3px solid var(--ouro);padding-left:1em}
+.opcoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.opcao,.oferta{display:flex;flex-direction:column;gap:10px;padding:18px;border:1px solid var(--linha);background:var(--cartao);border-radius:12px;text-decoration:none}
+.opcao:hover{border-color:var(--ouro)}
+.opcao strong{color:white;font-size:1.1em}
+.opcao span{color:var(--texto);flex:1;font-size:.94em}
+.oferta,.opcao b{background:var(--ouro);color:var(--noite);font-weight:800;border-radius:8px;padding:12px;text-align:center}
+.oferta:hover,.opcao:hover b{background:#ffe19b}
+.comparar th,.comparar td{vertical-align:top}
+.comparar tr{border-bottom:1px solid var(--linha)}
+.comparar tbody tr:nth-child(even){background:var(--cartao)}
+footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify-content:safe center;margin:0;padding:10px 0}
+@media(max-width:700px){.comparar{min-width:570px}.tabela-rolavel{overflow-x:auto}}
+</style>
 </head>
 <body>
 <header>
@@ -79,14 +94,14 @@
       <span>NorteiaLab</span>
     </a>
     <nav aria-label="Blog">
-      <a href="./">Início</a>
+      <a href="../">Início</a>
       <a class="atalho" href="#estado">Meu estado ↓</a>
       <a href="../sobre.html">Sobre</a>
     </nav>
     <a class="voltar" href="../">← Portal 27 CBMs</a>
   </div>
 </header>
-<div class="breadcrumb"><a href="./">Início</a> › Barra fixa no TAF</div>
+<div class="breadcrumb"><a href="../">Início</a> › Barra fixa no TAF</div>
 <div class="progresso" aria-hidden="true"></div>
 <main>
   <aside class="leitura">
@@ -97,6 +112,7 @@
       <a href="#pegada">Pegada</a>
       <a href="#execucao">Execução</a>
       <a href="#treino">Treino</a>
+      <a href="#acessorios">Acessórios</a>
       <a href="#perguntas">Dúvidas</a>
       <a href="#relacionados">Leia também</a>
     </nav>
@@ -107,15 +123,16 @@
     <div class="hero">
       <span>Barra fixa no TAF</span>
       <h1>Barra Fixa no TAF de Bombeiros (Masculino e Feminino): Pegada, Índices e Treino</h1>
-      <small><time datetime="2026-12-26">Publicado em 26/12/2026</time> · 3&nbsp;min&nbsp;de&nbsp;leitura</small>
+      <small><time datetime="2026-12-26">Publicado em 26/12/2026</time></small>
     </div>
-    <section class="resumo">
+    <p class="abertura">Você conta seis barras. Ao rever a gravação, vê que na quarta o queixo ficou na altura do ferro e na sexta os pés buscaram impulso. Quantas sobraram? A resposta depende do anexo da sua seleção. Uma falha pode invalidar aquele movimento ou encerrar a tentativa inteira. Antes de aumentar a série, descubra em que instante o avaliador deixaria de contar.</p>
+<section class="resumo">
       <h2 id="resumo">⚡ Resumo em 30 segundos</h2>
       <ul><li>Confirme no anexo do TAF se a banca conta <strong>repetições ou segundos</strong>.</li><li>Confira a posição das mãos, a altura do queixo e a posição de retorno antes de medir seu desempenho.</li><li>Registre somente as tentativas válidas. Na isometria, marque o tempo até a primeira perda da posição exigida.</li></ul>
     </section>
     <h2 id="indices">Quantas barras preciso fazer no TAF?</h2>
 <p>Depende do cargo e da edição. Veja como a coluna feminina muda entre os três exemplos. No Amapá, dez movimentos na horizontal exigem um treino diferente de dez segundos em suspensão.</p>
-<div class="tabela-rolavel"><table><thead><tr><th scope="col">Seleção</th><th scope="col">Masculino</th><th scope="col">Feminino</th></tr></thead><tbody>
+<div class="tabela-rolavel" tabindex="0"><table><thead><tr><th scope="col">Seleção</th><th scope="col">Masculino</th><th scope="col">Feminino</th></tr></thead><tbody>
 <tr><th scope="row"><a href="https://agencia.ac.gov.br/wp-content/uploads/2022/01/Edital-no-001-Abetura-do-concurso-CBMAC-07-01-2022.pdf#page=7">AC · Soldado 2022</a></th><td>6 repetições</td><td>11 s em suspensão</td></tr>
 <tr><th scope="row"><a href="https://www.cebraspe.org.br/concursos/CBM_AL_26">AL · Praça e Oficial 2026</a></th><td>6 repetições</td><td>12 s em isometria</td></tr>
 <tr><th scope="row"><a href="https://diofe.portal.ap.gov.br/portal/edicoes/visualizar_pdf/9818/">AP · Oficial 2025</a></th><td>5 repetições</td><td>10 repetições horizontais</td></tr>
@@ -131,13 +148,56 @@
     <h2 id="execucao">Como conferir uma tentativa em vídeo</h2>
 <p>Filme de lado, incluindo mãos e pés. Na barra dinâmica, pause na saída, no ponto mais alto e na volta. Compare a extensão dos braços e a posição do queixo com o texto da banca. Se fez seis subidas e em duas faltou completar a volta exigida, anote quatro válidas.</p>
 <p>Na isometria, identifique o comando de início e a condição que encerra a contagem. Na horizontal, confira a posição dos pés, o alinhamento do tronco e o ponto que precisa alcançar a barra. Use a mesma altura prevista no teste quando for simular.</p>
-    <h2 id="treino">Como treinar a primeira barra e progredir</h2>
-<p>Comece com uma barra firme e aquecimento leve. Para quem está começando, uma opção é praticar em dois dias separados por descanso, com orientação de um profissional de educação física.</p>
-<ul><li><strong>Primeira sessão.</strong> Se ainda não completa a subida, use uma máquina assistida. Escolha ajuda suficiente para subir e descer com controle. Para a isometria, pratique sustentações curtas com apoio para entrar e sair da posição.</li>
-<li><strong>Segunda sessão.</strong> Repita o movimento do seu edital e filme uma série curta. Pare quando perder a técnica. Anote a assistência usada, as repetições válidas ou os segundos mantidos.</li>
-<li><strong>Semana seguinte.</strong> Se manteve o padrão com conforto, reduza um pouco a assistência ou acrescente uma repetição ou um segundo. Mude uma variável por vez.</li></ul>
-<p>Interrompa o exercício se sentir dor. Veja as <a href="https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842">orientações da Mayo Clinic sobre técnica e descanso</a>. Para organizar a barra junto com as demais provas, consulte o Protocolo TAF no painel de preparação.</p>
-    <h2 id="perguntas">Perguntas frequentes</h2>
+    <h2>Do anexo para uma ficha de avaliação</h2>
+<p>Abra a versão mais recente da convocação e procure o nome completo do exercício. Copie a linha do seu cargo e da sua categoria, masculina ou feminina, incluindo a unidade da marca. Em seguida, procure a descrição do movimento nas páginas seguintes. A tabela de índices costuma ser a parte mais fácil de encontrar. É a descrição que permite decidir se uma repetição valeu.</p>
+<p>Faça uma ficha com cinco campos. No primeiro, desenhe a posição de partida. No segundo, escreva o comando que autoriza começar. No terceiro, registre o que precisa cruzar ou tocar a barra. No quarto, anote como terminar cada ciclo. No último, copie literalmente o trecho sobre interrupção, nova tentativa e intervalo. Se algum campo ficar vazio, volte aos anexos e às retificações antes de simular uma regra por conta própria.</p>
+<h2>Três movimentos para conferir no treino</h2>
+<h3>Dinâmica vertical</h3>
+<p>Ajuste a altura com auxílio seguro para conseguir assumir a posição inicial sem um salto que deixe o corpo oscilando. Organize as mãos antes de retirar o apoio. Se a partida exige cotovelos estendidos, peça a quem observa que confira os dois braços. A câmera de perfil pode esconder o cotovelo do lado oposto.</p>
+<p>Suba mantendo as pernas estáveis. Observe a linha do queixo de lado, com a cabeça em posição natural. Desça com controle até a posição determinada para reiniciar. Faça uma pausa breve de conferência nos ensaios técnicos, desde que confortável. No ensaio de prova, reproduza a regra de pausas da sua seleção.</p>
+<h3>Suspensão isométrica</h3>
+<p>Combine com um colega a palavra que inicia a contagem. Se o protocolo prevê apoio para assumir a posição alta, ensaie a retirada desse apoio com supervisão. O colega deve enxergar ao mesmo tempo o queixo e o ponto de referência. Se o vídeo mostra apenas o rosto, fica impossível verificar quando os pés perderam contato com o suporte.</p>
+<p>Faça duas anotações independentes. Uma registra a leitura do cronômetro ao descer. A outra marca o primeiro instante em que a posição exigida se perdeu. Se a linha foi perdida aos oito segundos e você soltou aos onze, use oito para planejar o treino quando a perda de altura encerrar a prova. Os segundos finais explicam a diferença entre a sensação de esforço e a marca válida.</p>
+<h3>Barra horizontal</h3>
+<p>Confira a altura da barra, o apoio dos pés e a referência de chegada do tronco. Marque no piso do treino onde os calcanhares começaram, com autorização do espaço. Mudar essa distância entre séries altera a inclinação do corpo e dificulta comparar os resultados. Filme dos pés à cabeça para perceber se o quadril chegou antes do peito.</p>
+<p>Se o quadril afunda na volta, reduza a série até conseguir manter o alinhamento. Na sessão técnica, um profissional pode ajustar a inclinação para facilitar a remada. Registre essa mudança. Reserve uma linha separada para repetições realizadas na montagem prevista pela banca.</p>
+<h2>O que pode zerar a tentativa</h2>
+<p>Procure separadamente as expressões “não será computada”, “encerramento” e “eliminação”. Se o texto mandar ignorar o movimento irregular, risque aquela repetição. Se mandar encerrar o teste, pare de somar no ponto indicado. Zero na tentativa e eliminação da etapa exigem previsão específica. Confira também se haverá outra chance e qual resultado prevalece.</p>
+<div class="tabela-rolavel" tabindex="0"><table class="comparar"><thead><tr><th scope="col">O que aparece no vídeo</th><th scope="col">O que buscar na regra</th><th scope="col">Correção para ensaiar</th></tr>
+</thead><tbody><tr><th scope="row">Primeira subida começa antes do sinal</th><td>Partida e comando do avaliador</td><td>Espere o colega dar o sinal em momentos diferentes</td></tr>
+<tr><th scope="row">Joelhos sobem para embalar o corpo</th><td>Impulso e movimento permitido das pernas</td><td>Faça séries menores e estabilize a saída</td></tr>
+<tr><th scope="row">Queixo avança sem ganhar altura</th><td>Referência superior e posição da cabeça</td><td>Ajuste a câmera na altura da barra e reveja o perfil</td></tr>
+<tr><th scope="row">Segunda subida começa com braços dobrados</th><td>Amplitude da volta</td><td>Peça uma confirmação visual na base durante o treino</td></tr>
+<tr><th scope="row">Mãos mudam de posição ou pés tocam o apoio</th><td>Causas de interrupção</td><td>Confira a montagem e a empunhadura antes de começar</td></tr>
+</tbody></table></div>
+<h2 id="treino">Oito semanas com duas sessões por semana</h2>
+<p>Use o roteiro como exemplo de organização para discutir com um profissional de Educação Física. Comece com uma variação que permita terminar a série com margem e respirar continuamente. Deixe pelo menos um dia completo entre sessões de força para os mesmos músculos. Conte também as puxadas que já faz na academia. Se o treino de costas foi ontem, reveja a agenda antes de somar outra sessão de barra.</p>
+<p>Na sessão A, aqueça com cinco a dez minutos de atividade leve e pratique uma versão fácil do movimento. Escolha ajuda suficiente para duas séries curtas, por exemplo duas ou três repetições controladas ou três a cinco segundos confortáveis de sustentação assistida. Descanse até recuperar o controle para repetir a técnica. Se não consegue assumir a posição com segurança, peça orientação presencial antes de insistir.</p>
+<p>Na sessão B, repita o aquecimento e use um colega para conferir os comandos. Filme uma série curta e escolha apenas um detalhe para corrigir na seguinte. Nas semanas abaixo, mantenha a mesma modalidade nas duas sessões. Para a horizontal, uma mudança de inclinação conta como mudança de dificuldade. Para a isometria, progrida em segundos. Para a dinâmica, em repetições.</p>
+<div class="tabela-rolavel" tabindex="0"><table class="comparar"><thead><tr><th scope="col">Semana</th><th scope="col">Sessão A · técnica</th><th scope="col">Sessão B · conferência</th></tr>
+</thead><tbody><tr><th scope="row">1</th><td>Escolha a assistência e anote a regulagem. Faça duas séries fáceis.</td><td>Repita a montagem. Registre apenas o tempo ou as repetições dentro do padrão.</td></tr>
+<tr><th scope="row">2</th><td>Repita a dose e estabilize a partida antes de cada série.</td><td>Filme a primeira e a última execução do mesmo ângulo. Compare a amplitude.</td></tr>
+<tr><th scope="row">3</th><td>Se as duas sessões anteriores foram confortáveis, acrescente uma repetição ou um segundo a uma série.</td><td>Mantenha a ajuda e confira se a última execução ainda vale.</td></tr>
+<tr><th scope="row">4</th><td>Volte à dose da segunda semana para rever o ponto mais fraco.</td><td>Faça uma série observada com os comandos reais e anote onde terminou a contagem.</td></tr>
+<tr><th scope="row">5</th><td>Se o movimento estiver estável, experimente um pouco menos de ajuda na primeira série curta.</td><td>Repita a nova regulagem se manteve o controle. Caso contrário, retome a anterior.</td></tr>
+<tr><th scope="row">6</th><td>Consolide a regulagem sem aumentar o volume. Observe a descida ou a perda de altura.</td><td>Peça ao colega que conte sem ouvir sua contagem. Compare os registros depois.</td></tr>
+<tr><th scope="row">7</th><td>Ensaie a sequência de apresentação, posição inicial e sinal em esforço confortável.</td><td>Simule uma tentativa controlada na montagem oficial se já estiver preparado. Registre qualquer adaptação.</td></tr>
+<tr><th scope="row">8</th><td>Reduza para uma série técnica leve e confira a recuperação.</td><td>Repita a avaliação da primeira semana nas mesmas condições e compare os vídeos.</td></tr>
+</tbody></table></div>
+<p>Use uma estrutura firme e interrompa o exercício se sentir dor. Consulte as <a href="https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842">orientações da Mayo Clinic sobre técnica e descanso</a>.</p><h2>Como decidir se avança ou repete a semana</h2>
+<p>Imagine duas séries de três repetições assistidas. O vídeo confirma três na primeira e uma na segunda. Seu diário deve mostrar 3 + 1 válidas e explicar as duas recusadas. Na próxima sessão, experimente duas séries de duas com a mesma assistência e descanso suficiente. Se ambas saírem completas, você reproduziu quatro movimentos válidos sem acumular as tentativas incompletas.</p>
+<p>Na suspensão, compare segundos com a mesma ajuda. Duas séries de cinco segundos assistidos não comprovam dez segundos contínuos em peso livre. Ao reduzir a assistência, comece uma nova sequência de registros. Essa distinção evita interpretar uma queda de tempo como regressão quando o esforço mudou.</p>
+<h2 id="acessorios">Acessórios para medir e repetir o treino</h2>
+<p>Para gravar uma série basta um celular bem apoiado fora da área de queda. Um relógio é útil se você treina longe do aparelho e quer controlar intervalos. Para a sustentação, prefira que outra pessoa opere o cronômetro. Soltar uma mão para apertar o botão altera a própria tentativa.</p>
+<p>Um grip muda o contato com o ferro. Se usar nas séries auxiliares, registre o uso e confira a regra de acessórios antes de ensaiar para a prova. Os links abaixo são de afiliado. Como participante do Programa de Associados da Amazon e de programas parceiros, o NorteiaLab recebe por compras qualificadas.</p>
+<div class="opcoes"><a class="opcao" href="https://meli.la/2dGGFw6" rel="sponsored nofollow noopener noreferrer" target="_blank"><strong>Relógio digital esportivo</strong><span>Para marcar descansos na academia. Confira se o anúncio inclui cronômetro e se os botões são fáceis de operar.</span><b>Ver no Mercado Livre ↗</b></a>
+<a class="opcao" href="https://meli.la/2WowXsi" rel="sponsored nofollow noopener noreferrer" target="_blank"><strong>Luva ou grip para barra fixa</strong><span>Para séries auxiliares com orientação. Compare a medida da palma com a tabela de tamanhos e teste se o material escorrega.</span><b>Ver no Mercado Livre ↗</b></a>
+</div>
+<h2>Como encaixar a barra no restante do TAF</h2>
+<p>Registre a melhor marca válida na <a href="../calculadora-taf/">Calculadora TAF</a> se ela oferecer a sua modalidade e edição. Compare com o mínimo do anexo. Se o formulário pedir repetições e a sua prova medir segundos, guarde o resultado na ficha. Não existe conversão direta entre as duas medidas.</p>
+<p>Para organizar barra, corrida, abdominal e natação na mesma agenda, o Protocolo TAF oferece uma programação de 12 semanas e planilha imprimível. Compare o calendário com a data da prova e escolha uma programação de força. Somar as séries deste guia às do protocolo aumenta o volume sem considerar a recuperação.</p>
+<p><a class="oferta" href="../protocolo-taf/">Ver as 12 semanas do Protocolo TAF · R$ 19,90 →</a></p>
+<h2 id="perguntas">Perguntas frequentes</h2>
     <h3>Toda candidata faz barra estática?</h3>
     <p>Não. A convocação de Oficial do Amapá de 2025, por exemplo, cobra repetições horizontais.</p>
     <h3>Posso trocar a pegada durante a prova?</h3>
@@ -261,16 +321,16 @@
   window.addEventListener('pageshow', atualizarEstado);
 </script>
 <footer>
-  <div class="footer-links">
+  <div class="footer-links" tabindex="0">
     <span>© 2026 Norteia Lab</span>
-    <a href="./">Início</a>
+    <a href="../">Início</a>
     <a href="../guias/index.html">Guias e artigos</a>
     <a href="../sobre.html">Sobre</a>
     <a href="../politica-de-privacidade.html">Política de Privacidade</a>
     <a href="../termos-de-uso.html">Termos de Uso</a>
     <a href="mailto:contato.norteialab@gmail.com">Contato</a>
   </div>
-  <div style="margin-top:6px;font-size:0.78rem;">NorteiaLab · Portal independente (confira sempre o edital oficial). Como participante do Programa de Associados da Amazon e programas de afiliados parceiros, somos remunerados por compras qualificadas.</div>
+
 </footer>
 </body>
 </html>

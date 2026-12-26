@@ -70,6 +70,21 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
   <link rel="stylesheet" href="./editorial-vivo.css?v=20261225c">
+<style>
+article .abertura{font-size:1.14em;color:white;border-left:3px solid var(--ouro);padding-left:1em}
+.opcoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.opcao,.oferta{display:flex;flex-direction:column;gap:10px;padding:18px;border:1px solid var(--linha);background:var(--cartao);border-radius:12px;text-decoration:none}
+.opcao:hover{border-color:var(--ouro)}
+.opcao strong{color:white;font-size:1.1em}
+.opcao span{color:var(--texto);flex:1;font-size:.94em}
+.oferta,.opcao b{background:var(--ouro);color:var(--noite);font-weight:800;border-radius:8px;padding:12px;text-align:center}
+.oferta:hover,.opcao:hover b{background:#ffe19b}
+.comparar th,.comparar td{vertical-align:top}
+.comparar tr{border-bottom:1px solid var(--linha)}
+.comparar tbody tr:nth-child(even){background:var(--cartao)}
+footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify-content:safe center;margin:0;padding:10px 0}
+@media(max-width:700px){.comparar{min-width:570px}.tabela-rolavel{overflow-x:auto}}
+</style>
 </head>
 <body>
 <header>
@@ -79,14 +94,14 @@
       <span>NorteiaLab</span>
     </a>
     <nav aria-label="Blog">
-      <a href="./">Início</a>
+      <a href="../">Início</a>
       <a class="atalho" href="#estado">Meu estado ↓</a>
       <a href="../sobre.html">Sobre</a>
     </nav>
     <a class="voltar" href="../">← Portal 27 CBMs</a>
   </div>
 </header>
-<div class="breadcrumb"><a href="./">Início</a> › Editais e provas</div>
+<div class="breadcrumb"><a href="../">Início</a> › Editais e provas</div>
 <div class="progresso" aria-hidden="true"></div>
 <main>
   <aside class="leitura">
@@ -96,6 +111,8 @@
       <a href="#provas">Provas aplicadas</a>
       <a href="#editais">Editais</a>
       <a href="#treino">Como treinar</a>
+      <a href="#diagnostico">Diagnóstico</a>
+      <a href="#revisao">Plano de 7 dias</a>
       <a href="#perguntas">Dúvidas</a>
       <a href="#relacionados">Leia também</a>
     </nav>
@@ -108,7 +125,11 @@
       <h1>Editais e Provas Anteriores de Bombeiro Militar (Praça e Oficial)</h1>
       <small><time datetime="2026-12-26">Publicado em 26/12/2026</time></small>
     </div>
-    <section class="resumo">
+    <p class="abertura">Você abre a prova de Soldado, resolve a primeira página e só então percebe que baixou o gabarito de Oficial. Ou termina o caderno com 42 acertos e passa a noite relendo justamente a matéria que já domina. Para evitar as duas perdas de tempo, escolha o documento pela carreira e saia da correção com uma tarefa marcada para amanhã.</p>
+<h2>Como ler os números do acervo</h2>
+<p>Na consulta de 26/12/2026, encontramos editais em 24 UFs e provas aplicadas em oito. Cada UF entra uma vez em cada total, mesmo quando há material das duas carreiras. São 20 UFs com edital de Praça e 18 com edital de Oficial. Para provas, são cinco de Praça e quatro de Oficial. O traço indica uma lacuna do acervo. Pode haver documento fora desta seleção.</p>
+<p>Em São Paulo, a cobertura considera o edital de ingresso da PM. Para quem procura uma vaga específica, vale localizar no documento o nome do quadro e as condições de ingresso. Um PDF antigo ajuda a reconhecer o formato de uma seleção passada. Para decidir inscrição, use a publicação do concurso desejado e suas retificações.</p>
+<section class="resumo">
       <h2 id="resumo">⚡ Resumo em 30 segundos</h2>
       <ul><li>Para treinar agora, escolha um dos <strong>cadernos de 8 UFs</strong> na primeira tabela.</li><li>Para conferir as matérias, abra o <strong>edital da sua carreira</strong> na segunda tabela, com 24 UFs.</li><li>O traço indica que não localizamos aquele documento para o cargo até 26/12/2026.</li></ul>
     </section>
@@ -154,9 +175,53 @@
 <tr><th scope="row">SP · São Paulo</th><td><a href="https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/10.2.-Minuta-do-Edital-no-DP-4.321.26_-versao-final-.pdf#page=1" target="_blank" rel="noopener noreferrer">DP 4/321/26 · Vunesp ↗</a></td><td>—</td></tr>
 <tr><th scope="row">TO · Tocantins</th><td><a href="https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/ED_1_2022_CBM_TO_ABERTURA.PDF" target="_blank" rel="noopener noreferrer">2022 · Cebraspe ↗</a></td><td><a href="https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/ED_1_2022_CBM_TO_ABERTURA.PDF" target="_blank" rel="noopener noreferrer">2022 · Cebraspe ↗</a></td></tr>
 </tbody></table></div>
-    <h2 id="treino">Como usar um caderno de outro estado</h2>
-    <p>Abra o conteúdo programático do seu cargo e marque as questões que cobram os mesmos assuntos. Separe as de legislação estadual para conferir se a norma também se aplica à sua seleção.</p><p>Ao corrigir, confira o tipo de prova no gabarito da banca. Anote o assunto de cada erro e refaça as questões sem consultar a resposta. Se o erro veio de uma regra local diferente, registre essa diferença à parte.</p>
-    <h2 id="perguntas">Perguntas frequentes</h2>
+    <h2>Antes de começar, monte um par de arquivos confiável</h2>
+<p>Abra a capa e copie numa linha a UF, o cargo completo, a banca, o número do edital e a identificação do caderno. Se a página oferecer quatro versões, acrescente o tipo ou a cor ao nome do arquivo. Salve a folha de respostas em branco separada do gabarito. Assim você pode imprimir a primeira sem ver as alternativas corretas.</p>
+<p>Procure a publicação do gabarito definitivo na página da organizadora. Compare o cabeçalho com a sua linha de identificação antes de olhar as letras. Se houver anulação, registre o número e consulte o tratamento previsto naquele concurso. Uma questão sem resposta confirmada fica pendente na sua planilha. Um palpite de fórum pode virar uma regra errada no seu resumo.</p>
+<p>Faça uma segunda ficha para o concurso que você pretende prestar. Copie os tópicos do programa, o número de questões por bloco, os pesos e cada mínimo exigido. Ao lado de cada informação, anote a página e a versão consultada. Se uma retificação substituir um anexo, risque a versão antiga na ficha e atualize as linhas afetadas.</p>
+<h2 id="treino">Como aproveitar uma prova de outra UF sem distorcer a nota</h2>
+<p>Imagine que você estuda para Soldado e só encontrou um caderno de Cadete de outra região. Abra primeiro as questões que cobram operações previstas nos dois programas. Na questão 1 do caderno do Amazonas acima, por exemplo, o candidato precisa reconhecer a função de um trecho em outra frase. Se o seu programa inclui relações entre orações, vale treinar a comparação mesmo quando os textos vêm de outra banca.</p>
+<div class="tabela-rolavel" tabindex="0"><table class="comparar"><thead><tr><th scope="col">Situação encontrada</th><th scope="col">Decisão</th><th scope="col">Como registrar</th></tr>
+</thead><tbody><tr><th scope="row">Mesmo conteúdo e comando parecido</th><td>Resolva com tempo marcado</td><td>Inclua no bloco comparável</td></tr>
+<tr><th scope="row">Conteúdo comum em formato diferente</th><td>Resolva e explique a resposta por escrito</td><td>Separe o tempo gasto nesse formato</td></tr>
+<tr><th scope="row">Lei de outro estado</th><td>Pule e procure o dispositivo da sua UF</td><td>Marque fora do programa</td></tr>
+<tr><th scope="row">Norma alterada desde a prova</th><td>Confira a versão aplicável à seleção</td><td>Suspenda a correção até confirmar</td></tr>
+</tbody></table></div>
+<p>Um teste rápido para legislação é cobrir as alternativas e tentar dizer de onde sairia a resposta. Se você precisa do estatuto de um estado diferente, aproveite apenas a ideia da pergunta. Escreva uma nova pergunta sobre a sua norma, com a referência do artigo no verso. Guarde esse exercício em uma pilha separada das questões originais.</p>
+<p>Suponha que sobrem 36 itens compatíveis e você acerte 27. Anote 27 de 36, ou 75% no recorte. Dividir por 60 penalizaria os 24 itens excluídos. Apresentar os 75% como desempenho numa prova completa esconderia a falta de treino nos assuntos que ficaram de fora. Liste esses assuntos antes de buscar o próximo caderno.</p>
+<h2 id="diagnostico">Diagnóstico de 60 questões com o caderno do Amazonas</h2>
+<p>Abra a capa do <a href="https://conhecimento.fgv.br/sites/default/files/concursos/soldado_bombeiro_militarnm001_tipo_1.pdf">caderno branco tipo 1 de Soldado da FGV, edital 01/2021</a>. São 60 questões objetivas em três horas e meia, incluindo a marcação da folha. O exercício abaixo usa o caderno real e uma distribuição ilustrativa de respostas. A conta mede acertos brutos para estudo, sem atribuir uma classificação ao candidato.</p>
+<p>Reserve, por exemplo, 20 dos 210 minutos para a folha e a conferência. Sobram 190 minutos, uma média de três minutos e dez segundos por item. Faça uma primeira passagem de 130 minutos e deixe 60 para voltar às dúvidas. Quando tiver lido duas vezes e ainda faltar um caminho de solução, circule o número e avance. Anote a última questão alcançada ao tocar o primeiro alarme.</p>
+<p>Antes de corrigir, marque um ponto ao lado de cada resposta em que você hesitou. Compare primeiro a folha com o que ficou assinalado no caderno. Só depois abra o gabarito. Essa ordem separa um erro de transcrição de uma mudança consciente de alternativa e preserva a memória do que aconteceu durante a prova.</p>
+<div class="tabela-rolavel" tabindex="0"><table class="comparar"><thead><tr><th scope="col">Trecho</th><th scope="col">Certas com justificativa</th><th scope="col">Certas com dúvida</th><th scope="col">Erradas</th><th scope="col">Em branco</th></tr>
+</thead><tbody><tr><th scope="row">1 a 20</th><td>15</td><td>2</td><td>3</td><td>0</td></tr>
+<tr><th scope="row">21 a 40</th><td>12</td><td>1</td><td>6</td><td>1</td></tr>
+<tr><th scope="row">41 a 60</th><td>10</td><td>2</td><td>6</td><td>2</td></tr>
+<tr><th scope="row">Total</th><td>37</td><td>5</td><td>15</td><td>3</td></tr>
+</tbody></table></div>
+<p>São 42 acertos em 60, ou 70%. As 18 perdas se dividem entre 15 erros e três omissões. O conjunto para revisão tem 23 itens porque inclui também os cinco acertos incertos. Se você acertou por eliminação e consegue demonstrar por que as outras quatro alternativas caem, registre essa justificativa antes de decidir se precisa rever o tema.</p>
+<p>O primeiro trecho rendeu 17 acertos e o último, 12. Antes de culpar o cansaço, confira onde mudam as matérias. Na próxima sessão, resolva um bloco inédito do assunto final logo no início. Se continuar errando o mesmo conceito, comece por ele. Se o resultado mudar, repita a comparação com outro conjunto de dificuldade semelhante.</p>
+<h2>Onde recuperar pontos primeiro</h2>
+<p>Distribua os 15 erros pela primeira falha que mudou a resposta. Neste exemplo, seis vieram de conteúdo, quatro de leitura, três de cálculo e dois de transcrição. Escolha uma intervenção que dê para conferir. Para as duas transferências erradas, use uma régua na folha de treino e compare a numeração a cada cinco respostas. Para os quatro comandos mal lidos, escreva em uma palavra o que precisa encontrar antes de abrir as alternativas.</p>
+<p>Um registro útil cabe numa linha. Escreva “questão 1, confundi consequência com causa, vou inverter a ordem das orações e verificar o sentido”. Na revisão, cubra a solução e explique em voz alta qual relação o trecho expressa. Depois encontre outra frase em que a mesma relação apareça com um conector diferente. Reconhecer a letra correta por memória diz pouco sobre essa habilidade.</p>
+<h2>Erros que podem custar a classificação</h2>
+<p>Confira mínimos por disciplina antes de perseguir o maior ganho bruto. Num exemplo hipotético com mínimo de cinco em dez, quem fez quatro nessa disciplina ainda precisa recuperar um ponto ali, mesmo que melhore muito nas demais. Se o edital atribuir pesos, calcule cada subtotal pelas regras publicadas. Guarde a porcentagem simples em outra coluna para acompanhar sua evolução.</p>
+<p>Simule também o preenchimento final. Ao pular uma questão, aponte o número da próxima na folha antes de marcar. No fim, conte os espaços vazios e compare com a lista de pendências. Se houver desconto por resposta errada, confira a fórmula da banca antes de decidir como tratar os itens em dúvida.</p>
+<h2 id="revisao">Sete dias para fechar a revisão</h2>
+<p>|Dia|Sessão sugerida|O que deixar pronto</p>
+<p>|1|Faça o caderno completo e guarde a folha com os horários das duas passagens.|Lista dos itens incertos antes de ver qualquer resposta.</p>
+<p>|2|Em 45 minutos, confira a versão e classifique as perdas. Separe os cinco acertos frágeis.|Uma causa principal por item e a disciplina mais urgente.</p>
+<p>|3|Dedique 40 minutos aos seis erros de conteúdo. Leia apenas os trechos necessários e feche o material.|Seis perguntas curtas com resposta e fonte no verso.</p>
+<p>|4|Refaça os quatro comandos e os três cálculos em 30 minutos. Sublinhe a unidade pedida.|Uma linha explicando onde a solução anterior desviou.</p>
+<p>|5|Resolva as três omissões com cronômetro. Transfira um bloco de respostas para outra folha.|Tempo até encontrar o primeiro passo e total de trocas de linha.</p>
+<p>|6|Explique os cinco acertos incertos sem consultar a chave. Busque uma questão nova por dúvida persistente.|Lista dos temas que ainda exigem consulta.</p>
+<p>|7|Monte 20 itens inéditos dos mesmos tópicos. Reserve cerca de 63 minutos para resolver e um intervalo separado para marcar.|Acertos por tema, tempo e dois objetivos para a semana seguinte.</p>
+<p>Se você dispõe de meia hora por noite, divida a primeira resolução em blocos e registre as pausas. Esse formato ajuda a localizar lacunas de conteúdo. Reserve uma manhã inteira para medir resistência e gestão do tempo quando puder reproduzir a duração completa.</p>
+<h2>Quando vale trocar de caderno</h2>
+<p>Se você já lembra a sequência das letras, conserve o material antigo para explicar erros. Para medir progresso, escolha questões que ainda não viu. Comece pela prova gratuita da tabela enquanto houver material alinhado ao seu programa.</p>
+<p>Se faltam cadernos para repetir o ciclo, o Kit 6 Simulados reúne seis provas em PDF com dificuldade progressiva. Escolha Praça ou Oficial conforme o cargo. Cada kit custa R$ 47 e é vendido separadamente. Reserve o primeiro para diagnóstico e guarde o último fechado até concluir as revisões intermediárias.</p>
+<p><a class="oferta" href="../kits/">Escolher o Kit 6 Simulados por carreira · R$ 47 →</a></p>
+<h2 id="perguntas">Perguntas frequentes</h2>
     <h3>O edital e a prova da mesma UF são do mesmo concurso?</h3>
     <p>Nem sempre. Em Goiás, por exemplo, o caderno de Cadete é de 2016 e o edital da tabela é de 2022. Confira ano, cargo e banca antes de combinar os documentos.</p>
     <h3>Onde encontro provas de Oficial?</h3>
@@ -213,8 +278,8 @@
       <a id="abrir" href="../index.html">Ver os 27 portais →</a>
     </div>
     <div class="kit">
-      <strong>Kit Completo</strong>
-      <div>6 Simulados <b>R$ 47</b></div>
+      <strong>Kit 6 Simulados</strong>
+      <div>Por carreira · <b>R$ 47</b></div>
       <a id="kit" href="../kits/">Ver kits por estado →</a>
     </div>
   </aside>
@@ -289,16 +354,16 @@
     .catch(() => { /* O catálogo continua disponível se a conexão falhar. */ });
 </script>
 <footer>
-  <div class="footer-links">
+  <div class="footer-links" tabindex="0">
     <span>© 2026 Norteia Lab</span>
-    <a href="./">Início</a>
+    <a href="../">Início</a>
     <a href="../guias/index.html">Guias e artigos</a>
     <a href="../sobre.html">Sobre</a>
     <a href="../politica-de-privacidade.html">Política de Privacidade</a>
     <a href="../termos-de-uso.html">Termos de Uso</a>
     <a href="mailto:contato.norteialab@gmail.com">Contato</a>
   </div>
-  <div style="margin-top:6px;font-size:0.78rem;">NorteiaLab · Portal independente (confira sempre o edital oficial). Como participante do Programa de Associados da Amazon e programas de afiliados parceiros, somos remunerados por compras qualificadas.</div>
+
 </footer>
 </body>
 </html>
