@@ -44,7 +44,7 @@
 
     <a class="back-radar" href="../">← Radar dos 27 CBMs</a>
 
-    <div class="nav-group-label" style="padding-top:2px;">Seu Cargo (Muda Edital &amp; Enxoval)</div>
+    <div class="nav-group-label" style="padding-top:2px;">Seu cargo</div>
     <div class="cargo-box" role="group" aria-label="Selecionar cargo">
       <button type="button" class="cargo-btn active" id="btnCargoPraca" data-cargo="praca">Praça (Sd)</button>
       <button type="button" class="cargo-btn" id="btnCargoOficial" data-cargo="oficial">Oficial (CFO)</button>
@@ -149,6 +149,7 @@
       <div class="card">
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
           <div>
+            <span class="pill pill-gold cargo-active" style="margin-bottom:12px" aria-live="polite"></span>
             <h3 id="inicioDiscTitulo">Disciplinas do Cargo Selecionado</h3>
             <p style="color:var(--muted);font-size:0.85rem;">Alternar entre Praça e Oficial na barra lateral atualiza automaticamente a matriz de matérias.</p>
           </div>
@@ -160,6 +161,7 @@
 
     <!-- 2. EDITAL VERTICALIZADO & REVISÕES 24H/7D/30D -->
     <section class="view" id="view-edital">
+      <span class="pill pill-gold cargo-active" style="margin-bottom:12px" aria-live="polite"></span>
       <div class="page-head">
         <div>
           <h2 id="editalTitulo">Edital Verticalizado &amp; Revisões 24h / 7d / 30d</h2>
@@ -175,6 +177,7 @@
 
     <!-- 3. CRONOGRAMA CIENTÍFICO DE ESTUDO (PADRÃO CBM-PE + EXPORTAR/COMPARTILHAR) -->
     <section class="view" id="view-cronograma">
+      <span class="pill pill-gold cargo-active" style="margin-bottom:12px" aria-live="polite"></span>
       <div class="page-head">
         <div>
           <h2>📅 Cronograma Científico Personalizado</h2>
@@ -259,6 +262,7 @@
 
     <!-- 5. SIMULADO COMPLETO (NÚMERO REAL DE QUESTÕES DA PROVA) -->
     <section class="view" id="view-simulado">
+      <span class="pill pill-gold cargo-active" style="margin-bottom:12px" aria-live="polite"></span>
       <div class="page-head">
         <div>
           <h2 id="simTitulo">Simulado Completo</h2>
@@ -303,6 +307,7 @@
 
     <!-- 6. EDITAIS & PROVAS ANTERIORES INTERATIVAS -->
     <section class="view" id="view-provas">
+      <span class="pill pill-gold cargo-active" style="margin-bottom:12px" aria-live="polite"></span>
       <div class="page-head">
         <div>
           <h2>📄 Editais e simulados</h2>
@@ -362,6 +367,7 @@
 
     <!-- 8. SIMULADOR TAF -->
     <section class="view" id="view-taf">
+      <span class="pill pill-gold cargo-active" style="margin-bottom:12px" aria-live="polite"></span>
       <div class="page-head">
         <div>
           <h2 id="tafTitulo">Simulador de Treino para o TAF</h2>
@@ -402,6 +408,7 @@
 
     <!-- 9. ENXOVAL TÁTICO -->
     <section class="view" id="view-enxoval">
+      <span class="pill pill-gold cargo-active" style="margin-bottom:12px" aria-live="polite"></span>
       <div class="page-head">
         <div>
           <h2 id="enxTitulo">Enxoval Tático &amp; Nota de Matrícula</h2>
@@ -670,6 +677,9 @@
       };
     }
 
+    const cargoLabels = { praca: 'Soldado (Praça)', oficial: 'Oficial (CFO)' };
+    const cargoAtivo = item => item.cargo === 'ambos' || item.cargo === currentCargo;
+
     function renderCargoView() {
       const cfg = getCargoConfig();
       for (const button of document.querySelectorAll('.cargo-btn[data-cargo]')) {
@@ -677,12 +687,15 @@
         button.classList.toggle('active', active);
         button.setAttribute('aria-pressed', String(active));
       }
+      for (const badge of document.querySelectorAll('.cargo-active')) {
+        badge.textContent = 'Cargo ativo: ' + cargoLabels[currentCargo];
+      }
       document.getElementById('cargoPill').textContent = currentCargo === 'oficial' ? '⭐ TRILHA OFICIAL (CFO)' : '🚒 TRILHA PRAÇA (SOLDADO)';
       document.getElementById('cargoTitulo').textContent = cfg.nome;
-      document.getElementById('cargoMeta').textContent = `${cfg.escolaridade} · ${cfg.remuneracao}`;
-      document.getElementById('cargoDiferencial').textContent = cfg.requisitos
-        ? [cfg.vagas, cfg.requisitos, cfg.estrutura_prova, cfg.etapas].join(' ')
-        : `${cfg.estrutura_prova} — ${cfg.diferencial}`;
+      document.getElementById('cargoMeta').textContent = [cfg.escolaridade, cfg.remuneracao].filter(Boolean).join(' · ');
+      document.getElementById('cargoDiferencial').textContent = cfg.etapas
+        ? [cfg.vagas, cfg.requisitos, cfg.estrutura_prova, cfg.etapas].filter(Boolean).join(' ')
+        : [cfg.estrutura_prova, cfg.diferencial].filter(Boolean).join(' — ');
       document.getElementById('cronCargoLbl').textContent = cfg.nome;
       document.getElementById('enxNotaCargo').textContent = `📌 Atenção (${cfg.nome}): ${cfg.enxoval_nota_cargo}`;
       document.getElementById('optinUfCargo').value = `${currentState.sigla} - ${cfg.nome}`;
@@ -818,7 +831,7 @@
       const normalizeSubject = value => value.replace(/\s*\([^)]*\)/g, '')
         .normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
       const questionBank = currentState.uf === 'AL' ? bancoNacional.cebraspe_120 || [] : stateQuestions;
-      const examQuestions = questionBank.filter(q => q.cargo === 'ambos' || q.cargo === currentCargo);
+      const examQuestions = questionBank.filter(cargoAtivo);
       const subjects = Object.entries(disciplinas).map(([name, topics]) => {
         const normalized = normalizeSubject(name);
         const frequency = examQuestions.filter(q => {
@@ -1251,19 +1264,19 @@
       const aviso = document.getElementById('simAviso');
 
       if (isCebraspe) {
-        const raw = bancoNacional.cebraspe_120 || [];
+        const raw = (bancoNacional.cebraspe_120 || []).filter(cargoAtivo);
         simFullList = raw.map((q, i) => ({
           id: q.id || `ceb_${i}`, bloco: q.bloco, disciplina: q.disciplina, enunciado: q.enunciado,
           alternativas: ['Certo', 'Errado', 'Deixar em branco (0 pts)'], correta: q.correta, comentario: q.comentario, cebraspe: true
         }));
         document.getElementById('simTitulo').textContent = `Simulado no padrão Cebraspe — ${simFullList.length} Itens (CBM-AL)`;
-        document.getElementById('simSub').textContent = `Prova completa no tamanho oficial (50 Básicos + 70 Específicos) com penalidade Cebraspe (1 Errado anula 1 Certo) e comentário item a item.`;
+        document.getElementById('simSub').textContent = `Treino com os itens disponíveis para o cargo com penalidade Cebraspe (1 Errado anula 1 Certo) e comentário item a item.`;
         aviso.style.display = 'block';
-        aviso.innerHTML = '<strong>Regra Cebraspe ativa (120 itens):</strong> Cada acerto vale <strong>+1</strong>, cada erro desconta <strong>-1</strong> e deixar em branco vale <strong>0</strong>.';
+        aviso.innerHTML = '<strong>Regra Cebraspe ativa:</strong> Cada acerto vale <strong>+1</strong>, cada erro desconta <strong>-1</strong> e deixar em branco vale <strong>0</strong>.';
       } else {
         aviso.style.display = 'none';
-        const custom = (stateQuestions || []).filter(q => q.cargo === 'ambos' || q.cargo === currentCargo);
-        const national = (bancoNacional.multipla_escolha || []).filter(q => q.cargo === 'ambos' || q.cargo === currentCargo);
+        const custom = (stateQuestions || []).filter(cargoAtivo);
+        const national = (bancoNacional.multipla_escolha || []).filter(cargoAtivo);
         const combined = [...custom, ...national];
         simFullList = combined.slice(0, targetSize).map((q, i) => ({
           ...q, id: q.id || `mc_${i}`, cebraspe: false
@@ -1348,21 +1361,46 @@
         !/(^|\.)google\.com(\.br)?$/.test(url.hostname);
     }
 
+    // Os acervos antigos não têm campo cargo. “Diário Oficial” não identifica uma carreira.
+    function documentoDoCargo(doc) {
+      if (doc.cargo) return cargoAtivo(doc);
+      const title = doc.titulo.replace(/(?:Diário|Comunicado) Oficial/gi, '');
+      const praca = /soldados?|praças?|CFSD|SMTV|curso básico de formação/i.test(title);
+      const oficial = /oficia(l|is)|CFO|cadete|capitão|CSBM|tenente|QOCBM/i.test(title);
+      if (praca || oficial) return currentCargo === 'praca' ? praca : oficial;
+      // Somente fontes conjuntas conhecidas podem aparecer nas duas trilhas.
+      return ({
+        AM: /^FGV · (Edital original|Versão anterior)/,
+        TO: /^Cebraspe · Edição anterior/,
+        RR: /^Editais 01 e 02/,
+        DF: /^Comunicado oficial da abertura/
+      })[currentState.uf]?.test(doc.titulo) || false;
+    }
+
+    function tituloDocumento(doc) {
+      const cargo = cargoLabels[currentCargo];
+      return doc.titulo.replace(/(?:Soldado|Praça) e (?:Oficiais|Oficial|Cadete)/i, cargo);
+    }
+
     function renderProvas() {
       const grid = document.getElementById('provasGrid');
       grid.replaceChildren();
-      for (const doc of documentosEstaduais) {
+      document.getElementById('provaInterativaBox').style.display = 'none';
+      document.getElementById('provaAtivaLista').replaceChildren();
+      document.getElementById('provaAtivaTitulo').textContent = '';
+      for (const doc of documentosEstaduais.filter(documentoDoCargo)) {
         if (!fonteEspecifica(doc.url)) continue;
-        const link = el('a', 'btn btn-outline btn-sm', `${doc.ano} · ${doc.titulo} (PDF) ↗`);
+        const link = el('a', 'btn btn-outline btn-sm', `${doc.ano} · ${tituloDocumento(doc)} ↗`);
         link.href = doc.url;
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
         grid.append(link);
       }
-      const provas = portalData?.provas_anteriores || [
-        { ano: 'Referência', titulo: `Prova Modelo — ${currentState.sigla} (Soldado)`, banca: currentState.banca || 'Padrão Nacional', obs: currentState.resumo || 'Resolva questões no padrão desta prova diretamente no portal.' },
-        { ano: 'Referência', titulo: `Prova Modelo — ${currentState.sigla} (Oficial CFO)`, banca: currentState.banca || 'Padrão Nacional', obs: 'Caderno interativo focado em Direitos, Exatas e Português no nível de Oficial.' }
-      ];
+      const provas = (portalData?.provas_anteriores || []).filter(documentoDoCargo);
+      if (!provas.length) provas.push({
+        ano: 'Referência', titulo: `Prova modelo — ${currentState.sigla} · ${cargoLabels[currentCargo]}`,
+        banca: currentState.banca || 'Padrão nacional', obs: 'Treino com questões do banco NorteiaLab para o cargo selecionado.'
+      });
 
       const openInteractiveExam = (p, examIdx) => {
         const box = document.getElementById('provaInterativaBox');
@@ -1376,14 +1414,16 @@
         const isCeb = currentState.uf === 'AL' || (currentState.uf !== 'PA' && (p.banca || '').toLowerCase().includes('cebraspe'));
         let pool = [];
         if (isCeb) {
-          const offset = (examIdx * 20) % Math.max(1, (bancoNacional.cebraspe_120 || []).length);
-          pool = (bancoNacional.cebraspe_120 || []).slice(offset, offset + 25).map((q, i) => ({
+          const bank = (bancoNacional.cebraspe_120 || []).filter(cargoAtivo);
+          const offset = (examIdx * 20) % Math.max(1, bank.length);
+          pool = bank.slice(offset, offset + 25).map((q, i) => ({
             ...q, alternativas: ['Certo', 'Errado', 'Deixar em branco (0 pts)'], cebraspe: true
           }));
         } else {
-          const custom = stateQuestions || [];
-          const offset = (examIdx * 15) % Math.max(1, (bancoNacional.multipla_escolha || []).length);
-          const nat = (bancoNacional.multipla_escolha || []).slice(offset, offset + 20);
+          const custom = stateQuestions.filter(cargoAtivo);
+          const bank = (bancoNacional.multipla_escolha || []).filter(cargoAtivo);
+          const offset = (examIdx * 15) % Math.max(1, bank.length);
+          const nat = bank.slice(offset, offset + 20);
           pool = [...custom, ...nat].slice(0, 25).map(q => ({ ...q, cebraspe: false }));
         }
 
@@ -1398,7 +1438,8 @@
         box.scrollIntoView({ behavior: 'smooth', block: 'start' });
       };
 
-      provas.forEach((p, idx) => {
+      provas.forEach((doc, idx) => {
+        const p = { ...doc, titulo: tituloDocumento(doc) };
         const card = el('div', 'card');
         card.style.marginBottom = '0';
         card.append(
@@ -1432,7 +1473,7 @@
       // Cartão-resposta da prova de referência
       const totalQ = getTargetExamSize();
       const opts = currentState.uf === 'AL' ? ['C', 'E'] : ['A', 'B', 'C', 'D', 'E'];
-      const storeKey = `norteia_cartao_${currentState.uf}` + (getCargoConfig().questoes ? `_${currentCargo}` : '');
+      const storeKey = `norteia_cartao_${currentState.uf}_${currentCargo}`;
       const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
       const cGrid = document.getElementById('cartaoResposta');
 
@@ -1548,13 +1589,26 @@
 
     function renderTaf() {
       const referencia = portalData?.taf || DEFAULT_TAF;
-      const taf = { ...referencia, testes: referencia.testes.filter(t => !t.cargo || t.cargo === currentCargo) };
+      const exclusivo = { ES: 'oficial', AP: 'oficial', AC: 'praca', SE: 'praca', RR: 'praca' }[currentState.uf];
+      const disponivel = !exclusivo || exclusivo === currentCargo;
+      const testes = referencia.testes.filter(t => {
+        if (!disponivel) return false;
+        if (t.cargo) return cargoAtivo(t);
+        if (/^(Soldado|Praça) ·/.test(t.nome)) return currentCargo === 'praca';
+        if (/^(Oficial|CFO) ·/.test(t.nome)) return currentCargo === 'oficial';
+        return true;
+      });
+      const taf = { ...referencia, testes };
+      const simulavel = testes.length > 0 && testes.every(t => t.id);
+      document.getElementById('tafStatusGeral').closest('.card').style.display = simulavel ? 'flex' : 'none';
+      document.getElementById('tafSexo').parentElement.style.display = disponivel ? 'flex' : 'none';
       const sexo = document.getElementById('tafSexo').value;
-      const storeKey = `norteia_taf_${currentState.uf}_${sexo}`;
+      const storeKey = `norteia_taf_${currentState.uf}_${sexo}_${currentCargo}`;
       const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
-      document.getElementById('tafTitulo').textContent = `Simulador TAF — ${currentState.sigla}`;
-      document.getElementById('tafResumo').textContent = taf.resumo;
-      document.getElementById('tafObsDia').textContent = taf.observacao_dia;
+      document.getElementById('tafTitulo').textContent = `${simulavel ? "Simulador TAF" : "TAF"} — ${currentState.sigla}`;
+      document.getElementById('tafResumo').textContent = disponivel ? taf.resumo
+        : 'Índices ainda não cadastrados para este cargo. Consulte o anexo de avaliação física do respectivo edital.';
+      document.getElementById('tafObsDia').textContent = taf.observacao_dia || '';
       document.getElementById('badgeTaf').textContent = taf.testes.length;
 
       const grid = document.getElementById('tafGrid');
@@ -1587,6 +1641,11 @@
         const desc = sexo === 'M' ? t.desc_m : t.desc_f;
 
         const card = el('div', 'taf-card');
+        if (!simulavel) {
+          card.append(el('h3', '', t.nome), el('p', '', desc));
+          grid.append(card);
+          return;
+        }
         const badge = el('span', 'pill pill-blue', 'Aguardando marca');
         const inp = el('input');
         inp.type = 'number'; inp.step = 'any'; inp.min = '0';
@@ -2365,9 +2424,17 @@
           fetch(`../dados/${nome}.json`).then(r => r.json()).catch(() => ({}))
         ));
         const lote = lotes.find(d => d[currentState.uf])?.[currentState.uf];
-        documentosEstaduais = [...(lote?.provas_anteriores || [])];
+        if (lote) {
+          // Os lotes trazem listas de matérias sem a divisão em tópicos.
+          for (const cfg of Object.values(lote.cargos)) {
+            cfg.disciplinas = Object.fromEntries(cfg.disciplinas.map(nome => [nome, { t1: nome }]));
+          }
+          portalData = { cargos: lote.cargos, taf: lote.taf };
+          documentosEstaduais = [...lote.provas_anteriores];
+        }
         if (lote?.ano_referencia) {
           documentosEstaduais.unshift({
+            cargo: ({ MA: 'praca', RN: 'praca', RO: 'oficial' })[currentState.uf] || 'ambos',
             ano: lote.ano_referencia, titulo: lote.referencia_label, url: lote.referencia_url
           });
         }
@@ -2421,16 +2488,21 @@
         `🔥 "${motiv.t}"\n${motiv.p}\n\nEstou me preparando para o ${currentState.sigla} no NorteiaLab: https://norteialab.github.io/cbm/?uf=${currentState.uf}`
       );
 
-      document.getElementById('btnCargoPraca').onclick = () => {
-        currentCargo = 'praca';
-        localStorage.setItem(`norteia_cargo_${currentState.uf}`, 'praca');
-        renderCargoView();
-      };
-      document.getElementById('btnCargoOficial').onclick = () => {
-        currentCargo = 'oficial';
-        localStorage.setItem(`norteia_cargo_${currentState.uf}`, 'oficial');
-        renderCargoView();
-      };
+      for (const button of document.querySelectorAll('.cargo-btn[data-cargo]')) {
+        button.onclick = () => {
+          const cargo = button.dataset.cargo;
+          if (cargo === currentCargo) return;
+          currentCargo = cargo;
+          const uf = currentState.uf;
+          localStorage.setItem(`norteia_cargo_${uf}`, cargo);
+          if (params.has('cargo')) {
+            params.set('cargo', cargo);
+            history.replaceState(null, '', '?' + params + location.hash);
+          }
+          renderCargoView();
+          if (typeof gtag === 'function') gtag('event', 'selecao_cargo', { uf, cargo });
+        };
+      }
       for (const id of ['cronInicio', 'cronHoras', 'cronDiasSem', 'cronNivel', 'cronPrazo']) {
         document.getElementById(id).onchange = () => renderCronograma(getCargoConfig().disciplinas);
       }
