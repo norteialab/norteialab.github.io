@@ -273,3 +273,8 @@ footer { text-align: center; font-size: 14px; padding: 30px 5% }
 .titulo-tema-wrap{display:flex;align-items:center;gap:16px;flex-wrap:nowrap}
 .mascote-titulo-tema{width:76px;height:76px;border-radius:16px;object-fit:contain;background:transparent;border:none;box-shadow:none;flex-shrink:0}
 @media(max-width:640px){.titulo-tema-wrap{gap:12px}.mascote-titulo-tema{width:58px;height:58px;border-radius:12px}}
+
+/* Mascote tematico proporcional dentro dos cards de guias/index.html */
+article:has(> .card-mascote-thumb){position:relative;padding-right:86px}
+.card-mascote-thumb{position:absolute;top:16px;right:14px;width:64px;height:64px;object-fit:contain;pointer-events:none;opacity:.95}
+@media(max-width:640px){article:has(> .card-mascote-thumb){padding-right:72px}.card-mascote-thumb{width:52px;height:52px;top:14px;right:10px}}
