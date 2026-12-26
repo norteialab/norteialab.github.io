@@ -268,3 +268,8 @@ footer { text-align: center; font-size: 14px; padding: 30px 5% }
   }
   .leitura a:hover, .leitura button:hover { color: var(--ouro); background: var(--cartao) }
 }
+
+/* Mascote tematico ao lado do titulo de cada materia */
+.titulo-tema-wrap{display:flex;align-items:center;gap:16px;flex-wrap:nowrap}
+.mascote-titulo-tema{width:76px;height:76px;border-radius:16px;object-fit:cover;border:2px solid rgba(251,191,36,.45);box-shadow:0 8px 20px rgba(0,0,0,.35);flex-shrink:0}
+@media(max-width:640px){.titulo-tema-wrap{gap:12px}.mascote-titulo-tema{width:58px;height:58px;border-radius:12px}}
