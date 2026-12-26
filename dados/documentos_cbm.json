@@ -1,0 +1,320 @@
+{
+  "AC": {
+    "praca": {
+      "edital": {
+        "titulo": "2022 · IBFC",
+        "url": "https://agencia.ac.gov.br/wp-content/uploads/2022/01/Edital-no-001-Abetura-do-concurso-CBMAC-07-01-2022.pdf#page=7"
+      }
+    }
+  },
+  "AL": {
+    "oficial": {
+      "edital": {
+        "titulo": "1/2026 · Cebraspe",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/3D5D1C0089076EA50FA0B3FDBADADD579AB5E8139D87C01235DE8AD0C0621566.html"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "1/2026 · Cebraspe",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/3D5D1C0089076EA50FA0B3FDBADADD579AB5E8139D87C01235DE8AD0C0621566.html"
+      }
+    }
+  },
+  "AM": {
+    "oficial": {
+      "edital": {
+        "titulo": "1/2021 · FGV",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_retificado_6_cbmam.pdf"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "1/2021 · FGV",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_retificado_6_cbmam.pdf"
+      },
+      "prova": {
+        "titulo": "FGV 2021/22, Soldado, tipo 1",
+        "url": "https://conhecimento.fgv.br/sites/default/files/concursos/soldado_bombeiro_militarnm001_tipo_1.pdf#page=3"
+      }
+    }
+  },
+  "AP": {
+    "oficial": {
+      "edital": {
+        "titulo": "01/2025 · FCC",
+        "url": "https://diofe.portal.ap.gov.br/portal/edicoes/download/2586#page=14"
+      }
+    }
+  },
+  "BA": {
+    "praca": {
+      "edital": {
+        "titulo": "SAEB 05/2022 · FCC",
+        "url": "https://www.ba.gov.br/bombeiros/sites/site-cbmba/files/migracao_2024/arquivos/files/arquivos_concurso/2022-09/EDITAL%20DE%20ABERTURA%20DE%20INSCRI%C3%87%C3%95ES%20-%20SAEB.05.2022%2C%20DE%2027%20DE%20SETEMBRO%20DE%202022%20-TRANSCRI%C3%87%C3%83O%20DE%20DOE%20DE%2028.09.2022.pdf"
+      }
+    }
+  },
+  "CE": {
+    "praca": {
+      "edital": {
+        "titulo": "001/2025 · CEV/UECE",
+        "url": "https://www.cev.uece.br/wp-content/uploads/2025/04/doe20250428p02.pdf"
+      },
+      "prova": {
+        "titulo": "CEV 2025, Prova Objetiva, versões 1 a 4",
+        "url": "https://www.cev.uece.br/cbmce2025/"
+      }
+    }
+  },
+  "DF": {
+    "oficial": {
+      "edital": {
+        "titulo": "01/2025 · IDECAN",
+        "url": "https://www.cbm.df.gov.br/lai/download/edital-cfo-2025/?tmstv=1755317954#page=2"
+      }
+    }
+  },
+  "ES": {
+    "oficial": {
+      "edital": {
+        "titulo": "001/2026 · IDECAN",
+        "url": "https://cb.es.gov.br/media/PDF%27s/CONCURSOS/CFO/EDITAL%20DE%20ABERTURA%20N%C2%BA%20001_2026%20-%20CFO%20CBMES.pdf"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "001/2022 · IDECAN",
+        "url": "https://cb.es.gov.br/media/RH/CFSd_2022/Edital_Abertura/EDITAL%20N%C2%BA%201%20-%20ABERTURA.pdf?v=1649700285000"
+      }
+    }
+  },
+  "GO": {
+    "oficial": {
+      "edital": {
+        "titulo": "004/2022 · AOCP",
+        "url": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/07/130123-Ed00422-Retificado-69a.pdf"
+      },
+      "prova": {
+        "titulo": "Cadete, prova B, acervo de 2016",
+        "url": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2016/09/prova-cadete-tipo-b-2f1.pdf#page=6"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "004/2022 · AOCP",
+        "url": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/07/130123-Ed00422-Retificado-69a.pdf"
+      }
+    }
+  },
+  "MA": {
+    "oficial": {
+      "edital": {
+        "titulo": "158/2026 · UEMA, PAES 2027",
+        "url": "https://www.uema.br/wp-content/uploads/2026/06/Edital_n_158-2026-GR-UEMA_-_PAES_2027.pdf"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "1/2026 · Cebraspe",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_MA_26/arquivos/481612751BE0D87E75BBACCCBDCE7A76E6141AF324F67C8FCC3F143D1FF554C3.pdf"
+      }
+    }
+  },
+  "MG": {
+    "oficial": {
+      "edital": {
+        "titulo": "09/2026 · IDECAN",
+        "url": "https://www.bombeiros.mg.gov.br/storage/files/303/EDITAL%2009%20DE%202026_CFO_2027.pdf"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "10/2026 · IDECAN",
+        "url": "https://www.bombeiros.mg.gov.br/storage/files/303/EDITAL%2010%20de%202026_CFSD__2027.pdf"
+      }
+    }
+  },
+  "MT": {
+    "oficial": {
+      "edital": {
+        "titulo": "007/2022 · UFMT",
+        "url": "https://www.seplag.mt.gov.br/documents/d/asset-library-77332302/05012022-edital-n-0072022seplagsespmt-de-05-de-janeiro-de-2022-1"
+      }
+    }
+  },
+  "PA": {
+    "oficial": {
+      "edital": {
+        "titulo": "1/2023 CFO · Cebraspe",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFO/arquivos/ED_1_CBM_PA_CFO_ABERTURA.PDF"
+      },
+      "prova": {
+        "titulo": "Cebraspe 2023, CFO, caderno 927",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFO/arquivos/927_CBM_PA_CFO_001_01.PDF#page=10"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "1/2023 CFP · Cebraspe",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFP/arquivos/ED_1_CBM_PA_CFP_ABERTURA.PDF"
+      }
+    }
+  },
+  "PB": {
+    "oficial": {
+      "edital": {
+        "titulo": "0001/2026 · CFO 2027 via ENEM 2026",
+        "url": "https://bombeiros.pb.gov.br/wp-content/uploads/2026/11/EDITAL-CFO-2027.pdf"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "001/2023 · IBFC",
+        "url": "https://bombeiros.pb.gov.br/wp-content/uploads/2023/07/EDITAL-CFSD-2023.pdf"
+      }
+    }
+  },
+  "PE": {
+    "oficial": {
+      "edital": {
+        "titulo": "2023 · Instituto AOCP",
+        "url": "https://www.sds.pe.gov.br/images/media/1699750414_211%20BGSDS%20DE%2011NOV2023.pdf#page=39"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "2023 · Instituto AOCP",
+        "url": "https://www.sds.pe.gov.br/images/media/1699750414_211%20BGSDS%20DE%2011NOV2023.pdf#page=39"
+      }
+    }
+  },
+  "PI": {
+    "praca": {
+      "edital": {
+        "titulo": "01/2023 · NUCEPE",
+        "url": "https://nucepe.uespi.br/consultas/downloads/bombeiros2023/edital_01_2023_bombeiros2023_CBMEPI_RETIFICADO.pdf#page=10"
+      },
+      "prova": {
+        "titulo": "NUCEPE 2023, tipo B",
+        "url": "https://nucepe.uespi.br/consultas/downloads/bombeiros2023/prova_gabarito/PROVA_TIPO_B.pdf#page=1"
+      }
+    }
+  },
+  "PR": {
+    "oficial": {
+      "edital": {
+        "titulo": "01/2025 · Instituto AOCP",
+        "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-09/edital_de_abertura_-_concurso_publico_no_01-2025_-_cadete_cbmpr_-_retificado.pdf#page=3"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "01/2025 · IBFC",
+        "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-10/Edital%20n%C2%BA%2001%20-%20CBMPR%20-%20Retificado%20%2805%29.pdf#page=2"
+      }
+    }
+  },
+  "RJ": {
+    "oficial": {
+      "edital": {
+        "titulo": "CFO 2026 · UERJ",
+        "url": "https://www.cbmerj.rj.gov.br/wp-content/uploads/2025/12/Edital-CFO-2026.pdf#page=3"
+      }
+    }
+  },
+  "RN": {
+    "praca": {
+      "edital": {
+        "titulo": "01/2022 · Comperve/UFRN",
+        "url": "https://comperve.ufrn.br/conteudo/concursos/bombeiros2023/documentos/edital_soldado_20230223.pdf"
+      },
+      "prova": {
+        "titulo": "Comperve, Soldado 101, edital 01/2022",
+        "url": "https://comperve.ufrn.br/conteudo/concursos/bombeiros2023/provas/divulgacao/101.pdf#page=1"
+      }
+    }
+  },
+  "RO": {
+    "oficial": {
+      "edital": {
+        "titulo": "4/2022 · Cebraspe",
+        "url": "https://cdn.cebraspe.org.br/concursos/cbm_ro_22/arquivos/ED_1_2022_CBM_RO_ABT.PDF"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "061/2014 · Funcab",
+        "url": "https://rondonia.ro.gov.br/wp-content/uploads/2014/05/061-Abertura-de-Concurso-Publico-Bombeiro-Militar-Soldado-e-Oficiais.pdf"
+      }
+    }
+  },
+  "RS": {
+    "oficial": {
+      "edital": {
+        "titulo": "CSBM 2018 · Fundação La Salle",
+        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202207/08101513-edital-da-dresa-n-csbm-01-2018-capitao-qpm2-abertura-inscricoes.pdf"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "2025 · Fundatec",
+        "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202508/21130423-973-01-edital-da-drh-n-sd-b-012025-abertura-das-inscricoes-rev-07-final-01.pdf"
+      }
+    }
+  },
+  "SC": {
+    "oficial": {
+      "edital": {
+        "titulo": "002/2026 · IDIB",
+        "url": "https://portal.doe.sea.sc.gov.br/repositorio/2026/20260127/Jornal/22684.pdf#page=58"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "001/2026 · IDIB",
+        "url": "https://portal.doe.sea.sc.gov.br/repositorio/2026/20260127/Jornal/22684.pdf#page=40"
+      }
+    }
+  },
+  "SE": {
+    "oficial": {
+      "prova": {
+        "titulo": "IBFC 03/2018, Cadete",
+        "url": "https://fs.ibfc.org.br/arquivos/ba4e1be4fcd3e34e57bce59ca66ecf4b.pdf"
+      }
+    },
+    "praca": {
+      "prova": {
+        "titulo": "IBFC 02/2018, Soldado",
+        "url": "https://fs.ibfc.org.br/arquivos/ea056f9a39ef994bf77a3b1a468114c2.pdf"
+      }
+    }
+  },
+  "SP": {
+    "praca": {
+      "edital": {
+        "titulo": "DP 4/321/26 · Vunesp",
+        "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/10.2.-Minuta-do-Edital-no-DP-4.321.26_-versao-final-.pdf#page=1"
+      }
+    }
+  },
+  "TO": {
+    "oficial": {
+      "edital": {
+        "titulo": "2022 · Cebraspe",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/ED_1_2022_CBM_TO_ABERTURA.PDF"
+      },
+      "prova": {
+        "titulo": "Cebraspe 2022, cargo 1, Cadete",
+        "url": "https://cdn.cebraspe.org.br/concursos/cbm_to_22/arquivos/795_CBM_TO_001_01.PDF#page=7"
+      }
+    },
+    "praca": {
+      "edital": {
+        "titulo": "2022 · Cebraspe",
+        "url": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/ED_1_2022_CBM_TO_ABERTURA.PDF"
+      }
+    }
+  }
+}

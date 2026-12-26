@@ -336,28 +336,14 @@
       <span class="pill pill-gold cargo-active" style="margin-bottom:12px" aria-live="polite"></span>
       <div class="page-head">
         <div>
-          <h2>📄 Editais e simulados</h2>
+          <h2>📄 Editais e provas anteriores</h2>
           <p>Os simulados usam questões do banco NorteiaLab. Os documentos oficiais disponíveis aparecem em links separados.</p>
         </div>
-        <a class="btn btn-outline" href="../guias/editais-e-provas-anteriores-bombeiro-militar.html">Resolver provas anteriores de outros estados</a>
+        <a class="btn btn-outline" href="../guias/editais-e-provas-anteriores-bombeiro-militar.html#provas">Resolver provas anteriores de outros estados</a>
       </div>
       <div class="grid-2" id="provasGrid" style="margin-bottom:18px;"></div>
 
-      <div id="provaInterativaBox" class="card" style="display:none;border-color:rgba(245,158,11,0.6);">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
-          <div>
-            <span class="pill pill-gold">SIMULADO</span>
-            <h3 id="provaAtivaTitulo" style="margin-top:6px;">Prova selecionada</h3>
-          </div>
-          <div style="display:flex;gap:8px;align-items:center;">
-            <span class="pill pill-green" id="provaAtivaPlacar">Acertos: 0 / 0</span>
-            <button class="btn btn-outline btn-sm" type="button" id="btnFecharProva">✕ Fechar Prova</button>
-          </div>
-        </div>
-        <div id="provaAtivaLista"></div>
-      </div>
-
-      <div class="card">
+      <div class="card" id="cartaoProva">
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
           <div>
             <h3>Cartão-Resposta Interativo (para usar com o PDF oficial)</h3>
@@ -577,7 +563,7 @@
     const requestedUf = (params.get('uf') || 'AL').toUpperCase();
     let currentState = null;
     let portalData = null;
-    let documentosEstaduais = [];
+    let documentosEstaduais;
     let fallbackEdital = null;
     let kiwifyData = null;
     let catalogData = null;
@@ -1397,116 +1383,54 @@
         !/(^|\.)google\.com(\.br)?$/.test(url.hostname);
     }
 
-    // Os acervos antigos não têm campo cargo. “Diário Oficial” não identifica uma carreira.
-    function documentoDoCargo(doc) {
-      if (doc.cargo) return cargoAtivo(doc);
-      const title = doc.titulo.replace(/(?:Diário|Comunicado) Oficial/gi, '');
-      const praca = /soldados?|praças?|CFSD|SMTV|curso básico de formação/i.test(title);
-      const oficial = /oficia(l|is)|CFO|cadete|capitão|CSBM|tenente|QOCBM/i.test(title);
-      if (praca || oficial) return currentCargo === 'praca' ? praca : oficial;
-      // Somente fontes conjuntas conhecidas podem aparecer nas duas trilhas.
-      return ({
-        AM: /^FGV · (Edital original|Versão anterior)/,
-        TO: /^Cebraspe · Edição anterior/,
-        RR: /^Editais 01 e 02/,
-        DF: /^Comunicado oficial da abertura/
-      })[currentState.uf]?.test(doc.titulo) || false;
-    }
-
-    function tituloDocumento(doc) {
-      const cargo = cargoLabels[currentCargo];
-      return doc.titulo.replace(/(?:Soldado|Praça) e (?:Oficiais|Oficial|Cadete)/i, cargo);
-    }
-
     function renderProvas() {
       const grid = document.getElementById('provasGrid');
       grid.replaceChildren();
-      document.getElementById('provaInterativaBox').style.display = 'none';
-      document.getElementById('provaAtivaLista').replaceChildren();
-      document.getElementById('provaAtivaTitulo').textContent = '';
-      for (const doc of documentosEstaduais.filter(documentoDoCargo)) {
-        if (!fonteEspecifica(doc.url)) continue;
-        const link = el('a', 'btn btn-outline btn-sm', `${doc.ano} · ${tituloDocumento(doc)} ↗`);
+      const uf = currentState.uf;
+      const { prova, edital } = documentosEstaduais?.[currentCargo] || {};
+      const outro = currentCargo === 'praca' ? 'oficial' : 'praca';
+
+      function fonte(doc, label) {
+        const link = el('a', 'btn btn-outline btn-sm', label + ' ↗');
         link.href = doc.url;
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
-        grid.append(link);
+        return link;
       }
-      const provas = (portalData?.provas_anteriores || []).filter(documentoDoCargo);
-      if (!provas.length) provas.push({
-        ano: 'Referência', titulo: `Prova modelo — ${currentState.sigla} · ${cargoLabels[currentCargo]}`,
-        banca: currentState.banca || 'Padrão nacional', obs: 'Treino com questões do banco NorteiaLab para o cargo selecionado.'
-      });
 
-      const openInteractiveExam = (p, examIdx) => {
-        const box = document.getElementById('provaInterativaBox');
-        const lista = document.getElementById('provaAtivaLista');
-        document.getElementById('provaAtivaTitulo').textContent = `${p.titulo} (${p.banca})`;
-        lista.replaceChildren();
-        let ac = 0, resp = 0;
-        const upd = () => { document.getElementById('provaAtivaPlacar').textContent = `Acertos: ${ac} / ${resp}`; };
-        upd();
+      const card = el('div', 'card');
+      card.append(el('h3', '', 'Prova anterior · ' + cargoLabels[currentCargo]));
+      const actions = el('div');
+      actions.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin-top:12px';
+      if (prova) {
+        card.append(el('p', '', prova.titulo));
+        actions.append(fonte(prova, 'Abrir fonte oficial'));
+      } else if (!documentosEstaduais) {
+        card.append(el('p', '', 'Não foi possível carregar os documentos. Consulte o guia nacional ou tente novamente.'));
+      } else if (documentosEstaduais[outro]?.prova) {
+        card.append(el('p', '', 'Prova anterior oficial ainda em curadoria para este cargo.'));
+        const trocar = el('button', 'btn btn-outline btn-sm', 'Ver prova de ' + cargoLabels[outro]);
+        trocar.type = 'button';
+        trocar.onclick = () => document.querySelector('.cargo-btn[data-cargo="' + outro + '"]').click();
+        actions.append(trocar);
+      } else {
+        card.append(el('p', '', 'Prova anterior oficial ainda em curadoria para este estado — treine agora no Simulado Interativo ou resolva provas de outros estados'));
+      }
+      const sim = el('a', 'btn btn-primary btn-sm', 'Treinar no Simulado Interativo');
+      sim.href = uf === 'PE' ? '../simulado-cbm-pe-2027/' : `?uf=${uf}&view=simulado&cargo=${currentCargo}`;
+      actions.append(sim);
+      card.append(actions);
+      grid.append(card);
 
-        const isCeb = currentState.uf === 'AL' || (currentState.uf !== 'PA' && (p.banca || '').toLowerCase().includes('cebraspe'));
-        let pool = [];
-        if (isCeb) {
-          const bank = (bancoNacional.cebraspe_120 || []).filter(cargoAtivo);
-          const offset = (examIdx * 20) % Math.max(1, bank.length);
-          pool = bank.slice(offset, offset + 25).map((q, i) => ({
-            ...q, alternativas: ['Certo', 'Errado', 'Deixar em branco (0 pts)'], cebraspe: true
-          }));
-        } else {
-          const custom = stateQuestions.filter(cargoAtivo);
-          const bank = (bancoNacional.multipla_escolha || []).filter(cargoAtivo);
-          const offset = (examIdx * 15) % Math.max(1, bank.length);
-          const nat = bank.slice(offset, offset + 20);
-          pool = [...custom, ...nat].slice(0, 25).map(q => ({ ...q, cebraspe: false }));
-        }
+      if (edital) {
+        const abertura = el('div', 'card');
+        abertura.append(el('h3', '', (uf === 'SP' ? 'Edital de ingresso na PM' : 'Edital') + ' · ' + cargoLabels[currentCargo]),
+          el('p', '', edital.titulo), fonte(edital, 'Abrir edital oficial'));
+        grid.append(abertura);
+      }
 
-        pool.forEach((q, i) => {
-          lista.append(buildQuestionCard(q, i + 1, (st) => {
-            resp++;
-            if (st === 'right') ac++;
-            upd();
-          }));
-        });
-        box.style.display = 'block';
-        box.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      };
-
-      provas.forEach((doc, idx) => {
-        const p = { ...doc, titulo: tituloDocumento(doc) };
-        const card = el('div', 'card');
-        card.style.marginBottom = '0';
-        card.append(
-          el('span', 'pill pill-gold', `${p.ano} · ${p.banca}`),
-          el('h3', '', p.titulo),
-          el('p', '', p.obs)
-        );
-        card.querySelector('h3').style.margin = '8px 0 6px';
-        card.querySelector('p').style.cssText = 'font-size:0.86rem;color:var(--muted);margin-bottom:12px;';
-        const actions = el('div');
-        actions.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;';
-        const btnRun = el('button', 'btn btn-primary btn-sm', '▶️ Iniciar simulado');
-        btnRun.type = 'button';
-        btnRun.onclick = () => openInteractiveExam(p, idx);
-        actions.append(btnRun);
-        if (p.rotulo_fonte && fonteEspecifica(p.url)) {
-          const a = el('a', 'btn btn-outline btn-sm', p.rotulo_fonte + ' ↗');
-          a.href = p.url;
-          a.target = '_blank';
-          a.rel = 'noopener noreferrer';
-          actions.append(a);
-        }
-        card.append(actions);
-        grid.append(card);
-      });
-
-      document.getElementById('btnFecharProva').onclick = () => {
-        document.getElementById('provaInterativaBox').style.display = 'none';
-      };
-
-      // Cartão-resposta da prova de referência
+      document.getElementById('cartaoProva').hidden = !prova;
+      if (!prova) return;
       const totalQ = getTargetExamSize();
       const opts = currentState.uf === 'AL' ? ['C', 'E'] : ['A', 'B', 'C', 'D', 'E'];
       const storeKey = `norteia_cartao_${currentState.uf}_${currentCargo}`;
@@ -2476,7 +2400,7 @@
     }
 
     async function init() {
-      const [states, portais, editais, kiwify, catalog, qEstaduais, mapasJson, fcJson, bancoJson, cmJson, vitCtxJson] = await Promise.all([
+      const [states, portais, editais, kiwify, catalog, qEstaduais, mapasJson, fcJson, bancoJson, cmJson, vitCtxJson, documentos] = await Promise.all([
         fetch('../dados/cbms_brasil.json').then(r => r.json()),
         fetch('../dados/portais_estaduais.json').then(r => r.json()).catch(() => ({})),
         fetch('../dados/editais_prioritarios.json').then(r => r.json()).catch(() => ({})),
@@ -2487,11 +2411,17 @@
         fetch('../dados/flashcards_banco.json').then(r => r.json()).catch(() => ({})),
         fetch('../dados/banco_questoes_nacional.json').then(r => r.json()).catch(() => ({ cebraspe_120: [], multipla_escolha: [] })),
         fetch('../dados/charlie_mike.json').then(r => r.json()).catch(() => ({ videos: [] })),
-        fetch('../dados/vitrines_contextuais.json').then(r => r.json()).catch(() => null)
+        fetch('../dados/vitrines_contextuais.json').then(r => r.json()).catch(() => null),
+        fetch('../dados/documentos_cbm.json').then(r => r.json()).catch(() => null)
       ]);
 
       currentState = states.find(s => s.uf === requestedUf) || states.find(s => s.uf === 'AL');
-      const cargoInicial = params.get('cargo') || localStorage.getItem(`norteia_cargo_${currentState.uf}`);
+      // Apenas documentos conferidos por UF e carreira na BASE_MESTRA.
+      documentosEstaduais = documentos && (documentos[currentState.uf] || {});
+      const { praca, oficial } = documentosEstaduais || {};
+      const abrirOficial = params.get('view') === 'provas' && !praca?.prova && (oficial?.prova || !praca && oficial);
+      const cargoInicial = params.get('cargo') || localStorage.getItem(`norteia_cargo_${currentState.uf}`) ||
+        (abrirOficial ? 'oficial' : 'praca');
       currentCargo = cargoInicial === 'oficial' ? 'oficial' : 'praca';
       montarAlerta('simOptin', currentState.uf);
       document.getElementById('btnSimuladoGratis').dataset.uf = currentState.uf;
@@ -2507,13 +2437,6 @@
             cfg.disciplinas = Object.fromEntries(cfg.disciplinas.map(nome => [nome, { t1: nome }]));
           }
           portalData = { cargos: lote.cargos, taf: lote.taf };
-          documentosEstaduais = [...lote.provas_anteriores];
-        }
-        if (lote?.ano_referencia) {
-          documentosEstaduais.unshift({
-            cargo: ({ MA: 'praca', RN: 'praca', RO: 'oficial' })[currentState.uf] || 'ambos',
-            ano: lote.ano_referencia, titulo: lote.referencia_label, url: lote.referencia_url
-          });
         }
       }
       fallbackEdital = editais[currentState.uf] || editais.BASE;
