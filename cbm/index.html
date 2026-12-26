@@ -360,6 +360,7 @@
         <table aria-labelledby="tituloHistorico">
           <thead><tr>
             <th scope="col">Cargo</th><th scope="col">Último edital localizado</th>
+            <th scope="col">Histórico por cargo</th>
             <th scope="col">Status atual</th><th scope="col">Cenário de periodicidade</th>
           </tr></thead>
           <tbody></tbody>
@@ -1412,6 +1413,33 @@
         !/(^|\.)google\.com(\.br)?$/.test(url.hostname);
     }
 
+    // Síntese de documentos_cbm e da base mestra, sem repetir versões de prova.
+    // Inclui referências sem edital digitalizado e identifica seleções internas.
+    const historicoPorUf = {
+      AC: { oficial: '2015 · Funcab' },
+      AL: { praca: '2021 e 2017 · Cebraspe', oficial: '2021 e 2017 · Cebraspe' },
+      AP: { praca: '2022 · FCC' },
+      BA: { oficial: '2024/25 · UNEB/CPS' },
+      CE: { oficial: '2025 · Consulpam (2º Tenente)' },
+      DF: { praca: '2025 · IDECAN / 2011 · CESPE/UnB', oficial: '2011 · CESPE/UnB' },
+      GO: { oficial: '2016 · Cadete (banca não confirmada)' },
+      MA: { oficial: '2022 e 2021 · UEMA (PAES)' },
+      MG: {
+        praca: '2024/25 · IDECAN / 2023 · IBGP / 2022 · Fundep / 2009 · Fumarc / 2008 · IGETEC',
+        oficial: '2024/25 · IDECAN / 2023 · IBGP / 2022, 2021, 2011 e 2004 · Fundep (inclui Saúde em 2021)'
+      },
+      MS: { praca: '2022 · IDECAN', oficial: '2022 · IDECAN' },
+      MT: { praca: '006/2022 · UFMT' },
+      PE: { praca: '2017 · IAUPE', oficial: '2023 · CFOA interno e 2018 · Oficial (IAUPE)' },
+      PI: { oficial: '2014 · NUCEPE (CFO)' },
+      PR: { praca: '2021 · NC-UFPR (Soldado PM/BM)', oficial: '2024, 2023, 2022, 2021 e 2020 · NC-UFPR (Cadete)' },
+      RJ: { praca: '2026 · AOCP (SMTV temporário)', oficial: '2024 e 2022 · FGV (Cadete)' },
+      RN: { oficial: '2017 · IDECAN' },
+      RR: { praca: '2026 · IDECAN / 2022 · UERR (Sargentos, seleção interna)', oficial: '2026 · IDECAN' },
+      SE: { praca: '2018 · IBFC (Soldado)', oficial: '2018 · IBFC (Cadete)' },
+      TO: { praca: '2021 · Cebraspe', oficial: '2021 · Cebraspe' }
+    };
+
     function renderHistoricoConcursos() {
       const { uf, grupo, status_curto } = currentState;
       document.getElementById('tituloHistorico').textContent = 'Histórico de Concursos & Periodicidade — CBM-' + uf;
@@ -1423,6 +1451,7 @@
       const cargoDoStatus = { PB: 'oficial', AC: 'oficial', PI: 'oficial', ES: 'praca', PR: 'praca', MA: 'praca', RJ: 'temporario' };
       for (const [cargo, nome] of [['praca', 'Praça'], ['oficial', 'Oficial']]) {
         const titulo = documentosEstaduais?.[cargo]?.edital?.titulo;
+        const historico = historicoPorUf[uf]?.[cargo];
         const aplica = !cargoDoStatus[uf] || cargoDoStatus[uf] === cargo;
         let status = aplica ? status_curto : 'Sem novo edital localizado';
         let selo = 'Intervalo histórico em atenção (sem confirmação oficial)';
@@ -1441,7 +1470,7 @@
           selo = 'Recém-realizado';
           cor = 'blue';
         } else if (!titulo) {
-          selo = 'Sem histórico localizado';
+          selo = historico ? 'Periodicidade não confirmada' : 'Sem histórico localizado';
           cor = '';
         }
 
@@ -1449,7 +1478,7 @@
         const header = el('th', '', nome);
         header.scope = 'row';
         row.append(header);
-        for (const value of [titulo || 'Não localizado', status, el('span', cor ? 'pill pill-' + cor : '', selo)]) {
+        for (const value of [titulo || 'Não localizado', historico || 'Sem concurso anterior confirmado na base', status, el('span', cor ? 'pill pill-' + cor : '', selo)]) {
           const cell = row.insertCell();
           cell.dataset.label = table.tHead.rows[0].cells[cell.cellIndex].textContent;
           cell.append(value);
@@ -2353,7 +2382,7 @@
           #sc-home .sc-moods button {padding:6px 0;display:flex;align-items:center;justify-content:center;gap:6px}
           .sc-moods img {width:68px;border-radius:50%}
           #sc-checkin {margin-top:12px;color:#a7f3d0;font-size:.88rem}
-          #sc-home #sc-story {width:fit-content;max-width:100%;margin-top:8px;padding:12px 16px;border:0;border-radius:10px;background:linear-gradient(110deg,#ffd782,#ffab52);color:#271605;text-align:center;font-weight:700}
+          #sc-home #sc-story {display:block;width:fit-content;max-width:100%;margin-top:8px;padding:12px 16px;border:0;border-radius:10px;background:linear-gradient(110deg,#ffd782,#ffab52);color:#271605;text-align:center;font-weight:700}
           #sc-home #sc-story:hover {filter:brightness(1.08)}
           #sc-home [role=status], .sc-options {margin-top:12px}
           #sc-home [role=status], #sc-home strong {color:#fcd68f}
@@ -2383,11 +2412,10 @@
             <h2>Como você está se sentindo hoje?</h2>
             <div class="sc-moods">${Object.entries(moods).map(([key,[label]]) =>
               `<button type="button" data-mood="${key}" aria-pressed="false"><img alt="" src="../img/mascotes/mascote_${key}.jpg">${label}</button>`).join('')}</div>
-            ${uf === 'SC' ? `
-              <div id="sc-checkin" hidden>
-                <div role="status" id="sc-badge"></div>
-                <a id="sc-story">🔥 Gerar meu Story 9:16 de hoje</a>
-              </div>` : ''}
+            <div id="sc-checkin" hidden>
+              <div role="status" id="sc-badge"></div>
+              <a id="sc-story">🔥 Gerar meu Story 9:16 de hoje</a>
+            </div>
             <div role="status" id="sc-mission">Escolha um mascote para receber sua missão do dia.</div>
           </section>
           <div class="grid-2">
@@ -2427,11 +2455,10 @@
       montarAlerta('inicioOptin', uf);
 
       function storyCheckin(key, register) {
-        if (uf !== 'SC') return;
         const panel = document.getElementById('sc-checkin');
         const badge = document.getElementById('sc-badge');
         const storyMood = { focado: 'focado', ansioso: 'constante', cansado: 'cansado', desanimado: 'na-raca' };
-        document.getElementById('sc-story').href = '../checkin-story.html?uf=SC&mood=' + storyMood[key];
+        document.getElementById('sc-story').href = '../checkin-story.html?' + new URLSearchParams({ uf, mood: storyMood[key] });
 
         // Mesmo calendário local, histórico e divisas de checkin-story.html.
         const date = new Intl.DateTimeFormat('sv-SE').format(new Date());
@@ -2612,12 +2639,11 @@
       document.getElementById('brandTitle').textContent = currentState.sigla;
       document.getElementById('brandSub').textContent = portalData?.subtitulo_barra || `${currentState.estado} · NorteiaLab`;
       document.getElementById('mobileTitle').textContent = `${currentState.sigla} • NorteiaLab`;
+      renderInicioVivo(currentState);
       if (currentState.uf === 'PE') {
         document.getElementById('heroBadge').textContent = portalData?.badge_hero || `${currentState.estado.toUpperCase()} • ${currentState.status_curto.toUpperCase()}`;
         document.getElementById('heroHeadline').textContent = `Concurso ${currentState.sigla} — Portal Preparatório`;
         document.getElementById('heroDesc').textContent = currentState.resumo;
-      } else {
-        renderInicioVivo(currentState);
       }
 
       // KPI 1 (Countdown or Status)
