@@ -9,14 +9,14 @@ from urllib.parse import urlencode
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://norteialab.github.io"
+SITE = "https://norteialab.com.br"
 DATA_ATUALIZACAO = datetime.now().strftime("%d/%m/%Y")
 ESTADOS = ("AL", "PR", "BA", "ES", "MG", "RJ", "SP", "SC", "DF", "RS", "CE", "GO", "PA", "PB")
 SIMULADOS_KIT = {
-    "AL": "3 simulados Cebraspe de 120 itens cada (360 itens)",
-    "PR": "3 simulados no padrão IBFC/AOCP de 60 questões cada (180 questões)",
-    "BA": "3 simulados no padrão FCC/UNEB de 60 questões cada (180 questões)",
-    "ES": "3 simulados IDECAN de 80 questões cada (240 questões)",
+    "AL": "6 simulados completos no padrão da banca",
+    "PR": "6 simulados completos no padrão da banca",
+    "BA": "6 simulados completos no padrão da banca",
+    "ES": "6 simulados completos no padrão da banca",
 }
 ENTREGA = "Entrega imediata e garantia de 7 dias via Kiwify"
 CHECKOUT_TAF = "https://pay.kiwify.com.br/ytpZkHP"

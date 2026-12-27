@@ -1,0 +1,667 @@
+{
+  "AC": {
+    "uf": "AC",
+    "estado": "Acre",
+    "sigla": "CBM-AC",
+    "grupo": "autorizado_comissao",
+    "banca": "IDECAN",
+    "vagas": null,
+    "status_geral": "Banca definida",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "praca": {
+      "referencia": "Edital 2022 · IBFC",
+      "fonte_oficial": "https://agencia.ac.gov.br/wp-content/uploads/2022/01/Edital-no-001-Abetura-do-concurso-CBMAC-07-01-2022.pdf#page=7"
+    },
+    "oficial": {
+      "banca": "IDECAN",
+      "status": "Banca definida"
+    }
+  },
+  "AL": {
+    "uf": "AL",
+    "estado": "Alagoas",
+    "sigla": "CBM-AL",
+    "grupo": "edital_publicado",
+    "banca": "Cebraspe",
+    "vagas": "172 imediatas + 172 em cadastro de reserva",
+    "status_geral": "Edital publicado",
+    "inscricoes_ate": null,
+    "prova_em": "2027-01-24",
+    "fonte_oficial": "https://www.cebraspe.org.br/concursos/CBM_AL_26",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": {
+      "tag": "Reta Final",
+      "resumo": "Concurso CBM-AL (344 vagas, banca Cebraspe) com prova marcada para 24/01/2027 — consulte comunicados na página oficial da banca.",
+      "url": "https://www.cebraspe.org.br/concursos/CBM_AL_26"
+    },
+    "oficial": {
+      "referencia": "Edital 1/2026 · Cebraspe",
+      "fonte_oficial": "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/3D5D1C0089076EA50FA0B3FDBADADD579AB5E8139D87C01235DE8AD0C0621566.html",
+      "vagas": 22
+    },
+    "praca": {
+      "referencia": "Edital 1/2026 · Cebraspe",
+      "fonte_oficial": "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/3D5D1C0089076EA50FA0B3FDBADADD579AB5E8139D87C01235DE8AD0C0621566.html",
+      "vagas": 150
+    }
+  },
+  "AM": {
+    "uf": "AM",
+    "estado": "Amazonas",
+    "sigla": "CBM-AM",
+    "grupo": "previsto_sem_edital",
+    "banca": "FGV",
+    "vagas": null,
+    "status_geral": "Validade prorrogada até 13/01/2027",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://www.cbm.am.gov.br",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": {
+      "tag": "Validade até 13/01/2027",
+      "resumo": "Concurso CBMAM (Edital 01/2021 — FGV) segue com validade prorrogada até 13/01/2027 e convocações de cadastro de reserva. Acompanhe comunicados oficiais no portal do CBMAM.",
+      "url": "https://www.cbm.am.gov.br"
+    },
+    "oficial": {
+      "referencia": "Edital 1/2021 · FGV",
+      "fonte_oficial": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_retificado_6_cbmam.pdf"
+    },
+    "praca": {
+      "referencia": "Edital 1/2021 · FGV",
+      "fonte_oficial": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_retificado_6_cbmam.pdf"
+    },
+    "validade_ate": "2027-01-13"
+  },
+  "AP": {
+    "uf": "AP",
+    "estado": "Amapá",
+    "sigla": "CBM-AP",
+    "grupo": "previsto_sem_edital",
+    "banca": null,
+    "vagas": null,
+    "status_geral": "Sem novo edital no radar",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "oficial": {
+      "referencia": "Edital 01/2025 · FCC",
+      "fonte_oficial": "https://diofe.portal.ap.gov.br/portal/edicoes/download/2586#page=14"
+    }
+  },
+  "BA": {
+    "uf": "BA",
+    "estado": "Bahia",
+    "sigla": "CBM-BA",
+    "grupo": "autorizado_comissao",
+    "banca": null,
+    "vagas": "660 (600 Soldados + 60 Oficiais)",
+    "status_geral": "Vagas anunciadas",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": {
+      "tag": "Acompanhamento",
+      "resumo": "Acompanhe editais e convocações de Soldado (CFSD) e Oficial (CFO) no portal oficial do CBMBA.",
+      "url": null
+    },
+    "praca": {
+      "referencia": "Edital SAEB 05/2022 · FCC",
+      "fonte_oficial": "https://www.ba.gov.br/bombeiros/sites/site-cbmba/files/migracao_2024/arquivos/files/arquivos_concurso/2022-09/EDITAL%20DE%20ABERTURA%20DE%20INSCRI%C3%87%C3%95ES%20-%20SAEB.05.2022%2C%20DE%2027%20DE%20SETEMBRO%20DE%202022%20-TRANSCRI%C3%87%C3%83O%20DE%20DOE%20DE%2028.09.2022.pdf",
+      "vagas": 600
+    },
+    "oficial": {
+      "vagas": 60
+    }
+  },
+  "CE": {
+    "uf": "CE",
+    "estado": "Ceará",
+    "sigla": "CBM-CE",
+    "grupo": "prova_feita_taf",
+    "banca": "CEV/UECE / Consulpam",
+    "vagas": "450 soldados e 50 oficiais em 2025",
+    "status_geral": "Editais de 2025",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://www.cev.uece.br/wp-content/uploads/2025/04/doe20250428p02.pdf",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "praca": {
+      "referencia": "Edital 001/2025 · CEV/UECE",
+      "fonte_oficial": "https://www.cev.uece.br/wp-content/uploads/2025/04/doe20250428p02.pdf",
+      "vagas": 450,
+      "banca": "CEV/UECE"
+    },
+    "oficial": {
+      "vagas": 50,
+      "banca": "Consulpam",
+      "referencia": "2025"
+    }
+  },
+  "DF": {
+    "uf": "DF",
+    "estado": "Distrito Federal",
+    "sigla": "CBM-DF",
+    "grupo": "prova_feita_taf",
+    "banca": "IDECAN",
+    "vagas": "356",
+    "status_geral": "Concurso de 2025 em acompanhamento",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://www.cbm.df.gov.br/lai/concursos/concurso-publico-2025/",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": {
+      "tag": "Convocações DODF",
+      "resumo": "Concurso CBMDF (356 vagas imediatas + CR, banca IDECAN) segue com convocações de fases e exames publicadas no DODF.",
+      "url": "https://www.cbm.df.gov.br/lai/concursos/concurso-publico-2025/"
+    },
+    "oficial": {
+      "referencia": "Edital 01/2025 · IDECAN",
+      "fonte_oficial": "https://www.cbm.df.gov.br/lai/download/edital-cfo-2025/?tmstv=1755317954#page=2"
+    },
+    "praca": {
+      "referencia": "Prova Soldado combatente – Tipo I – CESPE/UnB 2011",
+      "fonte_oficial": "https://cdn.cebraspe.org.br/concursos/CBMDFCOMBATENTE2011/arquivos/QBMG0111_001_01.pdf"
+    }
+  },
+  "ES": {
+    "uf": "ES",
+    "estado": "Espírito Santo",
+    "sigla": "CBM-ES",
+    "grupo": "autorizado_comissao",
+    "banca": null,
+    "vagas": "100 (Soldado)",
+    "status_geral": "Soldado em preparação",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://cb.es.gov.br/media/PDF%27s/CONCURSOS/CFO/EDITAL%20DE%20ABERTURA%20N%C2%BA%20001_2026%20-%20CFO%20CBMES.pdf",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": {
+      "tag": "Acompanhamento",
+      "resumo": "Acompanhe editais consolidados e convocações de Soldado e Oficial (CFO) no portal oficial do CBMES.",
+      "url": null
+    },
+    "oficial": {
+      "referencia": "Edital 001/2026 · IDECAN",
+      "fonte_oficial": "https://cb.es.gov.br/media/PDF%27s/CONCURSOS/CFO/EDITAL%20DE%20ABERTURA%20N%C2%BA%20001_2026%20-%20CFO%20CBMES.pdf",
+      "vagas": 6,
+      "cadastro_reserva": 400
+    },
+    "praca": {
+      "referencia": "Edital 001/2022 · IDECAN",
+      "fonte_oficial": "https://cb.es.gov.br/media/RH/CFSd_2022/Edital_Abertura/EDITAL%20N%C2%BA%201%20-%20ABERTURA.pdf?v=1649700285000",
+      "vagas": 100,
+      "status": "Em preparação"
+    }
+  },
+  "GO": {
+    "uf": "GO",
+    "estado": "Goiás",
+    "sigla": "CBM-GO",
+    "grupo": "previsto_sem_edital",
+    "banca": "Instituto AOCP",
+    "vagas": "500 soldados e 60 cadetes em 2022",
+    "status_geral": "Referência de 2022",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/07/130123-Ed00422-Retificado-69a.pdf",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "oficial": {
+      "referencia": "Edital 004/2022 · AOCP",
+      "fonte_oficial": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/07/130123-Ed00422-Retificado-69a.pdf",
+      "vagas": 60
+    },
+    "praca": {
+      "referencia": "Edital 004/2022 · AOCP",
+      "fonte_oficial": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/07/130123-Ed00422-Retificado-69a.pdf",
+      "vagas": 500
+    }
+  },
+  "MA": {
+    "uf": "MA",
+    "estado": "Maranhão",
+    "sigla": "CBM-MA",
+    "grupo": "prova_feita_taf",
+    "banca": "Cebraspe",
+    "vagas": "800",
+    "status_geral": "Exames e TAF",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://cdn.cebraspe.org.br/concursos/CBM_MA_26/arquivos/481612751BE0D87E75BBACCCBDCE7A76E6141AF324F67C8FCC3F143D1FF554C3.pdf",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "oficial": {
+      "referencia": "Edital 158/2026 · UEMA, PAES 2027",
+      "fonte_oficial": "https://www.uema.br/wp-content/uploads/2026/06/Edital_n_158-2026-GR-UEMA_-_PAES_2027.pdf"
+    },
+    "praca": {
+      "referencia": "Edital 1/2026 · Cebraspe",
+      "fonte_oficial": "https://cdn.cebraspe.org.br/concursos/CBM_MA_26/arquivos/481612751BE0D87E75BBACCCBDCE7A76E6141AF324F67C8FCC3F143D1FF554C3.pdf",
+      "vagas": 800
+    }
+  },
+  "MG": {
+    "uf": "MG",
+    "estado": "Minas Gerais",
+    "sigla": "CBM-MG",
+    "grupo": "prova_feita_taf",
+    "banca": "IDECAN",
+    "vagas": "Consulte as retificações do CFSd e CFO 2027",
+    "status_geral": "Seleções em andamento",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://www.bombeiros.mg.gov.br/storage/files/303/EDITAL%2010%20de%202026_CFSD__2027.pdf",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": {
+      "tag": "Em Andamento",
+      "resumo": "Editais nº 09/2026 (CFO) e nº 10/2026 (CFSd — 342 vagas iniciais + ampliação autorizada, banca IDECAN) em fase de exames e convocações para turmas de 2027.",
+      "url": null
+    },
+    "oficial": {
+      "referencia": "Edital 09/2026 · IDECAN",
+      "fonte_oficial": "https://www.bombeiros.mg.gov.br/storage/files/303/EDITAL%2009%20DE%202026_CFO_2027.pdf"
+    },
+    "praca": {
+      "referencia": "Edital 10/2026 · IDECAN",
+      "fonte_oficial": "https://www.bombeiros.mg.gov.br/storage/files/303/EDITAL%2010%20de%202026_CFSD__2027.pdf",
+      "vagas": "342 iniciais"
+    }
+  },
+  "MS": {
+    "uf": "MS",
+    "estado": "Mato Grosso do Sul",
+    "sigla": "CBM-MS",
+    "grupo": "previsto_sem_edital",
+    "banca": null,
+    "vagas": null,
+    "status_geral": "Validade prorrogada",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null
+  },
+  "MT": {
+    "uf": "MT",
+    "estado": "Mato Grosso",
+    "sigla": "CBM-MT",
+    "grupo": "previsto_sem_edital",
+    "banca": null,
+    "vagas": null,
+    "status_geral": "Previsto no PLOA",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "oficial": {
+      "referencia": "Edital 007/2022 · UFMT",
+      "fonte_oficial": "https://www.seplag.mt.gov.br/documents/d/asset-library-77332302/05012022-edital-n-0072022seplagsespmt-de-05-de-janeiro-de-2022-1"
+    },
+    "praca": {
+      "referencia": "Prova Aluno a soldado – UFMT 2022 – Gabarito preliminar (anuladas 9, 38 e 54)",
+      "fonte_oficial": "https://www.concursos.ufmt.br/Portal/Concursos/CBM2022/01.%20ALUNO_A_SOLDADO%20CBM.pdf"
+    }
+  },
+  "PA": {
+    "uf": "PA",
+    "estado": "Pará",
+    "sigla": "CBM-PA",
+    "grupo": "previsto_sem_edital",
+    "banca": "Cebraspe",
+    "vagas": "1.823 praças e 120 oficiais em 2023",
+    "status_geral": "Editais de 2023",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFP/arquivos/ED_1_CBM_PA_CFP_ABERTURA.PDF",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "oficial": {
+      "referencia": "Edital 1/2023 CFO · Cebraspe",
+      "fonte_oficial": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFO/arquivos/ED_1_CBM_PA_CFO_ABERTURA.PDF",
+      "vagas": 120
+    },
+    "praca": {
+      "referencia": "Edital 1/2023 CFP · Cebraspe",
+      "fonte_oficial": "https://cdn.cebraspe.org.br/concursos/CBM_PA_23_CFP/arquivos/ED_1_CBM_PA_CFP_ABERTURA.PDF",
+      "vagas": 1823
+    }
+  },
+  "PB": {
+    "uf": "PB",
+    "estado": "Paraíba",
+    "sigla": "CBM-PB",
+    "grupo": "edital_publicado",
+    "banca": "ENEM 2026 / IBFC (2023)",
+    "vagas": "20 no CFO 2027 · 200 no CFSd 2023",
+    "status_geral": "Edital CFO 2027 publicado",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://bombeiros.pb.gov.br/wp-content/uploads/2026/11/EDITAL-CFO-2027.pdf",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "oficial": {
+      "referencia": "Edital 0001/2026 · CFO 2027 via ENEM 2026",
+      "fonte_oficial": "https://bombeiros.pb.gov.br/wp-content/uploads/2026/11/EDITAL-CFO-2027.pdf",
+      "vagas": 20,
+      "banca": "ENEM 2026",
+      "inscricoes_ate": "2026-12-11"
+    },
+    "praca": {
+      "referencia": "Edital 001/2023 · IBFC",
+      "fonte_oficial": "https://bombeiros.pb.gov.br/wp-content/uploads/2023/07/EDITAL-CFSD-2023.pdf",
+      "vagas": 200,
+      "banca": "IBFC"
+    }
+  },
+  "PE": {
+    "uf": "PE",
+    "estado": "Pernambuco",
+    "sigla": "CBM-PE",
+    "grupo": "edital_publicado",
+    "banca": "Instituto AOCP",
+    "vagas": "570 (510 Soldados + 60 Oficiais)",
+    "status_geral": "Edital publicado",
+    "inscricoes_ate": null,
+    "prova_em": "2027-02-28",
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "oficial": {
+      "referencia": "Edital 2023 · Instituto AOCP",
+      "fonte_oficial": "https://www.sds.pe.gov.br/images/media/1699750414_211%20BGSDS%20DE%2011NOV2023.pdf#page=39",
+      "vagas": 60
+    },
+    "praca": {
+      "referencia": "Edital 2023 · Instituto AOCP",
+      "fonte_oficial": "https://www.sds.pe.gov.br/images/media/1699750414_211%20BGSDS%20DE%2011NOV2023.pdf#page=39",
+      "vagas": 510
+    }
+  },
+  "PI": {
+    "uf": "PI",
+    "estado": "Piauí",
+    "sigla": "CBM-PI",
+    "grupo": "autorizado_comissao",
+    "banca": null,
+    "vagas": "Cerca de 40 (Oficial)",
+    "status_geral": "Comissão formada",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "praca": {
+      "referencia": "Edital 01/2023 · NUCEPE",
+      "fonte_oficial": "https://nucepe.uespi.br/consultas/downloads/bombeiros2023/edital_01_2023_bombeiros2023_CBMEPI_RETIFICADO.pdf#page=10"
+    },
+    "oficial": {
+      "vagas": "Cerca de 40"
+    }
+  },
+  "PR": {
+    "uf": "PR",
+    "estado": "Paraná",
+    "sigla": "CBM-PR",
+    "grupo": "autorizado_comissao",
+    "banca": null,
+    "vagas": null,
+    "status_geral": "Comissão formada",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://www.bombeiros.pr.gov.br/Pagina/Concursos",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": {
+      "tag": "Comissão Formada · 16/12/2026",
+      "resumo": "Portaria DP nº 119/2026 (DOE-PR de 16/12/2026) instituiu a comissão organizadora de 14 membros para o novo concurso de Soldado BM (autorização governamental de março/2026; expectativa de edital em 2027).",
+      "url": "https://www.bombeiros.pr.gov.br/Pagina/Concursos"
+    },
+    "oficial": {
+      "referencia": "Edital 01/2025 · Instituto AOCP",
+      "fonte_oficial": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-09/edital_de_abertura_-_concurso_publico_no_01-2025_-_cadete_cbmpr_-_retificado.pdf#page=3"
+    },
+    "praca": {
+      "referencia": "Edital 01/2025 · IBFC",
+      "fonte_oficial": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2025-10/Edital%20n%C2%BA%2001%20-%20CBMPR%20-%20Retificado%20%2805%29.pdf#page=2",
+      "status": "Comissão formada"
+    }
+  },
+  "RJ": {
+    "uf": "RJ",
+    "estado": "Rio de Janeiro",
+    "sigla": "CBM-RJ",
+    "grupo": "edital_publicado",
+    "banca": "Instituto AOCP (SMTV)",
+    "vagas": "192 (SMTV) + 50 (CFO autorizado)",
+    "status_geral": "Edital SMTV publicado",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": {
+      "tag": "CFO 2027 Autorizado",
+      "resumo": "Autorizado novo concurso CBMERJ com 50 vagas para Cadete Bombeiro Militar (CFO/2027) em trâmite interno.",
+      "url": null
+    },
+    "outros_eventos": [
+      {
+        "tag": "SMTV Saúde",
+        "resumo": "Edital nº 01/2026 (Instituto AOCP) com 192 vagas imediatas para 1º Tenente BM Temporário Especialista.",
+        "url": null
+      }
+    ],
+    "oficial": {
+      "referencia": "Edital CFO 2026 · UERJ",
+      "fonte_oficial": "https://www.cbmerj.rj.gov.br/wp-content/uploads/2025/12/Edital-CFO-2026.pdf#page=3",
+      "vagas": 50,
+      "status": "CFO 2027 autorizado",
+      "smtv": {
+        "vagas": 192,
+        "banca": "Instituto AOCP"
+      }
+    }
+  },
+  "RN": {
+    "uf": "RN",
+    "estado": "Rio Grande do Norte",
+    "sigla": "CBM-RN",
+    "grupo": "previsto_sem_edital",
+    "banca": null,
+    "vagas": null,
+    "status_geral": "Previsto na LOA/PPA",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "praca": {
+      "referencia": "Edital 01/2022 · Comperve/UFRN",
+      "fonte_oficial": "https://comperve.ufrn.br/conteudo/concursos/bombeiros2023/documentos/edital_soldado_20230223.pdf"
+    }
+  },
+  "RO": {
+    "uf": "RO",
+    "estado": "Rondônia",
+    "sigla": "CBM-RO",
+    "grupo": "previsto_sem_edital",
+    "banca": null,
+    "vagas": null,
+    "status_geral": "Sem novo edital no radar",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "oficial": {
+      "referencia": "Edital 4/2022 · Cebraspe",
+      "fonte_oficial": "https://cdn.cebraspe.org.br/concursos/cbm_ro_22/arquivos/ED_1_2022_CBM_RO_ABT.PDF"
+    },
+    "praca": {
+      "referencia": "Edital 061/2014 · Funcab",
+      "fonte_oficial": "https://rondonia.ro.gov.br/wp-content/uploads/2014/05/061-Abertura-de-Concurso-Publico-Bombeiro-Militar-Soldado-e-Oficiais.pdf"
+    }
+  },
+  "RR": {
+    "uf": "RR",
+    "estado": "Roraima",
+    "sigla": "CBM-RR",
+    "grupo": "prova_feita_taf",
+    "banca": "IDECAN",
+    "vagas": "300",
+    "status_geral": "Exames e TAF",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "praca": {
+      "referencia": "Prova Formação de sargentos (seleção interna) – UERR 2022 – Gabarito em DOCX",
+      "fonte_oficial": "https://cpc.uerr.edu.br/wpadmin/wp-content/uploads/2022/07/cADERNOpROVA.pdf",
+      "vagas": 300
+    }
+  },
+  "RS": {
+    "uf": "RS",
+    "estado": "Rio Grande do Sul",
+    "sigla": "CBM-RS",
+    "grupo": "previsto_sem_edital",
+    "banca": "Fundatec / Fundação La Salle",
+    "vagas": "400 em 2025 · 50 em 2018",
+    "status_geral": "Soldado 2025 e CSBM 2018",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://www.bombeiros.rs.gov.br/upload/arquivos/202508/21130423-973-01-edital-da-drh-n-sd-b-012025-abertura-das-inscricoes-rev-07-final-01.pdf",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "oficial": {
+      "referencia": "Edital CSBM 2018 · Fundação La Salle",
+      "fonte_oficial": "https://www.bombeiros.rs.gov.br/upload/arquivos/202207/08101513-edital-da-dresa-n-csbm-01-2018-capitao-qpm2-abertura-inscricoes.pdf",
+      "vagas": 50,
+      "banca": "Fundação La Salle"
+    },
+    "praca": {
+      "referencia": "Edital 2025 · Fundatec",
+      "fonte_oficial": "https://www.bombeiros.rs.gov.br/upload/arquivos/202508/21130423-973-01-edital-da-drh-n-sd-b-012025-abertura-das-inscricoes-rev-07-final-01.pdf",
+      "vagas": 400,
+      "banca": "Fundatec"
+    }
+  },
+  "SC": {
+    "uf": "SC",
+    "estado": "Santa Catarina",
+    "sigla": "CBM-SC",
+    "grupo": "prova_feita_taf",
+    "banca": "IDIB",
+    "vagas": "100 para Soldado e 10 para Oficial nos editais de abertura",
+    "status_geral": "Editais de 2026 como referência",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://www.cbm.sc.gov.br/index.php/cidadao/concursos",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": {
+      "tag": "Movimentação CBMSC",
+      "resumo": "Editais 2026 (CFP Praças e CFO) seguem em acompanhamento institucional e judicial; acompanhe convocações e chamadas oficiais de turmas no portal do CBMSC.",
+      "url": "https://www.cbm.sc.gov.br/index.php/cidadao/concursos"
+    },
+    "oficial": {
+      "referencia": "Edital 002/2026 · IDIB",
+      "fonte_oficial": "https://portal.doe.sea.sc.gov.br/repositorio/2026/20260127/Jornal/22684.pdf#page=58",
+      "vagas": 10
+    },
+    "praca": {
+      "referencia": "Edital 001/2026 · IDIB",
+      "fonte_oficial": "https://portal.doe.sea.sc.gov.br/repositorio/2026/20260127/Jornal/22684.pdf#page=40",
+      "vagas": 100
+    }
+  },
+  "SE": {
+    "uf": "SE",
+    "estado": "Sergipe",
+    "sigla": "CBM-SE",
+    "grupo": "previsto_sem_edital",
+    "banca": null,
+    "vagas": null,
+    "status_geral": "Sem novo edital no radar",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "oficial": {
+      "referencia": "Prova IBFC 03/2018, Cadete",
+      "fonte_oficial": "https://fs.ibfc.org.br/arquivos/ba4e1be4fcd3e34e57bce59ca66ecf4b.pdf"
+    },
+    "praca": {
+      "referencia": "Prova IBFC 02/2018, Soldado",
+      "fonte_oficial": "https://fs.ibfc.org.br/arquivos/ea056f9a39ef994bf77a3b1a468114c2.pdf"
+    }
+  },
+  "SP": {
+    "uf": "SP",
+    "estado": "São Paulo",
+    "sigla": "CBM-SP",
+    "grupo": "previsto_sem_edital",
+    "banca": null,
+    "vagas": null,
+    "status_geral": "Ingresso via Polícia Militar",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/10.2.-Minuta-do-Edital-no-DP-4.321.26_-versao-final-.pdf#page=1",
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": {
+      "tag": "Inscrições Abertas",
+      "resumo": "Edital DP-4/321/26 aberto com 2.000 vagas para Aluno-Soldado PMESP (Vunesp): inscrições até 07/01/2027 e prova em 28/02/2027.",
+      "url": null
+    },
+    "outros_eventos": [
+      {
+        "tag": "Autorizado",
+        "resumo": "Governo de SP autorizou novo concurso com 200 vagas para Aluno-Oficial (CFO — Academia do Barro Branco).",
+        "url": null
+      }
+    ],
+    "praca": {
+      "referencia": "Edital DP 4/321/26 · Vunesp",
+      "fonte_oficial": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/10.2.-Minuta-do-Edital-no-DP-4.321.26_-versao-final-.pdf#page=1",
+      "vagas": 2000,
+      "banca": "Vunesp",
+      "inscricoes_ate": "2027-01-07",
+      "prova_em": "2027-02-28",
+      "status": "Inscrições abertas via PM"
+    },
+    "oficial": {
+      "vagas": 200,
+      "status": "Autorizado via PM"
+    }
+  },
+  "TO": {
+    "uf": "TO",
+    "estado": "Tocantins",
+    "sigla": "CBM-TO",
+    "grupo": "previsto_sem_edital",
+    "banca": null,
+    "vagas": null,
+    "status_geral": "Sem novo edital no radar",
+    "inscricoes_ate": null,
+    "prova_em": null,
+    "fonte_oficial": null,
+    "ultima_verificacao": "2026-12-27",
+    "ultimo_evento": null,
+    "oficial": {
+      "referencia": "Edital 2022 · Cebraspe",
+      "fonte_oficial": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/ED_1_2022_CBM_TO_ABERTURA.PDF"
+    },
+    "praca": {
+      "referencia": "Edital 2022 · Cebraspe",
+      "fonte_oficial": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/ED_1_2022_CBM_TO_ABERTURA.PDF"
+    }
+  }
+}
