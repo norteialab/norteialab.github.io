@@ -2775,6 +2775,7 @@
             history.replaceState(null, '', '?' + params + location.hash);
           }
           renderCargoView();
+          renderEnxoval();
           if (typeof gtag === 'function') gtag('event', 'selecao_cargo', { uf, cargo });
         };
       }
