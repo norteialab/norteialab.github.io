@@ -1,55 +1,294 @@
 {
   "_meta": "Mapeamento auditado contra os documentos oficiais de enxoval (por UF e carreira). Somente itens confirmados na lista oficial recebem o selo 'Item obrigatório no último enxoval'.",
   "BA": {
-    "praca": ["enx_canetas", "enx_caderneta"],
+    "praca": [
+      "enx_canetas",
+      "enx_caderneta"
+    ],
     "oficial": []
   },
   "CE": {
-    "praca": ["enx_camiseta_tfm", "enx_shorts_termico"],
+    "praca": [
+      "enx_camiseta_tfm",
+      "enx_shorts_termico"
+    ],
     "oficial": []
   },
   "DF": {
     "praca": [],
-    "oficial": ["enx_camiseta_branca", "enx_tenis", "enx_toalha", "enx_sunga_maio", "enx_calcao_tfm", "enx_cinto_lona", "enx_meias", "enx_engraxe", "enx_costura", "enx_higiene", "enx_canetas"]
+    "oficial": [
+      "enx_camiseta_branca",
+      "enx_tenis",
+      "enx_toalha",
+      "enx_sunga_maio",
+      "enx_calcao_tfm",
+      "enx_cinto_lona",
+      "enx_meias",
+      "enx_engraxe",
+      "enx_costura",
+      "enx_higiene",
+      "enx_canetas"
+    ]
   },
   "ES": {
-    "praca": ["enx_jeans", "enx_camiseta_tfm", "enx_calcao_tfm", "enx_sunga_maio", "enx_meias", "enx_chinelo", "enx_tenis", "enx_coturno", "enx_cinto_lona", "enx_toalha", "enx_higiene", "enx_protetor_solar", "enx_fem_top", "enx_cantil"],
+    "praca": [
+      "enx_jeans",
+      "enx_camiseta_tfm",
+      "enx_calcao_tfm",
+      "enx_sunga_maio",
+      "enx_meias",
+      "enx_chinelo",
+      "enx_tenis",
+      "enx_coturno",
+      "enx_cinto_lona",
+      "enx_toalha",
+      "enx_higiene",
+      "enx_protetor_solar",
+      "enx_fem_top",
+      "enx_cantil"
+    ],
     "oficial": []
   },
   "MG": {
-    "praca": ["enx_tenis", "enx_toalha"],
-    "oficial": ["enx_camiseta_tfm", "enx_calcao_tfm"]
+    "praca": [
+      "enx_tenis",
+      "enx_toalha"
+    ],
+    "oficial": [
+      "enx_camiseta_tfm",
+      "enx_calcao_tfm"
+    ]
   },
   "MS": {
-    "praca": ["enx_mochila", "enx_camiseta_tfm", "enx_jeans", "enx_meias", "enx_moletom", "enx_calcao_tfm", "enx_sunga_maio", "enx_shorts_termico", "enx_cinto_lona", "enx_gorro", "enx_chinelo", "enx_tenis", "enx_coturno", "enx_engraxe", "enx_toalha", "enx_higiene", "enx_costura", "enx_cadeado", "enx_lanterna", "enx_cantil", "enx_fem_top"],
-    "oficial": ["enx_mochila", "enx_camiseta_tfm", "enx_jeans", "enx_meias", "enx_moletom", "enx_calcao_tfm", "enx_sunga_maio", "enx_shorts_termico", "enx_cinto_lona", "enx_gorro", "enx_chinelo", "enx_tenis", "enx_coturno", "enx_engraxe", "enx_toalha", "enx_higiene", "enx_costura", "enx_cadeado", "enx_lanterna", "enx_cantil", "enx_fem_top"]
+    "praca": [
+      "enx_mochila",
+      "enx_camiseta_tfm",
+      "enx_jeans",
+      "enx_meias",
+      "enx_moletom",
+      "enx_calcao_tfm",
+      "enx_sunga_maio",
+      "enx_shorts_termico",
+      "enx_cinto_lona",
+      "enx_gorro",
+      "enx_chinelo",
+      "enx_tenis",
+      "enx_coturno",
+      "enx_engraxe",
+      "enx_toalha",
+      "enx_higiene",
+      "enx_costura",
+      "enx_cadeado",
+      "enx_lanterna",
+      "enx_cantil",
+      "enx_fem_top"
+    ],
+    "oficial": [
+      "enx_mochila",
+      "enx_camiseta_tfm",
+      "enx_jeans",
+      "enx_meias",
+      "enx_moletom",
+      "enx_calcao_tfm",
+      "enx_sunga_maio",
+      "enx_shorts_termico",
+      "enx_cinto_lona",
+      "enx_gorro",
+      "enx_chinelo",
+      "enx_tenis",
+      "enx_coturno",
+      "enx_engraxe",
+      "enx_toalha",
+      "enx_higiene",
+      "enx_costura",
+      "enx_cadeado",
+      "enx_lanterna",
+      "enx_cantil",
+      "enx_fem_top"
+    ]
   },
   "PA": {
-    "praca": ["enx_cinto_lona", "enx_camiseta_branca", "enx_toalha"],
+    "praca": [
+      "enx_cinto_lona",
+      "enx_camiseta_branca",
+      "enx_toalha"
+    ],
     "oficial": []
   },
   "PR": {
-    "praca": ["enx_camiseta_branca", "enx_jeans", "enx_cinto_lona", "enx_meias", "enx_coturno", "enx_moletom", "enx_fem_top", "enx_tenis", "enx_calcao_tfm", "enx_sunga_maio", "enx_shorts_termico", "enx_chinelo", "enx_engraxe", "enx_toalha", "enx_higiene", "enx_protetor_solar", "enx_canetas", "enx_caderneta"],
-    "oficial": ["enx_camiseta_branca", "enx_jeans", "enx_moletom", "enx_shorts_termico", "enx_calcao_tfm", "enx_cinto_lona", "enx_meias", "enx_chinelo", "enx_tenis", "enx_coturno", "enx_fem_top", "enx_sunga_maio", "enx_oculos", "enx_mochila", "enx_lanterna", "enx_cantil", "enx_engraxe", "enx_costura", "enx_cabides", "enx_cadeado", "enx_lencol", "enx_travesseiro", "enx_toalha", "enx_higiene", "enx_protetor_solar", "enx_psocorros", "enx_canetas", "enx_caderneta"]
+    "praca": [
+      "enx_camiseta_branca",
+      "enx_jeans",
+      "enx_cinto_lona",
+      "enx_meias",
+      "enx_coturno",
+      "enx_moletom",
+      "enx_fem_top",
+      "enx_tenis",
+      "enx_calcao_tfm",
+      "enx_sunga_maio",
+      "enx_shorts_termico",
+      "enx_chinelo",
+      "enx_engraxe",
+      "enx_toalha",
+      "enx_higiene",
+      "enx_protetor_solar",
+      "enx_canetas",
+      "enx_caderneta"
+    ],
+    "oficial": [
+      "enx_camiseta_branca",
+      "enx_jeans",
+      "enx_moletom",
+      "enx_shorts_termico",
+      "enx_calcao_tfm",
+      "enx_cinto_lona",
+      "enx_meias",
+      "enx_chinelo",
+      "enx_tenis",
+      "enx_coturno",
+      "enx_fem_top",
+      "enx_sunga_maio",
+      "enx_oculos",
+      "enx_mochila",
+      "enx_lanterna",
+      "enx_cantil",
+      "enx_engraxe",
+      "enx_costura",
+      "enx_cabides",
+      "enx_cadeado",
+      "enx_lencol",
+      "enx_travesseiro",
+      "enx_toalha",
+      "enx_higiene",
+      "enx_protetor_solar",
+      "enx_psocorros",
+      "enx_canetas",
+      "enx_caderneta",
+      "enx_touca"
+    ]
   },
   "RJ": {
-    "praca": ["enx_camiseta_tfm", "enx_jeans", "enx_meias", "enx_calcao_tfm", "enx_cinto_lona", "enx_tenis", "enx_toalha", "enx_higiene", "enx_canetas", "enx_caderneta"],
-    "oficial": ["enx_costura", "enx_higiene", "enx_caderneta", "enx_fem_top", "enx_cabides", "enx_canetas", "enx_mochila", "enx_cantil", "enx_chinelo", "enx_lencol", "enx_paracord", "enx_engraxe", "enx_luva_vaqueta", "enx_lanterna", "enx_coturno", "enx_sunga_maio", "enx_meias", "enx_tenis", "enx_protetor_solar", "enx_shorts_termico", "enx_toalha", "enx_oculos"]
+    "praca": [
+      "enx_camiseta_tfm",
+      "enx_jeans",
+      "enx_meias",
+      "enx_calcao_tfm",
+      "enx_cinto_lona",
+      "enx_tenis",
+      "enx_toalha",
+      "enx_higiene",
+      "enx_canetas",
+      "enx_caderneta"
+    ],
+    "oficial": [
+      "enx_costura",
+      "enx_higiene",
+      "enx_caderneta",
+      "enx_fem_top",
+      "enx_cabides",
+      "enx_canetas",
+      "enx_mochila",
+      "enx_cantil",
+      "enx_chinelo",
+      "enx_lencol",
+      "enx_paracord",
+      "enx_engraxe",
+      "enx_luva_vaqueta",
+      "enx_lanterna",
+      "enx_coturno",
+      "enx_sunga_maio",
+      "enx_meias",
+      "enx_tenis",
+      "enx_protetor_solar",
+      "enx_shorts_termico",
+      "enx_toalha",
+      "enx_oculos",
+      "enx_touca"
+    ]
   },
   "RN": {
-    "praca": ["enx_camiseta_tfm", "enx_jeans", "enx_cinto_lona", "enx_coturno", "enx_meias", "enx_tenis", "enx_calcao_tfm", "enx_sunga_maio", "enx_shorts_termico", "enx_gorro", "enx_fem_top", "enx_engraxe", "enx_costura", "enx_cadeado", "enx_lencol", "enx_toalha", "enx_higiene", "enx_protetor_solar", "enx_canetas", "enx_cantil", "enx_lanterna"],
+    "praca": [
+      "enx_camiseta_tfm",
+      "enx_jeans",
+      "enx_cinto_lona",
+      "enx_coturno",
+      "enx_meias",
+      "enx_tenis",
+      "enx_calcao_tfm",
+      "enx_sunga_maio",
+      "enx_shorts_termico",
+      "enx_gorro",
+      "enx_fem_top",
+      "enx_engraxe",
+      "enx_costura",
+      "enx_cadeado",
+      "enx_lencol",
+      "enx_toalha",
+      "enx_higiene",
+      "enx_protetor_solar",
+      "enx_canetas",
+      "enx_cantil",
+      "enx_lanterna"
+    ],
     "oficial": []
   },
   "RS": {
-    "praca": ["enx_calcao_tfm", "enx_camiseta_branca", "enx_tenis"],
-    "oficial": ["enx_calcao_tfm", "enx_camiseta_branca", "enx_toalha"]
+    "praca": [
+      "enx_calcao_tfm",
+      "enx_camiseta_branca",
+      "enx_tenis"
+    ],
+    "oficial": [
+      "enx_calcao_tfm",
+      "enx_camiseta_branca",
+      "enx_toalha"
+    ]
   },
   "SC": {
-    "praca": ["enx_lencol", "enx_toalha", "enx_jeans", "enx_gorro", "enx_camiseta_tfm", "enx_camiseta_branca", "enx_calcao_tfm", "enx_moletom", "enx_cinto_lona", "enx_chinelo", "enx_tenis", "enx_coturno", "enx_meias", "enx_sunga_maio", "enx_oculos", "enx_shorts_termico", "enx_fem_top", "enx_higiene", "enx_engraxe"],
+    "praca": [
+      "enx_lencol",
+      "enx_toalha",
+      "enx_jeans",
+      "enx_gorro",
+      "enx_camiseta_tfm",
+      "enx_camiseta_branca",
+      "enx_calcao_tfm",
+      "enx_moletom",
+      "enx_cinto_lona",
+      "enx_chinelo",
+      "enx_tenis",
+      "enx_botina",
+      "enx_meias",
+      "enx_sunga_maio",
+      "enx_oculos",
+      "enx_shorts_termico",
+      "enx_fem_top",
+      "enx_higiene",
+      "enx_engraxe",
+      "enx_touca"
+    ],
     "oficial": []
   },
   "SE": {
-    "praca": ["enx_camiseta_tfm", "enx_jeans", "enx_calcao_tfm", "enx_sunga_maio", "enx_shorts_termico", "enx_fem_top", "enx_tenis", "enx_cinto_lona", "enx_chinelo", "enx_meias", "enx_lencol", "enx_canetas", "enx_caderneta", "enx_oculos", "enx_cantil"],
+    "praca": [
+      "enx_camiseta_tfm",
+      "enx_jeans",
+      "enx_calcao_tfm",
+      "enx_sunga_maio",
+      "enx_shorts_termico",
+      "enx_fem_top",
+      "enx_tenis",
+      "enx_cinto_lona",
+      "enx_chinelo",
+      "enx_meias",
+      "enx_lencol",
+      "enx_canetas",
+      "enx_caderneta",
+      "enx_oculos",
+      "enx_cantil",
+      "enx_touca"
+    ],
     "oficial": []
   }
 }

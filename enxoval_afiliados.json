@@ -22,18 +22,18 @@
     },
     {
       "id": "dest_oculos",
-      "nome": "Kit Natação 5 Peças (Óculos + Touca Silicone)",
-      "motivo_vitrine": "Óculos e touca compõem o kit para treinar natação para o TAF.",
-      "tag": "Natação TAF • ~R$ 88",
-      "busca": "kit oculos natacao antiembaçante touca silicone preto",
-      "img": "https://http2.mlstatic.com/D_Q_NP_2X_769816-MLA123517943945_122026-E.webp",
-      "url_ml": "https://meli.la/2bcvkbo",
+      "nome": "Óculos de Natação Antiembaçante (TAF & Piscina)",
+      "motivo_vitrine": "Óculos antiembaçante avulso para treinar os 50m/100m do TAF sem perder visão na virada.",
+      "tag": "Natação TAF • Avulso",
+      "busca": "oculos natacao antiembacante preto speedo",
+      "img": "/assets/prod_oculos_natacao.jpg",
+      "url_ml": "",
       "url_amazon": "",
       "url_shopee": "",
       "o_que_observar": [
-        "Confira se os óculos vedam sem marcas fortes no rosto",
-        "Escolha lente clara para piscina coberta ou escura para sol",
-        "Confirme o tamanho da touca e quais acessórios vêm no kit"
+        "Confira se os óculos vedam no rosto sem apertar demais a tira",
+        "Escolha lente clara para piscina coberta ou escura para piscina aberta",
+        "Prefira tratamento antiembaçante e ponte nasal ajustável"
       ]
     },
     {
@@ -115,26 +115,50 @@
         },
         {
           "id": "enx_oculos",
-          "nome": "Kit Natação 5 Peças: Óculos Antiembaçante + Touca Silicone",
-          "motivo_vitrine": "Óculos e touca são úteis no treino de natação para o TAF e nas instruções aquáticas.",
+          "nome": "Óculos de Natação Antiembaçante (Avulso)",
+          "motivo_vitrine": "Óculos avulso para o treino de natação do TAF e instruções aquáticas.",
           "qtd_padrao": 1,
-          "obs": "Essencial para os 100m do TAF e salvamento aquático.",
-          "busca": "kit oculos natacao antiembaçante touca silicone preto",
-          "img": "https://http2.mlstatic.com/D_Q_NP_2X_769816-MLA123517943945_122026-E.webp",
-          "url_ml": "https://meli.la/2bcvkbo",
+          "obs": "Essencial para os 50m/100m do TAF e salvamento aquático. Prefira lente clara para piscina coberta ou fumê para sol.",
+          "busca": "oculos natacao antiembacante preto speedo",
+          "img": "/assets/prod_oculos_natacao.jpg",
+          "url_ml": "",
           "url_amazon": "",
           "url_shopee": "",
           "faixas": [
-            "35–85",
-            "110–200"
+            "35–75",
+            "95–190"
           ],
-          "busca_prem": "kit oculos speedo antiembacante touca silicone natacao",
-          "url_ml_prem": "https://meli.la/2PtKvED",
+          "busca_prem": "oculos natacao speedo arena antiembacante aguas abertas",
+          "url_ml_prem": "",
           "o_que_observar": [
-            "Vedação testada no rosto, sem apertar demais a tira",
+            "Vedação testada no rosto sem machucar a ponte do nariz",
             "Lente antiembaçante adequada à iluminação da piscina",
-            "Touca de silicone no tamanho certo"
+            "Tira dupla de silicone para não escorregar no mergulho"
           ]
+        },
+        {
+          "id": "enx_touca",
+          "nome": "Touca de Natação de Silicone Preta Lisa (Avulsa)",
+          "motivo_vitrine": "Touca de silicone preta lisa para treinos do TAF e instruções aquáticas do curso.",
+          "qtd_padrao": 1,
+          "obs": "Escolha silicone liso na cor preta sem estampas chamativas (padrão exigido na maioria dos cursos).",
+          "busca": "touca natacao silicone preta lisa speedo",
+          "img": "/assets/prod_touca_silicone.jpg",
+          "url_ml": "",
+          "url_amazon": "",
+          "url_shopee": "",
+          "faixas": [
+            "20–45",
+            "50–90"
+          ],
+          "busca_prem": "touca natacao silicone speedo arena preta lisa",
+          "url_ml_prem": "",
+          "o_que_observar": [
+            "Silicone resistente que não rasga fácil ao vestir",
+            "Cor preta lisa sem listras ou estampas grandes",
+            "Bom ajuste sem puxar o cabelo"
+          ],
+          "verificar_modelo": true
         },
         {
           "id": "enx_relogio",
@@ -657,7 +681,7 @@
       "itens": [
         {
           "id": "enx_coturno",
-          "nome": "Coturno Preto de Couro (Engraxável)",
+          "nome": "Coturno Preto de Couro Cano Alto (Engraxável)",
           "qtd_padrao": 1,
           "obs": "Peça central do curso — compre com folga para usar com meia grossa e amaciar antes.",
           "busca": "coturno preto couro leve ziper lateral",
@@ -675,6 +699,30 @@
             "Couro liso que aceite graxa e cor preta conforme o padrão",
             "Confira costura e aderência do solado",
             "Considere zíper lateral quando permitido pela Nota de Matrícula"
+          ],
+          "verificar_modelo": true
+        },
+        {
+          "id": "enx_botina",
+          "nome": "Botina / Borzeguim Preto Liso Cano Baixo (com Elástico Lateral, sem Cadarço)",
+          "motivo_vitrine": "Botina lisa de couro cano curto com elástico lateral exigida em corporações como o CBMSC.",
+          "qtd_padrao": 1,
+          "obs": "Diferente do coturno cano alto: confira no enxoval do seu estado se a exigência é botina/borzeguim liso cano baixo sem cadarço.",
+          "busca": "botina militar bombeiro preta couro lisa elastico lateral cano baixo",
+          "img": "/assets/prod_botina_cano_baixo.jpg",
+          "url_ml": "",
+          "url_amazon": "",
+          "url_shopee": "",
+          "faixas": [
+            "110–190",
+            "220–380"
+          ],
+          "busca_prem": "borzeguim botina tatica couro preto liso elastico lateral bombeiro",
+          "url_ml_prem": "",
+          "o_que_observar": [
+            "Couro liso preto engraxável, cano curto/baixo com elástico nas laterais",
+            "Sem cadarço, sem zíper e sem biqueira aparente (salvo se o edital exigir)",
+            "Solado de borracha colado e costurado (blaqueado) para maior durabilidade"
           ],
           "verificar_modelo": true
         },
