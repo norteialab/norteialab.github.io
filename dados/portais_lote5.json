@@ -21,27 +21,62 @@
         {
           "nome": "Barra fixa",
           "desc_m": "1 repetição",
-          "desc_f": "10 s em suspensão"
+          "desc_f": "10 s em suspensão",
+          "id": "Barra fixa",
+          "meta_m": 1,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 10,
+          "tipo_f": "min",
+          "unidade_f": "s"
         },
         {
           "nome": "Abdominal em 2 min",
           "desc_m": "9 repetições",
-          "desc_f": "5 repetições"
+          "desc_f": "5 repetições",
+          "id": "Abdominal em 2 min",
+          "meta_m": 9,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 5,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Flexão em 2 min",
           "desc_m": "20 em quatro apoios",
-          "desc_f": "20 em seis apoios"
+          "desc_f": "20 em seis apoios",
+          "id": "Flexão em 2 min",
+          "meta_m": 20,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 20,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Corrida em 12 min",
           "desc_m": "2.200 m",
-          "desc_f": "1.800 m"
+          "desc_f": "1.800 m",
+          "id": "Corrida em 12 min",
+          "meta_m": 2200,
+          "tipo_m": "min",
+          "unidade_m": "m",
+          "meta_f": 1800,
+          "tipo_f": "min",
+          "unidade_f": "m"
         },
         {
           "nome": "Natação livre de 50 m",
           "desc_m": "Até 2 min",
-          "desc_f": "Até 2 min 05 s"
+          "desc_f": "Até 2 min 05 s",
+          "id": "Natação livre de 50 m",
+          "meta_m": 120,
+          "tipo_m": "max",
+          "unidade_m": "s",
+          "meta_f": 125,
+          "tipo_f": "max",
+          "unidade_f": "s"
         }
       ]
     },
@@ -108,22 +143,50 @@
         {
           "nome": "Membros superiores",
           "desc_m": "5 flexões na barra",
-          "desc_f": "15 flexões em seis apoios"
+          "desc_f": "15 flexões em seis apoios",
+          "id": "Membros superiores",
+          "meta_m": 5,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 15,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Abdominal supra",
           "desc_m": "35 repetições",
-          "desc_f": "30 repetições"
+          "desc_f": "30 repetições",
+          "id": "Abdominal supra",
+          "meta_m": 35,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 30,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Corrida em até 12 min",
           "desc_m": "2.400 m",
-          "desc_f": "2.000 m"
+          "desc_f": "2.000 m",
+          "id": "Corrida em até 12 min",
+          "meta_m": 2400,
+          "tipo_m": "min",
+          "unidade_m": "m",
+          "meta_f": 2000,
+          "tipo_f": "min",
+          "unidade_f": "m"
         },
         {
           "nome": "Natação",
           "desc_m": "25 m em estilo livre",
-          "desc_f": "25 m em estilo livre"
+          "desc_f": "25 m em estilo livre",
+          "id": "Natação",
+          "meta_m": 25,
+          "tipo_m": "min",
+          "unidade_m": "m",
+          "meta_f": 25,
+          "tipo_f": "min",
+          "unidade_f": "m"
         }
       ]
     },
@@ -185,27 +248,62 @@
         {
           "nome": "Barra fixa",
           "desc_m": "6 repetições",
-          "desc_f": "13 s em suspensão"
+          "desc_f": "13 s em suspensão",
+          "id": "Barra fixa",
+          "meta_m": 6,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 13,
+          "tipo_f": "min",
+          "unidade_f": "s"
         },
         {
           "nome": "Natação livre de 50 m",
           "desc_m": "Até 50 s",
-          "desc_f": "Até 60 s"
+          "desc_f": "Até 60 s",
+          "id": "Natação livre de 50 m",
+          "meta_m": 50,
+          "tipo_m": "max",
+          "unidade_m": "s",
+          "meta_f": 60,
+          "tipo_f": "max",
+          "unidade_f": "s"
         },
         {
           "nome": "Flexão abdominal",
           "desc_m": "38 repetições",
-          "desc_f": "34 repetições"
+          "desc_f": "34 repetições",
+          "id": "Flexão abdominal",
+          "meta_m": 38,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 34,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Flexão de cotovelos",
           "desc_m": "34 em quatro apoios",
-          "desc_f": "34 em seis apoios"
+          "desc_f": "34 em seis apoios",
+          "id": "Flexão de cotovelos",
+          "meta_m": 34,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 34,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Corrida em 12 min",
           "desc_m": "2.400 m",
-          "desc_f": "2.100 m"
+          "desc_f": "2.100 m",
+          "id": "Corrida em 12 min",
+          "meta_m": 2400,
+          "tipo_m": "min",
+          "unidade_m": "m",
+          "meta_f": 2100,
+          "tipo_f": "min",
+          "unidade_f": "m"
         }
       ]
     },
@@ -268,37 +366,86 @@
         {
           "nome": "Soldado · Barra fixa",
           "desc_m": "5 repetições",
-          "desc_f": "30 s de suspensão"
+          "desc_f": "30 s de suspensão",
+          "id": "Soldado · Barra fixa",
+          "meta_m": 5,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 30,
+          "tipo_f": "min",
+          "unidade_f": "s"
         },
         {
           "nome": "Oficial · Barra fixa",
           "desc_m": "5 repetições pronadas",
-          "desc_f": "32 s de suspensão"
+          "desc_f": "32 s de suspensão",
+          "id": "Oficial · Barra fixa",
+          "meta_m": 5,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 32,
+          "tipo_f": "min",
+          "unidade_f": "s"
         },
         {
           "nome": "Ambos · Abdominal curl up em 60 s",
           "desc_m": "34 repetições",
-          "desc_f": "25 repetições"
+          "desc_f": "25 repetições",
+          "id": "Ambos · Abdominal curl up em 60 s",
+          "meta_m": 34,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 25,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Soldado · Corrida em 12 min",
           "desc_m": "2.400 m",
-          "desc_f": "1.800 m"
+          "desc_f": "1.800 m",
+          "id": "Soldado · Corrida em 12 min",
+          "meta_m": 2400,
+          "tipo_m": "min",
+          "unidade_m": "m",
+          "meta_f": 1800,
+          "tipo_f": "min",
+          "unidade_f": "m"
         },
         {
           "nome": "Oficial · Corrida em 12 min",
           "desc_m": "2.400 m",
-          "desc_f": "2.000 m"
+          "desc_f": "2.000 m",
+          "id": "Oficial · Corrida em 12 min",
+          "meta_m": 2400,
+          "tipo_m": "min",
+          "unidade_m": "m",
+          "meta_f": 2000,
+          "tipo_f": "min",
+          "unidade_f": "m"
         },
         {
           "nome": "Soldado · Natação de 50 m",
           "desc_m": "Até 1 min",
-          "desc_f": "Até 1 min 10 s"
+          "desc_f": "Até 1 min 10 s",
+          "id": "Soldado · Natação de 50 m",
+          "meta_m": 60,
+          "tipo_m": "max",
+          "unidade_m": "s",
+          "meta_f": 70,
+          "tipo_f": "max",
+          "unidade_f": "s"
         },
         {
           "nome": "Oficial · Natação de 50 m",
           "desc_m": "Até 50 s",
-          "desc_f": "Até 50 s"
+          "desc_f": "Até 50 s",
+          "id": "Oficial · Natação de 50 m",
+          "meta_m": 50,
+          "tipo_m": "max",
+          "unidade_m": "s",
+          "meta_f": 50,
+          "tipo_f": "max",
+          "unidade_f": "s"
         }
       ]
     },
@@ -360,27 +507,62 @@
         {
           "nome": "Barra fixa",
           "desc_m": "6 repetições",
-          "desc_f": "11 s de suspensão"
+          "desc_f": "11 s de suspensão",
+          "id": "Barra fixa",
+          "meta_m": 6,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 11,
+          "tipo_f": "min",
+          "unidade_f": "s"
         },
         {
           "nome": "Flexão em 1 min",
           "desc_m": "20 repetições",
-          "desc_f": "15 repetições"
+          "desc_f": "15 repetições",
+          "id": "Flexão em 1 min",
+          "meta_m": 20,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 15,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Abdominal em 1 min",
           "desc_m": "36 repetições",
-          "desc_f": "26 repetições"
+          "desc_f": "26 repetições",
+          "id": "Abdominal em 1 min",
+          "meta_m": 36,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 26,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Corrida em 12 min",
           "desc_m": "2.400 m",
-          "desc_f": "2.000 m"
+          "desc_f": "2.000 m",
+          "id": "Corrida em 12 min",
+          "meta_m": 2400,
+          "tipo_m": "min",
+          "unidade_m": "m",
+          "meta_f": 2000,
+          "tipo_f": "min",
+          "unidade_f": "m"
         },
         {
           "nome": "Natação de 100 m",
           "desc_m": "Até 3 min",
-          "desc_f": "Até 3 min 30 s"
+          "desc_f": "Até 3 min 30 s",
+          "id": "Natação de 100 m",
+          "meta_m": 180,
+          "tipo_m": "max",
+          "unidade_m": "s",
+          "meta_f": 210,
+          "tipo_f": "max",
+          "unidade_f": "s"
         }
       ]
     },
@@ -443,32 +625,74 @@
         {
           "nome": "Barra fixa",
           "desc_m": "5 repetições",
-          "desc_f": "10 repetições horizontais"
+          "desc_f": "10 repetições horizontais",
+          "id": "Barra fixa",
+          "meta_m": 5,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 10,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Abdominal em 1 min",
           "desc_m": "40 repetições",
-          "desc_f": "38 repetições"
+          "desc_f": "38 repetições",
+          "id": "Abdominal em 1 min",
+          "meta_m": 40,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 38,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Natação de 100 m",
           "desc_m": "Até 2 min",
-          "desc_f": "Até 2 min 30 s"
+          "desc_f": "Até 2 min 30 s",
+          "id": "Natação de 100 m",
+          "meta_m": 120,
+          "tipo_m": "max",
+          "unidade_m": "s",
+          "meta_f": 150,
+          "tipo_f": "max",
+          "unidade_f": "s"
         },
         {
           "nome": "Corrida em 12 min",
           "desc_m": "2.400 m",
-          "desc_f": "2.100 m"
+          "desc_f": "2.100 m",
+          "id": "Corrida em 12 min",
+          "meta_m": 2400,
+          "tipo_m": "min",
+          "unidade_m": "m",
+          "meta_f": 2100,
+          "tipo_f": "min",
+          "unidade_f": "m"
         },
         {
           "nome": "Flexão de braços sobre o step",
           "desc_m": "30 repetições",
-          "desc_f": "28 repetições"
+          "desc_f": "28 repetições",
+          "id": "Flexão de braços sobre o step",
+          "meta_m": 30,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 28,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Corrida de 50 m",
           "desc_m": "Até 8 s",
-          "desc_f": "Até 9 s"
+          "desc_f": "Até 9 s",
+          "id": "Corrida de 50 m",
+          "meta_m": 8,
+          "tipo_m": "max",
+          "unidade_m": "s",
+          "meta_f": 9,
+          "tipo_f": "max",
+          "unidade_f": "s"
         }
       ]
     },
@@ -527,32 +751,74 @@
         {
           "nome": "Barra fixa pronada",
           "desc_m": "3 repetições",
-          "desc_f": "1 repetição"
+          "desc_f": "1 repetição",
+          "id": "Barra fixa pronada",
+          "meta_m": 3,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 1,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Salto horizontal",
           "desc_m": "1,80 m",
-          "desc_f": "1,45 m"
+          "desc_f": "1,45 m",
+          "id": "Salto horizontal",
+          "meta_m": 1.8,
+          "tipo_m": "min",
+          "unidade_m": "m",
+          "meta_f": 1.45,
+          "tipo_f": "min",
+          "unidade_f": "m"
         },
         {
           "nome": "Corrida em 12 min",
           "desc_m": "2.300 m",
-          "desc_f": "2.000 m"
+          "desc_f": "2.000 m",
+          "id": "Corrida em 12 min",
+          "meta_m": 2300,
+          "tipo_m": "min",
+          "unidade_m": "m",
+          "meta_f": 2000,
+          "tipo_f": "min",
+          "unidade_f": "m"
         },
         {
           "nome": "Flexão de braços no solo",
           "desc_m": "25 repetições",
-          "desc_f": "13 repetições"
+          "desc_f": "13 repetições",
+          "id": "Flexão de braços no solo",
+          "meta_m": 25,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 13,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Abdominal supra em 1 min",
           "desc_m": "30 repetições",
-          "desc_f": "26 repetições"
+          "desc_f": "26 repetições",
+          "id": "Abdominal supra em 1 min",
+          "meta_m": 30,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 26,
+          "tipo_f": "min",
+          "unidade_f": "rep"
         },
         {
           "nome": "Natação de 50 m",
           "desc_m": "Até 46,99 s",
-          "desc_f": "Até 54,99 s"
+          "desc_f": "Até 54,99 s",
+          "id": "Natação de 50 m",
+          "meta_m": 46.99,
+          "tipo_m": "max",
+          "unidade_m": "s",
+          "meta_f": 54.99,
+          "tipo_f": "max",
+          "unidade_f": "s"
         }
       ]
     },

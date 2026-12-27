@@ -342,7 +342,7 @@
     "grupo": "edital_publicado",
     "banca": "ENEM 2026 / IBFC (2023)",
     "vagas": "20 no CFO 2027 · 200 no CFSd 2023",
-    "status_geral": "Edital CFO 2027 publicado",
+    "status_geral": "CFO 2027 · Inscrições encerradas em 11/12/2026",
     "inscricoes_ate": null,
     "prova_em": null,
     "fonte_oficial": "https://bombeiros.pb.gov.br/wp-content/uploads/2026/11/EDITAL-CFO-2027.pdf",
@@ -353,7 +353,7 @@
       "fonte_oficial": "https://bombeiros.pb.gov.br/wp-content/uploads/2026/11/EDITAL-CFO-2027.pdf",
       "vagas": 20,
       "banca": "ENEM 2026",
-      "inscricoes_ate": "2026-12-11"
+      "inscricoes_ate": null
     },
     "praca": {
       "referencia": "Edital 001/2023 · IBFC",

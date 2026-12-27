@@ -494,3 +494,16 @@ select:focus, input:focus { border-color: var(--gold); }
   .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-3, .grid-2 { grid-template-columns: 1fr; }
 }
+
+/* Marcas do TAF */
+#view-taf [data-status="APTO"] { --result: #86efac; }
+#view-taf [data-status="ATENÇÃO"] { --result: #ffad55; }
+#view-taf [data-status="INAPTO"] { --result: #ff8585; }
+#tafStatusGeral, .taf-margin { color: var(--result, var(--text)); }
+.taf-card[data-status] { border-left: 3px solid var(--result); }
+.taf-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+.taf-card[data-status] .pill { color: var(--result); background: var(--bg); }
+.taf-card input { width: 100%; margin-top: 8px; font-size: 1rem; font-variant-numeric: tabular-nums; }
+.taf-margin { font-size: .88rem; font-weight: 700; margin-top: 5px; min-height: 1.55em; }
+#btnShareTaf { white-space: normal; }
+#btnShareTaf:disabled { opacity: .55; cursor: default; }

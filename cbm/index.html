@@ -15,7 +15,7 @@
   <link rel="icon" type="image/jpeg" href="../img/logo_norteialab.jpg" />
   <link rel="apple-touch-icon" href="../img/logo_norteialab.jpg" />
   <link rel="preload" as="image" href="../img/hero_militar_tatico.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="./portal.css?v=20261224" />
+  <link rel="stylesheet" href="./portal.css?v=20261227" />
   <link rel="stylesheet" href="../monetizacao.css" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
@@ -443,11 +443,11 @@
       <div class="card" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
         <div>
           <span class="pill pill-gold" style="margin-bottom:5px;">Diagnóstico Físico (Salvo no Navegador)</span>
-          <h3 id="tafStatusGeral">Preencha suas marcas abaixo para calcular seu resultado</h3>
+          <h3 id="tafStatusGeral" aria-live="polite">Preencha suas marcas abaixo para calcular seu resultado</h3>
           <p id="tafObsDia" style="color:var(--muted);font-size:0.85rem;margin-top:4px;"></p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn btn-green btn-sm" type="button" id="btnShareTaf">📤 Compartilhar no WhatsApp</button>
+          <button class="btn btn-green btn-sm" type="button" id="btnShareTaf">Compartilhar meu resultado no WhatsApp</button>
           <button class="btn btn-outline btn-sm" type="button" id="btnLimparTaf">Limpar Marcas</button>
         </div>
       </div>
@@ -1758,32 +1758,34 @@
       const sexo = document.getElementById('tafSexo').value;
       const storeKey = `norteia_taf_${currentState.uf}_${sexo}_${currentCargo}`;
       const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
-      document.getElementById('tafTitulo').textContent = `${simulavel ? "Simulador TAF" : "TAF"} — ${currentState.sigla}`;
+      document.getElementById('tafTitulo').textContent = `${simulavel ? "Calculadora de Simulação do TAF" : "TAF"} — ${currentState.sigla}`;
       document.getElementById('tafResumo').textContent = disponivel ? taf.resumo
         : 'Índices ainda não cadastrados para este cargo. Consulte o anexo de avaliação física do respectivo edital.';
-      document.getElementById('tafObsDia').textContent = taf.observacao_dia || '';
+      document.getElementById('tafObsDia').textContent = [
+        'ATENÇÃO indica meta atingida com menos de 5% de folga. Estimativa de treino sem valor oficial.',
+        taf.observacao_dia
+      ].filter(Boolean).join(' ');
       document.getElementById('badgeTaf').textContent = taf.testes.length;
 
       const grid = document.getElementById('tafGrid');
       grid.replaceChildren();
 
+      const results = new Map();
       const calcStatus = () => {
-        let filled = 0, metas = 0;
-        taf.testes.forEach(t => {
-          const val = saved[t.id];
-          if (val !== undefined && val !== '') {
-            filled++;
-            const num = Number(val);
-            const meta = sexo === 'M' ? t.meta_m : t.meta_f;
-            const tipo = sexo === 'M' ? t.tipo_m : t.tipo_f;
-            if ((tipo === 'min' && num >= meta) || (tipo === 'max' && num <= meta)) metas++;
-          }
-        });
+        const total = testes.length;
+        const states = [...results.values()];
+        const complete = states.length === total && total > 0;
+        const status = states.includes('INAPTO') ? 'INAPTO' : states.includes('ATENÇÃO') ? 'ATENÇÃO' : 'APTO';
+        const metas = states.filter(state => state !== 'INAPTO').length;
         const h = document.getElementById('tafStatusGeral');
-        if (filled === 0) h.textContent = 'Preencha suas marcas abaixo para calcular seu resultado';
-        else h.textContent = `Metas atingidas em ${metas} de ${taf.testes.length} exercícios de referência.`;
-        document.getElementById('btnShareTaf').onclick = () => shareWhatsApp(
-          `🏃 Meu diagnóstico no Simulador TAF do ${currentState.sigla} (${sexo === 'M' ? 'Masculino' : 'Feminino'}): alcancei ${metas} de ${taf.testes.length} metas de treino.\n\nSimule o seu grátis: https://norteialab.com.br/cbm/?uf=${currentState.uf}`
+        h.dataset.status = complete ? status : '';
+        h.textContent = complete
+          ? `Resultado estimado · ${status} · ${metas} de ${total} metas atingidas`
+          : `${states.length} de ${total} marcas válidas · Preencha todas as provas`;
+        const share = document.getElementById('btnShareTaf');
+        share.disabled = !complete;
+        share.onclick = () => shareWhatsApp(
+          `Meu TAF no ${currentState.sigla} (${currentCargo === 'praca' ? 'Praça' : 'Oficial'}, ${sexo === 'M' ? 'Masculino' : 'Feminino'})\n${h.textContent}\nSimule também em https://norteialab.com.br/cbm/?uf=${currentState.uf}`
         );
       };
 
@@ -1801,23 +1803,50 @@
         }
         const badge = el('span', 'pill pill-blue', 'Aguardando marca');
         const inp = el('input');
-        inp.type = 'number'; inp.step = 'any'; inp.min = '0';
-        inp.placeholder = `Sua marca (${un === 'min' ? 'minutos decimais' : un})`;
-        inp.setAttribute('aria-label', `Sua marca em ${t.nome}`);
+        const timed = ['min', 'seg', 's'].includes(un);
+        const scale = un === 'min' ? 60 : 1;
+        const unit = timed ? 's' : un;
+        const format = timed ? `mm:ss ou ${un === 'min' ? 'minutos decimais' : 'segundos'}`
+          : un === 'rep' ? 'repetições' : 'metros';
+        inp.type = 'text';
+        inp.inputMode = timed ? 'text' : un === 'rep' ? 'numeric' : 'decimal';
+        inp.placeholder = `Sua marca (${format})`;
+        inp.setAttribute('aria-label', `${t.nome} em ${format}`);
         inp.value = saved[t.id] ?? '';
-        inp.style.width = '100%'; inp.style.marginTop = '8px';
+        const margin = el('p', 'taf-margin');
+        margin.setAttribute('aria-live', 'polite');
 
         const applyCardState = () => {
-          card.classList.remove('apto', 'treinar');
-          if (inp.value === '') {
-            badge.className = 'pill pill-blue'; badge.textContent = 'Aguardando marca';
-          } else {
-            const num = Number(inp.value);
-            const ok = (tipo === 'min' && num >= meta) || (tipo === 'max' && num <= meta);
-            card.classList.add(ok ? 'apto' : 'treinar');
-            badge.className = `pill ${ok ? 'pill-green' : 'pill-red'}`;
-            badge.textContent = ok ? 'Meta atingida' : 'Abaixo da meta';
+          results.delete(t.id);
+          card.removeAttribute('data-status');
+          badge.className = 'pill pill-blue';
+          badge.textContent = 'Aguardando marca';
+          margin.textContent = '';
+          const raw = inp.value.trim().replace(',', '.');
+          const clock = timed && raw.match(/^(\d+):([0-5]\d(?:\.\d{1,2})?)$/);
+          const value = clock ? Number(clock[1]) * 60 + Number(clock[2])
+            : /^\d+(?:\.\d+)?$/.test(raw) ? Number(raw) * scale : NaN;
+          const valid = Number.isFinite(value) && (tipo === 'max' ? value > 0 : value >= 0)
+            && (un !== 'rep' || Number.isSafeInteger(value));
+          inp.setAttribute('aria-invalid', String(Boolean(raw) && !valid));
+          if (!raw) return;
+          if (!valid) {
+            badge.textContent = 'Revise a marca';
+            margin.textContent = `Use ${format}${tipo === 'max' ? ' acima de zero' : ''}.`;
+            return;
           }
+          const target = meta * scale;
+          const delta = (value - target) * (tipo === 'min' ? 1 : -1);
+          const status = delta < -1e-9 ? 'INAPTO' : delta + 1e-9 < target * 0.05 ? 'ATENÇÃO' : 'APTO';
+          results.set(t.id, status);
+          card.dataset.status = status;
+          badge.className = 'pill';
+          badge.textContent = status;
+          const amount = Math.abs(delta).toLocaleString('pt-BR', { maximumFractionDigits: 3 });
+          const gap = `${amount} ${unit}`;
+          margin.textContent = status === 'INAPTO'
+            ? tipo === 'max' ? `Reduza o tempo em ${gap}` : `${amount === '1' ? 'Falta' : 'Faltam'} ${gap}`
+            : amount === '0' ? 'No limite da meta' : `${gap} de folga`;
         };
 
         inp.addEventListener('input', () => {
@@ -1828,12 +1857,12 @@
         });
 
         const top = el('div');
-        top.style.cssText = 'display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;';
+        top.className = 'taf-heading';;
         top.append(el('strong', '', t.nome), badge);
         const pDesc = el('p', '', desc);
         pDesc.style.cssText = 'font-size:0.81rem;color:var(--muted);';
 
-        card.append(top, pDesc, inp);
+        card.append(top, pDesc, inp, margin);
 
         const vid = TAF_VIDEOS[`${t.id}_${sexo}`] || TAF_VIDEOS[t.id];
         if (vid) {

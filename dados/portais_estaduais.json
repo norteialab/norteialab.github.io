@@ -5286,5 +5286,84 @@
       ]
     },
     "enxoval": "Na Paraíba, separe os itens do exame físico dos materiais de matrícula. Os óculos e a touca são obrigatórios na prova do CFO 2027. Para Soldado, confira o comunicado do CFSd antes de usar a lista da academia de oficiais."
+  },
+  "PE": {
+    "taf": {
+      "resumo": "Referência das tabelas 14.1 e 14.2 de setembro de 2026. Confira as retificações do edital.",
+      "testes": [
+        {
+          "nome": "Barra fixa",
+          "desc_m": "8 repetições",
+          "desc_f": "22 s de isometria",
+          "id": "Barra fixa",
+          "meta_m": 8,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 22,
+          "tipo_f": "min",
+          "unidade_f": "s"
+        },
+        {
+          "nome": "Abdominal em 1 min",
+          "desc_m": "45 repetições",
+          "desc_f": "40 repetições",
+          "id": "Abdominal em 1 min",
+          "meta_m": 45,
+          "tipo_m": "min",
+          "unidade_m": "rep",
+          "meta_f": 40,
+          "tipo_f": "min",
+          "unidade_f": "rep"
+        },
+        {
+          "nome": "Salto horizontal",
+          "desc_m": "1,70 m",
+          "desc_f": "1,30 m",
+          "id": "Salto horizontal",
+          "meta_m": 1.7,
+          "tipo_m": "min",
+          "unidade_m": "m",
+          "meta_f": 1.3,
+          "tipo_f": "min",
+          "unidade_f": "m"
+        },
+        {
+          "nome": "Shuttle run",
+          "desc_m": "Até 11,40 s",
+          "desc_f": "Até 13,40 s",
+          "id": "Shuttle run",
+          "meta_m": 11.4,
+          "tipo_m": "max",
+          "unidade_m": "s",
+          "meta_f": 13.4,
+          "tipo_f": "max",
+          "unidade_f": "s"
+        },
+        {
+          "nome": "Corrida de 2.400 m",
+          "desc_m": "Até 12min36s",
+          "desc_f": "Até 14min49s",
+          "id": "Corrida de 2.400 m",
+          "meta_m": 756,
+          "tipo_m": "max",
+          "unidade_m": "s",
+          "meta_f": 889,
+          "tipo_f": "max",
+          "unidade_f": "s"
+        },
+        {
+          "nome": "Natação de 100 m",
+          "desc_m": "Até 1min50s",
+          "desc_f": "Até 2min",
+          "id": "Natação de 100 m",
+          "meta_m": 110,
+          "tipo_m": "max",
+          "unidade_m": "s",
+          "meta_f": 120,
+          "tipo_f": "max",
+          "unidade_f": "s"
+        }
+      ]
+    }
   }
 }
