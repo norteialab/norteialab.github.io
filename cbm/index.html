@@ -1279,20 +1279,31 @@
         b.addEventListener('click', () => {
           btns.forEach(x => x.disabled = true);
           let status = 'wrong';
+          const enLow = (q.enunciado || '').toLowerCase();
+          const nivel = q.dificuldade || (
+            (/exceto|incorreta|julgue|calcule|suponha|considere que|hipótese|stf|jurisprudência/.test(enLow) || enLow.length > 220)
+              ? 'Difícil'
+              : ((enLow.length > 120 || /conforme|de acordo com|art\.|lei|assinale/.test(enLow)) ? 'Média' : 'Fácil')
+          );
+          const nivelCor = nivel === 'Difícil' ? '#fca5a5' : (nivel === 'Média' ? '#fde68a' : '#86efac');
+          const nivelBg = nivel === 'Difícil' ? 'rgba(220,38,38,0.22)' : (nivel === 'Média' ? 'rgba(217,119,6,0.22)' : 'rgba(22,163,74,0.22)');
+          let msg = '';
           if (q.cebraspe && optIdx === 2) {
             status = 'blank';
-            fb.textContent = `⚪ Em branco (0 pts). Gabarito: ${q.alternativas[q.correta]}. ${q.comentario}`;
+            msg = `⚪ Em branco (0 pts). Gabarito: ${q.alternativas[q.correta]}. ${q.comentario}`;
             btns[q.correta].classList.add('correct');
           } else if (optIdx === q.correta) {
             status = 'right';
             b.classList.add('correct');
-            fb.textContent = `✅ Correto! ${q.comentario}`;
+            msg = `✅ Correto! ${q.comentario}`;
             addPoints(15);
           } else {
             b.classList.add('wrong');
             btns[q.correta].classList.add('correct');
-            fb.textContent = `❌ Incorreto. Gabarito: ${q.cebraspe ? q.alternativas[q.correta] : String.fromCharCode(65 + q.correta)}. ${q.comentario}`;
+            msg = `❌ Incorreto. Gabarito: ${q.cebraspe ? q.alternativas[q.correta] : String.fromCharCode(65 + q.correta)}. ${q.comentario}`;
           }
+          fb.innerHTML = `<span style="display:inline-block;margin-bottom:6px;padding:2px 8px;border-radius:999px;font-size:0.75rem;font-weight:800;color:${nivelCor};background:${nivelBg};border:1px solid ${nivelCor}44;">Nível: ${nivel}</span><br>`;
+          fb.append(document.createTextNode(msg));
           fb.style.display = 'block';
           if (onAnswer) onAnswer(status);
         });
