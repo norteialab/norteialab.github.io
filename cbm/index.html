@@ -313,6 +313,7 @@
         </div>
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
           <span class="pill pill-gold" id="simTimer">⏱️ 00:00</span>
+          <button class="btn btn-outline btn-sm" type="button" id="btnToggleTimer" aria-pressed="false">⏸️ Pausar</button>
           <span class="pill pill-green" id="simPlacar">Acertos: 0 / 0</span>
           <button class="btn btn-green btn-sm" type="button" id="btnShareSim">📤 Compartilhar Placar</button>
           <a class="btn btn-gold btn-sm no-print" id="storySim">Gerar Story 9:16 do Resultado</a>
@@ -1381,7 +1382,19 @@
 
       if (simTimerInterval) clearInterval(simTimerInterval);
       simSeconds = 0;
+      let simTimerPaused = false;
+      const btnTimer = document.getElementById('btnToggleTimer');
+      if (btnTimer) {
+        btnTimer.textContent = '⏸️ Pausar';
+        btnTimer.setAttribute('aria-pressed', 'false');
+        btnTimer.onclick = () => {
+          simTimerPaused = !simTimerPaused;
+          btnTimer.textContent = simTimerPaused ? '▶️ Retomar' : '⏸️ Pausar';
+          btnTimer.setAttribute('aria-pressed', String(simTimerPaused));
+        };
+      }
       simTimerInterval = setInterval(() => {
+        if (simTimerPaused) return;
         simSeconds++;
         const m = String(Math.floor(simSeconds / 60)).padStart(2, '0');
         const s = String(simSeconds % 60).padStart(2, '0');
