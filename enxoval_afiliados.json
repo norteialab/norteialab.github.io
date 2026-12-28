@@ -1620,7 +1620,7 @@
             "500–850"
           ],
           "opcional": true,
-          "img": "img/enxoval/conf_cafeteira.svg",
+          "img": "/assets/prod_conf_cafeteira.jpg",
           "url_ml": "",
           "url_amazon": "",
           "url_shopee": "",
@@ -1642,7 +1642,7 @@
             "900–1800"
           ],
           "opcional": true,
-          "img": "img/enxoval/conf_cadeira.svg",
+          "img": "/assets/prod_conf_cadeira.jpg",
           "url_ml": "",
           "url_amazon": "",
           "url_shopee": "",
@@ -1664,7 +1664,7 @@
             "120–260"
           ],
           "opcional": true,
-          "img": "img/enxoval/conf_suporte_note.svg",
+          "img": "/assets/prod_conf_suporte_note.jpg",
           "url_ml": "",
           "url_amazon": "",
           "url_shopee": "",
@@ -1686,7 +1686,7 @@
             "100–220"
           ],
           "opcional": true,
-          "img": "img/enxoval/conf_almofada_lombar.svg",
+          "img": "/assets/prod_conf_almofada_lombar.jpg",
           "url_ml": "",
           "url_amazon": "",
           "url_shopee": "",
@@ -1708,7 +1708,7 @@
             "65–140"
           ],
           "opcional": true,
-          "img": "img/enxoval/conf_luminaria_livro.svg",
+          "img": "/assets/prod_conf_luminaria_livro.jpg",
           "url_ml": "",
           "url_amazon": "",
           "url_shopee": "",
@@ -1730,7 +1730,7 @@
             "110–210"
           ],
           "opcional": true,
-          "img": "img/enxoval/conf_apoio_pes.svg",
+          "img": "/assets/prod_conf_apoio_pes.jpg",
           "url_ml": "",
           "url_amazon": "",
           "url_shopee": "",
@@ -1752,7 +1752,7 @@
             "95–200"
           ],
           "opcional": true,
-          "img": "img/enxoval/conf_suporte_livro.svg",
+          "img": "/assets/prod_conf_suporte_livro.jpg",
           "url_ml": "",
           "url_amazon": "",
           "url_shopee": "",
@@ -1774,7 +1774,7 @@
             "100–220"
           ],
           "opcional": true,
-          "img": "img/enxoval/conf_copo_termico.svg",
+          "img": "/assets/prod_conf_copo_termico.jpg",
           "url_ml": "",
           "url_amazon": "",
           "url_shopee": "",

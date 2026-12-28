@@ -482,8 +482,6 @@
       </div>
 
       <div class="card" style="border-left:4px solid var(--gold);">
-        <h3 id="padraoTitulo" style="margin-bottom:8px;">Quadro de Padrão Oficial do Estado</h3>
-        <div class="grid-3" id="padraoGrid" style="margin-bottom:10px;"></div>
         <p id="enxNotaCargo" style="font-size:0.86rem;color:#fcd34d;background:var(--gold-soft);padding:10px 12px;border-radius:9px;"></p>
       </div>
 
@@ -1966,23 +1964,6 @@
     function renderEnxoval() {
       if (!catalogData) return;
       const std = currentState.enxoval_especifico || {};
-      document.getElementById('padraoTitulo').textContent = `Referências de enxoval — ${currentState.sigla}`;
-      const pGrid = document.getElementById('padraoGrid');
-      pGrid.replaceChildren();
-      const specs = [
-        ['Centro de Formação', std.centro_formacao || 'Confirmar na Nota de Matrícula'],
-        ['Calção TFM', std.calcao_tfm || 'Confirmar na Nota de Matrícula'],
-        ['Camiseta TFM', std.camiseta_tfm || 'Confirmar na Nota de Matrícula'],
-        ['Tênis', std.tenis || 'Discreto / conforme edital'],
-        ['Toalha', std.toalha || 'Cor padrão do alojamento'],
-        ['Particularidades', (std.particularidades || []).join(' ') || 'Consulte a Nota de Matrícula antes da compra']
-      ];
-      for (const [k, v] of specs) {
-        const box = el('div', 'stat-card');
-        box.append(el('div', 'stat-lbl', k), el('div', '', v));
-        box.lastChild.style.cssText = 'font-size:0.84rem;color:#e5e7eb;margin-top:3px;';
-        pGrid.append(box);
-      }
 
       // Rail ofertas (5 destaques)
       const rail = document.getElementById('railOfertas');
