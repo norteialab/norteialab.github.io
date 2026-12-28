@@ -1603,6 +1603,188 @@
           ]
         }
       ]
+    },
+    {
+      "nome": "8. Conforto do Concurseiro ☕ (Opcional · Mesa & Rotina de Estudos)",
+      "icone": "☕",
+      "itens": [
+        {
+          "id": "conf_cafeteira",
+          "nome": "Cafeteira Expresso Dolce Gusto (Cápsulas)",
+          "motivo_vitrine": "Prepara uma xícara por vez nas pausas entre blocos de estudo.",
+          "qtd_padrao": 1,
+          "obs": "Inclua o custo das cápsulas no orçamento mensal.",
+          "busca": "cafeteira expresso dolce gusto capsulas",
+          "faixas": [
+            "300–480",
+            "500–850"
+          ],
+          "opcional": true,
+          "img": "img/enxoval/conf_cafeteira.svg",
+          "url_ml": "",
+          "url_amazon": "",
+          "url_shopee": "",
+          "o_que_observar": [
+            "Confira a tensão da tomada onde vai ligar a cafeteira",
+            "Compare o custo por bebida considerando quantas cápsulas cada receita usa",
+            "Meça a altura da sua caneca e confira a regulagem da bandeja"
+          ]
+        },
+        {
+          "id": "conf_cadeira",
+          "nome": "Cadeira Ergonômica de Estudo (Tela Mesh c/ Apoio Lombar)",
+          "motivo_vitrine": "Permite ajustar o assento e o encosto à mesa de estudos.",
+          "qtd_padrao": 1,
+          "obs": "Meça o espaço livre sob a mesa para encaixar os braços da cadeira.",
+          "busca": "cadeira ergonomica mesh apoio lombar regulavel",
+          "faixas": [
+            "450–850",
+            "900–1800"
+          ],
+          "opcional": true,
+          "img": "img/enxoval/conf_cadeira.svg",
+          "url_ml": "",
+          "url_amazon": "",
+          "url_shopee": "",
+          "o_que_observar": [
+            "Compare a altura mínima e máxima do assento com a da sua cadeira atual",
+            "Confira se o apoio lombar tem regulagem de altura",
+            "Verifique a profundidade do assento para deixar espaço atrás dos joelhos"
+          ]
+        },
+        {
+          "id": "conf_suporte_note",
+          "nome": "Suporte Ergonômico para Notebook (Alumínio Regulável)",
+          "motivo_vitrine": "Eleva a tela e libera espaço para o teclado na mesa.",
+          "qtd_padrao": 1,
+          "obs": "Reserve espaço para teclado e mouse externos.",
+          "busca": "suporte notebook aluminio altura regulavel",
+          "faixas": [
+            "45–95",
+            "120–260"
+          ],
+          "opcional": true,
+          "img": "img/enxoval/conf_suporte_note.svg",
+          "url_ml": "",
+          "url_amazon": "",
+          "url_shopee": "",
+          "o_que_observar": [
+            "Confira o peso e as dimensões aceitos pelo suporte",
+            "Veja se a base deixa as entradas de ar livres",
+            "Procure dobradiças firmes e batentes emborrachados"
+          ]
+        },
+        {
+          "id": "conf_almofada_lombar",
+          "nome": "Almofada Lombar Ortopédica para Cadeira",
+          "motivo_vitrine": "Acrescenta apoio à região lombar em cadeiras com encosto plano.",
+          "qtd_padrao": 1,
+          "obs": "Considere quanto espaço a almofada ocupa no assento.",
+          "busca": "almofada lombar ortopedica cadeira cinta ajustavel",
+          "faixas": [
+            "45–90",
+            "100–220"
+          ],
+          "opcional": true,
+          "img": "img/enxoval/conf_almofada_lombar.svg",
+          "url_ml": "",
+          "url_amazon": "",
+          "url_shopee": "",
+          "o_que_observar": [
+            "Compare a largura da almofada com a do encosto",
+            "Confira se a cinta alcança a parte de trás da cadeira",
+            "Prefira capa removível com instruções de lavagem"
+          ]
+        },
+        {
+          "id": "conf_luminaria_livro",
+          "nome": "Iluminador / Luminária LED de Clipe para Livro (Leitura Noturna)",
+          "motivo_vitrine": "Direciona a luz para a página durante as revisões à noite.",
+          "qtd_padrao": 1,
+          "obs": "Um clipe leve facilita a leitura de livros de capa fina.",
+          "busca": "luminaria led clipe livro leitura recarregavel",
+          "faixas": [
+            "25–55",
+            "65–140"
+          ],
+          "opcional": true,
+          "img": "img/enxoval/conf_luminaria_livro.svg",
+          "url_ml": "",
+          "url_amazon": "",
+          "url_shopee": "",
+          "o_que_observar": [
+            "Confira se há mais de um nível de brilho",
+            "Veja se a haste alcança as duas páginas abertas",
+            "Compare a autonomia indicada para o brilho que pretende usar"
+          ]
+        },
+        {
+          "id": "conf_apoio_pes",
+          "nome": "Apoio Ergonômico para os Pés (Mesa de Estudo)",
+          "motivo_vitrine": "Oferece uma superfície para os pés quando a cadeira fica alta para alcançar o chão.",
+          "qtd_padrao": 1,
+          "obs": "Meça a distância dos pés ao chão com a cadeira na altura de uso.",
+          "busca": "apoio pes ergonomico regulavel mesa",
+          "faixas": [
+            "45–90",
+            "110–210"
+          ],
+          "opcional": true,
+          "img": "img/enxoval/conf_apoio_pes.svg",
+          "url_ml": "",
+          "url_amazon": "",
+          "url_shopee": "",
+          "o_que_observar": [
+            "Confira se a regulagem cobre a altura medida",
+            "Escolha uma plataforma larga para acomodar os dois pés",
+            "Verifique se a base tem borracha antiderrapante"
+          ]
+        },
+        {
+          "id": "conf_suporte_livro",
+          "nome": "Suporte de Leitura / Atril Inclinável para Livros e Apostilas",
+          "motivo_vitrine": "Mantém a apostila aberta enquanto você faz anotações.",
+          "qtd_padrao": 1,
+          "obs": "Use sua apostila mais grossa como referência de tamanho.",
+          "busca": "suporte leitura atril inclinavel livros apostilas",
+          "faixas": [
+            "35–80",
+            "95–200"
+          ],
+          "opcional": true,
+          "img": "img/enxoval/conf_suporte_livro.svg",
+          "url_ml": "",
+          "url_amazon": "",
+          "url_shopee": "",
+          "o_que_observar": [
+            "Compare a profundidade da aba inferior com a espessura da apostila",
+            "Veja se os prendedores seguram as páginas sem cobrir o texto",
+            "Confira se a inclinação trava em mais de uma posição"
+          ]
+        },
+        {
+          "id": "conf_copo_termico",
+          "nome": "Caneca / Copo Térmico Inox com Tampa (Café Quente na Mesa)",
+          "motivo_vitrine": "Conserva o café quente entre uma questão e outra.",
+          "qtd_padrao": 1,
+          "obs": "Para levar na mochila, confira se a tampa veda por completo.",
+          "busca": "copo termico inox tampa cafe",
+          "faixas": [
+            "35–85",
+            "100–220"
+          ],
+          "opcional": true,
+          "img": "img/enxoval/conf_copo_termico.svg",
+          "url_ml": "",
+          "url_amazon": "",
+          "url_shopee": "",
+          "o_que_observar": [
+            "Compare a capacidade em mililitros com a porção de café que costuma servir",
+            "Confira se o corpo tem parede dupla com isolamento a vácuo",
+            "Veja se a tampa e a borracha saem para limpeza"
+          ]
+        }
+      ]
     }
   ]
 }

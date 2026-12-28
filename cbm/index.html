@@ -1908,18 +1908,40 @@
       };
     }
 
-    function affiliateButtons(item, tier) {
+    function affiliateSearch(item, tier) {
       const search = (tier === 'pro' ? item.busca_prem : item.busca_eco) ?? item.busca ?? item.nome;
-      const mlUrl = tier === 'pro' ? (item.url_ml_prem || item.url_ml) : (item.url_ml_eco || item.url_ml);
       const config = catalogData?.afiliados_config || {};
       const query = encodeURIComponent(search);
       const amazonTag = config.amazon_tag ? `&tag=${encodeURIComponent(config.amazon_tag)}` : '';
       const amazonSearch = `https://www.amazon.com.br/s?k=${query}${amazonTag}`;
+      const amazon = tier === 'pro' && item.busca_prem ? amazonSearch : (item.url_amazon || amazonSearch);
+      return { query, amazon };
+    }
+
+    function productImageLink(item, tier, thumbClass) {
+      const link = el('a');
+      link.href = affiliateSearch(item, tier).amazon;
+      link.target = '_blank';
+      link.rel = 'sponsored noopener noreferrer';
+      link.style.cursor = 'pointer';
+      link.setAttribute('aria-label', `Ver ${item.nome} na Amazon (nova aba)`);
+      Object.assign(link.dataset, { event: 'clique_afiliado', uf: currentState.uf, destination: 'Amazon (imagem)', item: item.id, tier });
+      const img = el('img', thumbClass);
+      img.src = /^(?:\.\/)?img\//.test(item.img) ? '../' + item.img.replace(/^\.\//, '') : item.img;
+      img.alt = item.nome;
+      img.loading = 'lazy';
+      link.append(img);
+      return link;
+    }
+
+    function affiliateButtons(item, tier) {
+      const { query, amazon } = affiliateSearch(item, tier);
+      const mlUrl = tier === 'pro' ? (item.url_ml_prem || item.url_ml) : (item.url_ml_eco || item.url_ml);
+      const config = catalogData?.afiliados_config || {};
       const shopeeSearch = `https://shopee.com.br/search?keyword=${query}`;
       const shopeeAffiliate = config.shopee_aff_id
         ? `https://shope.ee/an_redir?origin_link=${encodeURIComponent(shopeeSearch)}&affiliate_id=${encodeURIComponent(config.shopee_aff_id)}&sub_id=norteialab`
         : shopeeSearch;
-      const amazon = tier === 'pro' && item.busca_prem ? amazonSearch : (item.url_amazon || amazonSearch);
       const wrap = el('div', 'aff-btns');
       const links = [
         ['Mercado Livre', mlUrl, 'aff-ml', /^https:\/\/meli\.la\/[^/]+$/],
@@ -1967,14 +1989,12 @@
       rail.replaceChildren();
       (catalogData.destaques_lateral || []).forEach(it => {
         const d = el('div', 'deal-item');
-        const img = el('img', 'prod-thumb');
-        img.src = /^(?:\.\/)?img\//.test(it.img) ? '../' + it.img.replace(/^\.\//, '') : it.img;
-        img.alt = it.nome; img.loading = 'lazy';
+        const imageLink = productImageLink(it, 'dia', 'prod-thumb');
         const info = el('div');
         const t = el('div', '', it.nome);
         t.style.cssText = 'font-size:0.78rem;font-weight:700;line-height:1.25;color:#fff;';
         info.append(t, affiliateButtons(it, 'dia'));
-        d.append(img, info);
+        d.append(imageLink, info);
         rail.append(d);
       });
 
@@ -2025,9 +2045,7 @@
             const has = checkedSet.has(it.id);
             const row = el('article', `enx-row${has ? ' checked' : ''}`);
 
-            const img = el('img', 'enx-thumb');
-            img.src = /^(?:\.\/)?img\//.test(it.img) ? '../' + it.img.replace(/^\.\//, '') : it.img;
-            img.alt = it.nome; img.loading = 'lazy';
+            const imageLink = productImageLink(it, 'economico', 'enx-thumb');
 
             const body = el('div', 'enx-body');
             const titleEl = el('div', 'enx-title', `${String(seq).padStart(2, '0')}. ${it.nome}`);
@@ -2085,7 +2103,7 @@
             }
             actions.append(affiliateButtons(it, 'economico'));
 
-            row.append(img, body, actions);
+            row.append(imageLink, body, actions);
             grid.append(row);
           }
         }
