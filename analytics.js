@@ -15,12 +15,22 @@
   gtag('js', new Date());
   gtag('config', 'G-L41RQBC4YR');
 
+  const inGuides = location.pathname.startsWith('/guias/');
+  if (/^\/calculadora-taf(?:\/(?:index\.html)?)?$/.test(location.pathname)) {
+    function trackTaf(event) {
+      if (!event.isTrusted || !event.target.matches('#provas input, #sexo')) return;
+      document.removeEventListener('input', trackTaf);
+      gtag('event', 'uso_calculadora_taf');
+    }
+    document.addEventListener('input', trackTaf);
+  }
+
   document.addEventListener('click', (event) => {
     const control = event.target.closest('[data-event][data-uf], a[href]');
     if (!control) return;
     const { event: name, uf, destination, item, tier } = control.dataset;
-    const checkout = control instanceof HTMLAnchorElement
-      && control.hostname === 'pay.kiwify.com.br';
+    const link = event.target.closest('a[href]');
+    const checkout = link?.hostname === 'pay.kiwify.com.br';
     const params = { uf: uf || 'BR', destino: destination, item_id: item, faixa: tier };
 
     if (name === 'clique_bio') params.utm_source = control.dataset.utmSource;
@@ -28,6 +38,21 @@
     if (name && (uf || checkout) && name !== 'clique_checkout_kiwify') {
       gtag('event', name, params);
     }
-    if (checkout) gtag('event', 'clique_checkout_kiwify', { ...params, destino: 'kiwify' });
+    if (!link) return;
+    const sample = link.pathname.endsWith('/Amostra_Gratis_Kit_Bombeiro_NorteiaLab_2027.pdf');
+    const blogCta = inGuides && (checkout || sample || link.matches(
+      '#abrir, #kit, .btn, .cta, .oferta, .oferta-link, .prod-card, [data-cta], .cta a, [href*="/calculadora-taf/"]'
+    ));
+    if (!checkout && !sample && !blogCta) return;
+
+    const label = (link.getAttribute('aria-label') || link.textContent.trim() || item || link.pathname)
+      .replace(/\s+/g, ' ').slice(0, 100);
+    if (checkout) {
+      const details = { ...params, destino: 'kiwify' };
+      gtag('event', 'clique_checkout_kiwify', details);
+      gtag('event', 'click_kiwify', { ...details, label, item_id: item || link.pathname.slice(1) });
+    }
+    if (sample) gtag('event', 'click_amostra_gratis', { label });
+    if (blogCta) gtag('event', 'click_blog_cta', { label, destino: link.pathname });
   });
 })();
