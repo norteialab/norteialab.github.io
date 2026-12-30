@@ -580,8 +580,8 @@
         font-size: 18px;
         white-space: nowrap;
       }
-      #historico { margin-top: 14px; }
-      #historico summary {
+      .painel-radar { margin-top: 14px; }
+      .painel-radar summary {
         display: flex;
         align-items: center;
         gap: 12px;
@@ -591,14 +591,26 @@
         background: var(--gold);
         color: #0b1220;
       }
-      #historico summary::-webkit-details-marker { display: none; }
-      #historico summary:hover { background: #fbbf24; }
-      #historico summary::after {
+      .painel-radar summary::-webkit-details-marker { display: none; }
+      .painel-radar summary:hover { background: #fbbf24; }
+      .painel-radar summary::after {
         content: "▾";
         margin-left: auto;
         font-size: 22px;
       }
-      #historico details[open] summary::after { transform: rotate(180deg); }
+      .painel-radar details[open] summary::after { transform: rotate(180deg); }
+      #noticias ul {
+        margin: 12px 0 0;
+        padding: 0;
+        list-style: none;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+      }
+      #noticias li + li { border-top: 1px solid var(--line); }
+      #noticias a { display: block; padding: 14px 16px; line-height: 1.5; }
+      #noticias strong { color: var(--gold); }
+      #noticias a:is(:hover, :focus-visible) strong { text-decoration: underline; }
       #historico a { color: var(--gold); text-decoration: underline; }
       #historico small { display: block; margin-top: 10px; color: #cbd5e1; }
       .historico-scroll {
@@ -621,7 +633,7 @@
         border-bottom: 1px solid var(--line);
       }
       #historico tbody th { white-space: nowrap; }
-      #historico h2 { margin: 0; color: inherit; font-size: 17px; letter-spacing: normal; }
+      .painel-radar h2 { margin: 0; color: inherit; font-size: 17px; letter-spacing: normal; }
       #historico thead th {
         position: sticky;
         top: 0;
@@ -662,7 +674,7 @@
           min-width: 0;
         }
         aside {
-          grid-row: 1 / span 5;
+          grid-row: 1 / span 6;
           margin-top: 0;
           gap: 8px;
           min-width: 0;
@@ -842,7 +854,7 @@
         <h2>Radar das 27 UFs</h2>
         <div id="stats" aria-label="Filtrar por etapa"></div>
       </section>
-      <section id="historico">
+      <section id="historico" class="painel-radar">
         <details>
           <summary>
             <span aria-hidden="true">📅</span>
@@ -866,6 +878,27 @@
           <small>Novos concursos dependem de decisão orçamentária estadual ou distrital.
             <a href="./guias/editais-e-provas-anteriores-bombeiro-militar.html#historico">Guia completo</a>
           </small>
+        </details>
+      </section>
+      <section id="noticias" class="painel-radar">
+        <details>
+          <summary>
+            <span aria-hidden="true">📰</span>
+            <h2>Últimas notícias de TODOS os CBMs!</h2>
+          </summary>
+          <!-- Fontes: dados/noticias_curadas.json e dados/cbms_brasil.json -->
+          <ul>
+            <li><a href="/cbm/?uf=SP"><strong>São Paulo</strong> · A Vunesp recebe inscrições até 07/01/2027 para a seleção da PM com 2.000 vagas.</a></li>
+            <li><a href="/cbm/?uf=AM"><strong>Amazonas</strong> · A validade do concurso do edital 01/2021 foi prorrogada até 13/01/2027.</a></li>
+            <li><a href="/cbm/?uf=AL"><strong>Alagoas</strong> · As provas do concurso organizado pelo Cebraspe estão previstas para 24/01/2027.</a></li>
+            <li><a href="/cbm/?uf=PE"><strong>Pernambuco</strong> · O edital prevê 570 vagas e prova em 28/02/2027.</a></li>
+            <li><a href="/cbm/?uf=PR"><strong>Paraná</strong> · A Portaria nº 119/2026, publicada em 16/12/2026, definiu a comissão do novo concurso.</a></li>
+            <li><a href="/cbm/?uf=RJ"><strong>Rio de Janeiro</strong> · O concurso para o CFO 2027 recebeu autorização para 50 vagas.</a></li>
+            <li><a href="/cbm/?uf=MG"><strong>Minas Gerais</strong> · Os concursos dos editais 09/2026 e 10/2026 estão na fase de exames e convocações.</a></li>
+            <li><a href="/cbm/?uf=DF"><strong>Distrito Federal</strong> · O Diário Oficial publica as convocações para as etapas e os exames do concurso de 356 vagas imediatas.</a></li>
+            <li><a href="/cbm/?uf=MA"><strong>Maranhão</strong> · Após a prova de 2026, o concurso de 800 vagas segue para exames e TAF.</a></li>
+            <li><a href="/cbm/?uf=RR"><strong>Roraima</strong> · O concurso de 300 vagas chegou à fase de exames e TAF após a prova de setembro de 2026.</a></li>
+          </ul>
         </details>
       </section>
       <section id="portais">
@@ -905,6 +938,10 @@
 
       <aside id="blog">
         <h2>Últimas do Blog</h2>
+        <a href="./guias/taf-bombeiro-militar-feminino.html">
+          <time datetime="2026-12-29">29/12/2026</time>
+          TAF Bombeiro Militar Feminino 2027
+        </a>
         <a href="./guias/editais-e-provas-anteriores-bombeiro-militar.html">
           <time datetime="2026-12-26">26/12/2026</time>
           Editais e provas anteriores de bombeiro militar
