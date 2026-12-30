@@ -7,25 +7,25 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://norteialab.github.io"
 KITS = {
     "AL": ("Kit Reta Final CBM-AL 2027",
-           "3 simulados Cebraspe de 120 itens cada (360 itens)",
+           "6 simulados Cebraspe de 120 itens cada",
            ("ceb_002", "ceb_048", "ceb_051")),
     "PR": ("Guia Pré-Edital CBM-PR 2027",
-           "3 simulados no padrão IBFC/AOCP de 60 questões cada (180 questões)",
+           "6 simulados no padrão IBFC/AOCP de 60 questões cada",
            ("mc_001", "mc_009", "mc_023")),
     "BA": ("Guia Pré-Edital CBM-BA 2027",
-           "3 simulados no padrão FCC/UNEB de 60 questões cada (180 questões)",
+           "6 simulados no padrão FCC/UNEB de 60 questões cada",
            ("mc_002", "mc_054", "mc_041")),
     "ES": ("Guia Pré-Edital CBM-ES 2027",
-           "3 simulados IDECAN de 80 questões cada (240 questões)",
+           "6 simulados IDECAN de 80 questões cada",
            ("mc_003", "mc_060", "mc_044")),
     "PE": ("Kit Completo CBM-PE 2027",
-           "3 simulados completos de 60 questões (180 questões comentadas no padrão da banca)",
+           "6 simulados completos de 60 questões comentadas cada, no padrão da banca",
            ("mc_004", "mc_055", "mc_072")),
 }
 TAF_TITLE = "Protocolo de Treino TAF Nacional 12 Semanas"
 TAF_ITEMS = (
     "Periodização de treino em 12 semanas",
-    "Índices masculinos e femininos por CBM",
+    "Referências de editais anteriores para as modalidades masculina e feminina",
     "Treinos de barra, corrida, natação e abdominal",
     "Prevenção de lesões e planilha imprimível",
 )
@@ -124,7 +124,8 @@ def amostra_questoes(questoes, ids, certo_errado):
 def amostra_taf():
     # Recorte das seções 2 e 3 de produtos/taf/protocolo_taf_cbms_12_semanas.html.
     # A fonte do produto fica fora do Git. Preserve este recorte para gerar a página em um checkout limpo.
-    return """      <article class="venda-questao">
+    return """<p>Consulte um médico antes de iniciar treinos físicos intensos; os índices são referências de editais anteriores.</p>
+      <article class="venda-questao">
         <h3>Semana 1 — Base</h3>
         <ul>
           <li><strong>Barra fixa:</strong> adaptação articular + barra negativa (3 × 5) / isometria 50%.</li>
@@ -135,7 +136,7 @@ def amostra_taf():
         <p>Estrutura da semana no protocolo: força às segundas, quartas e sextas. Cardio às terças, quintas e sábados. Descanso no domingo.</p>
       </article>
       <table>
-        <caption>Índices de referência do CBM-PE no protocolo</caption>
+        <caption>Índices de editais anteriores do CBM-PE</caption>
         <thead><tr><th scope="col">Prova</th><th scope="col">Masculino</th><th scope="col">Feminino</th></tr></thead>
         <tbody>
           <tr><th scope="row">Barra fixa</th><td>Mín. 5 repetições (pronada)</td><td>Mín. 15 s em isometria (queixo acima)</td></tr>
@@ -301,7 +302,7 @@ def main():
     }
     paginas["protocolo-taf"] = venda(
         "protocolo-taf", TAF_TITLE, "BR", "https://pay.kiwify.com.br/ytpZkHP", "19.90", "R$ 19,90",
-        "Planeje 12 semanas de treino para o TAF dos Bombeiros Militares com índices masculinos e femininos por CBM.",
+        "Planeje 12 semanas de treino para o TAF dos Bombeiros Militares com referências de editais anteriores para as modalidades masculina e feminina.",
         TAF_ITEMS, amostra_taf(),
     )
     paginas["obrigado"] = obrigado()
