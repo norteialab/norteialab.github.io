@@ -34,7 +34,15 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
     msg.textContent = texto;
   }
 
-  const origem = form.elements.origem;
+  let iniciou = false;
+  function registrarInicio() {
+    if (iniciou || typeof gtag !== 'function') return;
+    iniciou = true;
+    gtag('event', 'form_start', { form_id: formId });
+  }
+  form.addEventListener('input', registrarInicio);
+
+  const origem = form.elements['fields[origem]'];
   if (origem?.required) {
     origem.addEventListener('invalid', () => {
       exibirMensagem('Selecione onde você nos conheceu para receber os avisos.', true);
@@ -46,10 +54,10 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
     event.preventDefault();
     if (button.disabled) return;
 
-    const dados = Object.fromEntries(new FormData(form));
-    dados.email = dados.email.trim();
-    dados.uf_cargo = dados.uf_cargo.trim();
-    if (!dados.uf_cargo) {
+    registrarInicio();
+    const dados = new FormData(form);
+    const ufCargo = dados.get('fields[uf_cargo]').trim();
+    if (!ufCargo) {
       exibirMensagem('Aguarde o carregamento dos dados do CBM ou informe qual CBM você acompanha.', true);
       return;
     }
@@ -57,42 +65,32 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
     button.disabled = true;
     button.textContent = 'Enviando...';
     exibirMensagem('');
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
     try {
       const response = await fetch(form.action, {
         method: 'POST',
-        headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
-        body: JSON.stringify(dados),
-        signal: AbortSignal.timeout(15000)
+        body: new URLSearchParams(dados),
+        credentials: 'omit',
+        referrerPolicy: 'no-referrer',
+        redirect: 'error',
+        keepalive: true,
+        signal: controller.signal
       });
       if (!response.ok) throw new Error('Falha no envio');
       const result = await response.json();
-      if (/needs activation/i.test(result.message)) {
-        exibirMensagem('Cadastro temporariamente indisponível. Tente novamente mais tarde.', true);
-        return;
-      }
-      if (result.success !== true && result.success !== 'true') {
-        throw new Error('Cadastro não confirmado');
-      }
+      if (result.success !== true) throw new Error('Cadastro não confirmado');
     } catch {
       exibirMensagem('Não foi possível confirmar o cadastro. Tente novamente.', true);
       return;
     } finally {
+      clearTimeout(timeout);
       button.disabled = false;
       button.textContent = buttonLabel;
     }
 
     form.reset();
-    try {
-      const mlData = new FormData();
-      mlData.append('fields[email]', dados.email);
-      mlData.append('ml-submit', '1');
-      mlData.append('anticsrf', 'true');
-      fetch('https://assets.mailerlite.com/jsonp/2887005/forms/207832885762196675/subscribe', {
-        method: 'POST',
-        mode: 'no-cors',
-        body: mlData
-      }).catch(() => {});
-    } catch {}
+    iniciou = false;
     exibirMensagem('✅ Cadastro confirmado! Confira sua caixa de entrada (ou spam) para ver seu simulado grátis.');
     const foguete = document.createElement('span');
     foguete.className = 'alerta-foguete';
@@ -100,13 +98,16 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
     foguete.textContent = '🚀';
     msg.prepend(foguete, ' ');
     tocarConfirmacao();
-    const uf = dados.uf_cargo.toUpperCase().match(/^(?:CBM-)?([A-Z]{2})(?:\s|$)/)?.[1];
-    if (uf && typeof gtag === 'function') gtag('event', 'envio_alerta_uf', { uf });
+    const uf = ufCargo.toUpperCase().match(/^(?:CBM-)?([A-Z]{2})(?:\s|$)/)?.[1];
+    if (typeof gtag === 'function') {
+      gtag('event', 'generate_lead', { form_id: formId, uf });
+      if (uf) gtag('event', 'envio_alerta_uf', { uf });
+    }
     const link = document.createElement('a');
     link.href = uf ? `/obrigado/?uf=${uf}` : '/obrigado/';
     link.textContent = 'Acessar meu simulado grátis';
     msg.append(' ', link);
-    aoConfirmar?.(dados);
+    aoConfirmar?.({ origem: dados.get('fields[origem]') });
   });
 }
 
@@ -116,11 +117,11 @@ function montarAlerta(id, uf = '') {
   bloco.innerHTML = `
     <h2>Alerta grátis do seu estado</h2>
     <p>Edital, banca, retificação e simulado novo do seu CBM — direto no seu e-mail. Sem spam.</p>
-    <form id="${id}Form" method="post" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_subject" value="Alerta estadual NorteiaLab">
-      <input type="email" name="email" placeholder="Seu e-mail" aria-label="Seu e-mail" autocomplete="email" required>
-      <select name="uf_cargo" aria-label="Estado" required><option value="">UF</option></select>
+    <form id="${id}Form" method="post" action="https://assets.mailerlite.com/jsonp/2887005/forms/207832885762196675/subscribe">
+      <input type="hidden" name="anticsrf" value="true">
+      <input type="hidden" name="ml-submit" value="1">
+      <input type="email" name="fields[email]" placeholder="Seu e-mail" aria-label="Seu e-mail" autocomplete="email" required>
+      <select name="fields[uf_cargo]" aria-label="Estado" required><option value="">UF</option></select>
       <button type="submit">Quero receber alertas</button>
     </form>
     <small>Grátis. Cancele quando quiser.</small>

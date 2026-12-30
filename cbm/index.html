@@ -571,12 +571,12 @@
       <p style="font-size:0.78rem;color:var(--muted);margin-bottom:9px;">
         Receba atualizações de banca, datas de prova e simulados novos deste CBM.
       </p>
-      <form class="optin-form" id="formOptin" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital" />
-        <input type="hidden" name="_captcha" value="false" />
-        <input type="hidden" name="uf_cargo" id="optinUfCargo" value="" />
-        <input type="email" name="email" id="optinEmail" placeholder="Seu melhor e-mail" required />
-        <select name="origem" id="optinOrigem" required aria-label="Onde você nos conheceu?">
+      <form class="optin-form" id="formOptin" action="https://assets.mailerlite.com/jsonp/2887005/forms/207832885762196675/subscribe" method="POST">
+        <input type="hidden" name="ml-submit" value="1" />
+        <input type="hidden" name="anticsrf" value="true" />
+        <input type="hidden" name="fields[uf_cargo]" id="optinUfCargo" value="" />
+        <input type="email" name="fields[email]" id="optinEmail" placeholder="Seu melhor e-mail" required />
+        <select name="fields[origem]" id="optinOrigem" required aria-label="Onde você nos conheceu?">
           <option value="">Onde você nos conheceu?</option>
           <option value="youtube">YouTube (@norteiabombeiros)</option>
           <option value="tiktok">TikTok</option>
@@ -602,7 +602,7 @@
     </div>
   </aside>
 
-  <script src="../avisos-edital.js?v=3"></script>
+  <script src="../avisos-edital.js?v=4"></script>
   <script>
     const params = new URLSearchParams(location.search);
     const requestedUf = (params.get('uf') || 'AL').toUpperCase();
@@ -2339,12 +2339,11 @@
       renderKitCards(grid, mat);
     }
 
-    configurarAvisosEdital('formOptin', 'optinMsg', ({ email, origem }) => {
+    configurarAvisosEdital('formOptin', 'optinMsg', ({ origem }) => {
       const uf = currentState?.uf || requestedUf;
       if (typeof gtag === 'function') {
         gtag('event', 'lead_optin', { uf, cargo: currentCargo, origem_self_attribution: origem });
       }
-      localStorage.setItem('norteia_optin_ok', JSON.stringify({ email, origem, uf }));
     });
 
 
