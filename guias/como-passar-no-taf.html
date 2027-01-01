@@ -179,7 +179,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
     <div class="kit" id="kit"><strong>Protocolo TAF</strong><div>12 semanas · R$ 19,90</div><a href="../protocolo-taf/">Ver amostra →</a></div>
 </aside>
 </main>
-<script src="../avisos-edital.js"></script>
+<script src="../avisos-edital.js?v=5"></script>
 <script>
   const barra = document.querySelector('.progresso');
   const artigo = document.querySelector('article');
@@ -230,8 +230,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
 
   function atualizarEstado() {
     const sigla = uf.value;
-    abrir.href = sigla === 'PE' ? '/simulado-cbm-pe-2027/' :
-      sigla ? '../cbm/?uf=' + sigla : '../index.html';
+    abrir.href = sigla ? '../cbm/?uf=' + sigla : '../index.html';
     abrir.textContent = sigla ? 'Abrir portal ' + sigla + ' →' : 'Ver os 27 portais →';
 
   }

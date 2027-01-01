@@ -173,7 +173,7 @@
 
     <nav aria-label="Links do NorteiaLab">
       <ul class="links" role="list">
-        <li><a class="bio-link bio-link--radar" href="../" data-event="clique_bio" data-uf="BR" data-destination="radar"><span class="link-icon" aria-hidden="true">🔥</span> <span>Radar dos 27 Estados (Ache seu CBM)</span></a></li>
+        <li><a class="bio-link bio-link--radar" href="../#find" data-event="clique_bio" data-uf="BR" data-destination="radar"><span class="link-icon" aria-hidden="true">🔥</span> <span>Simulado, edital e cronograma grátis · 27 estados</span></a></li>
         <li><a class="bio-link" href="../kits/" data-event="clique_bio" data-uf="BR" data-destination="kits"><span class="link-icon" aria-hidden="true">📘</span> <span>Kits PDF para os 27 estados — Praça e Oficial</span></a></li>
         <li><a class="bio-link" href="../#alertas" data-event="clique_bio" data-uf="BR" data-destination="alertas"><span class="link-icon" aria-hidden="true">📩</span> <span>Receber Alertas Grátis do Meu Estado</span></a></li>
         <li><a class="bio-link" href="/calculadora-taf/" data-event="clique_bio" data-uf="BR" data-destination="calculadora_taf"><span class="link-icon" aria-hidden="true">⏱️</span> <span>Calculadora de TAF gratuita</span></a></li>
@@ -195,11 +195,18 @@
   <script>
     (() => {
       const query = new URLSearchParams(window.location.search);
-      const source = query.get('utm_source');
+      function approved(key, values) {
+        const value = query.get(key)?.toLowerCase();
+        return values.includes(value) ? value : null;
+      }
+      const source = approved('utm_source', [
+        'instagram', 'youtube', 'tiktok', 'kwai', 'facebook', 'pinterest',
+        'telegram', 'whatsapp', 'google', 'threads', 'reddit', 'linkedin', 'bio_direto'
+      ]);
       const utms = {
         utm_source: source || 'bio_direto',
-        utm_medium: source ? query.get('utm_medium') : 'bio',
-        utm_campaign: query.get('utm_campaign'),
+        utm_medium: approved('utm_medium', ['social', 'organic', 'bio', 'video', 'reels', 'shorts', 'story', 'stories', 'cpc']) || 'bio',
+        utm_campaign: approved('utm_campaign', ['bio', 'radar', 'simulado', 'alertas', 'kits', 'taf', 'enxoval', 'cbm_2027']),
       };
 
       document.querySelectorAll('.bio-link').forEach((link) => {

@@ -4,22 +4,22 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://norteialab.github.io"
+SITE = "https://norteialab.com.br"
 KITS = {
     "AL": ("Kit Reta Final CBM-AL 2027",
-           "6 simulados Cebraspe de 120 itens cada",
+           "6 simulados no padrão Cebraspe de 120 itens cada (720 no total)",
            ("ceb_002", "ceb_048", "ceb_051")),
     "PR": ("Guia Pré-Edital CBM-PR 2027",
-           "6 simulados no padrão IBFC/AOCP de 60 questões cada",
+           "6 simulados no padrão IBFC de 70 questões cada (420 no total)",
            ("mc_001", "mc_009", "mc_023")),
     "BA": ("Guia Pré-Edital CBM-BA 2027",
-           "6 simulados no padrão FCC/UNEB de 60 questões cada",
+           "6 simulados no padrão FCC de 80 questões cada (480 no total)",
            ("mc_002", "mc_054", "mc_041")),
     "ES": ("Guia Pré-Edital CBM-ES 2027",
-           "6 simulados IDECAN de 80 questões cada",
+           "6 simulados no padrão IDECAN de 120 questões cada (720 no total)",
            ("mc_003", "mc_060", "mc_044")),
     "PE": ("Kit Completo CBM-PE 2027",
-           "6 simulados completos de 60 questões comentadas cada, no padrão da banca",
+           "6 simulados no padrão Instituto AOCP de 60 questões cada (360 no total)",
            ("mc_004", "mc_055", "mc_072")),
 }
 TAF_TITLE = "Protocolo de Treino TAF Nacional 12 Semanas"
@@ -184,7 +184,8 @@ def venda(slug, title, uf, checkout, price, price_label, description, items, sam
     else:
         publico = f"Candidatos ao CBM-{uf} que querem revisar o conteúdo e praticar com simulados e redação."
         outro = "Quem procura aulas em vídeo, correção individual de redação ou um plano de treino para o TAF."
-    cta = (f'<a class="action venda-cta" href="{checkout}" rel="sponsored" data-event="clique_checkout_kiwify" '
+    perfil = ' data-cargo="praca"' if uf != "BR" else ''
+    cta = (f'<a class="action venda-cta" href="{checkout}"{perfil} rel="sponsored" data-event="clique_checkout_kiwify" '
            f'data-uf="{uf}" data-destination="kiwify">Comprar na Kiwify</a>')
     faq = "\n".join("      " + gabarito(q, a, link_contato=True) for q, a in FAQ)
     body = f"""  <div class="venda-cabecalho">
@@ -249,7 +250,7 @@ def obrigado():
     <div class="wrap venda">
       <h1 class="venda-confirmacao">Cadastro confirmado</h1>
       <p class="venda-resumo" id="confirmacao">Você receberá os próximos avisos por e-mail.</p>
-      <a class="action venda-cta" id="simulado" href="../#busca" data-event="clique_simulado_gratis" data-uf="BR" data-destination="simulado">Escolher estado para o simulado grátis</a>
+      <a class="action venda-cta" id="simulado" href="../#find" data-event="clique_simulado_gratis" data-uf="BR" data-destination="simulado">Escolher estado para o simulado grátis</a>
     </div>
   </div>
   <main class="wrap venda">
@@ -263,15 +264,17 @@ def obrigado():
   <script>
     const estados = {json.dumps(ufs)};
     const kits = {json_html(catalogo)};
-    const uf = (new URLSearchParams(location.search).get('uf') || '').trim().toUpperCase();
+    const params = new URLSearchParams(location.search);
+    const cargo = params.get('cargo') === 'oficial' ? 'oficial' : 'praca';
+    const uf = (params.get('uf') || '').trim().toUpperCase();
     if (estados.includes(uf)) {{
       document.getElementById('confirmacao').textContent = `Você receberá por e-mail os próximos avisos do CBM-${{uf}}.`;
       const simulado = document.getElementById('simulado');
-      simulado.href = `../cbm/?uf=${{uf}}&view=simulado`;
+      simulado.href = `../cbm/?uf=${{uf}}&cargo=${{cargo}}&view=simulado`;
       simulado.textContent = `Fazer simulado grátis do CBM-${{uf}}`;
       simulado.dataset.uf = uf;
 
-      const kit = kits[uf];
+      const kit = cargo === 'praca' && kits[uf];
       const material = document.getElementById('material');
       material.dataset.uf = uf;
       if (kit) {{
@@ -279,6 +282,13 @@ def obrigado():
         document.getElementById('resumo').textContent = kit.summary;
         document.getElementById('preco').textContent = kit.price;
         material.href = kit.path;
+      }} else {{
+        const nome = cargo === 'oficial' ? 'Oficial (CFO)' : 'Praça';
+        document.getElementById('produto').textContent = `Kit CBM-${{uf}} · ${{nome}}`;
+        document.getElementById('resumo').textContent = '6 simulados com gabarito comentado em PDF';
+        document.getElementById('preco').textContent = 'R$ 47';
+        material.href = `../cbm/?uf=${{uf}}&cargo=${{cargo}}&view=kit`;
+        material.textContent = 'Ver kit e amostra gratuita';
       }}
     }}
   </script>""")
@@ -290,9 +300,9 @@ def main():
     paginas = {
         f"kit-cbm-{uf.lower()}": venda(
             f"kit-cbm-{uf.lower()}", title, uf, checkouts[uf]["url_kit"], "47.00", checkouts[uf]["preco_kit"],
-            f"Prepare-se para o CBM-{uf} com {simulados}, edital verticalizado e modelos de redação.",
-            (simulados, *(("Gabarito comentado",) if uf != "PE" else ()),
-             "Edital verticalizado e mapas mentais ilustrados", "Temas e modelos de redação"),
+            f"Prepare-se para o CBM-{uf} (Praça) com {simulados}, gabarito comentado e guia de redação.",
+            (simulados, "Gabarito comentado",
+             "9 mapas mentais coloridos", "Guia de estrutura da redação"),
             amostra_questoes(
                 {q["id"]: q for q in banco["cebraspe_120" if uf == "AL" else "multipla_escolha"]},
                 ids, uf == "AL",

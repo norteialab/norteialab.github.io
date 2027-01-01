@@ -129,6 +129,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
 <h2 id="opcoes">Quando usar as opções do catálogo</h2>
 <p>O coturno preto de couro interessa a quem já confirmou esse material e precisa de acabamento engraxável. A vantagem é poder conferir o cuidado indicado antes de escolher a graxa. O catálogo não confirma todos os fechamentos. Se a lista pede botina com elástico, procure a peça específica e pule esse card.</p>
 <p>Para quem já tem o par, uma meia de cano alto pode cobrir a borda do coturno. Um pacote misto pode trazer cores sem uso na sua rotina. Conte os pares úteis e confira a espessura durante a prova. Para manutenção, aproveite a escova e a flanela que já tem se estiverem limpas e forem adequadas ao material. Adie a graxa até conferir o acabamento.</p>
+<p class="aviso-afiliados"><strong>Links de afiliados.</strong> Como participante do Programa de Associados da Amazon e de programas de afiliados parceiros, o NorteiaLab pode receber comissão por compras qualificadas, sem custo adicional para você.</p>
 <div class="prod-grid">
   <a class="prod-card" href="https://meli.la/19Ra7GG" target="_blank" rel="sponsored nofollow noopener noreferrer">
     <img src="https://http2.mlstatic.com/D_NQ_NP_850779-MLB92141876653_092025-P.webp" alt="Coturno Preto de Couro Engraxável" loading="lazy">
@@ -215,7 +216,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
     <div class="kit" id="kit"><strong>Enxoval por UF</strong><div>Confira a edição</div><a href="comparativo-enxovais-bombeiro-por-estado.html">Ver listas →</a></div>
 </aside>
 </main>
-<script src="../avisos-edital.js"></script>
+<script src="../avisos-edital.js?v=5"></script>
 <script>
   const barra = document.querySelector('.progresso');
   const artigo = document.querySelector('article');
@@ -266,8 +267,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
 
   function atualizarEstado() {
     const sigla = uf.value;
-    abrir.href = sigla === 'PE' ? '/simulado-cbm-pe-2027/' :
-      sigla ? '../cbm/?uf=' + sigla : '../index.html';
+    abrir.href = sigla ? '../cbm/?uf=' + sigla : '../index.html';
     abrir.textContent = sigla ? 'Abrir portal ' + sigla + ' →' : 'Ver os 27 portais →';
 
   }

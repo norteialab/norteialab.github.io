@@ -334,7 +334,7 @@ th:has(.acoes-uf){width:40%}
     </div>
   </aside>
 </main>
-<script src="../avisos-edital.js"></script>
+<script src="../avisos-edital.js?v=5"></script>
 <script>
   const barra = document.querySelector('.progresso');
   const artigo = document.querySelector('article');
@@ -390,7 +390,9 @@ th:has(.acoes-uf){width:40%}
     abrir.textContent = sigla ? 'Abrir portal ' + sigla + ' →' : 'Ver os 27 portais →';
     const checkout = kits?.[sigla]?.url_kit;
     kit.href = checkout || '../kits/';
-    kit.textContent = checkout ? 'Ver Kit ' + sigla + ' →' : 'Ver kits por estado →';
+    kit.dataset.uf = sigla || 'BR';
+    kit.dataset.cargo = 'praca';
+    kit.textContent = checkout ? 'Ver Kit Praça ' + sigla + ' →' : 'Ver kits por estado →';
   }
   uf.addEventListener("change", () => {
     document.querySelector("#alertas select").value = uf.value;

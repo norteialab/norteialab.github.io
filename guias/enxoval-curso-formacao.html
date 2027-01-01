@@ -129,6 +129,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
 <tr><th scope="row">Cabides pretos reforçados para peças pesadas</th><td>O conjunto facilita manter o mesmo modelo</td><td>O gancho pode travar no varão. Confirme profundidade, largura e padrão do armário.</td></tr></tbody></table></div>
 <p>Para o cadeado, desenhe o fecho de frente e de lado. Anote a abertura por onde passa a haste e a distância que ela precisa vencer para fechar. Compare essas medidas com o diâmetro e o vão interno da haste no desenho técnico. Se o anúncio mostrar só a largura do corpo, <strong class="kw-green">peça a ficha técnica</strong>.</p>
 <p>Nos cabides, meça de ponta a ponta e compare com a profundidade interna do armário fechado. Considere a roupa sobre o suporte. Para toalhas, abra a descrição de cada variante e confira a composição do pacote depois de selecionar a cor. O título pode descrever a coleção inteira.</p>
+<p class="aviso-afiliados"><strong>Links de afiliados.</strong> Como participante do Programa de Associados da Amazon e de programas de afiliados parceiros, o NorteiaLab pode receber comissão por compras qualificadas, sem custo adicional para você.</p>
 <div class="prod-grid">
   <a class="prod-card" href="https://meli.la/19Ra7GG" target="_blank" rel="sponsored nofollow noopener noreferrer">
     <img src="https://http2.mlstatic.com/D_NQ_NP_850779-MLB92141876653_092025-P.webp" alt="Coturno Preto de Couro Engraxável" loading="lazy">
@@ -216,7 +217,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
     <div class="kit" id="kit"><strong>Lista da turma</strong><div>Confira as diferenças</div><a href="comparativo-enxovais-bombeiro-por-estado.html">Comparar por UF →</a></div>
 </aside>
 </main>
-<script src="../avisos-edital.js"></script>
+<script src="../avisos-edital.js?v=5"></script>
 <script>
   const barra = document.querySelector('.progresso');
   const artigo = document.querySelector('article');
@@ -267,8 +268,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
 
   function atualizarEstado() {
     const sigla = uf.value;
-    abrir.href = sigla === 'PE' ? '/simulado-cbm-pe-2027/' :
-      sigla ? '../cbm/?uf=' + sigla : '../index.html';
+    abrir.href = sigla ? '../cbm/?uf=' + sigla : '../index.html';
     abrir.textContent = sigla ? 'Abrir portal ' + sigla + ' →' : 'Ver os 27 portais →';
 
   }

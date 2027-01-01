@@ -7,6 +7,7 @@ import re
 import subprocess
 from pathlib import Path
 import urllib.request
+from urllib.parse import unquote, urljoin, urlsplit
 from datetime import date
 from html.parser import HTMLParser
 
@@ -16,27 +17,39 @@ from publicar_hub import BASE, CONTADORES, DADOS, ROOT, concursos, guias, ler, u
 class Pagina(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.footer = False
+        self.ignorar = False
+        self.destinos = set()
+        self.links = []
+        self.afiliados = False
         self.texto = []
         self.link = None
         self.inicios = []
 
     def handle_starttag(self, tag, attrs):
-        if tag == "footer":
-            self.footer = True
+        dados = dict(attrs)
+        if dados.get("id"):
+            self.destinos.add(dados["id"])
+        if tag in ("script", "style", "template"):
+            self.ignorar = True
         if tag == "a":
-            self.link = dict(attrs).get("href", "")
+            if dados.get("name"):
+                self.destinos.add(dados["name"])
+            self.link = dados.get("href") or ""
+            self.links.append(self.link)
+            if ("sponsored" in dados.get("rel", "").split()
+                    and urlsplit(self.link).hostname != "pay.kiwify.com.br"):
+                self.afiliados = True
             self.rotulo = []
 
     def handle_data(self, data):
-        if not self.footer:
+        if not self.ignorar:
             self.texto.append(data)
         if self.link is not None:
             self.rotulo.append(data)
 
     def handle_endtag(self, tag):
-        if tag == "footer":
-            self.footer = False
+        if tag in ("script", "style", "template"):
+            self.ignorar = False
         if tag == "a" and self.link is not None:
             if "".join(self.rotulo).strip().casefold().startswith("início"):
                 self.inicios.append(self.link)
@@ -78,7 +91,29 @@ def pagina(nome):
     p.close()
     texto = " ".join(" ".join(p.texto).split())
     return (set(p.inicios) == {"./"} and
-            not re.search(r"afiliad[oa]s?\b|programa de associados|compras qualificadas", texto, re.I))
+            (not p.afiliados or re.search(r"comissão por compras|compras qualificadas", texto, re.I)))
+
+
+def ancoras():
+    arquivos = subprocess.check_output(["git", "ls-files", "-z", "*.html"], cwd=ROOT)
+    paginas = {}
+    for nome in os.fsdecode(arquivos).split("\0"):
+        if nome:
+            pagina = Pagina()
+            pagina.feed((ROOT / nome).read_text(encoding="utf-8"))
+            pagina.close()
+            paginas["/" + nome] = pagina
+    for origem, pagina in paginas.items():
+        for link in pagina.links:
+            if "#" not in link:
+                continue
+            url = urlsplit(urljoin(urljoin(BASE, origem), link))
+            if not url.fragment or url.hostname != urlsplit(BASE).hostname:
+                continue
+            destino = unquote(url.path) + ("index.html" if url.path.endswith("/") else "")
+            if destino not in paginas or unquote(url.fragment) not in paginas[destino].destinos:
+                return False
+    return True
 
 
 def sitemap(nomes):
@@ -136,6 +171,7 @@ def main():
     for i, path in enumerate(arquivos, 1):
         verificar(f"JSON nº {i}", lambda: ler(path) is not None)
     verificar("Domínio antigo ou erro na leitura do Git", publicos)
+    verificar("Âncoras internas", ancoras)
     verificar("IDs do enxoval", enxoval)
     nomes = guias()
     total = len(nomes - {"index.html"})

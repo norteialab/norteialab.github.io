@@ -7,17 +7,14 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlencode
 
+from gerar_paginas_venda import KITS
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://norteialab.com.br"
 DATA_ATUALIZACAO = datetime.now().strftime("%d/%m/%Y")
 ESTADOS = ("AL", "PR", "BA", "ES", "MG", "RJ", "SP", "SC", "DF", "RS", "CE", "GO", "PA", "PB")
-SIMULADOS_KIT = {
-    "AL": "6 simulados completos no padrão da banca",
-    "PR": "6 simulados completos no padrão da banca",
-    "BA": "6 simulados completos no padrão da banca",
-    "ES": "6 simulados completos no padrão da banca",
-}
+SIMULADOS_KIT = {uf: kit[1] for uf, kit in KITS.items()}
 ENTREGA = "Entrega imediata e garantia de 7 dias via Kiwify"
 CHECKOUT_TAF = "https://pay.kiwify.com.br/ytpZkHP"
 
@@ -59,9 +56,10 @@ def indice_taf(descricao):
     return escape(descricao.split(" — digite", 1)[0].split(" (digite", 1)[0])
 
 
-def botao_checkout(url, texto, uf, evento):
+def botao_checkout(url, texto, uf, evento, cargo=None):
+    perfil = f' data-cargo="{cargo}"' if cargo else ''
     return (
-        f'<a class="action" href="{escape(url)}" rel="sponsored" data-event="{evento}" '
+        f'<a class="action" href="{escape(url)}"{perfil} rel="sponsored" data-event="{evento}" '
         f'data-uf="{uf}" data-destination="kiwify">{escape(texto)}</a>'
     )
 
@@ -161,7 +159,7 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
     links_radar = ""
     if incluir_radar:
         links_radar = """
-      <a href="../#busca">Radar 27 Estados</a>
+      <a href="../#radar">Radar 27 Estados</a>
       <a href="../bio/">Links do NorteiaLab</a>"""
     sigla = escape(estado["sigla"])
     nome = escape(estado["estado"])
@@ -194,7 +192,7 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
         f' ({escape(prova["ano"])})</li>'
         for prova in portal["provas_anteriores"]
     )
-    descricao_alertas = "Receba por e-mail novidades sobre banca, edital, retificações e simulados."
+
     produto, preco, destino, uf_oferta = "Protocolo TAF", "R$ 19,90", "../protocolo-taf/", "BR"
     if uf in SIMULADOS_KIT:
         produto, preco, destino, uf_oferta = (
@@ -210,20 +208,19 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
             (
                 SIMULADOS_KIT[uf],
                 "Gabarito comentado",
-                "Edital verticalizado e mapas mentais ilustrados",
-                "Temas e modelos de redação",
+                "9 mapas mentais coloridos",
+                "Guia de estrutura da redação",
                 ENTREGA,
             ),
             "\n            ".join((
                 botao_estadual,
-                botao_checkout(kit["url_kit"], f'Comprar kit · {kit["preco_kit"]}', uf, "clique_checkout_kiwify"),
+                botao_checkout(kit["url_kit"], f'Comprar kit · {kit["preco_kit"]}', uf, "clique_checkout_kiwify", "praca"),
                 botao_checkout(kit["url_redacao"], f'Comprar redação · {kit["preco_redacao"]}', uf, "clique_checkout_kiwify"),
             )),
         )
     else:
-        descricao_alertas += f" Avisaremos também quando o Kit PDF do CBM-{uf} for lançado."
         botao_estadual = (
-            '<a class="action" href="#estadoOptinForm">Avise-me quando sair o kit do meu estado</a>'
+            '<a class="action" href="#estadoOptin">Avise-me quando sair o kit do meu estado</a>'
         )
         oferta_estadual = f"""          <article class="product panel-box">
             <h3>Alerta gratuito do CBM-{uf}</h3>
@@ -299,23 +296,9 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
     }}
     .estado-taf thead, .estado-taf tbody tr:nth-child(even) {{ background: var(--panel); }}
     .estado-taf th:first-child {{ width: 30%; }}
-    .estado-alertas form {{ display: flex; flex-wrap: wrap; gap: .5rem; scroll-margin-top: 1rem; }}
     .estado-ofertas .kits-grid {{ margin-top: .8rem; }}
     .estado-ofertas ul {{ margin-block: 0 .25rem; padding-inline-start: 1.25rem; font-size: .9rem; }}
     .estado-ofertas li + li {{ margin-top: .2rem; }}
-    .estado-alertas input[type=email] {{
-      flex: 1 1 16rem;
-      min-width: 0;
-      min-height: 44px;
-      padding: .5rem .75rem;
-      font: inherit;
-      color: var(--text);
-      background: var(--bg);
-      border: 1px solid #545e51;
-      border-radius: 2px;
-    }}
-    .estado-alertas [role=status] {{ font-size: .875rem; font-weight: 700; }}
-    .estado-alertas [role=status]:empty {{ margin: 0; }}
     .estado-rodape {{ display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }}
     .vivo-meta {{ display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .85rem; margin-bottom: .65rem; font-size: .85rem; }}
     .vivo-selo {{ display: inline-block; padding: .2rem .65rem; border-radius: 999px; background: #991b1b; color: #fff; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: .75rem; }}
@@ -348,6 +331,7 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
   </style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"></script>
   <script src="../analytics.js" defer></script>
+  <link rel="stylesheet" href="../alertas.css">
   <meta name="google-adsense-account" content="ca-pub-6024278761320561">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6024278761320561" crossorigin="anonymous"></script>
 </head>
@@ -416,19 +400,7 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
         <p id="bisuTexto" style="margin:.4rem 0 .85rem;">Crase antes de verbo, palavra masculina ou pronome de tratamento (exceto Senhora/Senhorita/Dona) é PROIBIDA.</p>
         <button type="button" class="action" id="btnOutroBisu">Ver outro bisu</button>
       </section>
-      <section class="estado-secao panel-box estado-alertas" aria-labelledby="alertas-titulo">
-        <h2 id="alertas-titulo">Receba Alertas Grátis do {sigla}</h2>
-        <p id="alertas-descricao" class="muted">{descricao_alertas}</p>
-        <form id="estadoOptinForm" action="https://formsubmit.co/ajax/contato.norteialab@gmail.com" method="POST" aria-describedby="alertas-descricao">
-          <input type="hidden" name="_subject" value="Novo Lead NorteiaLab — Avisos de Edital">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="uf_cargo" value="{sigla}">
-          <input type="hidden" name="origem" value="Pagina SEO {sigla}">
-          <input name="email" type="email" autocomplete="email" required aria-label="Seu e-mail" placeholder="Seu e-mail">
-          <button type="submit" class="action primary">Quero avisos grátis</button>
-        </form>
-        <p id="estadoOptinMsg" role="status"></p>
-      </section>
+      <section class="estado-secao" id="estadoOptin"></section>
       <section class="estado-secao" aria-labelledby="editais">
         <h2 id="editais">Editais e provas de referência</h2>
         <p>{referencia}</p>
@@ -502,10 +474,10 @@ def renderizar_pagina(uf, estado, portal, kit, catalogo, radar_items=(), curadas
       <a class="oferta-link taf-sec" href="../protocolo-taf/" data-event="clique_card_kit" data-uf="BR" data-destination="pagina_venda">TAF <span>R$ 19,90</span></a>
     </div>
   </aside>
-  <script src="../avisos-edital.js"></script>
+  <script src="../avisos-edital.js?v=5"></script>
   <script src="../template-vivo.js" defer></script>
   <script>
-    configurarAvisosEdital('estadoOptinForm', 'estadoOptinMsg');
+    montarAlerta('estadoOptin', '{uf}');
   </script>
 </body>
 </html>

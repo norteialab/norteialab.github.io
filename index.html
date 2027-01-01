@@ -983,7 +983,7 @@
       <a href="./termos-de-uso.html">Termos de Uso</a>
       <p>NorteiaLab · Portal independente (confira sempre o edital oficial). Como participante do Programa de Associados da Amazon e programas de afiliados parceiros, somos remunerados por compras qualificadas.</p>
     </footer>
-    <script src="./avisos-edital.js?v=4"></script>
+    <script src="./avisos-edital.js?v=5"></script>
     <script>
       montarAlerta("alertas");
       const region = document.querySelector("#alertas select");
@@ -1005,6 +1005,10 @@
             if (!item.url_amazon && !item.url_ml) continue;
             const link = document.createElement("a");
             link.href = item.url_amazon || item.url_ml;
+            Object.assign(link.dataset, {
+              event: "clique_afiliado", uf: "BR", item: item.id,
+              destination: item.url_amazon ? "Amazon" : "Mercado Livre",
+            });
             link.rel = "sponsored noopener";
             link.target = "_blank";
             const img = new Image();

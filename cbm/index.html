@@ -576,8 +576,8 @@
         <input type="hidden" name="anticsrf" value="true" />
         <input type="hidden" name="fields[uf_cargo]" id="optinUfCargo" value="" />
         <input type="email" name="fields[email]" id="optinEmail" placeholder="Seu melhor e-mail" required />
-        <select name="fields[origem]" id="optinOrigem" required aria-label="Onde você nos conheceu?">
-          <option value="">Onde você nos conheceu?</option>
+        <select name="fields[origem]" id="optinOrigem" aria-label="Onde nos conheceu? (opcional)">
+          <option value="">Onde nos conheceu? (opcional)</option>
           <option value="youtube">YouTube (@norteiabombeiros)</option>
           <option value="tiktok">TikTok</option>
           <option value="instagram">Instagram</option>
@@ -588,6 +588,7 @@
           <option value="indicacao">Indicação de amigo</option>
         </select>
         <button type="submit" class="btn btn-gold btn-sm" style="width:100%;">Quero receber alertas</button>
+        <small>Ao se cadastrar, você aceita receber avisos por e-mail via MailerLite. Cancele quando quiser. <a href="/politica-de-privacidade.html#alertas">Privacidade</a></small>
         <p id="optinMsg" role="status" style="font-size:0.75rem;"></p>
       </form>
     </div>
@@ -602,7 +603,7 @@
     </div>
   </aside>
 
-  <script src="../avisos-edital.js?v=4"></script>
+  <script src="../avisos-edital.js?v=5"></script>
   <script>
     const params = new URLSearchParams(location.search);
     const requestedUf = (params.get('uf') || 'AL').toUpperCase();
@@ -757,7 +758,9 @@
         : [cfg.estrutura_prova, cfg.diferencial].filter(Boolean).join(' — ');
       document.getElementById('cronCargoLbl').textContent = cfg.nome;
       document.getElementById('enxNotaCargo').textContent = `📌 Atenção (${cfg.nome}): ${cfg.enxoval_nota_cargo}`;
-      document.getElementById('optinUfCargo').value = `${currentState.sigla} - ${cfg.nome}`;
+      document.getElementById('optinUfCargo').value = currentState.uf;
+      document.body.dataset.uf = currentState.uf;
+      document.body.dataset.cargo = currentCargo;
 
       renderInicioDisciplinas(cfg.disciplinas);
       renderEdital(cfg.disciplinas);
@@ -1332,7 +1335,7 @@
           ? `<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
               <div>
                 <h3 style="margin:0 0 4px;color:#fde68a;">📘 Gostou do treino? Leve o ${mat.cfo ? nomeKit : `Kit Completo ${currentState.sigla}`} em PDF</h3>
-                <p style="margin:0;font-size:0.9rem;color:#e2e8f0;">6 simulados ${mat.cfo ? 'progressivos' : 'completos'} no padrão da banca, gabarito comentado, edital verticalizado, mapas mentais e redações modelo · Garantia de 7 dias via Kiwify.</p>
+                <p style="margin:0;font-size:0.9rem;color:#e2e8f0;">6 simulados ${mat.cfo ? 'progressivos' : 'completos'} no padrão da banca, gabarito comentado, mapas mentais e guia de redação · Garantia de 7 dias via Kiwify.</p>
               </div>
               <a class="btn btn-gold" href="${checkout}" data-event="clique_card_kit" data-uf="${currentState.uf}" data-destination="kiwify" style="white-space:nowrap;">${nomeKit} · 6 simulados</a>
             </div>`
@@ -2339,13 +2342,7 @@
       renderKitCards(grid, mat);
     }
 
-    configurarAvisosEdital('formOptin', 'optinMsg', ({ origem }) => {
-      const uf = currentState?.uf || requestedUf;
-      if (typeof gtag === 'function') {
-        gtag('event', 'lead_optin', { uf, cargo: currentCargo, origem_self_attribution: origem });
-      }
-    });
-
+    configurarAvisosEdital('formOptin', 'optinMsg', () => currentCargo);
 
     const UF_COORDS = {
       AC:[-9.97,-67.81], AL:[-9.66,-35.73], AP:[0.03,-51.07], AM:[-3.11,-60.02], BA:[-12.97,-38.50],
@@ -2466,7 +2463,7 @@
       if (mat) {
         simCta = el('div');
         simCta.style.cssText = 'margin:10px 0 4px;padding:10px 12px;border-radius:10px;background:var(--gold-soft);border:1px solid rgba(245,158,11,0.45);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;';
-        simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 6 simulados ${mat.cfo ? 'progressivos' : 'completos'} no padrão da banca + modelos de redação?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}" data-destination="kiwify">Kit ${mat.cfo ? 'Oficial (CFO)' : 'Praça'} · 6 simulados</a>`;
+        simCta.innerHTML = `<span style="font-size:0.84rem;color:#fde68a;"><strong>Quer mais 6 simulados ${mat.cfo ? 'progressivos' : 'completos'} no padrão da banca com guia de redação?</strong> (${mat.preco_kit})</span><a class="btn btn-gold btn-sm" href="${mat.url_kit}" target="_blank" rel="sponsored noopener noreferrer" data-event="clique_kiwify" data-uf="${currentState.uf}" data-destination="kiwify">Kit ${mat.cfo ? 'Oficial (CFO)' : 'Praça'} · 6 simulados</a>`;
       }
       mountBox('vitrineSimulado', vitrinesCtx.simulado, 4, simCta);
     }
@@ -2594,7 +2591,7 @@
 
       const moodKey = `norteia_${uf}_humor`;
       hero.insertAdjacentHTML('afterend', '<section id="inicioOptin" class="no-print"></section>');
-      montarAlerta('inicioOptin', uf);
+      montarAlerta('inicioOptin', uf, () => currentCargo);
 
       function storyCheckin(key, register) {
         const panel = document.getElementById('sc-checkin');
@@ -2749,7 +2746,7 @@
         else if (oficial?.prova || (!praca && oficial)) cargoInicial = 'oficial';
       }
       currentCargo = cargoInicial === 'oficial' ? 'oficial' : 'praca';
-      montarAlerta('simOptin', currentState.uf);
+      montarAlerta('simOptin', currentState.uf, () => currentCargo);
       document.getElementById('btnSimuladoGratis').dataset.uf = currentState.uf;
       portalData = portais[currentState.uf] || null;
       if (!portalData) {
@@ -2776,8 +2773,8 @@
       vitrinesCtx = vitCtxJson;
 
       document.title = `${currentState.sigla} — Portal Preparatório | NorteiaLab`;
-      if (portalData) {
-        const stateUrl = new URL(`../cbm-${currentState.uf.toLowerCase()}/`, location.href);
+      if (portalData || currentState.uf === 'PE') {
+        const stateUrl = new URL(currentState.uf === 'PE' ? '../cbm/?uf=PE' : `../cbm-${currentState.uf.toLowerCase()}/`, location.href);
         document.querySelector('link[rel="canonical"]').href = stateUrl.href;
         document.querySelector('meta[property="og:url"]').content = stateUrl.href;
       }

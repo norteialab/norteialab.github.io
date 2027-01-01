@@ -172,6 +172,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
 <h2 id="acessorios">Acessórios para medir e repetir o treino</h2>
 <p>Apoie o celular fora da área de queda. Um relógio ajuda a controlar os descansos longe do aparelho.</p>
 <p>Um grip muda o contato com o ferro. Se usar nas séries auxiliares, registre o uso e confira a regra de acessórios antes de ensaiar para a prova.</p>
+<p class="aviso-afiliados"><strong>Links de afiliados.</strong> Como participante do Programa de Associados da Amazon e de programas de afiliados parceiros, o NorteiaLab pode receber comissão por compras qualificadas, sem custo adicional para você.</p>
 <div class="prod-grid">
   <a class="prod-card" href="https://meli.la/2dGGFw6" target="_blank" rel="sponsored nofollow noopener noreferrer">
     <img src="https://http2.mlstatic.com/D_Q_NP_2X_897197-MLB118967034136_112026-E--relogio-masculino-esportivo-c-shock-a-prova-dagua-led-alarme.webp" alt="Relógio digital esportivo com cronômetro para TAF" loading="lazy">
@@ -257,7 +258,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
     </div>
   </aside>
 </main>
-<script src="../avisos-edital.js"></script>
+<script src="../avisos-edital.js?v=5"></script>
 <script>
   const barra = document.querySelector('.progresso');
   const artigo = document.querySelector('article');
@@ -307,8 +308,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
   const abrir = document.querySelector('#abrir');
   function atualizarEstado() {
     const sigla = uf.value;
-    abrir.href = sigla === 'PE' ? '/simulado-cbm-pe-2027/' :
-      sigla ? '../cbm/?uf=' + sigla : '../index.html';
+    abrir.href = sigla ? '../cbm/?uf=' + sigla : '../index.html';
     abrir.textContent = sigla ? 'Abrir portal ' + sigla + ' →' : 'Ver os 27 portais →';
   }
   uf.addEventListener("change", () => {

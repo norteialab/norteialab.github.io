@@ -164,10 +164,13 @@
         card.querySelector('h2').textContent = estado;
         const referencia = banca || 'A confirmar no edital';
         card.querySelector('p').textContent = 'Banca · ' + referencia;
-        card.querySelector('.praca').href = kits[uf].url_kit;
-        card.querySelector('.oficial').href = kits[uf].url_kit_cfo;
+        for (const [cargo, url] of [['praca', kits[uf].url_kit], ['oficial', kits[uf].url_kit_cfo]]) {
+          const link = card.querySelector('.' + cargo);
+          link.href = url;
+          Object.assign(link.dataset, { uf, cargo, item: link.pathname.slice(1) });
+        }
         const portal = card.querySelector('.portal');
-        portal.href = uf === 'PE' ? 'https://norteialab.com.br/simulado-cbm-pe-2027/' : `../cbm/?uf=${uf}`;
+        portal.href = `../cbm/?uf=${uf}`;
         portal.textContent = `Abrir portal ${sigla} →`;
         lista.append(card);
       }

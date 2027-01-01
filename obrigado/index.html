@@ -22,7 +22,7 @@
     <div class="wrap venda">
       <h1 class="venda-confirmacao">Cadastro confirmado</h1>
       <p class="venda-resumo" id="confirmacao">Você receberá os próximos avisos por e-mail.</p>
-      <a class="action venda-cta" id="simulado" href="../#busca" data-event="clique_simulado_gratis" data-uf="BR" data-destination="simulado">Escolher estado para o simulado grátis</a>
+      <a class="action venda-cta" id="simulado" href="../#find" data-event="clique_simulado_gratis" data-uf="BR" data-destination="simulado">Escolher estado para o simulado grátis</a>
     </div>
   </div>
   <main class="wrap venda">
@@ -39,43 +39,45 @@
   "AL": {
     "title": "Kit Reta Final CBM-AL 2027",
     "path": "../kit-cbm-al/",
-    "summary": "6 simulados Cebraspe de 120 itens cada",
+    "summary": "6 simulados no padrão Cebraspe de 120 itens cada (720 no total)",
     "price": "R$ 47"
   },
   "PR": {
     "title": "Guia Pré-Edital CBM-PR 2027",
     "path": "../kit-cbm-pr/",
-    "summary": "6 simulados no padrão IBFC/AOCP de 60 questões cada",
+    "summary": "6 simulados no padrão IBFC de 70 questões cada (420 no total)",
     "price": "R$ 47"
   },
   "BA": {
     "title": "Guia Pré-Edital CBM-BA 2027",
     "path": "../kit-cbm-ba/",
-    "summary": "6 simulados no padrão FCC/UNEB de 60 questões cada",
+    "summary": "6 simulados no padrão FCC de 80 questões cada (480 no total)",
     "price": "R$ 47"
   },
   "ES": {
     "title": "Guia Pré-Edital CBM-ES 2027",
     "path": "../kit-cbm-es/",
-    "summary": "6 simulados IDECAN de 80 questões cada",
+    "summary": "6 simulados no padrão IDECAN de 120 questões cada (720 no total)",
     "price": "R$ 47"
   },
   "PE": {
     "title": "Kit Completo CBM-PE 2027",
     "path": "../kit-cbm-pe/",
-    "summary": "6 simulados completos de 60 questões comentadas cada, no padrão da banca",
+    "summary": "6 simulados no padrão Instituto AOCP de 60 questões cada (360 no total)",
     "price": "R$ 47"
   }
 };
-    const uf = (new URLSearchParams(location.search).get('uf') || '').trim().toUpperCase();
+    const params = new URLSearchParams(location.search);
+    const cargo = params.get('cargo') === 'oficial' ? 'oficial' : 'praca';
+    const uf = (params.get('uf') || '').trim().toUpperCase();
     if (estados.includes(uf)) {
       document.getElementById('confirmacao').textContent = `Você receberá por e-mail os próximos avisos do CBM-${uf}.`;
       const simulado = document.getElementById('simulado');
-      simulado.href = `../cbm/?uf=${uf}&view=simulado`;
+      simulado.href = `../cbm/?uf=${uf}&cargo=${cargo}&view=simulado`;
       simulado.textContent = `Fazer simulado grátis do CBM-${uf}`;
       simulado.dataset.uf = uf;
 
-      const kit = kits[uf];
+      const kit = cargo === 'praca' && kits[uf];
       const material = document.getElementById('material');
       material.dataset.uf = uf;
       if (kit) {
@@ -83,6 +85,13 @@
         document.getElementById('resumo').textContent = kit.summary;
         document.getElementById('preco').textContent = kit.price;
         material.href = kit.path;
+      } else {
+        const nome = cargo === 'oficial' ? 'Oficial (CFO)' : 'Praça';
+        document.getElementById('produto').textContent = `Kit CBM-${uf} · ${nome}`;
+        document.getElementById('resumo').textContent = '6 simulados com gabarito comentado em PDF';
+        document.getElementById('preco').textContent = 'R$ 47';
+        material.href = `../cbm/?uf=${uf}&cargo=${cargo}&view=kit`;
+        material.textContent = 'Ver kit e amostra gratuita';
       }
     }
   </script>

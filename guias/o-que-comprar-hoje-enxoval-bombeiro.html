@@ -147,6 +147,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
 <h3>Cadeado com chave ou segredo</h3>
 <p>Se costuma esquecer a chave na bolsa, considere o segredo. Se preferir chave, guarde a reserva em outro lugar.</p>
 <h2 id="vitrine">Opções reais para conferir medidas e disponibilidade</h2>
+<p class="aviso-afiliados"><strong>Links de afiliados.</strong> Como participante do Programa de Associados da Amazon e de programas de afiliados parceiros, o NorteiaLab pode receber comissão por compras qualificadas, sem custo adicional para você.</p>
 <div class="prod-grid">
   <a class="prod-card" href="https://meli.la/1eAXugd" target="_blank" rel="sponsored nofollow noopener noreferrer">
     <img src="https://http2.mlstatic.com/D_Q_NP_2X_857221-MLB115645408362_092026-E-tenis-esportivo-masculino-olympikus-proof-3-leve-original.webp" alt="Tênis Olympikus Proof 3 para corrida TAF" loading="lazy">
@@ -267,7 +268,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
     </div>
   </aside>
 </main>
-<script src="../avisos-edital.js"></script>
+<script src="../avisos-edital.js?v=5"></script>
 <script>
   const barra = document.querySelector('.progresso');
   const artigo = document.querySelector('article');
@@ -318,8 +319,7 @@ footer .footer-links{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;justify
 
   function atualizarEstado() {
     const sigla = uf.value;
-    abrir.href = sigla === 'PE' ? '/simulado-cbm-pe-2027/' :
-      sigla ? '../cbm/?uf=' + sigla : '../index.html';
+    abrir.href = sigla ? '../cbm/?uf=' + sigla : '../index.html';
     abrir.textContent = sigla ? 'Abrir portal ' + sigla + ' →' : 'Ver os 27 portais →';
 
   }

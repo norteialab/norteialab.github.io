@@ -23,7 +23,9 @@ async function tocarConfirmacao() {
   }
 }
 
-function configurarAvisosEdital(formId, msgId, aoConfirmar) {
+const estadosAlerta = 'AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO'.split(' ');
+
+function configurarAvisosEdital(formId, msgId, obterCargo) {
   const form = document.getElementById(formId);
   const msg = document.getElementById(msgId);
   const button = form.querySelector('button[type="submit"]');
@@ -42,25 +44,24 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
   }
   form.addEventListener('input', registrarInicio);
 
-  const origem = form.elements['fields[origem]'];
-  if (origem?.required) {
-    origem.addEventListener('invalid', () => {
-      exibirMensagem('Selecione onde você nos conheceu para receber os avisos.', true);
-    });
-    origem.addEventListener('change', () => exibirMensagem(''));
-  }
-
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (button.disabled) return;
 
     registrarInicio();
     const dados = new FormData(form);
-    const ufCargo = dados.get('fields[uf_cargo]').trim();
-    if (!ufCargo) {
+    const uf = dados.get('fields[uf_cargo]');
+    if (!estadosAlerta.includes(uf)) {
       exibirMensagem('Aguarde o carregamento dos dados do CBM ou informe qual CBM você acompanha.', true);
       return;
     }
+
+    // Capture a seleção antes do envio. O cargo pode mudar enquanto a resposta chega.
+    const cargo = obterCargo?.();
+    const perfil = { praca: 'Praça (Soldado)', oficial: 'Oficial (CFO)' };
+    dados.set('fields[uf_cargo]', `CBM-${uf} - ${perfil[cargo] || 'Cargo não informado'}`);
+    const origem = dados.get('fields[origem]');
+    if (!origem) dados.delete('fields[origem]');
 
     button.disabled = true;
     button.textContent = 'Enviando...';
@@ -98,20 +99,21 @@ function configurarAvisosEdital(formId, msgId, aoConfirmar) {
     foguete.textContent = '🚀';
     msg.prepend(foguete, ' ');
     tocarConfirmacao();
-    const uf = ufCargo.toUpperCase().match(/^(?:CBM-)?([A-Z]{2})(?:\s|$)/)?.[1];
     if (typeof gtag === 'function') {
-      gtag('event', 'generate_lead', { form_id: formId, uf });
-      if (uf) gtag('event', 'envio_alerta_uf', { uf });
+      const detalhes = { form_id: formId, uf, cargo: cargo || 'nao_informado' };
+      if (origem) detalhes.origem_self_attribution = origem;
+      gtag('event', 'generate_lead', detalhes);
     }
+    const params = new URLSearchParams({ uf });
+    if (cargo) params.set('cargo', cargo);
     const link = document.createElement('a');
-    link.href = uf ? `/obrigado/?uf=${uf}` : '/obrigado/';
+    link.href = `/obrigado/?${params}`;
     link.textContent = 'Acessar meu simulado grátis';
     msg.append(' ', link);
-    aoConfirmar?.({ origem: dados.get('fields[origem]') });
   });
 }
 
-function montarAlerta(id, uf = '') {
+function montarAlerta(id, uf = '', obterCargo) {
   const bloco = document.getElementById(id);
   bloco.classList.add('alerta-cbm');
   bloco.innerHTML = `
@@ -124,11 +126,11 @@ function montarAlerta(id, uf = '') {
       <select name="fields[uf_cargo]" aria-label="Estado" required><option value="">UF</option></select>
       <button type="submit">Quero receber alertas</button>
     </form>
-    <small>Grátis. Cancele quando quiser.</small>
+    <small>Ao se cadastrar, você aceita receber avisos por e-mail via MailerLite. Cancele quando quiser. <a href="/politica-de-privacidade.html#alertas">Privacidade</a></small>
     <p id="${id}Msg" role="status"></p>`;
   const select = bloco.querySelector('select');
-  for (const sigla of 'AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO'.split(' ')) {
+  for (const sigla of estadosAlerta) {
     select.add(new Option(sigla, sigla, uf === sigla, uf === sigla));
   }
-  configurarAvisosEdital(id + 'Form', id + 'Msg');
+  configurarAvisosEdital(id + 'Form', id + 'Msg', obterCargo);
 }
