@@ -13,7 +13,7 @@
 }
 .alerta-cbm input { flex:1 1 145px; }
 .alerta-cbm input::placeholder { color:#b8c6da; }
-.alerta-cbm select { width:78px; }
+.alerta-cbm select { width:auto; }
 .alerta-cbm button { cursor:pointer; font-weight:700; background:#dc2626; border:none; flex:1 0 auto; }
 .alerta-cbm button:hover { background:#b91c1c; }
 .alerta-cbm :focus-visible { outline:3px solid #ffd27b; outline-offset:2px; }

@@ -14,7 +14,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Acompanhe concursos de Bombeiros Militares nas 27 UFs. Consulte editais, vagas, bancas, TAF e guias estaduais."
+      content="Acompanhe concursos de Bombeiros Militares no seu estado. Consulte editais, vagas, bancas, TAF e guias estaduais."
     />
     <meta name="theme-color" content="#0b1220" />
     <title>Concursos de Bombeiros Militares 2027 | NorteiaLab</title>
@@ -26,7 +26,7 @@
     />
     <meta
       property="og:description"
-      content="Acompanhe concursos de Bombeiros Militares nas 27 UFs. Consulte editais, vagas, bancas, TAF e guias estaduais."
+      content="Acompanhe concursos de Bombeiros Militares no seu estado. Consulte editais, vagas, bancas, TAF e guias estaduais."
     />
     <meta property="og:url" content="https://norteialab.com.br/" />
     <meta
@@ -54,7 +54,7 @@
       src="https://www.googletagmanager.com/gtag/js?id=G-L41RQBC4YR"
     ></script>
     <script src="./analytics.js" defer></script>
-    <link rel="stylesheet" href="./alertas.css" />
+    <link rel="stylesheet" href="./alertas.css?v=6" />
     <style>
       * {
         box-sizing: border-box;
@@ -844,14 +844,14 @@
           <input
             type="search"
             id="query"
-            aria-label="Buscar por UF ou estado"
-            placeholder="UF ou nome do estado"
+            aria-label="Buscar seu estado por nome ou sigla"
+            placeholder="Nome ou sigla do seu estado"
           />
           <button class="cta">Buscar</button>
         </form>
       </section>
       <section id="radar">
-        <h2>Radar das 27 UFs</h2>
+        <h2>Radar dos 27 CBMs</h2>
         <div id="stats" aria-label="Filtrar por etapa"></div>
       </section>
       <section id="historico" class="painel-radar">
@@ -864,7 +864,7 @@
             <table aria-labelledby="titulo-historico">
               <thead>
                 <tr>
-                  <th scope="col">UF</th>
+                  <th scope="col">Estado</th>
                   <th scope="col">Último edital localizado no acervo</th>
                   <th scope="col">Status atual</th>
                   <th scope="col">Cenário de periodicidade</th>
@@ -938,6 +938,10 @@
 
       <aside id="blog">
         <h2>Últimas do Blog</h2>
+        <a href="./guias/temas-redacao-concurso-bombeiro-militar.html">
+          <time datetime="2027-01-02">02/01/2027</time>
+          Redação para Concurso de Bombeiro Militar 2027: os 4 Eixos Temáticos e a Estrutura de 4 Parágrafos
+        </a>
         <a href="./guias/taf-bombeiro-militar-feminino.html">
           <time datetime="2026-12-29">29/12/2026</time>
           TAF Bombeiro Militar Feminino 2027
@@ -983,7 +987,7 @@
       <a href="./termos-de-uso.html">Termos de Uso</a>
       <p>NorteiaLab · Portal independente (confira sempre o edital oficial). Como participante do Programa de Associados da Amazon e programas de afiliados parceiros, somos remunerados por compras qualificadas.</p>
     </footer>
-    <script src="./avisos-edital.js?v=5"></script>
+    <script src="./avisos-edital.js?v=6"></script>
     <script>
       montarAlerta("alertas");
       const region = document.querySelector("#alertas select");

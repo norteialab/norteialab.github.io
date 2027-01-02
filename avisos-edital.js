@@ -123,7 +123,7 @@ function montarAlerta(id, uf = '', obterCargo) {
       <input type="hidden" name="anticsrf" value="true">
       <input type="hidden" name="ml-submit" value="1">
       <input type="email" name="fields[email]" placeholder="Seu e-mail" aria-label="Seu e-mail" autocomplete="email" required>
-      <select name="fields[uf_cargo]" aria-label="Estado" required><option value="">UF</option></select>
+      <select name="fields[uf_cargo]" aria-label="Estado" required><option value="">Seu estado</option></select>
       <button type="submit">Quero receber alertas</button>
     </form>
     <small>Ao se cadastrar, você aceita receber avisos por e-mail via MailerLite. Cancele quando quiser. <a href="/politica-de-privacidade.html#alertas">Privacidade</a></small>
